@@ -1,0 +1,54 @@
+name: Daily 06:00 HKT Current Affairs Update
+
+on:
+  schedule:
+    # 21:50 UTC = 05:50 HKT daily, so Cloudflare Pages finishes building right before 06:00 HKT
+    - cron: '50 21 * * *'
+  workflow_dispatch:
+    inputs:
+      edition_date:
+        description: 'Optional HKT edition date override (YYYY-MM-DD)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news-update
+  cancel-in-progress: false
+
+jobs:
+  update-daily-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch and update daily 06:00 HKT news
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          EDITION_DATE: ${{ inputs.edition_date }}
+        run: node scripts/update-daily-news.mjs
+
+      - name: Validate data/daily-news.json structure
+        run: |
+          node -e "const fs = require('fs'); const d = JSON.parse(fs.readFileSync('data/daily-news.json', 'utf8')); if (!d.editions || !d.editions.length) process.exit(1); const r = d.editions[0].regions; if (!r || r.hk.length !== 3 || r.china.length !== 3 || r.world.length !== 3) process.exit(1); console.log('Validated edition:', d.editions[0].date, 'sourceMode:', d.editions[0].sourceMode);"
+
+      - name: Commit and push updated news if changed
+        run: |
+          if git diff --quiet -- data/daily-news.json; then
+            echo "No changes to data/daily-news.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/daily-news.json
+          git commit -m "chore(news): update daily 06:00 HKT current affairs"
+          git push origin HEAD

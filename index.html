@@ -437,7 +437,42 @@
 
         <!-- ================= TAB 5: CURRENT AFFAIRS & READING ================= -->
         <section id="tab-prep" class="tab-panel hidden" role="tabpanel" aria-label="預備區：時事與好書">
-          <div class="card">
+          <div class="card daily-news-card" id="daily-news-card">
+            <div class="card-header">
+              <div>
+                <h2 class="section-title">🌅 每日 06:00 升中熱門時事</h2>
+                <p class="section-desc">每日香港時間早上 06:00 開啟新一期：有條理掌握香港、中國、世界各 3 篇升中面試熱門時事</p>
+              </div>
+              <div class="daily-news-header-actions">
+                <select id="daily-news-edition-select" class="input daily-news-select" aria-label="選擇時事期數"></select>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-refresh-daily-news">🔄 檢查更新</button>
+              </div>
+            </div>
+
+            <div id="daily-news-status-bar" class="daily-news-status-bar">
+              <div class="daily-news-status-left">
+                <span id="daily-news-status-badge" class="badge badge-mint">載入中…</span>
+                <span id="daily-news-countdown" class="daily-news-countdown"></span>
+              </div>
+              <div class="daily-news-status-right">
+                <span id="daily-news-read-progress" class="daily-news-progress-text">📖 本期已讀 0 / 9 篇</span>
+                <button type="button" class="btn btn-ghost btn-sm" id="btn-toggle-all-interview">🎯 展開全部考點</button>
+              </div>
+            </div>
+
+            <div class="daily-news-filter-bar">
+              <div id="daily-news-region-pills" class="pill-group" role="group" aria-label="時事地區篩選">
+                <button type="button" class="pill-btn active" data-region="all">全部 9 篇（三區分組）</button>
+                <button type="button" class="pill-btn" data-region="hk">🇭🇰 香港焦點 (3)</button>
+                <button type="button" class="pill-btn" data-region="china">🇨🇳 中國脈搏 (3)</button>
+                <button type="button" class="pill-btn" data-region="world">🌍 世界視野 (3)</button>
+              </div>
+            </div>
+
+            <div id="daily-news-sections" class="daily-news-sections"></div>
+          </div>
+
+          <div class="card" id="ca-commentary-card">
             <div class="card-header">
               <div>
                 <h2 class="section-title">📰 時事點評 3 步萬用公式</h2>
