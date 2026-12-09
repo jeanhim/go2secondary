@@ -1,0 +1,87 @@
+{
+  "formulaSteps": [
+    {
+      "step": 1,
+      "title": "新聞摘要 (What)",
+      "subtitle": "一句話講清發生什麼事",
+      "guide": "用 20 秒內清晰交代新聞主角、背景和核心事件，避免冗長。",
+      "starterPhrases": [
+        "最近我留意到一則關於……的新聞。",
+        "這個措施主要是為了改善……問題。"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "正反分析與看法 (Why & Both Sides)",
+      "subtitle": "展示多角度思考＋個人立場",
+      "guide": "先講出措施或現象的好處，再客觀指出可能帶來的挑戰或困難，最後表明自己整體支持的立場。",
+      "starterPhrases": [
+        "一方面，這樣做有助於……；另一方面，部分市民或同學可能會擔心……。",
+        "整體來說，我認為這是一個正面的方向，因為……。"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "建議與反思 (Action)",
+      "subtitle": "連結校園生活或小學生行動",
+      "guide": "提出 1 至 2 個實際可行的小建議，並講出自己作為小六學生可以從身邊怎樣做起。",
+      "starterPhrases": [
+        "我建議學校／政府可以……，讓大家更容易適應。",
+        "作為小學生，我亦可以從日常生活做起，例如……。"
+      ]
+    }
+  ],
+  "currentAffairsTopics": [
+    {
+      "id": "ca-ai",
+      "title": "AI 人工智能輔助學習：機遇與誠信反思",
+      "tag": "科技與學習",
+      "summary": "近年不少中小學開始引入 AI 工具輔助備課和學習，同學亦常使用 AI 解題、整理筆記或練習英語。",
+      "pros": "能 24 小時即時解釋艱深概念、按學習進度提供練習，亦能幫助同學練習英文寫作與對話。",
+      "cons": "若過度依賴或直接複製答案，會削弱獨立思考和解難能力，亦有版權、私隱及資訊真確性問題。",
+      "myView": "我支持在老師和家長引導下合理使用 AI，將它視為「學習教練」而非「代做功課機器」。",
+      "actionReflection": "學校可教導學生如何查證 AI 資料及標示參考來源；我自己使用時會先獨立思考，再請 AI 給改良建議。",
+      "sampleNote": "如果考官問我用過 AI 嗎，我可以誠實分享自己用過它查英語文法或整理學習重點，並強調「先自己寫，再檢查」的原則。"
+    },
+    {
+      "id": "ca-plastic",
+      "title": "香港「走塑」與校園減廢環保行動",
+      "tag": "環保與社區",
+      "summary": "香港推行管制即棄膠餐具及塑膠製品政策，鼓勵市民自備餐具、減少使用一次性膠袋和飲管。",
+      "pros": "有效減少堆填區壓力和海洋微塑膠污染，保護自然生態，讓城市變得更可持續。",
+      "cons": "初期市民外出買外賣可能感到不便，部分環保替代品（如紙飲管）耐用度亦較低。",
+      "myView": "雖然生活上需要少許適應期，但為了地球和下一代的健康，這是非常值得支持的一步。",
+      "actionReflection": "建議商戶可提供輕便自備餐具優惠；而我每天回校都自備水樽和手帕，午飯時亦少用即棄包裝。",
+      "sampleNote": "可以結合自己在學校環保小先鋒或家裡分類回收的真實經歷，講起來會更有說服力！"
+    },
+    {
+      "id": "ca-screen",
+      "title": "健康生活與青少年電子屏幕時間管理",
+      "tag": "身心健康",
+      "summary": "調查顯示不少學童每天使用手機或平板超過兩至三小時，影響視力、睡眠質素及戶外運動時間。",
+      "pros": "電子產品方便查閱學習資料、閱讀電子書和與朋友保持聯繫，提升學習效率。",
+      "cons": "長時間低頭看屏幕容易造成近視與頸肩疲勞，亦會減少與家人面對面溝通和運動的機會。",
+      "myView": "問題不在電子產品本身，而在於我們是否懂得「自律管理時間」，做到學習與休息平衡。",
+      "actionReflection": "我會與爸媽約定每日娛樂屏幕上限，並把手機放在睡房外；每天預留時間做運動或看實體書。",
+      "sampleNote": "強調自己現在準備升中，正練習每溫習 40 分鐘就遠望休息，這個習慣在英文口試也可以用到！"
+    }
+  ],
+  "books": [
+    {
+      "id": "book-1",
+      "title": "小王子",
+      "author": "安東尼·聖修伯里 (Antoine de Saint-Exupéry)",
+      "lang": "中文",
+      "memorablePlot": "小王子在地球上遇見狐狸，狐狸告訴他：「真正重要的東西，用眼睛是看不見的，只有用心才能看得清楚。」並讓他明白他之所以愛那朵玫瑰，是因為他為玫瑰花費了時間和心血。",
+      "recommendReason": "這本書文字溫柔但充滿哲理，提醒我們在追求學業分數之外，更要珍惜家人、朋友之間真誠的陪伴和責任感，讓我學會用心對待身邊每一個人和每一件事。"
+    },
+    {
+      "id": "book-2",
+      "title": "Wonder",
+      "author": "R.J. Palacio",
+      "lang": "English",
+      "memorablePlot": "Auggie, a boy born with a facial difference, enters mainstream school for the first time in fifth grade. Despite facing unkind stares, he stays brave and gradually wins true friendship through kindness and humour.",
+      "recommendReason": "I would recommend Wonder because its famous quote 'When given the choice between being right or being kind, choose kind' teaches us empathy and inclusion—especially important as we enter a new secondary school community."
+    }
+  ]
+}

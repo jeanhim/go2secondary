@@ -1,0 +1,203 @@
+{
+  "categories": [
+    "個人成長",
+    "家庭生活",
+    "校園點滴",
+    "處境解難",
+    "時事創意"
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "lang": "zh",
+      "category": "個人成長",
+      "question": "請說出自己的一個優點和一個需要改進的地方，並分享你正如何改善這個弱點。",
+      "framework": [
+        "優點結合具體生活例子（例如：有耐性、樂於助人，曾耐心教同學做數或照顧年幼同學）",
+        "真誠說出一個無傷大雅的小缺點（例如：有時做事追求完美導致太慢、偶爾緊張）",
+        "重點展現行動力：分享你正在用的改善方法（例如：用時間表、深呼吸練習、請教老師或爸媽）"
+      ],
+      "tip": "考官最想見到你夠坦誠又懂得自我反思，記得將「缺點」轉化為「正在進步中的故事」！"
+    },
+    {
+      "id": "q02",
+      "lang": "zh",
+      "category": "個人成長",
+      "question": "小學六年裡，你遇過最難忘的挫折或挑戰是什麼？你從中學到了什麼？",
+      "framework": [
+        "簡短交代背景與遇到的困難（如：朗誦／運動比賽失利、英語演講緊張忘詞、分組功課出錯）",
+        "描述當時的心情以及誰鼓勵了你（家人、老師或朋友的支持）",
+        "總結具體收穫：例如學會檢討方法、明白失敗是成長的起點，並分享之後再嘗試的進步"
+      ],
+      "tip": "不要只講自己不開心，要把焦點放在「怎樣跨過難關」和「心態上的成長」。"
+    },
+    {
+      "id": "q03",
+      "lang": "zh",
+      "category": "家庭生活",
+      "question": "平日放學或週末，你最喜歡和家人一起做什麼？為什麼這件事令你覺得珍貴？",
+      "framework": [
+        "描述一個真實、溫暖的親子日常（例如：一起行山、下廚煮飯、去圖書館、晚飯後傾偈）",
+        "分享當中的小細節或對話，讓考官感受到家庭融洽氣氛",
+        "點出這段時光帶給你的價值（如：學懂珍惜陪伴、放鬆心情、建立良好溝通）"
+      ],
+      "tip": "真實的小故事最動人！不需要寫很大件事，細膩的日常往往最有溫度。"
+    },
+    {
+      "id": "q04",
+      "lang": "zh",
+      "category": "家庭生活",
+      "question": "如果父母因為工作太忙而沒時間陪你溫習或出外遊玩，你會有什麼感受？又會怎樣做？",
+      "framework": [
+        "先誠實表達體諒與感受（有一點點失落是正常的，但明白父母為家庭辛勞）",
+        "提出具體體貼行動（例如：主動安排自己溫習時間表、幫手做簡單家務分擔辛勞）",
+        "建議溫馨補救方法（約定週末哪怕只有半小時一起食飯傾偈或散步）"
+      ],
+      "tip": "這題考驗同理心與獨立性，答出「體諒＋主動自立」一定加分。"
+    },
+    {
+      "id": "q05",
+      "lang": "zh",
+      "category": "校園點滴",
+      "question": "在小學擔任服務團隊（如風紀、圖書館理員或班長）或參加課外活動時，有什麼令你印象最深刻的事？",
+      "framework": [
+        "說明你的職責或活動角色（如果是課外活動，可講團隊練習或校外服務）",
+        "舉一個具體事件：如何幫助低年級同學、調解小紛爭或完成一項任務",
+        "反思這個角色如何培養你的責任感、團隊精神或溝通技巧"
+      ],
+      "tip": "即使沒有做過大隊長，做組長、小幫手或興趣班成員一樣可以分享你的付出與成長。"
+    },
+    {
+      "id": "q06",
+      "lang": "zh",
+      "category": "處境解難",
+      "question": "在分組做專題研習時，有組員不肯參與討論，甚至意見不合吵起來，身為組員你會怎樣處理？",
+      "framework": [
+        "先冷靜氣氛：請大家停下來輪流講出想法，確保每個人都被聆聽",
+        "了解原因並分配合適任務：發掘沉默同學的強項（如畫畫、整理資料），讓他有參與感",
+        "尋求共識：比較各方案優點或融合雙方想法；若仍未能解決，禮貌請教老師指引"
+      ],
+      "tip": "避免說「我會告老師」作為第一步！先展現聆聽、協調與包容的領袖素質。"
+    },
+    {
+      "id": "q07",
+      "lang": "zh",
+      "category": "處境解難",
+      "question": "如果你的好朋友在測驗前忘記做功課或想抄你的答案，你會怎樣做？為什麼？",
+      "framework": [
+        "立場清晰：堅決拒絕借抄，因為這違反誠實原則，也不是真正幫到朋友",
+        "語氣溫柔不傷和氣：私下向朋友解釋原因，顧及對方感受",
+        "提供真正幫助：陪他一起溫習不懂的題目，或者一起整理時間表改善拖延習慣"
+      ],
+      "tip": "核心價值是「誠信＋同理心」，既要守住原則，也要展現關心朋友的智慧。"
+    },
+    {
+      "id": "q08",
+      "lang": "zh",
+      "category": "時事創意",
+      "question": "如果中學校長給你十萬元港幣，讓你改善校園的一個設施或舉辦一項活動，你會怎樣運用？",
+      "framework": [
+        "提出一個明確又有心思的計劃（如：建立「減壓靜心閱讀角」、添置環保分類及STEM實驗設備、舉辦跨年級關愛共融日）",
+        "簡單分配預算概念（不需要太複雜，例如設施添置、書本材料、師生工作坊）",
+        "解釋受惠對象及長遠好處，連結本校重視全人發展或關愛校園的理念"
+      ],
+      "tip": "創意題沒有標準答案，最重要的是「以人為本」——想到同學和老師的實際需要！"
+    },
+    {
+      "id": "q09",
+      "lang": "zh",
+      "category": "時事創意",
+      "question": "現在很多小學生都使用人工智能（AI）幫手查資料或做功課，你認為這對學習是好事還是壞事？",
+      "framework": [
+        "正面分析：AI 可以即時解答疑問、啟發寫作或練習英語對話，就像一位 24 小時的圖書助手",
+        "負面風險：如果直接抄襲答案會失去獨立思考能力，而且 AI 有時會提供錯誤資訊",
+        "總結個人原則：善用 AI 作「學習輔助工具」而非「代做工具」，保持查證與誠信"
+      ],
+      "tip": "能講出「雙面分析＋個人自律原則」，會讓考官覺得你思維十分成熟。"
+    },
+    {
+      "id": "q10",
+      "lang": "en",
+      "category": "個人成長",
+      "question": "What is your favourite hobby, and what valuable lesson have you learned from it?",
+      "framework": [
+        "State your hobby clearly and how long you have been doing it (e.g., swimming, drawing, playing the piano, reading)",
+        "Give a short personal moment or challenge you faced while practising it",
+        "Connect it to a character trait you gained (patience, discipline, creativity, resilience)"
+      ],
+      "tip": "Keep sentences clear and natural. Smile when talking about what you truly enjoy!"
+    },
+    {
+      "id": "q11",
+      "lang": "en",
+      "category": "家庭生活",
+      "question": "Who in your family do you admire the most, and why?",
+      "framework": [
+        "Name the family member (e.g., Mum, Dad, Grandma, elder sibling) and one adjective to describe them",
+        "Share one specific real-life example of what they did for you or others",
+        "Explain how they inspire you to become a better student and person"
+      ],
+      "tip": "Using a warm real example (like Mum waking up early or Dad staying patient) sounds much more genuine than memorized big words."
+    },
+    {
+      "id": "q12",
+      "lang": "en",
+      "category": "校園點滴",
+      "question": "Which school subject do you enjoy most, and how do you plan to explore it further in secondary school?",
+      "framework": [
+        "Name your favourite subject (e.g., English, Science, Mathematics, Visual Arts) and why it excites you",
+        "Mention a fun project, experiment, or reading experience from primary school",
+        "Show curiosity about secondary school life (joining a club, EMI learning, projects)"
+      ],
+      "tip": "Great chance to link your interest to the target secondary school's clubs or EMI curriculum!"
+    },
+    {
+      "id": "q13",
+      "lang": "en",
+      "category": "校園點滴",
+      "question": "Why do you want to study in an English Medium of Instruction (EMI) secondary school? Are you worried about learning subjects in English?",
+      "framework": [
+        "State positive motivation: love learning new knowledge in English, broadening global horizons, richer campus activities",
+        "Acknowledge the challenge honestly (new vocabulary in Science or Humanities may take time at first)",
+        "Share your preparation strategy: reading English storybooks, watching educational videos, asking teachers bravely"
+      ],
+      "tip": "Honesty + readiness beats saying 'I am not worried at all'. Show you know how to adapt!"
+    },
+    {
+      "id": "q14",
+      "lang": "en",
+      "category": "處境解難",
+      "question": "Suppose a new classmate looks shy and sits alone during recess on the first week of Form 1. What would you do?",
+      "framework": [
+        "Take the first friendly step: walk over, smile, and introduce yourself",
+        "Invite them gently to join a simple activity (e.g., touring the library, eating snacks together)",
+        "Help them connect with other classmates so they feel welcomed and included"
+      ],
+      "tip": "Interviewers love caring, welcoming future students who help build a warm school community."
+    },
+    {
+      "id": "q15",
+      "lang": "en",
+      "category": "時事創意",
+      "question": "Many students spend hours on smartphones and tablets every day. How should teenagers balance screen time and healthy living?",
+      "framework": [
+        "Acknowledge why devices are useful (online learning, staying in touch with friends)",
+        "Point out the downsides of overuse (tired eyes, poor sleep, less face-to-face family time)",
+        "Suggest practical habits: setting a timer, putting phones away before bedtime, doing sports or reading instead"
+      ],
+      "tip": "Use simple linking words like 'First', 'However', and 'In my opinion' to keep your answer well-structured."
+    },
+    {
+      "id": "q16",
+      "lang": "en",
+      "category": "時事創意",
+      "question": "If you could invent one helpful gadget for primary or secondary students, what would it be and how would it help?",
+      "framework": [
+        "Give your invention a catchy name and describe its main function in one sentence",
+        "Explain what real student problem it solves (e.g., heavy schoolbags, forgetting homework, language practice)",
+        "Mention one thoughtful safety or eco-friendly feature"
+      ],
+      "tip": "Have fun with this question! Clear imagination + caring for others makes your answer memorable."
+    }
+  ]
+}
