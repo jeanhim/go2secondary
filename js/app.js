@@ -17,6 +17,63 @@
     return `${y}-${m}-${day}`;
   }
 
+  function shiftDateISO(dateStr, daysDelta) {
+    const [y, m, d] = String(dateStr).split('-').map(Number);
+    const dt = new Date(Date.UTC(y, (m || 1) - 1, (d || 1) + daysDelta));
+    const yy = dt.getUTCFullYear();
+    const mm = String(dt.getUTCMonth() + 1).padStart(2, '0');
+    const dd = String(dt.getUTCDate()).padStart(2, '0');
+    return `${yy}-${mm}-${dd}`;
+  }
+
+  function getHKTimeInfo(now = new Date()) {
+    const formatter = new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'Asia/Hong_Kong',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      hour12: false
+    });
+    const parts = {};
+    formatter.formatToParts(now).forEach(p => {
+      if (p.type !== 'literal') parts[p.type] = p.value;
+    });
+    const hour = Number(parts.hour) % 24;
+    const minute = Number(parts.minute) || 0;
+    const second = Number(parts.second) || 0;
+    const todayHK = `${parts.year}-${parts.month}-${parts.day}`;
+    const isAfterSixAM = hour >= 6;
+    const activeEditionDate = isAfterSixAM ? todayHK : shiftDateISO(todayHK, -1);
+    const nextSixAMDate = isAfterSixAM ? shiftDateISO(todayHK, 1) : todayHK;
+    const nextSixAMEpoch = new Date(`${nextSixAMDate}T06:00:00+08:00`).getTime();
+    const msUntilNextSixAM = Math.max(0, nextSixAMEpoch - now.getTime());
+    const totalMinutes = Math.max(1, Math.ceil(msUntilNextSixAM / 60000));
+    const hrs = Math.floor(totalMinutes / 60);
+    const mins = totalMinutes % 60;
+    const countdownText = hrs > 0 ? `${hrs} 小時 ${mins} 分鐘` : `${mins} 分鐘`;
+
+    return {
+      todayHK,
+      hour,
+      minute,
+      second,
+      isAfterSixAM,
+      activeEditionDate,
+      nextSixAMDate,
+      msUntilNextSixAM,
+      countdownText
+    };
+  }
+
+  function safeHttpUrl(url) {
+    if (typeof url !== 'string') return '';
+    const trimmed = url.trim();
+    return /^https?:\/\//i.test(trimmed) ? trimmed : '';
+  }
+
   function escapeHtml(str) {
     if (str == null) return '';
     return String(str)
@@ -194,6 +251,225 @@
         { id: 'tip-1', title: '3-3-3 感官落地法', detail: '看看四周 3 樣綠色物件、聽 3 種聲音、踩實地面，馬上平靜下來。' },
         { id: 'tip-2', title: '鬆肩微笑小動作', detail: '雙肩上提 2 秒再自然放下並微笑，聲音會更溫暖穩定。' }
       ]
+    },
+    dailyNews: {
+      version: 1,
+      timezone: 'Asia/Hong_Kong',
+      releaseTimeHKT: '06:00',
+      generator: 'fallback-built-in',
+      editions: [
+        {
+          date: '2026-12-09',
+          releaseTimeHKT: '06:00',
+          sourceMode: 'curated',
+          regions: {
+            hk: [
+              {
+                id: 'dn-fb-hk-1',
+                region: 'hk',
+                regionLabel: '香港',
+                rank: 1,
+                title: '香港中小學加速推動 AI 數碼素養教育，鼓勵「先思考、後查證」',
+                categoryTag: '科技與AI',
+                publishedDate: '2026-12-09',
+                sourceName: '升中熱門精選（教育科技）',
+                sourceUrl: '',
+                summary: '多間香港中小學於常識、科學及電腦課引入生成式 AI 工具教學，指導學生如何撰寫精準提問並核實資料真確性，培養負責任的數碼公民。',
+                interviewAngle: '高頻直資與官津面試必問題材：考驗學生對 AI 輔助學習的誠信態度與批判思維。',
+                sampleQuestions: [
+                  '如果你有功課不懂做，你會用 AI 直接找答案還是用其他方法？為什麼？',
+                  'Do you think AI will replace teachers in the future? Explain your view.'
+                ],
+                pros: 'AI 能因應學生程度提供即時解說與練習靈感，照顧不同學習需要。',
+                cons: '直接抄襲會令同學失去思考與解題訓練，亦容易誤信 AI 偶爾出現的錯誤資訊。',
+                myView: '我支持在老師和家長指引下善用 AI，把它當作「思考教練」而不是「代做功課機器」。',
+                actionReflection: '我使用數碼工具時會堅持先自行擬定大綱，並養成查閱多一個可靠來源核對資料的習慣。',
+                keywords: ['AI教育', '獨立思考', '數碼素養']
+              },
+              {
+                id: 'dn-fb-hk-2',
+                region: 'hk',
+                regionLabel: '香港',
+                rank: 2,
+                title: '啟德體育園啟用帶動香港體育盛事與校園運動熱潮',
+                categoryTag: '身心健康',
+                publishedDate: '2026-12-09',
+                sourceName: '升中熱門精選（本地盛事）',
+                sourceUrl: '',
+                summary: '啟德體育園落成並舉辦多項大型國際賽事及文化活動，成為香港新地標，同時推動全城關注青少年體育發展與場地配套。',
+                interviewAngle: '結合本地大型基建與體育精神，容易連結個人運動經歷作答。',
+                sampleQuestions: [
+                  '香港舉辦更多大型國際體育或音樂盛事，對香港和青少年有什麼好處？',
+                  'Which sport do you enjoy most, and what has it taught you about teamwork?'
+                ],
+                pros: '吸引海外旅客帶動城市活力，亦讓本地青年有更多機會觀賞高水平比賽並愛上運動。',
+                cons: '大型活動期間周邊交通人流管理須妥善安排，亦要兼顧社區日常開放需要。',
+                myView: '新場館不但提升香港國際形象，更重要的是凝聚市民打氣的歸屬感與團隊精神。',
+                actionReflection: '我會每週保持至少三次戶外運動，並學習運動員尊重對手與永不放棄的態度。',
+                keywords: ['啟德體育園', '盛事經濟', '體育精神']
+              },
+              {
+                id: 'dn-fb-hk-3',
+                region: 'hk',
+                regionLabel: '香港',
+                rank: 3,
+                title: '管制即棄膠餐具持續深化，社區與校園推行綠色自備習慣',
+                categoryTag: '環保與氣候',
+                publishedDate: '2026-12-09',
+                sourceName: '升中熱門精選（環保社區）',
+                sourceUrl: '',
+                summary: '香港持續推進「走塑」及減廢政策，愈來愈多食肆及學校鼓勵市民與學生自備可重用飯盒、水樽及餐具，減少堆填區壓力。',
+                interviewAngle: '經典環保時事題，考官最看重小六學生能否說出日常實踐與平衡看法。',
+                sampleQuestions: [
+                  '推行「走塑」初期有些市民覺得不太方便，你認為值得繼續推行嗎？',
+                  'How can your school reduce single-use plastic during lunch and school events?'
+                ],
+                pros: '大幅減少即棄塑膠流入海洋和堆填區，減低微塑膠對生態與健康的長遠影響。',
+                cons: '初期替代品耐用度或成本令部分市民及商戶感到適應困難。',
+                myView: '環保往往需要跨出習慣舒適圈，只要配套逐步改善，整體對香港長遠發展利大於弊。',
+                actionReflection: '我每天書包都長備環保水樽與手帕，購買食物時主動拒絕不必要的膠袋與餐具。',
+                keywords: ['走塑減廢', '綠色校園', '自備餐具']
+              }
+            ],
+            china: [
+              {
+                id: 'dn-fb-china-1',
+                region: 'china',
+                regionLabel: '中國',
+                rank: 1,
+                title: '中國航天探索再創里程碑：太空站科普課堂啟發青少年科學夢',
+                categoryTag: '科技與AI',
+                publishedDate: '2026-12-09',
+                sourceName: '升中熱門精選（國家創科）',
+                sourceUrl: '',
+                summary: '中國載人航天任務持續推進空間站科學實驗，並多次與港澳青少年展開天地連線交流及「天宮課堂」，激發學生對物理、天文與工程的興趣。',
+                interviewAngle: '國家科技成就常考題型，重點在於分享好奇心、團隊精神與不怕失敗的科學態度。',
+                sampleQuestions: [
+                  '國家航天員需要具備什麼性格特質，值得我們小學生學習？',
+                  'What experiment or question would you ask if you could talk to an astronaut?'
+                ],
+                pros: '推動基礎研究進步，並讓青少年看到堅持科研夢想的榜樣。',
+                cons: '航天研發投入龐大且技術風險極高，每一步都需要長年累積與嚴謹測試。',
+                myView: '太空探索代表人類永不止息的好奇心與跨團隊精密合作精神。',
+                actionReflection: '我會在科學課多問「為什麼」，遇到實驗失敗時不氣餒，仔細記錄原因再改良。',
+                keywords: ['航天科普', '科學精神', '團隊合作']
+              },
+              {
+                id: 'dn-fb-china-2',
+                region: 'china',
+                regionLabel: '中國',
+                rank: 2,
+                title: '中國新能源汽車與太陽能技術領先全球，加速綠色低碳轉型',
+                categoryTag: '環保與氣候',
+                publishedDate: '2026-12-09',
+                sourceName: '升中熱門精選（綠色科技）',
+                sourceUrl: '',
+                summary: '內地大力發展電動車、風力與太陽能發電等新能源產業，並在多個城市擴大綠色公共交通覆蓋率，減低城市空氣污染與碳排放。',
+                interviewAngle: '從科技創新切入環保議題，展現將技術進步與全球氣候責任連結的視野。',
+                sampleQuestions: [
+                  '推廣電動車對改善城市空氣質素有什麼幫助？還需要配合什麼設施？',
+                  'How can clean energy technologies help fight global climate change?'
+                ],
+                pros: '減少化石燃料依賴與廢氣排放，令城市空氣更清新，同時推動環保產業升級。',
+                cons: '充電站配套仍需擴充，舊電池的環保回收與再造技術亦需持續規範。',
+                myView: '環保與經濟發展並非對立，綠色創新正證明科技可以為地球帶來更潔淨的未來。',
+                actionReflection: '我和家人出行時多乘搭港鐵、巴士等公共交通工具，減低日常碳足跡。',
+                keywords: ['新能源', '低碳出行', '綠色轉型']
+              },
+              {
+                id: 'dn-fb-china-3',
+                region: 'china',
+                regionLabel: '中國',
+                rank: 3,
+                title: '大灣區高鐵與跨城交通網絡提速，促進港澳青少年文化交流',
+                categoryTag: '社區與文化',
+                publishedDate: '2026-12-09',
+                sourceName: '升中熱門精選（大灣區生活圈）',
+                sourceUrl: '',
+                summary: '隨著高鐵班次加密與口岸通關更便利，「大灣區一小時生活圈」讓愈來愈多香港學校安排學生前往內地考察科創企業與歷史博物館。',
+                interviewAngle: '升中面試常問內地交流見聞或大灣區發展看法，着重觀察體驗後的得著。',
+                sampleQuestions: [
+                  '如果學校安排大灣區考察團，你最想參觀科技館還是歷史遺跡？為什麼？',
+                  'How does faster high-speed rail travel benefit young students in Hong Kong?'
+                ],
+                pros: '縮短城市間的距離，讓學生更容易親身體驗創科發展及多元文化交流。',
+                cons: '假日出行人流密集時需提早規劃行程，生活習慣差異亦需互相尊重了解。',
+                myView: '親眼看過課本以外的世界能讓我們視野更開闊、思想更包容。',
+                actionReflection: '出外交流時我會主動用禮貌普通話或英語與當地同學溝通，並寫下見聞反思。',
+                keywords: ['高鐵網絡', '青少年交流', '拓闊視野']
+              }
+            ],
+            world: [
+              {
+                id: 'dn-fb-world-1',
+                region: 'world',
+                regionLabel: '世界',
+                rank: 1,
+                title: '全球多國討論為青少年設「校園手機與社交媒體使用規範」',
+                categoryTag: '教育與成長',
+                publishedDate: '2026-12-09',
+                sourceName: '升中熱門精選（國際教育）',
+                sourceUrl: '',
+                summary: '繼澳洲立法限制未成年人使用社交媒體及多個歐洲校園推行無手機上課日後，各國教育界與家長持續熱議如何平衡數碼學習與青少年專注力。',
+                interviewAngle: '世界最熱教育議題之一，中英文面試與小組討論極高機率出現的正反立場題。',
+                sampleQuestions: [
+                  '你贊成中學生帶手提電話回校但上課時統一保管嗎？請講出正反兩面理由。',
+                  'Should teenagers under 16 be restricted from using social media? Give your opinion.'
+                ],
+                pros: '減少課堂分心、網絡欺凌與容貌焦慮，鼓勵同學在下課時間多進行面對面交流。',
+                cons: '一刀切禁止可能令家長難以聯絡子女，亦有機會讓部分青少年轉往缺乏監管的平台。',
+                myView: '我支持在課堂期間集中管理手機，同時更重要的是教導青少年認識網絡安全與自律。',
+                actionReflection: '我會避免過度比較網上他人生活，並把真實朋友與家人的相處放在第一位。',
+                keywords: ['校園無手機', '社交媒體', '專注力']
+              },
+              {
+                id: 'dn-fb-world-2',
+                region: 'world',
+                regionLabel: '世界',
+                rank: 2,
+                title: '聯合國氣候會議聚焦全球極端天氣與青年減碳行動',
+                categoryTag: '環保與氣候',
+                publishedDate: '2026-12-09',
+                sourceName: '升中熱門精選（全球氣候）',
+                sourceUrl: '',
+                summary: '近年全球多地錄得破紀錄高溫與暴雨，國際氣候峰會呼籲各國加快淘汰高污染能源並支援受影響地區，愈來愈多青年團體提出校園節能倡議。',
+                interviewAngle: '國際視野核心題！結合香港夏季颱風暴雨經歷去談全球暖化，說服力倍增。',
+                sampleQuestions: [
+                  '極端天氣看似離我們很遠，但其實怎樣影響香港市民的日常生活？',
+                  'Why do countries around the world need to cooperate on climate change?'
+                ],
+                pros: '喚起各國對環保與防災基建的重視，促進潔淨科技跨國分享，令青年更關心地球未來。',
+                cons: '不同國家對減排成本分擔仍有分歧，落實承諾的速度往往追不上暖化速度。',
+                myView: '地球沒有國界，只有各國合作加上市民日常改變才能真正保護家園。',
+                actionReflection: '在生活中我會留意冷氣設定於環保溫度、隨手關燈並珍惜每一度電和水。',
+                keywords: ['全球暖化', '極端天氣', '國際合作']
+              },
+              {
+                id: 'dn-fb-world-3',
+                region: 'world',
+                regionLabel: '世界',
+                rank: 3,
+                title: 'AI 翻譯與多語言學習工具普及，改變全球跨文化溝通模式',
+                categoryTag: '科技與AI',
+                publishedDate: '2026-12-09',
+                sourceName: '升中熱門精選（全球科技）',
+                sourceUrl: '',
+                summary: '隨著即時語音翻譯與智能對話助手技術飛躍，世界各地旅客與學生能更快跨越語言隔閡，但也引發「還需要努力學外語嗎？」的思辨討論。',
+                interviewAngle: 'EMI 英中面試超喜歡問的思辨題！測試學生學習英語與其他語言的內在動機。',
+                sampleQuestions: [
+                  '既然現在 AI 即時翻譯已經很準確，為什麼我們還要花時間學好英文和其他語言？',
+                  'With instant AI translators available, is learning foreign languages still necessary?'
+                ],
+                pros: '在旅行或緊急求助時非常實用，讓不同背景的人更容易展開對話。',
+                cons: '機器翻譯容易遺漏文化語氣與真摯情感，在深層溝通上仍難以建立真正互信。',
+                myView: '語言不只是傳遞字面意思，更是了解另一種文化與用真心交朋友的鑰匙，無法被取代。',
+                actionReflection: '我會繼續通過英文閱讀培養語感，同時善用朗讀工具檢查發音讓表達更自然。',
+                keywords: ['AI翻譯', '語言學習', '跨文化溝通']
+              }
+            ]
+          }
+        }
+      ]
     }
   };
 
@@ -222,6 +498,13 @@
   let activeTab = 'dashboard';
   let activeIntroKey = 'zh1';
   let activeTopicId = '';
+  let dailyNewsData = null;
+  let activeDailyEditionDate = '';
+  let dailyNewsRegionFilter = 'all';
+  let dailyNewsAllExpanded = false;
+  let selectedDailyTopicForCommentary = null;
+  let lastKnownHKActiveEditionDate = '';
+  let dailyNewsClockIntervalId = null;
   let schoolViewMode = 'cards';
   let schoolMoiFilter = 'all';
   let qFilterLang = 'all';
@@ -285,6 +568,7 @@
       },
       schools: structuredClone(loadedSeed.schools.schools || []),
       prep: {
+        readNewsIds: [],
         topicNotes: {},
         customTopics: [],
         books: structuredClone(loadedSeed.prep.books || [])
@@ -351,6 +635,9 @@
     }
 
     if (parsed.prep && typeof parsed.prep === 'object') {
+      if (Array.isArray(parsed.prep.readNewsIds)) {
+        merged.prep.readNewsIds = parsed.prep.readNewsIds;
+      }
       if (parsed.prep.topicNotes && typeof parsed.prep.topicNotes === 'object') {
         merged.prep.topicNotes = parsed.prep.topicNotes;
       }
@@ -402,6 +689,40 @@
     return res.json();
   }
 
+  function getReleasedDailyEditions(hkInfo = getHKTimeInfo()) {
+    const allEditions = (dailyNewsData && Array.isArray(dailyNewsData.editions)) ? dailyNewsData.editions : [];
+    const sorted = [...allEditions].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    const released = sorted.filter(ed => ed && ed.date && ed.date <= hkInfo.activeEditionDate);
+    return released.length > 0 ? released : sorted;
+  }
+
+  async function loadDailyNewsData({ bustCache = false } = {}) {
+    const hkInfo = getHKTimeInfo();
+    const cacheSuffix = bustCache
+      ? `?v=${Date.now()}`
+      : `?v=${encodeURIComponent(hkInfo.activeEditionDate)}-${hkInfo.hour}`;
+    try {
+      const data = await fetchJsonSafe(`./data/daily-news.json${cacheSuffix}`);
+      if (!data || !Array.isArray(data.editions) || data.editions.length === 0) {
+        throw new Error('Invalid daily-news.json payload');
+      }
+      dailyNewsData = data;
+    } catch (err) {
+      console.warn('Could not load data/daily-news.json, using built-in daily news fallback:', err);
+      const fallback = structuredClone(FALLBACK_DATA.dailyNews);
+      if (fallback.editions?.[0]) {
+        fallback.editions[0].date = hkInfo.activeEditionDate;
+      }
+      dailyNewsData = fallback;
+    }
+
+    const released = getReleasedDailyEditions(hkInfo);
+    if (!released.some(ed => ed.date === activeDailyEditionDate)) {
+      activeDailyEditionDate = released[0]?.date || '';
+    }
+    lastKnownHKActiveEditionDate = hkInfo.activeEditionDate;
+  }
+
   async function loadInitialData() {
     try {
       const [questions, schools, prep, encouragements] = await Promise.all([
@@ -418,6 +739,7 @@
       if (banner) banner.classList.remove('hidden');
     }
 
+    await loadDailyNewsData();
     state = loadStateFromStorage();
     const allTopics = getAllTopics();
     activeTopicId = allTopics.length ? allTopics[0].id : '';
@@ -1288,6 +1610,229 @@
   // 8. Tab 5 — Current Affairs & Book Sharing
   // =========================================================================
 
+  const DAILY_NEWS_REGIONS = [
+    { key: 'hk', icon: '🇭🇰', title: '香港焦點', subtitle: '本地教育、社區與生活熱題', badgeClass: 'badge-mint' },
+    { key: 'china', icon: '🇨🇳', title: '中國脈搏', subtitle: '國家創科、大灣區與文化傳承', badgeClass: 'badge-amber' },
+    { key: 'world', icon: '🌍', title: '世界視野', subtitle: '全球 AI、氣候與國際青少年議題', badgeClass: 'badge-sky' }
+  ];
+
+  function getEditionItems(edition) {
+    if (!edition || !edition.regions) return [];
+    return [
+      ...(Array.isArray(edition.regions.hk) ? edition.regions.hk : []),
+      ...(Array.isArray(edition.regions.china) ? edition.regions.china : []),
+      ...(Array.isArray(edition.regions.world) ? edition.regions.world : [])
+    ];
+  }
+
+  function updateDailyNewsCountdownUI(hkInfo = getHKTimeInfo()) {
+    const countdownEl = document.getElementById('daily-news-countdown');
+    if (!countdownEl) return;
+    countdownEl.textContent = hkInfo.isAfterSixAM
+      ? `⏰ 下次 06:00 新區開啟倒數：${hkInfo.countdownText}`
+      : `⏰ 距離今日 06:00 新區開啟：${hkInfo.countdownText}`;
+  }
+
+  function toggleNewsReadStatus(newsId) {
+    if (!Array.isArray(state.prep.readNewsIds)) {
+      state.prep.readNewsIds = [];
+    }
+    const idx = state.prep.readNewsIds.indexOf(newsId);
+    if (idx >= 0) {
+      state.prep.readNewsIds.splice(idx, 1);
+    } else {
+      state.prep.readNewsIds.push(newsId);
+    }
+    saveState();
+    renderDailyNewsSection();
+  }
+
+  function buildCommentaryTopicFromNews(item) {
+    return {
+      id: item.id,
+      title: item.title,
+      tag: `${item.regionLabel || '時事'}・${item.categoryTag || '升中熱門'}`,
+      summary: item.summary || '',
+      pros: item.pros || '有助促進討論及多角度思考。',
+      cons: item.cons || '推行或適應過程中需平衡各方需要。',
+      myView: item.myView || '保持理性平衡看法，兼顧長遠發展。',
+      actionReflection: item.actionReflection || '作為小六學生，我可以從日常生活小事做起。',
+      sampleNote: '',
+      _isDailyNews: true,
+      _regionLabel: item.regionLabel || '',
+      _publishedDate: item.publishedDate || '',
+      _interviewAngle: item.interviewAngle || '',
+      _sampleQuestions: Array.isArray(item.sampleQuestions) ? item.sampleQuestions.slice() : [],
+      _keywords: Array.isArray(item.keywords) ? item.keywords.slice() : []
+    };
+  }
+
+  function openDailyNewsInCommentary(item) {
+    selectedDailyTopicForCommentary = buildCommentaryTopicFromNews(item);
+    activeTopicId = item.id;
+    renderFormulaAndTopics();
+    renderDailyNewsSection();
+    document.getElementById('ca-commentary-card')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    showToast(`📰 已將「${item.title}」載入時事點評區！`);
+  }
+
+  function renderDailyNewsSection() {
+    const sectionsEl = document.getElementById('daily-news-sections');
+    const statusBadgeEl = document.getElementById('daily-news-status-badge');
+    const editionSelectEl = document.getElementById('daily-news-edition-select');
+    const progressEl = document.getElementById('daily-news-read-progress');
+    const toggleAllBtn = document.getElementById('btn-toggle-all-interview');
+    if (!sectionsEl) return;
+
+    const hkInfo = getHKTimeInfo();
+    updateDailyNewsCountdownUI(hkInfo);
+
+    const released = getReleasedDailyEditions(hkInfo);
+    if (released.length === 0) {
+      sectionsEl.innerHTML = '<div class="empty-state">暫時未有時事資料，請稍後按「檢查更新」。</div>';
+      return;
+    }
+
+    if (!released.some(ed => ed.date === activeDailyEditionDate)) {
+      activeDailyEditionDate = released[0].date;
+    }
+
+    const edition = released.find(ed => ed.date === activeDailyEditionDate) || released[0];
+    const readSet = new Set(Array.isArray(state?.prep?.readNewsIds) ? state.prep.readNewsIds : []);
+
+    if (editionSelectEl) {
+      editionSelectEl.innerHTML = '';
+      released.forEach((ed, idx) => {
+        const items = getEditionItems(ed);
+        const readCnt = items.filter(it => readSet.has(it.id)).length;
+        const opt = document.createElement('option');
+        opt.value = ed.date;
+        opt.textContent = `${ed.date} 06:00 期（已讀 ${readCnt}/${items.length}）${idx === 0 ? '・最新' : ''}`;
+        opt.selected = ed.date === edition.date;
+        editionSelectEl.appendChild(opt);
+      });
+    }
+
+    const isLatestReleased = edition.date === released[0]?.date;
+    if (statusBadgeEl) {
+      if (edition.date === hkInfo.activeEditionDate && hkInfo.isAfterSixAM) {
+        statusBadgeEl.textContent = `🟢 今日 06:00 新區已開啟（${edition.date}）`;
+      } else if (!hkInfo.isAfterSixAM && edition.date === hkInfo.activeEditionDate) {
+        statusBadgeEl.textContent = `🌙 06:00 前顯示上期（${edition.date}）`;
+      } else if (!isLatestReleased) {
+        statusBadgeEl.textContent = `📚 歷史期數存檔（${edition.date} 06:00 期）`;
+      } else {
+        statusBadgeEl.textContent = `📅 最新一期：${edition.date}（06:00 期）`;
+      }
+    }
+
+    const editionItems = getEditionItems(edition);
+    const readCount = editionItems.filter(it => readSet.has(it.id)).length;
+    if (progressEl) {
+      progressEl.textContent = `📖 本期已讀 ${readCount} / ${editionItems.length} 篇`;
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.textContent = dailyNewsAllExpanded ? '🎯 收合全部考點' : '🎯 展開全部考點';
+    }
+
+    sectionsEl.innerHTML = '';
+    const regionsToRender = DAILY_NEWS_REGIONS.filter(
+      reg => dailyNewsRegionFilter === 'all' || reg.key === dailyNewsRegionFilter
+    );
+
+    regionsToRender.forEach(reg => {
+      const articles = Array.isArray(edition.regions?.[reg.key]) ? edition.regions[reg.key] : [];
+      const regionWrap = document.createElement('section');
+      regionWrap.className = `news-region-section region-${reg.key}`;
+      regionWrap.setAttribute('aria-label', `${reg.title}（${articles.length} 篇）`);
+
+      regionWrap.innerHTML = `
+        <div class="news-region-header">
+          <div class="news-region-title-group">
+            <span class="badge ${reg.badgeClass}">${reg.icon} ${escapeHtml(reg.title)}</span>
+            <h3 class="news-region-title">${escapeHtml(reg.title)}精選（${articles.length} 篇）</h3>
+          </div>
+          <span class="news-region-subtitle">${escapeHtml(reg.subtitle)}</span>
+        </div>
+        <div class="news-cards-grid"></div>
+      `;
+
+      const grid = regionWrap.querySelector('.news-cards-grid');
+      if (articles.length === 0) {
+        grid.innerHTML = '<div class="empty-state">本區暫無新聞內容。</div>';
+      } else {
+        articles.forEach((item, idx) => {
+          const isRead = readSet.has(item.id);
+          const isCommenting = activeTopicId === item.id;
+          const safeUrl = safeHttpUrl(item.sourceUrl);
+          const questions = Array.isArray(item.sampleQuestions) ? item.sampleQuestions : [];
+          const keywords = Array.isArray(item.keywords) ? item.keywords : [];
+
+          const card = document.createElement('article');
+          card.className = `news-card${isRead ? ' is-read' : ''}${isCommenting ? ' is-commenting' : ''}`;
+          card.innerHTML = `
+            <div class="news-card-top">
+              <div class="news-card-badges">
+                <span class="news-rank-badge" aria-label="第 ${item.rank || idx + 1} 篇">${item.rank || idx + 1}</span>
+                <span class="badge ${reg.badgeClass}">${escapeHtml(item.categoryTag || '升中熱門')}</span>
+              </div>
+              <button type="button" class="news-read-btn" aria-pressed="${isRead ? 'true' : 'false'}">
+                ${isRead ? '✓ 已讀' : '標記已讀'}
+              </button>
+            </div>
+            <h4 class="news-headline">${escapeHtml(item.title)}</h4>
+            <div class="news-meta">
+              <span>${escapeHtml(item.sourceName || '新聞資訊')}</span>
+              <span>${escapeHtml(item.publishedDate || edition.date)}</span>
+            </div>
+            <p class="news-summary">${escapeHtml(item.summary)}</p>
+            ${keywords.length ? `
+              <div class="news-keywords">
+                ${keywords.map(kw => `<span class="news-keyword-chip">#${escapeHtml(kw)}</span>`).join('')}
+              </div>
+            ` : ''}
+            <details class="news-interview-drawer"${dailyNewsAllExpanded ? ' open' : ''}>
+              <summary>🎯 升中面試考點（題目・正反思考）</summary>
+              <div class="news-drawer-body">
+                ${item.interviewAngle ? `<p class="news-drawer-angle">💡 ${escapeHtml(item.interviewAngle)}</p>` : ''}
+                ${questions.length ? `
+                  <div>
+                    <strong>考官可能提問：</strong>
+                    <ol class="news-questions-list">
+                      ${questions.map(q => `<li>${escapeHtml(q)}</li>`).join('')}
+                    </ol>
+                  </div>
+                ` : ''}
+                <div class="news-drawer-pros-cons">
+                  <div class="news-drawer-mini-box"><strong>👍 正面：</strong>${escapeHtml(item.pros)}</div>
+                  <div class="news-drawer-mini-box"><strong>🤔 思考：</strong>${escapeHtml(item.cons)}</div>
+                </div>
+                ${safeUrl ? `<a class="news-source-link" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">🔗 閱讀原文來源 ↗</a>` : ''}
+              </div>
+            </details>
+            <div class="news-card-footer">
+              <button type="button" class="btn ${isCommenting ? 'btn-accent' : 'btn-soft'} btn-sm btn-comment-news">
+                ${isCommenting ? '✍️ 正在下方時事點評練習中' : '💬 用 3 步公式點評此新聞'}
+              </button>
+            </div>
+          `;
+
+          card.querySelector('.news-read-btn').addEventListener('click', () => {
+            toggleNewsReadStatus(item.id);
+          });
+
+          card.querySelector('.btn-comment-news').addEventListener('click', () => {
+            openDailyNewsInCommentary(item);
+          });
+
+          grid.appendChild(card);
+        });
+      }
+
+      sectionsEl.appendChild(regionWrap);
+    });
+  }
+
   function getAllTopics() {
     const base = seedData.prep.currentAffairsTopics || [];
     const custom = state.prep.customTopics || [];
@@ -1312,32 +1857,47 @@
       `).join('');
     }
 
-    const topics = getAllTopics();
+    const baseAndCustom = getAllTopics();
+    const displayTopics = [...baseAndCustom];
+    if (selectedDailyTopicForCommentary && !baseAndCustom.some(t => t.id === selectedDailyTopicForCommentary.id)) {
+      displayTopics.unshift(selectedDailyTopicForCommentary);
+    }
+
     const pillsEl = document.getElementById('ca-topic-pills');
     const detailEl = document.getElementById('ca-topic-detail');
-    if (!pillsEl || !detailEl || topics.length === 0) return;
+    if (!pillsEl || !detailEl || displayTopics.length === 0) return;
 
-    if (!topics.some(t => t.id === activeTopicId)) {
-      activeTopicId = topics[0].id;
+    if (!displayTopics.some(t => t.id === activeTopicId)) {
+      activeTopicId = displayTopics[0].id;
     }
 
     pillsEl.innerHTML = '';
-    topics.forEach(tp => {
+    displayTopics.forEach(tp => {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = `pill-btn${tp.id === activeTopicId ? ' active' : ''}`;
-      btn.textContent = tp.title;
+      if (tp._isDailyNews) {
+        const shortTitle = tp.title.length > 20 ? `${tp.title.slice(0, 20)}…` : tp.title;
+        btn.textContent = `🌅 ${tp._regionLabel || '今日'}：${shortTitle}`;
+      } else {
+        btn.textContent = tp.title;
+      }
       btn.addEventListener('click', () => {
         activeTopicId = tp.id;
         renderFormulaAndTopics();
+        renderDailyNewsSection();
       });
       pillsEl.appendChild(btn);
     });
 
-    const current = topics.find(t => t.id === activeTopicId) || topics[0];
+    const current = displayTopics.find(t => t.id === activeTopicId) || displayTopics[0];
     const savedNote = state.prep.topicNotes[current.id] !== undefined
       ? state.prep.topicNotes[current.id]
       : (current.sampleNote || '');
+    const alreadySavedCustom = (state.prep.customTopics || []).some(
+      t => t.id === current.id || t.title === current.title
+    );
+    const sampleQuestions = Array.isArray(current._sampleQuestions) ? current._sampleQuestions : [];
 
     detailEl.innerHTML = `
       <div class="card-header" style="margin-bottom:0;">
@@ -1346,6 +1906,23 @@
           <h3 class="subsection-title" style="margin-top:6px;margin-bottom:0;">${escapeHtml(current.title)}</h3>
         </div>
       </div>
+      ${(current._isDailyNews || sampleQuestions.length > 0) ? `
+        <div class="ca-daily-banner">
+          <div class="ca-daily-banner-top">
+            <span class="badge badge-mint">${current._isDailyNews ? `🌅 每日 06:00 時事帶入練習（${escapeHtml(current._publishedDate || '')}）` : '⭐ 已收藏每日時事話題'}</span>
+            ${!alreadySavedCustom ? `<button type="button" class="btn btn-outline btn-sm" id="btn-save-daily-to-custom">⭐ 收藏為自訂時事話題</button>` : '<span class="helper-text">✓ 已收藏至自訂話題</span>'}
+          </div>
+          ${current._interviewAngle ? `<p class="helper-text" style="margin:0;">💡 ${escapeHtml(current._interviewAngle)}</p>` : ''}
+          ${sampleQuestions.length ? `
+            <div class="ca-daily-questions-box">
+              <h4>🎯 考官可能提問</h4>
+              <ol class="news-questions-list">
+                ${sampleQuestions.map(q => `<li>${escapeHtml(q)}</li>`).join('')}
+              </ol>
+            </div>
+          ` : ''}
+        </div>
+      ` : ''}
       <div class="topic-box">
         <h4>1️⃣ 新聞摘要</h4>
         <p style="margin:0;">${escapeHtml(current.summary)}</p>
@@ -1375,6 +1952,32 @@
         <textarea id="ca-user-note" class="textarea" rows="3" placeholder="寫低你打算用邊一個親身例子回答這條時事題...">${escapeHtml(savedNote)}</textarea>
       </label>
     `;
+
+    detailEl.querySelector('#btn-save-daily-to-custom')?.addEventListener('click', () => {
+      if ((state.prep.customTopics || []).some(t => t.id === current.id || t.title === current.title)) {
+        showToast('此話題已收藏在自訂列表中。');
+        return;
+      }
+      const savedCopy = {
+        id: current.id,
+        title: current.title,
+        tag: current.tag,
+        summary: current.summary,
+        pros: current.pros,
+        cons: current.cons,
+        myView: current.myView,
+        actionReflection: current.actionReflection,
+        sampleNote: '',
+        _interviewAngle: current._interviewAngle || '',
+        _sampleQuestions: sampleQuestions.slice()
+      };
+      state.prep.customTopics.push(savedCopy);
+      selectedDailyTopicForCommentary = null;
+      activeTopicId = savedCopy.id;
+      saveState();
+      renderFormulaAndTopics();
+      showToast('⭐ 已收藏為自訂時事話題！');
+    });
 
     detailEl.querySelector('#ca-user-note').addEventListener('input', e => {
       state.prep.topicNotes[current.id] = e.target.value;
@@ -1440,7 +2043,62 @@
     openModal('book-modal');
   }
 
+  function setupDailyNews() {
+    document.querySelectorAll('#daily-news-region-pills .pill-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        dailyNewsRegionFilter = btn.dataset.region || 'all';
+        document.querySelectorAll('#daily-news-region-pills .pill-btn').forEach(b => {
+          b.classList.toggle('active', b === btn);
+        });
+        renderDailyNewsSection();
+      });
+    });
+
+    document.getElementById('daily-news-edition-select')?.addEventListener('change', e => {
+      activeDailyEditionDate = e.target.value;
+      renderDailyNewsSection();
+    });
+
+    document.getElementById('btn-toggle-all-interview')?.addEventListener('click', () => {
+      dailyNewsAllExpanded = !dailyNewsAllExpanded;
+      renderDailyNewsSection();
+    });
+
+    document.getElementById('btn-refresh-daily-news')?.addEventListener('click', async () => {
+      const btn = document.getElementById('btn-refresh-daily-news');
+      if (btn) btn.disabled = true;
+      try {
+        await loadDailyNewsData({ bustCache: true });
+        const released = getReleasedDailyEditions();
+        if (released.length > 0) {
+          activeDailyEditionDate = released[0].date;
+        }
+        renderDailyNewsSection();
+        showToast('🔄 已檢查並同步最新 06:00 時事區內容！');
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    });
+
+    if (dailyNewsClockIntervalId) clearInterval(dailyNewsClockIntervalId);
+    dailyNewsClockIntervalId = setInterval(async () => {
+      const hkInfo = getHKTimeInfo();
+      updateDailyNewsCountdownUI(hkInfo);
+      if (hkInfo.activeEditionDate !== lastKnownHKActiveEditionDate) {
+        await loadDailyNewsData({ bustCache: true });
+        const released = getReleasedDailyEditions(hkInfo);
+        if (released.length > 0) {
+          activeDailyEditionDate = released[0].date;
+        }
+        renderDailyNewsSection();
+        showToast('🌅 早上 06:00 新一期升中時事已開啟！');
+      }
+    }, 60000);
+  }
+
   function setupPrep() {
+    setupDailyNews();
+
     document.getElementById('btn-add-topic')?.addEventListener('click', () => {
       document.getElementById('topic-form').reset();
       openModal('topic-modal');
@@ -1464,6 +2122,7 @@
       activeTopicId = topic.id;
       saveState();
       renderFormulaAndTopics();
+      renderDailyNewsSection();
       closeModal('topic-modal');
       showToast('📰 已新增時事話題！');
     });
@@ -2168,6 +2827,7 @@
     renderIntroEditor();
     renderHighlights();
     renderSchools();
+    renderDailyNewsSection();
     renderFormulaAndTopics();
     renderBooks();
     renderCustomQuotes();
