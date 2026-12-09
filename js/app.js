@@ -259,7 +259,7 @@
       generator: 'fallback-built-in',
       editions: [
         {
-          date: '2026-12-09',
+          date: '2026-12-10',
           releaseTimeHKT: '06:00',
           sourceMode: 'curated',
           regions: {
@@ -269,66 +269,66 @@
                 region: 'hk',
                 regionLabel: '香港',
                 rank: 1,
-                title: '香港中小學加速推動 AI 數碼素養教育，鼓勵「先思考、後查證」',
-                categoryTag: '科技與AI',
+                title: '行政長官晤國際奧委會主席，香港首辦國際奧委會協會大會推「體育＋盛事」',
+                categoryTag: '身心健康',
                 publishedDate: '2026-12-09',
-                sourceName: '升中熱門精選（教育科技）',
-                sourceUrl: '',
-                summary: '多間香港中小學於常識、科學及電腦課引入生成式 AI 工具教學，指導學生如何撰寫精準提問並核實資料真確性，培養負責任的數碼公民。',
-                interviewAngle: '高頻直資與官津面試必問題材：考驗學生對 AI 輔助學習的誠信態度與批判思維。',
+                sourceName: '香港政府新聞網',
+                sourceUrl: 'https://www.news.gov.hk/chi/2026/12/20261209/20261209_173708_277.html',
+                summary: '行政長官李家超會見來港出席第 28 屆國家及地區奧委會協會全體代表大會的國際奧委會主席考文垂。該大型國際體壇會議首次在香港舉辦，特區政府表示將繼續善用啟德體育園及「M」品牌計劃推動「體育＋盛事」並支援運動員培訓。',
+                interviewAngle: '結合香港最新國際體育盛事、啟德體育園基建及體育精神，非常適合連結自身運動與團隊經歷作答。',
                 sampleQuestions: [
-                  '如果你有功課不懂做，你會用 AI 直接找答案還是用其他方法？為什麼？',
-                  'Do you think AI will replace teachers in the future? Explain your view.'
+                  '香港首次主辦大型國際奧委會協會會議並推動「體育＋盛事」，對香港和青少年有什麼好處？',
+                  'Which sport do you enjoy most, and what values has it taught you?'
                 ],
-                pros: 'AI 能因應學生程度提供即時解說與練習靈感，照顧不同學習需要。',
-                cons: '直接抄襲會令同學失去思考與解題訓練，亦容易誤信 AI 偶爾出現的錯誤資訊。',
-                myView: '我支持在老師和家長指引下善用 AI，把它當作「思考教練」而不是「代做功課機器」。',
-                actionReflection: '我使用數碼工具時會堅持先自行擬定大綱，並養成查閱多一個可靠來源核對資料的習慣。',
-                keywords: ['AI教育', '獨立思考', '數碼素養']
+                pros: '提升香港國際形象與體壇交流機會，同時鼓勵更多青少年投入運動並帶動旅遊經濟活力。',
+                cons: '籌辦大型國際盛事需妥善安排場館交通及人流疏導，亦要兼顧社區日常運動場地使用。',
+                myView: '香港能吸引世界級體育組織來港交流令人鼓舞，更重要的是把熱愛運動的風氣帶進校園與社區。',
+                actionReflection: '我會每週堅持戶外運動強健體魄，並在班際或校隊比賽中學習尊重對手及團結精神。',
+                keywords: ['體育盛事', '啟德體育園', '奧林匹克精神']
               },
               {
                 id: 'dn-fb-hk-2',
                 region: 'hk',
                 regionLabel: '香港',
                 rank: 2,
-                title: '啟德體育園啟用帶動香港體育盛事與校園運動熱潮',
-                categoryTag: '身心健康',
-                publishedDate: '2026-12-09',
-                sourceName: '升中熱門精選（本地盛事）',
-                sourceUrl: '',
-                summary: '啟德體育園落成並舉辦多項大型國際賽事及文化活動，成為香港新地標，同時推動全城關注青少年體育發展與場地配套。',
-                interviewAngle: '結合本地大型基建與體育精神，容易連結個人運動經歷作答。',
+                title: '環保署提前達成公屋廚餘回收「一座一桶」，每日廚餘收集量倍增至 400 公噸',
+                categoryTag: '環保與氣候',
+                publishedDate: '2026-12-02',
+                sourceName: '香港政府新聞公報',
+                sourceUrl: 'https://www.info.gov.hk/gia/general/202612/02/P2026113000451.htm',
+                summary: '環保署於 2026 年 11 月底提前達成全港 223 個公共屋邨共設逾 1,400 個智能廚餘回收桶的「一座一桶」目標，加上「綠在區區」及「綠綠賞」電子積分計劃推動，香港整體每日廚餘收集量由 2021 年約 130 公噸增至 2026 年上半年約 400 公噸。',
+                interviewAngle: '香港最新減廢與智慧環保里程碑，考官常看重小六同學能否提出從源頭「惜食減廢」的做法。',
                 sampleQuestions: [
-                  '香港舉辦更多大型國際體育或音樂盛事，對香港和青少年有什麼好處？',
-                  'Which sport do you enjoy most, and what has it taught you about teamwork?'
+                  '政府在屋邨增設智能廚餘機後，為什麼我們仍然要先從源頭「減少浪費食物」做起？',
+                  'How can families and students use smart recycling facilities like GREEN$ to help Hong Kong?'
                 ],
-                pros: '吸引海外旅客帶動城市活力，亦讓本地青年有更多機會觀賞高水平比賽並愛上運動。',
-                cons: '大型活動期間周邊交通人流管理須妥善安排，亦要兼顧社區日常開放需要。',
-                myView: '新場館不但提升香港國際形象，更重要的是凝聚市民打氣的歸屬感與團隊精神。',
-                actionReflection: '我會每週保持至少三次戶外運動，並學習運動員尊重對手與永不放棄的態度。',
-                keywords: ['啟德體育園', '盛事經濟', '體育精神']
+                pros: '大大方便市民將廚餘轉廢為能或堆肥，顯著減輕堆填區壓力並提升市民參與環保回收意欲。',
+                cons: '智能回收桶需要定期清潔維修避免氣味問題，亦須顧及長者使用電子應用程式時的支援需要。',
+                myView: '回收配套愈方便，大家就愈容易養成綠色習慣，但「食幾多、買幾多」的源頭減廢同樣關鍵。',
+                actionReflection: '我每次吃飯都會做到「光盤行動」不浪費食物，亦會和家人一起把可回收物帶到「綠在區區」。',
+                keywords: ['廚餘回收', '一座一桶', '綠綠賞']
               },
               {
                 id: 'dn-fb-hk-3',
                 region: 'hk',
                 regionLabel: '香港',
                 rank: 3,
-                title: '管制即棄膠餐具持續深化，社區與校園推行綠色自備習慣',
-                categoryTag: '環保與氣候',
-                publishedDate: '2026-12-09',
-                sourceName: '升中熱門精選（環保社區）',
-                sourceUrl: '',
-                summary: '香港持續推進「走塑」及減廢政策，愈來愈多食肆及學校鼓勵市民與學生自備可重用飯盒、水樽及餐具，減少堆填區壓力。',
-                interviewAngle: '經典環保時事題，考官最看重小六學生能否說出日常實踐與平衡看法。',
+                title: '教育局：不會「一刀切」校園禁手機，重點提升學生資訊素養與 AI 管治',
+                categoryTag: '教育與成長',
+                publishedDate: '2026-12-02',
+                sourceName: '香港文匯報',
+                sourceUrl: 'https://www.wenweipo.com/a/202612/03/AP6b1085f5e4b028ec01968b47.html',
+                summary: '教育局局長蔡若蓮於立法會回應質詢時強調，不會「一刀切」禁止校園使用手機，指出「禁用不等於自動善用」，政策重點應是提高學生運用手機與 AI 的素養，並依校本情況管理；政府同時審視逾 600 條法例研擬規管 AI 風險及保護兒童。',
+                interviewAngle: '直資及官津中學高頻辯論／立場題：「一刀切禁止」vs「培養自律與數碼素養」正反論點清晰。',
                 sampleQuestions: [
-                  '推行「走塑」初期有些市民覺得不太方便，你認為值得繼續推行嗎？',
-                  'How can your school reduce single-use plastic during lunch and school events?'
+                  '你同意學校不應「一刀切」禁帶手機，而應教導學生自律善用嗎？請說出正反意見。',
+                  'Why is digital literacy more important than simply banning smartphones for teenagers?'
                 ],
-                pros: '大幅減少即棄塑膠流入海洋和堆填區，減低微塑膠對生態與健康的長遠影響。',
-                cons: '初期替代品耐用度或成本令部分市民及商戶感到適應困難。',
-                myView: '環保往往需要跨出習慣舒適圈，只要配套逐步改善，整體對香港長遠發展利大於弊。',
-                actionReflection: '我每天書包都長備環保水樽與手帕，購買食物時主動拒絕不必要的膠袋與餐具。',
-                keywords: ['走塑減廢', '綠色校園', '自備餐具']
+                pros: '容許校本彈性處理緊急聯絡及電子學習需要，同時幫助同學在真實數碼環境中練習自律與判斷。',
+                cons: '若缺乏清晰課堂管理規則，部分學生仍可能因分心、網上沉迷或不良社交資訊而受影響。',
+                myView: '我認同教導我們分辨真假資訊與自我管理比單純禁止更長遠有效，但上課時仍應專心不可私自玩手機。',
+                actionReflection: '溫習及上課時我會把手機調至靜音並收進書包，減少對短片與聊天訊息的依賴。',
+                keywords: ['資訊素養', '校園手機', 'AI管治']
               }
             ],
             china: [
@@ -337,66 +337,66 @@
                 region: 'china',
                 regionLabel: '中國',
                 rank: 1,
-                title: '中國航天探索再創里程碑：太空站科普課堂啟發青少年科學夢',
-                categoryTag: '科技與AI',
-                publishedDate: '2026-12-09',
-                sourceName: '升中熱門精選（國家創科）',
-                sourceUrl: '',
-                summary: '中國載人航天任務持續推進空間站科學實驗，並多次與港澳青少年展開天地連線交流及「天宮課堂」，激發學生對物理、天文與工程的興趣。',
-                interviewAngle: '國家科技成就常考題型，重點在於分享好奇心、團隊精神與不怕失敗的科學態度。',
+                title: '「中餐」成功列入聯合國教科文組織非物質文化遺產，中國非遺總數達 46 項',
+                categoryTag: '社區與文化',
+                publishedDate: '2026-12-01',
+                sourceName: '新華網',
+                sourceUrl: 'https://www.news.cn/politics/20261201/40ab98badc09459998088fc9971b1bee/c.html',
+                summary: '2026 年 12 月 1 日於福建廈門舉行的聯合國教科文組織非遺政府間委員會第 21 屆常會上，中國申報的「中餐——中國人關於食物烹飪及享用的知識和實踐」歷經 18 年成功列入人類非物質文化遺產代表作名錄，涵蓋廣東、四川等多地烹飪技藝與共餐文化。',
+                interviewAngle: '新鮮出爐的文化熱題！從日常飲食切入「非遺保護、敬老禮儀與中華文化走向世界」。',
                 sampleQuestions: [
-                  '國家航天員需要具備什麼性格特質，值得我們小學生學習？',
-                  'What experiment or question would you ask if you could talk to an astronaut?'
+                  '「中餐」不只講求味道，更包含什麼傳統智慧與家庭文化，值得列入世界非遺？',
+                  'If you could introduce one traditional Chinese or Cantonese dish to foreign friends, what would you choose?'
                 ],
-                pros: '推動基礎研究進步，並讓青少年看到堅持科研夢想的榜樣。',
-                cons: '航天研發投入龐大且技術風險極高，每一步都需要長年累積與嚴謹測試。',
-                myView: '太空探索代表人類永不止息的好奇心與跨團隊精密合作精神。',
-                actionReflection: '我會在科學課多問「為什麼」，遇到實驗失敗時不氣餒，仔細記錄原因再改良。',
-                keywords: ['航天科普', '科學精神', '團隊合作']
+                pros: '讓世界各地更深入了解中華飲食背後的順應時節、共享團圓與烹飪工藝，促進跨文化交流與傳承。',
+                cons: '快餐文化普及下，不少年輕人缺乏動手煮食或認識傳統食材與飲食禮儀的機會。',
+                myView: '「民以食為天」，中餐入遺提醒我們珍惜一家人圍坐吃飯的溫暖時光及師傅傳承的匠心技藝。',
+                actionReflection: '這個週末我想和爸爸媽媽一起學煮一道家常菜，同時多了解香港本土點心與節慶飲食故事。',
+                keywords: ['中餐申遺', '非遺文化', '飲食傳承']
               },
               {
                 id: 'dn-fb-china-2',
                 region: 'china',
                 regionLabel: '中國',
                 rank: 2,
-                title: '中國新能源汽車與太陽能技術領先全球，加速綠色低碳轉型',
-                categoryTag: '環保與氣候',
-                publishedDate: '2026-12-09',
-                sourceName: '升中熱門精選（綠色科技）',
-                sourceUrl: '',
-                summary: '內地大力發展電動車、風力與太陽能發電等新能源產業，並在多個城市擴大綠色公共交通覆蓋率，減低城市空氣污染與碳排放。',
-                interviewAngle: '從科技創新切入環保議題，展現將技術進步與全球氣候責任連結的視野。',
+                title: '國家教育部印發《中小學生人工智能素養框架（2026年版）》，強調「人類主導」',
+                categoryTag: '教育與成長',
+                publishedDate: '2026-11-30',
+                sourceName: '新華網',
+                sourceUrl: 'https://www.news.cn/politics/20261130/7a27055bdbd6444db54c33f82e065bd6/c.html',
+                summary: '國家教育部於 2026 年 11 月底公布《中小學生人工智能素養框架（2026年版）》，以「人機協同中的人類主導」為核心理念，訂立價值觀、知識、技能、思維四維度 12 項指標，小學著重感知體驗、初中注重理解應用，防止 AI 誤用與濫用。',
+                interviewAngle: '極具思考深度的全國教育新聞：為什麼小學生學 AI 的核心是「人類主導」與價值觀？',
                 sampleQuestions: [
-                  '推廣電動車對改善城市空氣質素有什麼幫助？還需要配合什麼設施？',
-                  'How can clean energy technologies help fight global climate change?'
+                  '為什麼國家指引特別強調使用 AI 時要堅持「人類主導」，而不是把它只當成工具操作？',
+                  'What rules should primary and secondary students follow when using AI for school projects?'
                 ],
-                pros: '減少化石燃料依賴與廢氣排放，令城市空氣更清新，同時推動環保產業升級。',
-                cons: '充電站配套仍需擴充，舊電池的環保回收與再造技術亦需持續規範。',
-                myView: '環保與經濟發展並非對立，綠色創新正證明科技可以為地球帶來更潔淨的未來。',
-                actionReflection: '我和家人出行時多乘搭港鐵、巴士等公共交通工具，減低日常碳足跡。',
-                keywords: ['新能源', '低碳出行', '綠色轉型']
+                pros: '為各學段提供清晰進階標準，既鼓勵動手探索新科技，也把道德倫理與批判思維放在首要位置。',
+                cons: '不同地區學校的硬件設備與教師培訓進度存在差異，全面落實仍需時間支援。',
+                myView: 'AI 再聰明也沒有是非觀念與同理心，只有人類保持主動思考與把關，科技才能真正「向善」。',
+                actionReflection: '我會在完成功課時先獨立思考並寫出自己想法，再核對 AI 資料是否準確，絕不照抄答案。',
+                keywords: ['AI素養框架', '人類主導', '科技倫理']
               },
               {
                 id: 'dn-fb-china-3',
                 region: 'china',
                 regionLabel: '中國',
                 rank: 3,
-                title: '大灣區高鐵與跨城交通網絡提速，促進港澳青少年文化交流',
-                categoryTag: '社區與文化',
-                publishedDate: '2026-12-09',
-                sourceName: '升中熱門精選（大灣區生活圈）',
-                sourceUrl: '',
-                summary: '隨著高鐵班次加密與口岸通關更便利，「大灣區一小時生活圈」讓愈來愈多香港學校安排學生前往內地考察科創企業與歷史博物館。',
-                interviewAngle: '升中面試常問內地交流見聞或大灣區發展看法，着重觀察體驗後的得著。',
+                title: '第十屆大灣區青少年體育文化嘉年華啟動，逾六千粵港澳少年「體育＋環保＋科技」交流',
+                categoryTag: '身心健康',
+                publishedDate: '2026-12-07',
+                sourceName: '央廣網',
+                sourceUrl: 'https://www.cnr.cn/gd/meiliguangdong/20261207/t20261207_527896470.shtml',
+                summary: '第十屆大灣區青少年體育文化嘉年華於 2026 年 12 月初在深圳鹽田生物圈三號碳中和園區舉行，吸引逾 6,000 名粵港澳青少年參與，活動結合攀岩、匹克球、AI 體育互動、低碳環保科普與長幼懷舊運動同行，奧運冠軍與少年代表共同發出體育發展倡議。',
+                interviewAngle: '融合大灣區青少年交流、體育強身、碳中和園區與長幼同樂，內容豐富又極貼合小六生。',
                 sampleQuestions: [
-                  '如果學校安排大灣區考察團，你最想參觀科技館還是歷史遺跡？為什麼？',
-                  'How does faster high-speed rail travel benefit young students in Hong Kong?'
+                  '透過體育嘉年華讓粵港澳三地青少年同場切磋並體驗環保科技，有什麼特別意義？',
+                  'What can young people from Hong Kong and the Greater Bay Area learn from each other through sports?'
                 ],
-                pros: '縮短城市間的距離，讓學生更容易親身體驗創科發展及多元文化交流。',
-                cons: '假日出行人流密集時需提早規劃行程，生活習慣差異亦需互相尊重了解。',
-                myView: '親眼看過課本以外的世界能讓我們視野更開闊、思想更包容。',
-                actionReflection: '出外交流時我會主動用禮貌普通話或英語與當地同學溝通，並寫下見聞反思。',
-                keywords: ['高鐵網絡', '青少年交流', '拓闊視野']
+                pros: '以運動促進三地青年建立友誼，同時將低碳環保與科技互動融入趣味體驗，做到「身上有汗、眼裡有光」。',
+                cons: '跨城大型活動需妥善安排交通接駁與安全保障，並確保日常校園體育課時同樣充足。',
+                myView: '體育是最好的共同語言，透過汗水與互相鼓勵，不同城市的同學能迅速成為並肩成長的朋友。',
+                actionReflection: '面對升中學習挑戰，我會每天抽空跑步或打球減壓，亦期待參與大灣區學校交流團增廣見聞。',
+                keywords: ['大灣區交流', '青少年體育', '低碳科技']
               }
             ],
             world: [
@@ -405,66 +405,66 @@
                 region: 'world',
                 regionLabel: '世界',
                 rank: 1,
-                title: '全球多國討論為青少年設「校園手機與社交媒體使用規範」',
+                title: '英國宣布 2027 年 5 月起禁 16 歲以下兒童用社交媒體，全球青少年網管成熱議',
                 categoryTag: '教育與成長',
-                publishedDate: '2026-12-09',
-                sourceName: '升中熱門精選（國際教育）',
-                sourceUrl: '',
-                summary: '繼澳洲立法限制未成年人使用社交媒體及多個歐洲校園推行無手機上課日後，各國教育界與家長持續熱議如何平衡數碼學習與青少年專注力。',
-                interviewAngle: '世界最熱教育議題之一，中英文面試與小組討論極高機率出現的正反立場題。',
+                publishedDate: '2026-12-08',
+                sourceName: '香港01',
+                sourceUrl: 'https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419360/%E8%8B%B1%E5%9C%8B%E7%A6%8116%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E7%94%A8%E7%A4%BE%E4%BA%A4%E5%AA%92%E9%AB%94-2027-5-26%E7%94%9F%E6%95%88',
+                summary: '繼澳洲推行未成年人社媒禁令後，英國最新宣布將於 2027 年 5 月起禁止 16 歲以下青少年使用主流社交媒體，以減低網絡欺凌與心理健康風險；不過近期美國大學研究亦指出部分澳洲青少年會設法繞過限制，引發全球對「封禁還是疏導」的熱議。',
+                interviewAngle: '2026 年底全球最火熱的青少年教育辯題，結合「英國立法」與「實際執行難度」思考更具深度。',
                 sampleQuestions: [
-                  '你贊成中學生帶手提電話回校但上課時統一保管嗎？請講出正反兩面理由。',
-                  'Should teenagers under 16 be restricted from using social media? Give your opinion.'
+                  '澳洲和英國先後立法限制 16 歲以下人士使用社交媒體，但研究發現仍有不少人繞過限制，你認為香港應該立法禁止還是加強教育？',
+                  'Do you agree with banning social media for children under 16? Why or why not?'
                 ],
-                pros: '減少課堂分心、網絡欺凌與容貌焦慮，鼓勵同學在下課時間多進行面對面交流。',
-                cons: '一刀切禁止可能令家長難以聯絡子女，亦有機會讓部分青少年轉往缺乏監管的平台。',
-                myView: '我支持在課堂期間集中管理手機，同時更重要的是教導青少年認識網絡安全與自律。',
-                actionReflection: '我會避免過度比較網上他人生活，並把真實朋友與家人的相處放在第一位。',
-                keywords: ['校園無手機', '社交媒體', '專注力']
+                pros: '清晰劃出保護未成年人的法律底線，促請科企承擔把關責任，減少有害演算法對青少年的傷害。',
+                cons: '嚴格年齡認證可能涉及私隱爭議，部分青少年亦可能轉往較難監管的私密平台或使用假帳號。',
+                myView: '我認為平台嚴格把關與學校家庭的數碼素養教育必須雙管齊下，單靠禁令難以解決所有問題。',
+                actionReflection: '我會培養運動、音樂與實體閱讀等興趣，不把社交媒體的按讚數字當成衡量自己的標準。',
+                keywords: ['社交媒體禁令', '網絡安全', '青少年健康']
               },
               {
                 id: 'dn-fb-world-2',
                 region: 'world',
                 regionLabel: '世界',
                 rank: 2,
-                title: '聯合國氣候會議聚焦全球極端天氣與青年減碳行動',
+                title: '世界氣象組織警告破紀錄厄爾尼諾將持續至 2027 年，全球加強極端天氣防災',
                 categoryTag: '環保與氣候',
-                publishedDate: '2026-12-09',
-                sourceName: '升中熱門精選（全球氣候）',
-                sourceUrl: '',
-                summary: '近年全球多地錄得破紀錄高溫與暴雨，國際氣候峰會呼籲各國加快淘汰高污染能源並支援受影響地區，愈來愈多青年團體提出校園節能倡議。',
-                interviewAngle: '國際視野核心題！結合香港夏季颱風暴雨經歷去談全球暖化，說服力倍增。',
+                publishedDate: '2026-12-03',
+                sourceName: '聯合國新聞 UN News',
+                sourceUrl: 'https://news.un.org/zh/story/2026/12/1143300',
+                summary: '世界氣象組織於 2026 年 12 月 3 日發布最新通報指，2026/2027 年厄爾尼諾現象成為 1950 年現代氣象紀錄以來最強的一次，於 12 月至翌年 1 月達峰值，料加劇全球極端高溫、乾旱與暴雨洪災，可能令全球額外 4,900 萬人面臨糧食安全風險。',
+                interviewAngle: '最即時的全球氣候危機新聞，把「氣候變化、節約能源與珍惜糧食」三大升中主題一次串連。',
                 sampleQuestions: [
-                  '極端天氣看似離我們很遠，但其實怎樣影響香港市民的日常生活？',
-                  'Why do countries around the world need to cooperate on climate change?'
+                  '厄爾尼諾加劇全球極端天氣並影響糧食供應，我們在香港日常生活中可以怎樣減少碳排放與惜食？',
+                  'How does extreme weather around the world affect food supply and our daily lives?'
                 ],
-                pros: '喚起各國對環保與防災基建的重視，促進潔淨科技跨國分享，令青年更關心地球未來。',
-                cons: '不同國家對減排成本分擔仍有分歧，落實承諾的速度往往追不上暖化速度。',
-                myView: '地球沒有國界，只有各國合作加上市民日常改變才能真正保護家園。',
-                actionReflection: '在生活中我會留意冷氣設定於環保溫度、隨手關燈並珍惜每一度電和水。',
-                keywords: ['全球暖化', '極端天氣', '國際合作']
+                pros: '氣象機構提前發出準確科學預警，有助各國政府及救援機構提早儲備食水、防洪及援助脆弱地區。',
+                cons: '極端天氣頻發令農作物失收、能源負擔增加，貧窮與小島嶼地區承受的衝擊尤為嚴重。',
+                myView: '氣候變化不再只是遙遠科學數據，而是提醒每一個人節約能源與珍惜糧食的警鐘。',
+                actionReflection: '在炎熱天氣下我會保持冷氣於環保溫度，並時刻珍惜餐桌上每一粒飯，減少食物浪費。',
+                keywords: ['厄爾尼諾', '極端天氣', '惜食減碳']
               },
               {
                 id: 'dn-fb-world-3',
                 region: 'world',
                 regionLabel: '世界',
                 rank: 3,
-                title: 'AI 翻譯與多語言學習工具普及，改變全球跨文化溝通模式',
+                title: '聯合國呼籲建立全球兒童 AI 安全標準，應對深偽影像與過度依賴聊天機械人風險',
                 categoryTag: '科技與AI',
-                publishedDate: '2026-12-09',
-                sourceName: '升中熱門精選（全球科技）',
-                sourceUrl: '',
-                summary: '隨著即時語音翻譯與智能對話助手技術飛躍，世界各地旅客與學生能更快跨越語言隔閡，但也引發「還需要努力學外語嗎？」的思辨討論。',
-                interviewAngle: 'EMI 英中面試超喜歡問的思辨題！測試學生學習英語與其他語言的內在動機。',
+                publishedDate: '2026-11-19',
+                sourceName: '聯合國新聞 UN News',
+                sourceUrl: 'https://news.un.org/zh/story/2026/11/1143231',
+                summary: '聯合國大會於 2026 年 11 月 19 日舉行高級別會議警告，部分未成年人把 AI 聊天助手當成「知心朋友」而忽略向父母或師長求助，且生成式 AI 偽造影像濫用個案大幅上升，聯合國呼籲立法規定 AI 產品接觸兒童前須經過嚴格安全審查。',
+                interviewAngle: '結合科技與心理健康的深度國際議題：為什麼 AI 不能取代父母、老師與真實朋友的陪伴？',
                 sampleQuestions: [
-                  '既然現在 AI 即時翻譯已經很準確，為什麼我們還要花時間學好英文和其他語言？',
-                  'With instant AI translators available, is learning foreign languages still necessary?'
+                  '越來越多同學喜歡向 AI 聊天機械人傾訴心事，你認為這樣做有什麼好處和潛在風險？',
+                  'Why can’t AI chatbots replace real friends, parents, or teachers in a student’s life?'
                 ],
-                pros: '在旅行或緊急求助時非常實用，讓不同背景的人更容易展開對話。',
-                cons: '機器翻譯容易遺漏文化語氣與真摯情感，在深層溝通上仍難以建立真正互信。',
-                myView: '語言不只是傳遞字面意思，更是了解另一種文化與用真心交朋友的鑰匙，無法被取代。',
-                actionReflection: '我會繼續通過英文閱讀培養語感，同時善用朗讀工具檢查發音讓表達更自然。',
-                keywords: ['AI翻譯', '語言學習', '跨文化溝通']
+                pros: '促使各國重視兒童網絡與 AI 安全立法，從設計源頭加入私隱保護與不當內容攔截機制。',
+                cons: '科技更新速度快於法律制定，部分學生容易因 AI 過度順從迎合而產生錯誤認知或減少真實社交。',
+                myView: 'AI 只是軟體程式，遇到真正煩惱或不確定真假的網上訊息時，我們必須向父母和老師求助。',
+                actionReflection: '我不會向網上 AI 工具透露自己或家人的姓名、學校和照片，心煩時多與家人傾訴。',
+                keywords: ['兒童AI安全', '深偽防範', '真實陪伴']
               }
             ]
           }
@@ -1661,6 +1661,8 @@
       _isDailyNews: true,
       _regionLabel: item.regionLabel || '',
       _publishedDate: item.publishedDate || '',
+      _sourceName: item.sourceName || '',
+      _sourceUrl: safeHttpUrl(item.sourceUrl),
       _interviewAngle: item.interviewAngle || '',
       _sampleQuestions: Array.isArray(item.sampleQuestions) ? item.sampleQuestions.slice() : [],
       _keywords: Array.isArray(item.keywords) ? item.keywords.slice() : []
@@ -1782,8 +1784,10 @@
             </div>
             <h4 class="news-headline">${escapeHtml(item.title)}</h4>
             <div class="news-meta">
-              <span>${escapeHtml(item.sourceName || '新聞資訊')}</span>
-              <span>${escapeHtml(item.publishedDate || edition.date)}</span>
+              <span class="news-source-meta">📰 資料來源：${safeUrl
+                ? `<a class="news-source-inline" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName || '新聞來源')} ↗</a>`
+                : escapeHtml(item.sourceName || '新聞資訊')}</span>
+              <span class="news-date-meta">📅 ${escapeHtml(item.publishedDate || edition.date)}</span>
             </div>
             <p class="news-summary">${escapeHtml(item.summary)}</p>
             ${keywords.length ? `
@@ -1807,7 +1811,7 @@
                   <div class="news-drawer-mini-box"><strong>👍 正面：</strong>${escapeHtml(item.pros)}</div>
                   <div class="news-drawer-mini-box"><strong>🤔 思考：</strong>${escapeHtml(item.cons)}</div>
                 </div>
-                ${safeUrl ? `<a class="news-source-link" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">🔗 閱讀原文來源 ↗</a>` : ''}
+                ${safeUrl ? `<a class="news-source-link" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">🔗 閱讀原文來源（${escapeHtml(item.sourceName || '原文')}） ↗</a>` : ''}
               </div>
             </details>
             <div class="news-card-footer">
@@ -1898,6 +1902,7 @@
       t => t.id === current.id || t.title === current.title
     );
     const sampleQuestions = Array.isArray(current._sampleQuestions) ? current._sampleQuestions : [];
+    const currentSafeUrl = safeHttpUrl(current._sourceUrl);
 
     detailEl.innerHTML = `
       <div class="card-header" style="margin-bottom:0;">
@@ -1912,6 +1917,14 @@
             <span class="badge badge-mint">${current._isDailyNews ? `🌅 每日 06:00 時事帶入練習（${escapeHtml(current._publishedDate || '')}）` : '⭐ 已收藏每日時事話題'}</span>
             ${!alreadySavedCustom ? `<button type="button" class="btn btn-outline btn-sm" id="btn-save-daily-to-custom">⭐ 收藏為自訂時事話題</button>` : '<span class="helper-text">✓ 已收藏至自訂話題</span>'}
           </div>
+          ${(current._sourceName || currentSafeUrl) ? `
+            <div class="news-meta">
+              <span class="news-source-meta">📰 資料來源：${currentSafeUrl
+                ? `<a class="news-source-inline" href="${escapeHtml(currentSafeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(current._sourceName || '閱讀原文來源')} ↗</a>`
+                : escapeHtml(current._sourceName)}</span>
+              ${current._publishedDate ? `<span class="news-date-meta">📅 ${escapeHtml(current._publishedDate)}</span>` : ''}
+            </div>
+          ` : ''}
           ${current._interviewAngle ? `<p class="helper-text" style="margin:0;">💡 ${escapeHtml(current._interviewAngle)}</p>` : ''}
           ${sampleQuestions.length ? `
             <div class="ca-daily-questions-box">
@@ -1968,6 +1981,9 @@
         myView: current.myView,
         actionReflection: current.actionReflection,
         sampleNote: '',
+        _publishedDate: current._publishedDate || '',
+        _sourceName: current._sourceName || '',
+        _sourceUrl: currentSafeUrl,
         _interviewAngle: current._interviewAngle || '',
         _sampleQuestions: sampleQuestions.slice()
       };
