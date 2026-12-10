@@ -379,7 +379,7 @@
   font-size: 0.88rem;
   font-weight: 700;
   color: var(--forest);
-  min-width: 48px;
+  min-width: 76px;
 }
 
 .filter-search-row {
@@ -398,6 +398,7 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
+  align-items: start;
 }
 
 .question-card {
@@ -430,12 +431,42 @@
   flex-wrap: wrap;
 }
 
+.badge-subtopic {
+  background: rgba(157, 123, 255, 0.14);
+  border: 1px solid rgba(186, 162, 255, 0.34);
+  color: var(--forest-mid);
+}
+
+.question-text-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
 .question-text {
   margin: 0;
+  flex: 1;
+  min-width: 0;
   font-size: 1.02rem;
   font-weight: 700;
   color: var(--forest);
   line-height: 1.55;
+}
+
+.btn-speak-inline {
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 6px 11px;
+  font-size: 0.8rem;
+  gap: 4px;
+}
+
+.btn-speak-inline.is-speaking {
+  background: rgba(60, 227, 181, 0.18);
+  border-color: var(--gengar-ectoplasm);
+  color: var(--gengar-ectoplasm);
+  box-shadow: 0 0 0 2px rgba(60, 227, 181, 0.22);
 }
 
 .question-actions {
@@ -452,21 +483,62 @@
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
   animation: panelFade 0.18s ease;
+}
+
+.suggested-answer-box {
+  background: rgba(109, 74, 255, 0.11);
+  border: 1px solid rgba(167, 123, 255, 0.36);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.suggested-answer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.suggested-answer-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--gengar-gold);
+}
+
+.suggested-answer-text {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--forest);
+  line-height: 1.68;
+}
+
+.framework-section-title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--forest-mid);
+  margin-top: 2px;
 }
 
 .framework-list {
   margin: 0;
   padding-left: 18px;
-  font-size: 0.9rem;
-  color: var(--forest);
+  font-size: 0.88rem;
+  color: var(--muted);
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
 }
 
 .tip-callout {
-  margin: 10px 0 0;
+  margin: 2px 0 0;
   padding: 9px 12px;
   border-radius: var(--radius-sm);
   background: var(--amber-soft);
@@ -475,4 +547,5 @@
   font-size: 0.85rem;
   font-weight: 500;
 }
+
 
