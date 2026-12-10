@@ -241,71 +241,14 @@
           <div class="card">
             <div class="card-header">
               <div>
-                <h2 class="section-title">✨ 儀態與禮儀圖文指南</h2>
-                <p class="section-desc">第一印象由進門前開始！保持自然微笑與大方有禮，就已經先贏一步</p>
+                <h2 class="section-title">✨ 儀態與禮儀圖文影音指南</h2>
+                <p class="section-desc">第一印象由進門前開始！每步附清晰圖解與 10 秒以內動態示範短片，點擊即可重溫動作細節</p>
               </div>
+              <button type="button" class="btn btn-primary btn-sm" id="btn-play-all-etiquette">
+                🎬 連續觀看 5 步示範（44秒）
+              </button>
             </div>
-            <div class="etiquette-grid">
-              <article class="etiquette-card">
-                <div class="etiquette-svg" aria-hidden="true">
-                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-                    <rect x="10" y="6" width="22" height="36" rx="3" fill="#2B2050" stroke="#D9C9FF" stroke-width="2"/>
-                    <circle cx="27" cy="24" r="2.2" fill="#FF4D73"/>
-                    <path d="M35 16L40 14M36 22L42 22M35 28L40 30" stroke="#FFD166" stroke-width="2.2" stroke-linecap="round"/>
-                  </svg>
-                </div>
-                <h3>1. 敲門進場</h3>
-                <p>先輕敲門 2 至 3 下，待考官說「請進」才緩緩推門進入，隨手輕輕關門，不發出巨響。</p>
-              </article>
-
-              <article class="etiquette-card">
-                <div class="etiquette-svg" aria-hidden="true">
-                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-                    <circle cx="24" cy="24" r="17" fill="#2B2050" stroke="#D9C9FF" stroke-width="2"/>
-                    <circle cx="18" cy="20" r="2.2" fill="#FF4D73"/>
-                    <circle cx="30" cy="20" r="2.2" fill="#FF4D73"/>
-                    <path d="M17 28C19 32 29 32 31 28" stroke="#FFFDF9" stroke-width="2.5" stroke-linecap="round"/>
-                  </svg>
-                </div>
-                <h3>2. 親切問好</h3>
-                <p>站定後向考官微微點頭，面帶微笑說：「各位老師早晨／Good morning」，待示意才就坐。</p>
-              </article>
-
-              <article class="etiquette-card">
-                <div class="etiquette-svg" aria-hidden="true">
-                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-                    <circle cx="23" cy="12" r="5" fill="#FFD166"/>
-                    <path d="M18 19H27L29 30H35V40M18 19V32H28" stroke="#D9C9FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M14 24V40M14 33H27" stroke="#8C6EFF" stroke-width="2.2" stroke-linecap="round"/>
-                  </svg>
-                </div>
-                <h3>3. 端正坐姿</h3>
-                <p>坐椅子前三分之二，腰背挺直不挨靠背，雙腳平放地面，雙手輕放膝上，切忌抖腳或轉筆。</p>
-              </article>
-
-              <article class="etiquette-card">
-                <div class="etiquette-svg" aria-hidden="true">
-                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-                    <path d="M6 24C10.5 16 17 12 24 12C31 12 37.5 16 42 24C37.5 32 31 36 24 36C17 36 10.5 32 6 24Z" fill="#2B2050" stroke="#D9C9FF" stroke-width="2"/>
-                    <circle cx="24" cy="24" r="5.5" fill="#FF4D73"/>
-                    <circle cx="26" cy="22" r="1.8" fill="#FFFDF9"/>
-                  </svg>
-                </div>
-                <h3>4. 眼神接觸</h3>
-                <p>聆聽與回答時眼神自然望向提問老師，若有多位考官可輪流照顧每位老師的眼神，顯得真誠大方。</p>
-              </article>
-
-              <article class="etiquette-card">
-                <div class="etiquette-svg" aria-hidden="true">
-                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-                    <path d="M24 39C24 39 10 30 10 19C10 14 14 10 19 10C21.8 10 23.4 11.4 24 13C24.6 11.4 26.2 10 29 10C34 10 38 14 38 19C38 30 24 39 24 39Z" fill="#FF4D73" fill-opacity="0.32" stroke="#D9C9FF" stroke-width="2"/>
-                    <path d="M18 22L22 26L30 18" stroke="#3CE3B5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </div>
-                <h3>5. 結束致謝</h3>
-                <p>完成回答後輕說「多謝老師／Thank you」，離開時把椅子輕輕推回原位，再有禮道別。</p>
-              </article>
-            </div>
+            <div id="etiquette-grid" class="etiquette-grid" aria-label="升中面試五大儀態與禮儀示範"></div>
           </div>
 
           <!-- Filterable Question Bank -->
@@ -1011,6 +954,60 @@
           <button type="submit" class="btn btn-primary">新增話題</button>
         </div>
       </form>
+    </div>
+  </div>
+
+  <!-- ================= ETIQUETTE VIDEO DEMO MODAL ================= -->
+  <div id="etiquette-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="etiquette-modal-title">
+    <div class="modal-card modal-card-lg etiquette-modal-card">
+      <div class="modal-header">
+        <div class="etiquette-modal-heading">
+          <div class="etiquette-modal-meta">
+            <span class="badge badge-forest" id="etiquette-modal-step">步驟 1 / 5</span>
+            <span class="etiquette-mnemonic-pill" id="etiquette-modal-mnemonic">口訣：敲・等・輕</span>
+            <span class="badge badge-mint" id="etiquette-modal-duration">9 秒短片</span>
+          </div>
+          <h2 id="etiquette-modal-title" class="modal-title">1. 敲門進場</h2>
+        </div>
+        <button type="button" class="btn-icon-close" data-close-modal="etiquette-modal" aria-label="關閉示範視窗">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div id="etiquette-autonext-bar" class="etiquette-autonext-bar hidden" role="status">
+          <span id="etiquette-autonext-text">🎬 連續示範模式中 · 播完本段會自動跳至下一步</span>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-stop-autonext">停止連播</button>
+        </div>
+
+        <div class="etiquette-modal-stage">
+          <video id="etiquette-video" class="etiquette-video" controls playsinline preload="metadata"></video>
+        </div>
+
+        <div id="etiquette-beats" class="etiquette-beats" role="group" aria-label="影片分段重點"></div>
+
+        <p id="etiquette-modal-desc" class="etiquette-modal-desc"></p>
+
+        <div class="etiquette-compare-grid">
+          <div class="etiquette-compare-box is-do">
+            <h3 class="etiquette-compare-title">✓ 必學正確動作</h3>
+            <ul id="etiquette-do-list" class="etiquette-compare-list"></ul>
+          </div>
+          <div class="etiquette-compare-box is-dont">
+            <h3 class="etiquette-compare-title">✕ 常見扣分地雷（NG）</h3>
+            <ul id="etiquette-dont-list" class="etiquette-compare-list"></ul>
+          </div>
+        </div>
+
+        <div class="modal-footer-between etiquette-modal-footer">
+          <div class="etiquette-media-controls">
+            <button type="button" class="btn btn-soft btn-sm" id="btn-etiquette-replay">↺ 重播短片</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-etiquette-speech" aria-pressed="false">🔊 廣東話口訣朗讀</button>
+          </div>
+          <div class="form-actions">
+            <button type="button" class="btn btn-outline btn-sm" id="btn-etiquette-prev">← 上一步</button>
+            <button type="button" class="btn btn-primary btn-sm" id="btn-etiquette-next">下一步 →</button>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 

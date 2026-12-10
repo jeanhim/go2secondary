@@ -23,7 +23,20 @@
   }
 
   .etiquette-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .etiquette-grid .etiquette-card,
+  .etiquette-grid .etiquette-card:nth-child(4),
+  .etiquette-grid .etiquette-card:nth-child(5) {
+    grid-column: auto;
+  }
+
+  .etiquette-grid .etiquette-card:nth-child(5) {
+    grid-column: 1 / -1;
+    max-width: calc(50% - 8px);
+    width: 100%;
+    justify-self: center;
   }
 
   .highlights-grid, .achievements-wall {
@@ -80,12 +93,19 @@
   }
 
   .etiquette-grid,
+  .etiquette-beats,
+  .etiquette-compare-grid,
   .highlights-grid,
   .achievements-wall,
   .metrics-strip,
   .form-grid-2,
   .relax-tips-grid {
     grid-template-columns: 1fr;
+  }
+
+  .etiquette-grid .etiquette-card:nth-child(5) {
+    grid-column: auto;
+    max-width: none;
   }
 
   .app-footer {

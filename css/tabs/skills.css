@@ -2,40 +2,359 @@
    Tab 2: Skills & Q-Bank
    ========================================================================== */
 
+/* 3+2 Large-Image Etiquette Grid (Desktop: 3 equal cards on row 1, 2 centered equal cards on row 2) */
 .etiquette-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
 }
 
 .etiquette-card {
+  grid-column: span 2;
   background: var(--bg-cream);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.etiquette-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.etiquette-card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.etiquette-card:hover,
+.etiquette-card:focus-within {
+  transform: translateY(-3px);
+  border-color: rgba(167, 123, 255, 0.56);
+  box-shadow: var(--shadow-md);
+}
+
+.etiquette-card.is-watched {
+  border-color: rgba(60, 227, 181, 0.42);
+}
+
+.etiquette-thumb-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #231845;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+
+.etiquette-thumb-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.etiquette-card:hover .etiquette-thumb-img {
+  transform: scale(1.04);
+}
+
+.etiquette-thumb-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(17, 11, 31, 0.22) 0%, rgba(17, 11, 31, 0.04) 45%, rgba(17, 11, 31, 0.48) 100%);
+  pointer-events: none;
+}
+
+.etiquette-step-chip {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(22, 16, 43, 0.86);
+  border: 1px solid rgba(186, 162, 255, 0.45);
+  color: #F5F0FF;
+  border-radius: var(--radius-pill);
+  padding: 3px 10px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  backdrop-filter: blur(4px);
+}
+
+.etiquette-duration-chip {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  background: rgba(22, 16, 43, 0.9);
+  border: 1px solid rgba(60, 227, 181, 0.55);
+  color: #74F5CE;
+  border-radius: var(--radius-pill);
+  padding: 3px 10px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.etiquette-play-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.94);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(109, 74, 255, 0.88);
+  border: 2px solid rgba(255, 253, 249, 0.92);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  padding-left: 3px;
+  box-shadow: 0 8px 22px rgba(10, 5, 26, 0.55);
+  transition: transform var(--transition), background var(--transition);
+}
+
+.etiquette-card:hover .etiquette-play-center {
+  transform: translate(-50%, -50%) scale(1.06);
+  background: var(--gengar-action-hover);
+}
+
+.etiquette-card-body {
+  padding: 14px 16px 16px;
   display: flex;
   flex-direction: column;
   gap: 8px;
-  transition: transform var(--transition), box-shadow var(--transition);
+  flex: 1;
 }
 
-.etiquette-card:hover {
-  transform: translateY(-2px);
-  border-color: rgba(167, 123, 255, 0.42);
-  box-shadow: var(--shadow-sm);
+.etiquette-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 .etiquette-card h3 {
   margin: 0;
-  font-size: 0.98rem;
+  font-size: 1.02rem;
   color: var(--forest);
+}
+
+.etiquette-watched-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--gengar-ectoplasm);
+  background: rgba(60, 227, 181, 0.14);
+  border: 1px solid rgba(60, 227, 181, 0.36);
+  border-radius: var(--radius-pill);
+  padding: 2px 8px;
+}
+
+.etiquette-mnemonic-pill {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 209, 102, 0.14);
+  border: 1px solid rgba(255, 209, 102, 0.38);
+  color: var(--gengar-gold);
+  font-size: 0.78rem;
+  font-weight: 700;
 }
 
 .etiquette-card p {
   margin: 0;
-  font-size: 0.85rem;
+  font-size: 0.86rem;
   color: var(--muted);
   line-height: 1.55;
+}
+
+.etiquette-card-footer {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.etiquette-demo-btn {
+  width: 100%;
+  justify-content: center;
+}
+
+/* Etiquette Video Demo Modal */
+.etiquette-modal-card {
+  max-width: 780px;
+}
+
+.etiquette-modal-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.etiquette-modal-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.etiquette-autonext-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(109, 74, 255, 0.18);
+  border: 1px solid rgba(167, 123, 255, 0.45);
+  color: var(--forest);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.etiquette-modal-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #120B24;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.etiquette-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #120B24;
+}
+
+.etiquette-beats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.etiquette-beat-btn {
+  text-align: left;
+  background: var(--bg-cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  color: var(--forest);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: var(--font-sans);
+  transition: border-color var(--transition), background var(--transition), transform var(--transition);
+}
+
+.etiquette-beat-btn:hover {
+  border-color: rgba(186, 162, 255, 0.55);
+  background: var(--bg-mint-soft);
+}
+
+.etiquette-beat-btn.is-active {
+  border-color: var(--gengar-ectoplasm);
+  background: rgba(60, 227, 181, 0.12);
+  box-shadow: 0 0 0 1px rgba(60, 227, 181, 0.28);
+}
+
+.etiquette-beat-time {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--gengar-gold);
+}
+
+.etiquette-beat-btn.is-active .etiquette-beat-time {
+  color: var(--gengar-ectoplasm);
+}
+
+.etiquette-beat-label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--forest);
+}
+
+.etiquette-modal-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.etiquette-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.etiquette-compare-box {
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+}
+
+.etiquette-compare-box.is-do {
+  background: rgba(60, 227, 181, 0.08);
+  border-color: rgba(60, 227, 181, 0.34);
+}
+
+.etiquette-compare-box.is-dont {
+  background: rgba(255, 77, 115, 0.1);
+  border-color: rgba(255, 77, 115, 0.34);
+}
+
+.etiquette-compare-title {
+  margin: 0 0 8px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.etiquette-compare-box.is-do .etiquette-compare-title {
+  color: var(--gengar-ectoplasm);
+}
+
+.etiquette-compare-box.is-dont .etiquette-compare-title {
+  color: var(--amber-deep);
+}
+
+.etiquette-compare-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.84rem;
+  color: var(--forest);
+  line-height: 1.5;
+}
+
+.etiquette-media-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#btn-etiquette-speech[aria-pressed="true"] {
+  background: rgba(60, 227, 181, 0.16);
+  border-color: var(--gengar-ectoplasm);
+  color: var(--gengar-ectoplasm);
 }
 
 .filter-toolbar {
