@@ -1,0 +1,135 @@
+/* ==========================================================================
+   Tab 4: Target Schools
+   ========================================================================== */
+
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.school-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.schools-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.school-card {
+  background: var(--bg-cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.school-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.school-name {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--forest);
+}
+
+.school-en-name {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.school-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.school-detail-block {
+  font-size: 0.9rem;
+  color: var(--forest);
+}
+
+.school-detail-block strong {
+  color: var(--forest-mid);
+  display: block;
+  font-size: 0.82rem;
+  margin-bottom: 2px;
+}
+
+.school-why-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+}
+
+.school-why-box label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--amber-deep);
+  margin-bottom: 6px;
+}
+
+.school-why-textarea {
+  min-height: 82px;
+  font-size: 0.88rem;
+  background: var(--bg-cream);
+}
+
+.school-card-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.table-scroll-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.schools-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  background: var(--surface);
+}
+
+.schools-table th, .schools-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.schools-table th {
+  background: var(--bg-mint-soft);
+  color: var(--forest);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.schools-table tr:last-child td {
+  border-bottom: none;
+}
+

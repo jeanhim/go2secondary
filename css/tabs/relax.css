@@ -1,0 +1,286 @@
+/* ==========================================================================
+   Tab 7: Encouragement Gacha, 4-7-8 Breathing & Achievement Wall
+   ========================================================================== */
+
+.gacha-stage {
+  position: relative;
+  min-height: 196px;
+  background: linear-gradient(135deg, #FFFDF9 0%, #FFF2E3 100%);
+  border: 1px solid #F0CFB0;
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.confetti-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.confetti-piece {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  animation: confettiBurst 1.15s ease-out forwards;
+}
+
+@keyframes confettiBurst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--tx), var(--ty)) rotate(320deg) scale(0.7);
+  }
+}
+
+.gacha-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.gacha-card.pop-in {
+  animation: popReveal 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes popReveal {
+  0% { transform: scale(0.92); opacity: 0.5; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.gacha-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.gacha-author {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.gacha-message {
+  margin: 0;
+  font-size: 1.04rem;
+  font-weight: 500;
+  color: var(--forest);
+  line-height: 1.65;
+}
+
+.gacha-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.custom-quotes-details {
+  margin-top: 14px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.custom-quotes-details summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--forest-mid);
+  padding: 6px 0;
+}
+
+.custom-quotes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.custom-quote-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--bg-cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--forest);
+}
+
+/* Breathing Stage */
+.breath-stage {
+  position: relative;
+  height: 220px;
+  display: grid;
+  place-items: center;
+  margin: 4px 0 12px;
+}
+
+.breath-halo {
+  position: absolute;
+  width: 176px;
+  height: 176px;
+  border-radius: 50%;
+  background: rgba(232, 245, 233, 0.7);
+  border: 2px dashed var(--border-strong);
+}
+
+.breath-circle {
+  position: relative;
+  z-index: 2;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #A9DFBF 0%, #2D6A4F 100%);
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(45, 106, 79, 0.25);
+  transform: scale(1);
+  transition-property: transform, background, box-shadow;
+  transition-timing-function: ease-in-out;
+  transition-duration: 0.5s;
+}
+
+.breath-circle.phase-inhale {
+  transform: scale(1.36);
+  transition-duration: 4s;
+  box-shadow: 0 14px 36px rgba(45, 106, 79, 0.34);
+}
+
+.breath-circle.phase-hold {
+  transform: scale(1.36);
+  transition-duration: 0.4s;
+  background: radial-gradient(circle at 35% 30%, #F8C291 0%, #2D6A4F 100%);
+}
+
+.breath-circle.phase-exhale {
+  transform: scale(0.84);
+  transition-duration: 8s;
+  background: radial-gradient(circle at 35% 30%, #A9DFBF 0%, #2D6A4F 100%);
+}
+
+.breath-phase {
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+
+.breath-count {
+  font-family: 'Nunito', var(--font-sans);
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.breath-actions {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.relax-tips-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.relax-tip-card {
+  background: var(--bg-mint-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+}
+
+.relax-tip-card h4 {
+  margin: 0 0 4px;
+  font-size: 0.88rem;
+  color: var(--forest);
+}
+
+.relax-tip-card p {
+  margin: 0;
+  font-size: 0.81rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* Achievement Wall */
+.achievement-form {
+  background: var(--bg-mint-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.achievements-wall {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.achievement-item {
+  background: var(--bg-cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.achievement-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.achievement-date {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.achievement-note {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--forest);
+  line-height: 1.55;
+}
+
+.achievement-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 28px 16px;
+  background: var(--bg-cream);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
