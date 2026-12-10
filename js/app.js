@@ -26,6 +26,16 @@
     return `${yy}-${mm}-${dd}`;
   }
 
+  const DAILY_UPDATE_SLOTS = ['00:00', '08:00', '16:00'];
+
+  function makeClientEditionId(date, slot) {
+    return `${date}-${String(slot || '00:00').replace(':', '')}`;
+  }
+
+  function makeClientReleaseAtHKT(date, slot) {
+    return `${date}T${slot || '00:00'}:00+08:00`;
+  }
+
   function getHKTimeInfo(now = new Date()) {
     const formatter = new Intl.DateTimeFormat('en-CA', {
       timeZone: 'Asia/Hong_Kong',
@@ -45,12 +55,17 @@
     const minute = Number(parts.minute) || 0;
     const second = Number(parts.second) || 0;
     const todayHK = `${parts.year}-${parts.month}-${parts.day}`;
-    const isAfterSixAM = hour >= 6;
-    const activeEditionDate = isAfterSixAM ? todayHK : shiftDateISO(todayHK, -1);
-    const nextSixAMDate = isAfterSixAM ? shiftDateISO(todayHK, 1) : todayHK;
-    const nextSixAMEpoch = new Date(`${nextSixAMDate}T06:00:00+08:00`).getTime();
-    const msUntilNextSixAM = Math.max(0, nextSixAMEpoch - now.getTime());
-    const totalMinutes = Math.max(1, Math.ceil(msUntilNextSixAM / 60000));
+
+    const activeSlot = hour < 8 ? '00:00' : hour < 16 ? '08:00' : '16:00';
+    const activeEditionId = makeClientEditionId(todayHK, activeSlot);
+    const activeReleaseAtHKT = makeClientReleaseAtHKT(todayHK, activeSlot);
+
+    const nextSlot = hour < 8 ? '08:00' : hour < 16 ? '16:00' : '00:00';
+    const isNextSlotTomorrow = hour >= 16;
+    const nextSlotDate = isNextSlotTomorrow ? shiftDateISO(todayHK, 1) : todayHK;
+    const nextReleaseEpoch = new Date(`${nextSlotDate}T${nextSlot}:00+08:00`).getTime();
+    const msUntilNextSlot = Math.max(0, nextReleaseEpoch - now.getTime());
+    const totalMinutes = Math.max(1, Math.ceil(msUntilNextSlot / 60000));
     const hrs = Math.floor(totalMinutes / 60);
     const mins = totalMinutes % 60;
     const countdownText = hrs > 0 ? `${hrs} 小時 ${mins} 分鐘` : `${mins} 分鐘`;
@@ -60,10 +75,13 @@
       hour,
       minute,
       second,
-      isAfterSixAM,
-      activeEditionDate,
-      nextSixAMDate,
-      msUntilNextSixAM,
+      activeSlot,
+      activeEditionId,
+      activeReleaseAtHKT,
+      nextSlot,
+      nextSlotDate,
+      isNextSlotTomorrow,
+      msUntilNextSlot,
       countdownText
     };
   }
@@ -253,14 +271,21 @@
       ]
     },
     dailyNews: {
-      version: 1,
+      version: 2,
       timezone: 'Asia/Hong_Kong',
-      releaseTimeHKT: '06:00',
+      updateSlotsHKT: ['00:00', '08:00', '16:00'],
+      maxHotEditions: 21,
+      maxArticleAgeDays: 60,
+      totalRetainedEditions: 1,
       generator: 'fallback-built-in',
+      archiveIndex: [],
       editions: [
         {
+          id: '2026-12-10-0800',
           date: '2026-12-10',
-          releaseTimeHKT: '06:00',
+          slot: '08:00',
+          releaseTimeHKT: '08:00',
+          releaseAtHKT: '2026-12-10T08:00:00+08:00',
           sourceMode: 'curated',
           regions: {
             hk: [
@@ -359,28 +384,6 @@
                 region: 'china',
                 regionLabel: '中國',
                 rank: 2,
-                title: '國家教育部印發《中小學生人工智能素養框架（2026年版）》，強調「人類主導」',
-                categoryTag: '教育與成長',
-                publishedDate: '2026-11-30',
-                sourceName: '新華網',
-                sourceUrl: 'https://www.news.cn/politics/20261130/7a27055bdbd6444db54c33f82e065bd6/c.html',
-                summary: '國家教育部於 2026 年 11 月底公布《中小學生人工智能素養框架（2026年版）》，以「人機協同中的人類主導」為核心理念，訂立價值觀、知識、技能、思維四維度 12 項指標，小學著重感知體驗、初中注重理解應用，防止 AI 誤用與濫用。',
-                interviewAngle: '極具思考深度的全國教育新聞：為什麼小學生學 AI 的核心是「人類主導」與價值觀？',
-                sampleQuestions: [
-                  '為什麼國家指引特別強調使用 AI 時要堅持「人類主導」，而不是把它只當成工具操作？',
-                  'What rules should primary and secondary students follow when using AI for school projects?'
-                ],
-                pros: '為各學段提供清晰進階標準，既鼓勵動手探索新科技，也把道德倫理與批判思維放在首要位置。',
-                cons: '不同地區學校的硬件設備與教師培訓進度存在差異，全面落實仍需時間支援。',
-                myView: 'AI 再聰明也沒有是非觀念與同理心，只有人類保持主動思考與把關，科技才能真正「向善」。',
-                actionReflection: '我會在完成功課時先獨立思考並寫出自己想法，再核對 AI 資料是否準確，絕不照抄答案。',
-                keywords: ['AI素養框架', '人類主導', '科技倫理']
-              },
-              {
-                id: 'dn-fb-china-3',
-                region: 'china',
-                regionLabel: '中國',
-                rank: 3,
                 title: '第十屆大灣區青少年體育文化嘉年華啟動，逾六千粵港澳少年「體育＋環保＋科技」交流',
                 categoryTag: '身心健康',
                 publishedDate: '2026-12-07',
@@ -397,6 +400,28 @@
                 myView: '體育是最好的共同語言，透過汗水與互相鼓勵，不同城市的同學能迅速成為並肩成長的朋友。',
                 actionReflection: '面對升中學習挑戰，我會每天抽空跑步或打球減壓，亦期待參與大灣區學校交流團增廣見聞。',
                 keywords: ['大灣區交流', '青少年體育', '低碳科技']
+              },
+              {
+                id: 'dn-fb-china-3',
+                region: 'china',
+                regionLabel: '中國',
+                rank: 3,
+                title: '中國航展：中國商飛簽署 250 架國產 C919、C909 客機訂單，高原型客機受矚目',
+                categoryTag: '科技與AI',
+                publishedDate: '2026-12-07',
+                sourceName: 'Now 新聞',
+                sourceUrl: 'https://news.now.com/home/international/player?newsId=672338',
+                summary: '中國商飛在 2026 年 12 月初舉行的中國國際航空航天博覽會簽署合共 250 架國產 C919 及 C909 客機訂單，其中專為高原機場研發的 C919 高原型客機首架機從上海展開新里程並獲多家航空公司訂購，展現國產大型客機與支線客機的研發製造實力。',
+                interviewAngle: '國產大飛機 C919 已成為香港市民熟悉的大灣區與內地航線主角，可連結工程夢想與自主創新精神。',
+                sampleQuestions: [
+                  '國產客機 C919 獲得大量訂單並發展出適合高海拔起降的高原型號，背後需要什麼科研精神？',
+                  'What inspires you most about the development of home-grown passenger aircraft like the C919?'
+                ],
+                pros: '體現自主研發高端製造業的突破，讓高海拔偏遠地區交通更便利，同時帶動航空材料與工程人才培訓。',
+                cons: '大型民航客機研發投資龐大、安全認證嚴格，要在國際市場贏得長久信任仍須持續累積飛行表現。',
+                myView: '每一架客機能安全飛上高原藍天，背後都凝聚無數工程師多年反覆測試與精益求精的心血。',
+                actionReflection: '做科學小實驗或模型時，即使第一次失敗我也不會氣餒，會記錄數據找出原因再嘗試改良。',
+                keywords: ['國產客機C919', '中國航展', '自主創新']
               }
             ],
             world: [
@@ -427,6 +452,28 @@
                 region: 'world',
                 regionLabel: '世界',
                 rank: 2,
+                title: 'NASA 羅曼太空望遠鏡首批影像公開，視野比哈勃大逾百倍並邀全球民眾免費「認領」像素',
+                categoryTag: '科技與AI',
+                publishedDate: '2026-12-08',
+                sourceName: 'Now 新聞',
+                sourceUrl: 'https://news.now.com/home/international/player?newsId=672447',
+                summary: '美國太空總署於 2026 年 12 月初公布 8 月升空的「羅曼太空望遠鏡」首批 7 張宇宙深空影像，其全景視野比哈勃太空望遠鏡大逾 100 倍，協助探測暗物質與系外行星；太空總署同時邀請全球民眾免費在網上申請「認領」其中一個像素與獲取證書。',
+                interviewAngle: '結合天文科普與公民科學參與！考官喜歡看到學生對宇宙奧秘的好奇心與科學探究熱誠。',
+                sampleQuestions: [
+                  'NASA 公開全新太空望遠鏡照片並讓全球小朋友免費「認領像素」，你認為這對普及科學教育有什麼作用？',
+                  'If you could explore one mystery in outer space, what would you like scientists to discover next?'
+                ],
+                pros: '讓天文科學不再高高在上，透過互動活動激發全球兒童與青少年對宇宙探索的想像力。',
+                cons: '大型太空望遠鏡造價高達數百億港元且受限於發射與太空微調風險，公眾也常討論資源分配問題。',
+                myView: '認識宇宙能讓我們明白地球環境是多麼珍貴獨特，從而更懂得珍惜眼前的家園。',
+                actionReflection: '我期待參觀香港太空館或參與學校天文學會觀星活動，多閱讀科學雜誌拓展眼界。',
+                keywords: ['羅曼望遠鏡', '公民科學', '宇宙探索']
+              },
+              {
+                id: 'dn-fb-world-3',
+                region: 'world',
+                regionLabel: '世界',
+                rank: 3,
                 title: '世界氣象組織警告破紀錄厄爾尼諾將持續至 2027 年，全球加強極端天氣防災',
                 categoryTag: '環保與氣候',
                 publishedDate: '2026-12-03',
@@ -443,28 +490,74 @@
                 myView: '氣候變化不再只是遙遠科學數據，而是提醒每一個人節約能源與珍惜糧食的警鐘。',
                 actionReflection: '在炎熱天氣下我會保持冷氣於環保溫度，並時刻珍惜餐桌上每一粒飯，減少食物浪費。',
                 keywords: ['厄爾尼諾', '極端天氣', '惜食減碳']
+              }
+            ],
+            ai: [
+              {
+                id: 'dn-fb-ai-1',
+                region: 'ai',
+                regionLabel: '人工智能',
+                rank: 1,
+                title: '世界人工智能大會（WAIC）登陸香港科學園，攜手聯合國探討 AI 發展差距與安全共治',
+                categoryTag: '科技與AI',
+                publishedDate: '2026-12-08',
+                sourceName: '香港01',
+                sourceUrl: 'https://www.hk01.com/%E7%A7%91%E6%8A%80%E6%96%B0%E8%81%9E/60419578/ai%E7%99%BC%E5%B1%95%E5%B7%AE%E8%B7%9D%E6%93%B4%E5%A4%A7%E8%88%87%E7%B6%B2%E5%AE%89%E6%8C%91%E6%88%B0-%E5%85%A8%E7%90%83%E6%B2%BB%E7%90%86%E5%88%B0%E9%A6%99%E6%B8%AF%E5%A4%9A%E6%96%B9%E5%85%B1%E6%B2%BB',
+                summary: '世界人工智能大會（WAIC UP! Hong Kong）於 2026 年 12 月 10 至 11 日在香港科學園舉行，並聯合聯合國開發計劃署舉辦專題議程探討 AI 發展差距、網絡安全與多方共治，獲香港數字政策辦公室及香港人工智能研發院等支持，強調在可控環境下測試 AI 安全護欄。',
+                interviewAngle: '新鮮熱辣的香港科技盛事！正好從小六生角度探討「為何發展強大 AI 同時必須建立安全護欄」。',
+                sampleQuestions: [
+                  '世界人工智能大會來到香港科學園討論「AI 安全共治」，為什麼科技愈先進愈需要安全規則？',
+                  'Why do governments and international organisations need to set safety rules for artificial intelligence?'
+                ],
+                pros: '匯聚跨國專家與聯合國機構在港交流，既推動創新應用落地，也建立保障私隱與電腦系統的合規護欄。',
+                cons: '不同地區在算力與人才資源上存在明顯「AI 鴻溝」，網絡安全攻擊手法亦可能隨 AI 演進。',
+                myView: '香港能發揮聯通世界與內地的橋樑優勢參與制定 AI 安全標準，讓創新科技在安全軌道上造福大家。',
+                actionReflection: '使用任何 AI 學習或繪圖網站前，我會先留意安全守則，不亂點不明連結亦不上載個人資料。',
+                keywords: ['WAIC香港', 'AI安全共治', '科學園']
               },
               {
-                id: 'dn-fb-world-3',
-                region: 'world',
-                regionLabel: '世界',
-                rank: 3,
-                title: '聯合國呼籲建立全球兒童 AI 安全標準，應對深偽影像與過度依賴聊天機械人風險',
+                id: 'dn-fb-ai-2',
+                region: 'ai',
+                regionLabel: '人工智能',
+                rank: 2,
+                title: '政務司司長主持香港「AI 城市大腦系統」工作組首次會議，以人工智能升級智慧城市治理',
                 categoryTag: '科技與AI',
-                publishedDate: '2026-11-19',
-                sourceName: '聯合國新聞 UN News',
-                sourceUrl: 'https://news.un.org/zh/story/2026/11/1143231',
-                summary: '聯合國大會於 2026 年 11 月 19 日舉行高級別會議警告，部分未成年人把 AI 聊天助手當成「知心朋友」而忽略向父母或師長求助，且生成式 AI 偽造影像濫用個案大幅上升，聯合國呼籲立法規定 AI 產品接觸兒童前須經過嚴格安全審查。',
-                interviewAngle: '結合科技與心理健康的深度國際議題：為什麼 AI 不能取代父母、老師與真實朋友的陪伴？',
+                publishedDate: '2026-12-04',
+                sourceName: '香港政府新聞公報',
+                sourceUrl: 'https://www.info.gov.hk/gia/general/202612/04/P2026120400469.htm',
+                summary: '政務司司長陳國基在 2026 年 12 月 4 日主持「AI 城市大腦系統」工作組首次會議，統籌特區政府各部門研究如何透過人工智能整合交通、防災及公共服務數據，全面提升香港智慧城市治理效能與市民生活便利度。',
+                interviewAngle: '將「智慧城市」與最新「AI 城市大腦」政策結合！面試常問「你想用 AI 改善香港哪一個城市問題」。',
                 sampleQuestions: [
-                  '越來越多同學喜歡向 AI 聊天機械人傾訴心事，你認為這樣做有什麼好處和潛在風險？',
-                  'Why can’t AI chatbots replace real friends, parents, or teachers in a student’s life?'
+                  '政府構建「AI 城市大腦系統」，你最希望它先幫香港解決交通、環保還是哪項日常生活難題？',
+                  'How can artificial intelligence help make public services in a busy city like Hong Kong faster and safer?'
                 ],
-                pros: '促使各國重視兒童網絡與 AI 安全立法，從設計源頭加入私隱保護與不當內容攔截機制。',
-                cons: '科技更新速度快於法律制定，部分學生容易因 AI 過度順從迎合而產生錯誤認知或減少真實社交。',
-                myView: 'AI 只是軟體程式，遇到真正煩惱或不確定真假的網上訊息時，我們必須向父母和老師求助。',
-                actionReflection: '我不會向網上 AI 工具透露自己或家人的姓名、學校和照片，心煩時多與家人傾訴。',
-                keywords: ['兒童AI安全', '深偽防範', '真實陪伴']
+                pros: '協助跨部門即時分析交通擠塞、極端天氣及公共設施維護需要，提升行政效率及城市安全預警能力。',
+                cons: '大量城市數據集中運算對系統網絡保安與市民私隱保障提出極高要求，一旦發生故障影響廣泛。',
+                myView: 'AI 系統應該以關顧市民便利與安全為出發點，同時保留人性化服務照顧不熟悉科技的長者需要。',
+                actionReflection: '在生活中我會觀察社區哪裡可以更智慧環保（如交通燈或回收提示），培養發現與解決問題的習慣。',
+                keywords: ['AI城市大腦', '智慧城市', '公共服務']
+              },
+              {
+                id: 'dn-fb-ai-3',
+                region: 'ai',
+                regionLabel: '人工智能',
+                rank: 3,
+                title: '國家教育部印發《中小學生人工智能素養框架（2026年版）》，強調「人類主導」',
+                categoryTag: '教育與成長',
+                publishedDate: '2026-11-30',
+                sourceName: '新華網',
+                sourceUrl: 'https://www.news.cn/politics/20261130/7a27055bdbd6444db54c33f82e065bd6/c.html',
+                summary: '國家教育部於 2026 年 11 月底公布《中小學生人工智能素養框架（2026年版）》，以「人機協同中的人類主導」為核心理念，訂立價值觀、知識、技能、思維四維度 12 項指標，小學著重感知體驗、初中注重理解應用，防止 AI 誤用與濫用。',
+                interviewAngle: '極具思考深度的全國教育新聞：為什麼小學生學 AI 的核心是「人類主導」與價值觀？',
+                sampleQuestions: [
+                  '為什麼國家指引特別強調使用 AI 時要堅持「人類主導」，而不是把它只當成工具操作？',
+                  'What rules should primary and secondary students follow when using AI for school projects?'
+                ],
+                pros: '為各學段提供清晰進階標準，既鼓勵動手探索新科技，也把道德倫理與批判思維放在首要位置。',
+                cons: '不同地區學校的硬件設備與教師培訓進度存在差異，全面落實仍需時間支援。',
+                myView: 'AI 再聰明也沒有是非觀念與同理心，只有人類保持主動思考與把關，科技才能真正「向善」。',
+                actionReflection: '我會在完成功課時先獨立思考並寫出自己想法，再核對 AI 資料是否準確，絕不照抄答案。',
+                keywords: ['AI素養框架', '人類主導', '科技倫理']
               }
             ]
           }
@@ -499,12 +592,14 @@
   let activeIntroKey = 'zh1';
   let activeTopicId = '';
   let dailyNewsData = null;
-  let activeDailyEditionDate = '';
+  let activeDailyEditionId = '';
   let dailyNewsRegionFilter = 'all';
   let dailyNewsAllExpanded = false;
   let selectedDailyTopicForCommentary = null;
-  let lastKnownHKActiveEditionDate = '';
+  let lastKnownHKActiveEditionId = '';
   let dailyNewsClockIntervalId = null;
+  const dailyNewsArchiveCache = new Map();
+  const loadedArchivedEditions = new Map();
   let schoolViewMode = 'cards';
   let schoolMoiFilter = 'all';
   let qFilterLang = 'all';
@@ -689,18 +784,94 @@
     return res.json();
   }
 
-  function getReleasedDailyEditions(hkInfo = getHKTimeInfo()) {
-    const allEditions = (dailyNewsData && Array.isArray(dailyNewsData.editions)) ? dailyNewsData.editions : [];
-    const sorted = [...allEditions].sort((a, b) => String(b.date).localeCompare(String(a.date)));
-    const released = sorted.filter(ed => ed && ed.date && ed.date <= hkInfo.activeEditionDate);
+  function normalizeClientEdition(ed) {
+    if (!ed || !ed.date) return null;
+    const slot = ed.slot || ed.releaseTimeHKT || '06:00';
+    const id = ed.id || makeClientEditionId(ed.date, slot);
+    const releaseAtHKT = ed.releaseAtHKT || makeClientReleaseAtHKT(ed.date, slot);
+    const rawRegions = ed.regions && typeof ed.regions === 'object' ? ed.regions : {};
+    return {
+      ...ed,
+      id,
+      date: ed.date,
+      slot,
+      releaseTimeHKT: slot,
+      releaseAtHKT,
+      regions: {
+        hk: Array.isArray(rawRegions.hk) ? rawRegions.hk : [],
+        china: Array.isArray(rawRegions.china) ? rawRegions.china : [],
+        world: Array.isArray(rawRegions.world) ? rawRegions.world : [],
+        ai: Array.isArray(rawRegions.ai) ? rawRegions.ai : []
+      }
+    };
+  }
+
+  function getReleasedHotEditions(hkInfo = getHKTimeInfo()) {
+    const raw = (dailyNewsData && Array.isArray(dailyNewsData.editions)) ? dailyNewsData.editions : [];
+    const sorted = raw
+      .map(normalizeClientEdition)
+      .filter(Boolean)
+      .sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)));
+    const released = sorted.filter(ed => ed.releaseAtHKT <= hkInfo.activeReleaseAtHKT);
     return released.length > 0 ? released : sorted;
+  }
+
+  function getReleasedArchiveIndex(hkInfo = getHKTimeInfo()) {
+    const hotIds = new Set(getReleasedHotEditions(hkInfo).map(ed => ed.id));
+    const raw = (dailyNewsData && Array.isArray(dailyNewsData.archiveIndex)) ? dailyNewsData.archiveIndex : [];
+    return raw
+      .filter(entry => entry && entry.date && entry.file)
+      .map(entry => {
+        const slot = entry.slot || entry.releaseTimeHKT || '00:00';
+        const id = entry.id || makeClientEditionId(entry.date, slot);
+        const releaseAtHKT = entry.releaseAtHKT || makeClientReleaseAtHKT(entry.date, slot);
+        return { ...entry, id, slot, releaseTimeHKT: slot, releaseAtHKT };
+      })
+      .filter(entry => !hotIds.has(entry.id) && entry.releaseAtHKT <= hkInfo.activeReleaseAtHKT)
+      .sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)));
+  }
+
+  async function ensureEditionLoaded(editionId) {
+    if (!editionId) return null;
+    const hotMatch = getReleasedHotEditions().find(ed => ed.id === editionId);
+    if (hotMatch) return hotMatch;
+    if (loadedArchivedEditions.has(editionId)) {
+      return loadedArchivedEditions.get(editionId);
+    }
+
+    const rawIndex = (dailyNewsData && Array.isArray(dailyNewsData.archiveIndex)) ? dailyNewsData.archiveIndex : [];
+    const entry = rawIndex.find(item => item && item.id === editionId);
+    if (!entry || !entry.file) return null;
+
+    let archiveEds = dailyNewsArchiveCache.get(entry.file);
+    if (!archiveEds) {
+      try {
+        const payload = await fetchJsonSafe(`./${entry.file}?v=${encodeURIComponent(entry.id)}`);
+        const list = payload && Array.isArray(payload.editions)
+          ? payload.editions.map(normalizeClientEdition).filter(Boolean)
+          : [];
+        archiveEds = list;
+        dailyNewsArchiveCache.set(entry.file, archiveEds);
+        archiveEds.forEach(ed => {
+          if (ed && ed.id) loadedArchivedEditions.set(ed.id, ed);
+        });
+      } catch (err) {
+        console.warn('Could not load monthly news archive:', entry.file, err);
+        return null;
+      }
+    }
+    return loadedArchivedEditions.get(editionId) || archiveEds.find(ed => ed.id === editionId) || null;
   }
 
   async function loadDailyNewsData({ bustCache = false } = {}) {
     const hkInfo = getHKTimeInfo();
     const cacheSuffix = bustCache
       ? `?v=${Date.now()}`
-      : `?v=${encodeURIComponent(hkInfo.activeEditionDate)}-${hkInfo.hour}`;
+      : `?v=${encodeURIComponent(hkInfo.activeEditionId)}-${hkInfo.minute}`;
+    if (bustCache) {
+      dailyNewsArchiveCache.clear();
+      loadedArchivedEditions.clear();
+    }
     try {
       const data = await fetchJsonSafe(`./data/daily-news.json${cacheSuffix}`);
       if (!data || !Array.isArray(data.editions) || data.editions.length === 0) {
@@ -711,16 +882,26 @@
       console.warn('Could not load data/daily-news.json, using built-in daily news fallback:', err);
       const fallback = structuredClone(FALLBACK_DATA.dailyNews);
       if (fallback.editions?.[0]) {
-        fallback.editions[0].date = hkInfo.activeEditionDate;
+        fallback.editions[0].date = hkInfo.todayHK;
+        fallback.editions[0].slot = hkInfo.activeSlot;
+        fallback.editions[0].releaseTimeHKT = hkInfo.activeSlot;
+        fallback.editions[0].id = hkInfo.activeEditionId;
+        fallback.editions[0].releaseAtHKT = hkInfo.activeReleaseAtHKT;
       }
       dailyNewsData = fallback;
     }
 
-    const released = getReleasedDailyEditions(hkInfo);
-    if (!released.some(ed => ed.date === activeDailyEditionDate)) {
-      activeDailyEditionDate = released[0]?.date || '';
+    const releasedHot = getReleasedHotEditions(hkInfo);
+    const releasedArch = getReleasedArchiveIndex(hkInfo);
+    const hasCurrentId =
+      releasedHot.some(ed => ed.id === activeDailyEditionId) ||
+      loadedArchivedEditions.has(activeDailyEditionId) ||
+      releasedArch.some(entry => entry.id === activeDailyEditionId);
+
+    if (!hasCurrentId) {
+      activeDailyEditionId = releasedHot[0]?.id || '';
     }
-    lastKnownHKActiveEditionDate = hkInfo.activeEditionDate;
+    lastKnownHKActiveEditionId = hkInfo.activeEditionId;
   }
 
   async function loadInitialData() {
@@ -1613,24 +1794,30 @@
   const DAILY_NEWS_REGIONS = [
     { key: 'hk', icon: '🇭🇰', title: '香港焦點', subtitle: '本地教育、社區與生活熱題', badgeClass: 'badge-mint' },
     { key: 'china', icon: '🇨🇳', title: '中國脈搏', subtitle: '國家創科、大灣區與文化傳承', badgeClass: 'badge-amber' },
-    { key: 'world', icon: '🌍', title: '世界視野', subtitle: '全球 AI、氣候與國際青少年議題', badgeClass: 'badge-sky' }
+    { key: 'world', icon: '🌍', title: '世界視野', subtitle: '全球科學、健康、氣候與青少年議題', badgeClass: 'badge-sky' },
+    { key: 'ai', icon: '🤖', title: '人工智能', subtitle: 'AI 學習應用、機械人、倫理與未來技能', badgeClass: 'badge-violet' }
   ];
+
+  const SLOT_ICONS = {
+    '00:00': '🌙',
+    '08:00': '🌅',
+    '16:00': '🌇'
+  };
 
   function getEditionItems(edition) {
     if (!edition || !edition.regions) return [];
     return [
       ...(Array.isArray(edition.regions.hk) ? edition.regions.hk : []),
       ...(Array.isArray(edition.regions.china) ? edition.regions.china : []),
-      ...(Array.isArray(edition.regions.world) ? edition.regions.world : [])
+      ...(Array.isArray(edition.regions.world) ? edition.regions.world : []),
+      ...(Array.isArray(edition.regions.ai) ? edition.regions.ai : [])
     ];
   }
 
   function updateDailyNewsCountdownUI(hkInfo = getHKTimeInfo()) {
     const countdownEl = document.getElementById('daily-news-countdown');
     if (!countdownEl) return;
-    countdownEl.textContent = hkInfo.isAfterSixAM
-      ? `⏰ 下次 06:00 新區開啟倒數：${hkInfo.countdownText}`
-      : `⏰ 距離今日 06:00 新區開啟：${hkInfo.countdownText}`;
+    countdownEl.textContent = `⏰ 下次更新（${hkInfo.isNextSlotTomorrow ? '明日' : '今日'} ${hkInfo.nextSlot}）倒數：${hkInfo.countdownText}`;
   }
 
   function toggleNewsReadStatus(newsId) {
@@ -1647,7 +1834,10 @@
     renderDailyNewsSection();
   }
 
-  function buildCommentaryTopicFromNews(item) {
+  function buildCommentaryTopicFromNews(item, edition = null) {
+    const editionLabel = edition && edition.date
+      ? `${edition.date} ${edition.slot || edition.releaseTimeHKT || ''} 期`.trim()
+      : (item.publishedDate || '');
     return {
       id: item.id,
       title: item.title,
@@ -1660,6 +1850,7 @@
       sampleNote: '',
       _isDailyNews: true,
       _regionLabel: item.regionLabel || '',
+      _editionLabel: editionLabel,
       _publishedDate: item.publishedDate || '',
       _sourceName: item.sourceName || '',
       _sourceUrl: safeHttpUrl(item.sourceUrl),
@@ -1669,8 +1860,8 @@
     };
   }
 
-  function openDailyNewsInCommentary(item) {
-    selectedDailyTopicForCommentary = buildCommentaryTopicFromNews(item);
+  function openDailyNewsInCommentary(item, edition = null) {
+    selectedDailyTopicForCommentary = buildCommentaryTopicFromNews(item, edition);
     activeTopicId = item.id;
     renderFormulaAndTopics();
     renderDailyNewsSection();
@@ -1683,48 +1874,71 @@
     const statusBadgeEl = document.getElementById('daily-news-status-badge');
     const editionSelectEl = document.getElementById('daily-news-edition-select');
     const progressEl = document.getElementById('daily-news-read-progress');
+    const retainedEl = document.getElementById('daily-news-retained-count');
+    const slotBarEl = document.getElementById('daily-news-slot-bar');
     const toggleAllBtn = document.getElementById('btn-toggle-all-interview');
     if (!sectionsEl) return;
 
     const hkInfo = getHKTimeInfo();
     updateDailyNewsCountdownUI(hkInfo);
 
-    const released = getReleasedDailyEditions(hkInfo);
-    if (released.length === 0) {
+    const releasedHot = getReleasedHotEditions(hkInfo);
+    const archiveEntries = getReleasedArchiveIndex(hkInfo);
+    if (releasedHot.length === 0 && loadedArchivedEditions.size === 0) {
       sectionsEl.innerHTML = '<div class="empty-state">暫時未有時事資料，請稍後按「檢查更新」。</div>';
       return;
     }
 
-    if (!released.some(ed => ed.date === activeDailyEditionDate)) {
-      activeDailyEditionDate = released[0].date;
+    let edition = releasedHot.find(ed => ed.id === activeDailyEditionId) || loadedArchivedEditions.get(activeDailyEditionId);
+    if (!edition) {
+      edition = releasedHot[0] || Array.from(loadedArchivedEditions.values())[0];
+      activeDailyEditionId = edition ? edition.id : '';
+    }
+    if (!edition) {
+      sectionsEl.innerHTML = '<div class="empty-state">暫時未有時事資料，請稍後按「檢查更新」。</div>';
+      return;
     }
 
-    const edition = released.find(ed => ed.date === activeDailyEditionDate) || released[0];
     const readSet = new Set(Array.isArray(state?.prep?.readNewsIds) ? state.prep.readNewsIds : []);
 
     if (editionSelectEl) {
       editionSelectEl.innerHTML = '';
-      released.forEach((ed, idx) => {
-        const items = getEditionItems(ed);
-        const readCnt = items.filter(it => readSet.has(it.id)).length;
-        const opt = document.createElement('option');
-        opt.value = ed.date;
-        opt.textContent = `${ed.date} 06:00 期（已讀 ${readCnt}/${items.length}）${idx === 0 ? '・最新' : ''}`;
-        opt.selected = ed.date === edition.date;
-        editionSelectEl.appendChild(opt);
-      });
+      if (releasedHot.length > 0) {
+        const hotGroup = document.createElement('optgroup');
+        hotGroup.label = '近期更新（直接檢視）';
+        releasedHot.forEach((ed, idx) => {
+          const items = getEditionItems(ed);
+          const readCnt = items.filter(it => readSet.has(it.id)).length;
+          const opt = document.createElement('option');
+          opt.value = ed.id;
+          opt.textContent = `${ed.date} ${ed.slot} 期（已讀 ${readCnt}/${items.length}）${idx === 0 ? '・最新' : ''}`;
+          opt.selected = ed.id === edition.id;
+          hotGroup.appendChild(opt);
+        });
+        editionSelectEl.appendChild(hotGroup);
+      }
+
+      if (archiveEntries.length > 0) {
+        const archGroup = document.createElement('optgroup');
+        archGroup.label = '歷史存檔（永久保留）';
+        archiveEntries.forEach(entry => {
+          const opt = document.createElement('option');
+          opt.value = entry.id;
+          opt.textContent = `${entry.date} ${entry.slot} 期（存檔 ${entry.articleCount || 12} 篇）`;
+          opt.selected = entry.id === edition.id;
+          archGroup.appendChild(opt);
+        });
+        editionSelectEl.appendChild(archGroup);
+      }
     }
 
-    const isLatestReleased = edition.date === released[0]?.date;
     if (statusBadgeEl) {
-      if (edition.date === hkInfo.activeEditionDate && hkInfo.isAfterSixAM) {
-        statusBadgeEl.textContent = `🟢 今日 06:00 新區已開啟（${edition.date}）`;
-      } else if (!hkInfo.isAfterSixAM && edition.date === hkInfo.activeEditionDate) {
-        statusBadgeEl.textContent = `🌙 06:00 前顯示上期（${edition.date}）`;
-      } else if (!isLatestReleased) {
-        statusBadgeEl.textContent = `📚 歷史期數存檔（${edition.date} 06:00 期）`;
+      if (edition.id === hkInfo.activeEditionId) {
+        statusBadgeEl.textContent = `🟢 最新時段已開啟（${edition.date} ${edition.slot} 期）`;
+      } else if (edition.date === hkInfo.todayHK) {
+        statusBadgeEl.textContent = `🗂️ 今日保留期數（${edition.date} ${edition.slot} 期）`;
       } else {
-        statusBadgeEl.textContent = `📅 最新一期：${edition.date}（06:00 期）`;
+        statusBadgeEl.textContent = `📚 歷史保留存檔（${edition.date} ${edition.slot} 期）`;
       }
     }
 
@@ -1733,8 +1947,57 @@
     if (progressEl) {
       progressEl.textContent = `📖 本期已讀 ${readCount} / ${editionItems.length} 篇`;
     }
+    if (retainedEl) {
+      retainedEl.textContent = `🗃️ 已永久保留 ${releasedHot.length + archiveEntries.length} 期`;
+    }
     if (toggleAllBtn) {
       toggleAllBtn.textContent = dailyNewsAllExpanded ? '🎯 收合全部考點' : '🎯 展開全部考點';
+    }
+
+    if (slotBarEl) {
+      slotBarEl.innerHTML = `<span class="slot-bar-label">📅 ${escapeHtml(edition.date)} 時段：</span>`;
+      DAILY_UPDATE_SLOTS.forEach(slot => {
+        const targetId = makeClientEditionId(edition.date, slot);
+        const targetReleaseAt = makeClientReleaseAtHKT(edition.date, slot);
+        const isAvailable =
+          releasedHot.some(ed => ed.id === targetId) ||
+          archiveEntries.some(entry => entry.id === targetId) ||
+          loadedArchivedEditions.has(targetId);
+        const isCurrentSlot = edition.id === targetId;
+        const isFutureToday = edition.date === hkInfo.todayHK && targetReleaseAt > hkInfo.activeReleaseAtHKT;
+        const icon = SLOT_ICONS[slot] || '🕒';
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.dataset.slotId = targetId;
+        btn.dataset.slot = slot;
+
+        if (isCurrentSlot) {
+          btn.className = 'slot-pill is-active';
+          btn.setAttribute('aria-pressed', 'true');
+          btn.textContent = `${icon} ${slot} 期`;
+        } else if (isAvailable) {
+          btn.className = 'slot-pill is-available';
+          btn.setAttribute('aria-pressed', 'false');
+          btn.textContent = `${icon} ${slot} 期`;
+          btn.addEventListener('click', async () => {
+            const loaded = await ensureEditionLoaded(targetId);
+            if (!loaded) {
+              showToast('載入該時段存檔時發生問題，請稍後重試。');
+              return;
+            }
+            activeDailyEditionId = targetId;
+            renderDailyNewsSection();
+          });
+        } else {
+          btn.className = 'slot-pill is-pending';
+          btn.disabled = true;
+          btn.setAttribute('aria-pressed', 'false');
+          btn.textContent = `${icon} ${slot} 期（${isFutureToday ? '待開啟' : '未收錄'}）`;
+        }
+
+        slotBarEl.appendChild(btn);
+      });
     }
 
     sectionsEl.innerHTML = '';
@@ -1826,7 +2089,7 @@
           });
 
           card.querySelector('.btn-comment-news').addEventListener('click', () => {
-            openDailyNewsInCommentary(item);
+            openDailyNewsInCommentary(item, edition);
           });
 
           grid.appendChild(card);
@@ -1882,7 +2145,7 @@
       btn.className = `pill-btn${tp.id === activeTopicId ? ' active' : ''}`;
       if (tp._isDailyNews) {
         const shortTitle = tp.title.length > 20 ? `${tp.title.slice(0, 20)}…` : tp.title;
-        btn.textContent = `🌅 ${tp._regionLabel || '今日'}：${shortTitle}`;
+        btn.textContent = `🕒 ${tp._regionLabel || '時事'}：${shortTitle}`;
       } else {
         btn.textContent = tp.title;
       }
@@ -1914,7 +2177,7 @@
       ${(current._isDailyNews || sampleQuestions.length > 0) ? `
         <div class="ca-daily-banner">
           <div class="ca-daily-banner-top">
-            <span class="badge badge-mint">${current._isDailyNews ? `🌅 每日 06:00 時事帶入練習（${escapeHtml(current._publishedDate || '')}）` : '⭐ 已收藏每日時事話題'}</span>
+            <span class="badge badge-mint">${current._isDailyNews ? `🕒 升中熱門時事帶入練習（${escapeHtml(current._editionLabel || current._publishedDate || '')}）` : '⭐ 已收藏每日時事話題'}</span>
             ${!alreadySavedCustom ? `<button type="button" class="btn btn-outline btn-sm" id="btn-save-daily-to-custom">⭐ 收藏為自訂時事話題</button>` : '<span class="helper-text">✓ 已收藏至自訂話題</span>'}
           </div>
           ${(current._sourceName || currentSafeUrl) ? `
@@ -1981,6 +2244,7 @@
         myView: current.myView,
         actionReflection: current.actionReflection,
         sampleNote: '',
+        _editionLabel: current._editionLabel || '',
         _publishedDate: current._publishedDate || '',
         _sourceName: current._sourceName || '',
         _sourceUrl: currentSafeUrl,
@@ -2070,8 +2334,15 @@
       });
     });
 
-    document.getElementById('daily-news-edition-select')?.addEventListener('change', e => {
-      activeDailyEditionDate = e.target.value;
+    document.getElementById('daily-news-edition-select')?.addEventListener('change', async e => {
+      const selectedId = e.target.value;
+      const loaded = await ensureEditionLoaded(selectedId);
+      if (!loaded) {
+        showToast('載入該存檔期數失敗，請稍後重試。');
+        renderDailyNewsSection();
+        return;
+      }
+      activeDailyEditionId = selectedId;
       renderDailyNewsSection();
     });
 
@@ -2085,12 +2356,12 @@
       if (btn) btn.disabled = true;
       try {
         await loadDailyNewsData({ bustCache: true });
-        const released = getReleasedDailyEditions();
+        const released = getReleasedHotEditions();
         if (released.length > 0) {
-          activeDailyEditionDate = released[0].date;
+          activeDailyEditionId = released[0].id;
         }
         renderDailyNewsSection();
-        showToast('🔄 已檢查並同步最新 06:00 時事區內容！');
+        showToast('🔄 已檢查並同步最新時段（00:00 / 08:00 / 16:00）時事內容！');
       } finally {
         if (btn) btn.disabled = false;
       }
@@ -2100,14 +2371,14 @@
     dailyNewsClockIntervalId = setInterval(async () => {
       const hkInfo = getHKTimeInfo();
       updateDailyNewsCountdownUI(hkInfo);
-      if (hkInfo.activeEditionDate !== lastKnownHKActiveEditionDate) {
+      if (hkInfo.activeEditionId !== lastKnownHKActiveEditionId) {
         await loadDailyNewsData({ bustCache: true });
-        const released = getReleasedDailyEditions(hkInfo);
+        const released = getReleasedHotEditions(hkInfo);
         if (released.length > 0) {
-          activeDailyEditionDate = released[0].date;
+          activeDailyEditionId = released[0].id;
         }
         renderDailyNewsSection();
-        showToast('🌅 早上 06:00 新一期升中時事已開啟！');
+        showToast(`🕒 ${hkInfo.activeSlot} 新一期升中時事（12 篇）已開啟！`);
       }
     }, 60000);
   }

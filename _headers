@@ -1,2 +1,5 @@
 /data/daily-news.json
   Cache-Control: public, max-age=300, must-revalidate
+
+/data/news-archive/*
+  Cache-Control: public, max-age=300, must-revalidate

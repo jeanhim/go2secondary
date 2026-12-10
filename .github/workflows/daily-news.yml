@@ -1,15 +1,30 @@
-name: Daily 06:00 HKT Current Affairs Update
+name: Thrice-Daily HKT Current Affairs Update (00:00 / 08:00 / 16:00)
 
 on:
   schedule:
-    # 21:50 UTC = 05:50 HKT daily, so Cloudflare Pages finishes building right before 06:00 HKT
-    - cron: '50 21 * * *'
+    # Each run triggers 10 minutes before HKT slot so Cloudflare Pages finishes building on time:
+    # 15:50 UTC = 23:50 HKT -> next day 00:00 HKT edition
+    # 23:50 UTC = 07:50 HKT -> today 08:00 HKT edition
+    # 07:50 UTC = 15:50 HKT -> today 16:00 HKT edition
+    - cron: '50 15 * * *'
+    - cron: '50 23 * * *'
+    - cron: '50 7 * * *'
   workflow_dispatch:
     inputs:
       edition_date:
         description: 'Optional HKT edition date override (YYYY-MM-DD)'
         required: false
         default: ''
+      edition_slot:
+        description: 'Optional HKT edition slot override'
+        type: choice
+        required: false
+        default: ''
+        options:
+          - ''
+          - '00:00'
+          - '08:00'
+          - '16:00'
 
 permissions:
   contents: write
@@ -30,25 +45,30 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Fetch and update daily 06:00 HKT news
+      - name: Fetch and update HKT slot current affairs (00:00 / 08:00 / 16:00)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
           EDITION_DATE: ${{ inputs.edition_date }}
+          EDITION_SLOT: ${{ inputs.edition_slot }}
         run: node scripts/update-daily-news.mjs
 
-      - name: Validate data/daily-news.json structure
+      - name: Validate data/daily-news.json structure (4 regions x 3 articles)
         run: |
-          node -e "const fs = require('fs'); const d = JSON.parse(fs.readFileSync('data/daily-news.json', 'utf8')); if (!d.editions || !d.editions.length) process.exit(1); const r = d.editions[0].regions; if (!r || r.hk.length !== 3 || r.china.length !== 3 || r.world.length !== 3) process.exit(1); console.log('Validated edition:', d.editions[0].date, 'sourceMode:', d.editions[0].sourceMode);"
+          node -e "const fs = require('fs'); const d = JSON.parse(fs.readFileSync('data/daily-news.json', 'utf8')); if (!d.editions || !d.editions.length) process.exit(1); const ed = d.editions[0]; const r = ed.regions; if (!r || r.hk.length !== 3 || r.china.length !== 3 || r.world.length !== 3 || r.ai.length !== 3) process.exit(1); console.log('Validated edition:', ed.id, 'slot:', ed.slot, 'totalRetained:', d.totalRetainedEditions, 'sourceMode:', ed.sourceMode);"
 
-      - name: Commit and push updated news if changed
+      - name: Commit and push updated news and archives if changed
         run: |
-          if git diff --quiet -- data/daily-news.json; then
-            echo "No changes to data/daily-news.json."
+          if [ -z "$(git status --porcelain -- data/daily-news.json data/news-archive)" ]; then
+            echo "No changes to news or archives."
             exit 0
           fi
+          EDITION_ID=$(node -e "const d = JSON.parse(require('fs').readFileSync('data/daily-news.json', 'utf8')); console.log(d.editions[0]?.id || 'latest');")
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/daily-news.json
-          git commit -m "chore(news): update daily 06:00 HKT current affairs"
+          if [ -d data/news-archive ]; then
+            git add data/news-archive
+          fi
+          git commit -m "chore(news): update ${EDITION_ID} HKT current affairs"
           git push origin HEAD

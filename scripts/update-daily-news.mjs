@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * Daily 06:00 HKT Current Affairs Updater for go2secondary
- * Fetches HK / China / World Traditional Chinese RSS feeds, filters & scores
+ * Thrice-Daily HKT (00:00, 08:00, 16:00) Current Affairs Updater for go2secondary
+ * Fetches HK / China / World / AI Traditional Chinese RSS feeds, filters & scores
  * topics suitable for Hong Kong P6 -> S1 admission interviews, optionally polishes
- * with Gemini API (if GEMINI_API_KEY is set), and maintains up to 7 daily editions
- * in data/daily-news.json.
+ * with Gemini API (if GEMINI_API_KEY is set), maintains up to 21 hot editions in
+ * data/daily-news.json, and permanently archives older editions to data/news-archive/YYYY-MM.json.
  */
 
 import fs from 'node:fs';
@@ -15,16 +15,28 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const OUTPUT_PATH = path.join(ROOT_DIR, 'data', 'daily-news.json');
-const MAX_EDITIONS = 7;
+const ARCHIVE_DIR = path.join(ROOT_DIR, 'data', 'news-archive');
+const MAX_HOT_EDITIONS = 21;
+const UPDATE_SLOTS = ['00:00', '08:00', '16:00'];
+const SLOT_ORDER = { '00:00': 0, '08:00': 1, '16:00': 2 };
 const MAX_ARTICLE_AGE_DAYS = 60;
+const RECENT_DEDUP_EDITIONS = 9;
 const FETCH_TIMEOUT_MS = 10000;
 const GEMINI_TIMEOUT_MS = 25000;
 
 const REGION_META = {
   hk: { key: 'hk', label: '香港' },
   china: { key: 'china', label: '中國' },
-  world: { key: 'world', label: '世界' }
+  world: { key: 'world', label: '世界' },
+  ai: { key: 'ai', label: '人工智能' }
 };
+const REGION_KEYS = ['hk', 'china', 'world', 'ai'];
+
+const AI_REQUIRED_KEYWORDS = [
+  'AI', '人工智能', '人工智慧', '生成式', '機械人', '機器人',
+  '大模型', '演算法', '深度學習', '深偽', '聊天機械人', '智慧城市',
+  '智算', '晶片', '自動化'
+];
 
 const RSS_FEEDS = {
   hk: [
@@ -55,6 +67,20 @@ const RSS_FEEDS = {
     {
       url: 'https://news.google.com/rss/search?q=(%E5%9C%8B%E9%9A%9B+OR+%E5%85%A8%E7%90%83+OR+%E4%B8%96%E7%95%8C)+(AI+OR+%E6%B0%A3%E5%80%99+OR+%E7%92%B0%E4%BF%9D+OR+%E6%95%99%E8%82%B2+OR+%E7%A7%91%E6%8A%80+OR+%E9%9D%92%E5%B0%91%E5%B9%B4+OR+%E5%A4%AA%E7%A9%BA)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
       fallbackSource: 'Google 新聞（國際）'
+    }
+  ],
+  ai: [
+    {
+      url: 'https://news.google.com/rss/search?q=(%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+OR+AI+OR+%E7%94%9F%E6%88%90%E5%BC%8FAI+OR+%E6%A9%9F%E6%A2%B0%E4%BA%BA+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B)+(%E6%95%99%E8%82%B2+OR+%E5%AD%B8%E7%BF%92+OR+%E9%86%AB%E7%99%82+OR+%E5%AE%89%E5%85%A8+OR+%E7%A7%91%E6%8A%80+OR+%E6%A0%A1%E5%9C%92+OR+%E7%94%9F%E6%B4%BB)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
+      fallbackSource: 'Google 新聞（AI 科技）'
+    },
+    {
+      url: 'https://news.google.com/rss/search?q=(AI%E6%95%99%E8%82%B2+OR+AI%E5%AE%89%E5%85%A8+OR+AI%E9%86%AB%E7%99%82+OR+%E4%BA%BA%E5%BD%A2%E6%A9%9F%E6%A2%B0%E4%BA%BA+OR+%E7%B6%A0%E8%89%B2AI)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
+      fallbackSource: 'Google 新聞（AI 專題）'
+    },
+    {
+      url: 'https://news.google.com/rss/search?q=(%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+OR+%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7)+(%E9%A6%99%E6%B8%AF+OR+%E4%B8%AD%E5%9C%8B+OR+%E8%81%AF%E5%90%88%E5%9C%8B+OR+%E9%9D%92%E5%B0%91%E5%B9%B4)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
+      fallbackSource: 'Google 新聞（全球 AI）'
     }
   ]
 };
@@ -180,13 +206,31 @@ const CURATED_BANK = {
       keywords: ['資訊素養', '校園手機', 'AI管治']
     },
     {
+      title: '教育局「一分鐘拍住上」親子任務挑戰賽接逾 700 份作品，推動正向家長教育與親子協作',
+      categoryTag: '身心健康',
+      publishedDate: '2026-12-08',
+      sourceName: '香港政府新聞公報',
+      sourceUrl: 'https://www.info.gov.hk/gia/general/202612/08/P2026120800192.htm',
+      summary: '教育局推動正向家長運動舉辦「一分鐘拍住上」親子任務挑戰賽，鼓勵學生與家長合作完成一分鐘趣味任務，幼稚園及中小學三組共收到逾 700 份參賽作品，並於 12 月 8 日至 18 日展開網上「最具人氣獎」公眾投票。',
+      interviewAngle: '最貼近親子關係與抗逆力的新聞！面試官常問「遇困難時如何與家人溝通協作」。',
+      sampleQuestions: [
+        '如果請你和父母合作拍攝一分鐘「親子挑戰」，你會設計什麼任務？你們平日怎樣分工合作？',
+        'How does doing small activities together with parents help you handle school stress?'
+      ],
+      pros: '鼓勵家長與子女放下學業分數壓力，在輕鬆合作中培養默契、創意與正向家庭溝通氛圍。',
+      cons: '現代家庭工作與補習時間緊湊，部分親子往往難以每天抽出共同相處與傾談的空檔。',
+      myView: '升中預備不只是學生一個人的事，父母一句鼓勵與一起完成的小任務能令我們更有信心。',
+      actionReflection: '我會每天晚上抽 15 分鐘與爸媽分享當天校園見聞，遇到擔心時主動傾訴而非獨自承受。',
+      keywords: ['正向家長教育', '親子協作', '情緒支援']
+    },
+    {
       title: '香港首位載荷專家黎家盈隨神舟二十三號平安返地，教育局與師生共同見證',
-      categoryTag: '科技與AI',
+      categoryTag: '教育與成長',
       publishedDate: '2026-11-30',
       sourceName: '香港政府新聞公報',
       sourceUrl: 'https://www.info.gov.hk/gia/general/202611/30/P2026113000269.htm',
       summary: '香港首位國家載荷專家黎家盈博士於空間站駐留 189 天後，在 2026 年 11 月 30 日乘神舟二十三號返回艙平安着陸，並以廣東話勉勵港澳青年「抬頭追夢、埋頭努力」。教育局局長蔡若蓮與師生一同見證歷史時刻，鼓勵學校乘勢推廣航天與創科教育。',
-      interviewAngle: '2026 年底香港最振奮人心的科技教育新聞，適合談香港青年夢想、堅毅精神與 STEAM 學習。',
+      interviewAngle: '2026 年底香港最振奮人心的科普教育新聞，適合談香港青年夢想、堅毅精神與 STEAM 學習。',
       sampleQuestions: [
         '黎家盈博士成為首位香港載荷專家順利完成太空任務，對你訂立個人學習目標有什麼啟發？',
         'What qualities did Hong Kong’s first payload specialist show during her space mission?'
@@ -196,24 +240,6 @@ const CURATED_BANK = {
       myView: '「抬頭追夢、埋頭努力」提醒我們夢想不能只靠空想，更要靠每天踏實學習與永不放棄的堅持。',
       actionReflection: '我會在科學及數學課保持好奇心多提問，遇到難題時不輕易退縮，逐步打好創科基礎。',
       keywords: ['黎家盈', '航天教育', '抬頭追夢']
-    },
-    {
-      title: '教育局、教城與教大合辦「人工智能教育研討會」，展示 AI 支援多元學習需要',
-      categoryTag: '科技與AI',
-      publishedDate: '2026-11-26',
-      sourceName: '香港教育城',
-      sourceUrl: 'https://www.digitaleducation.hk/zh-hant/news/%E6%95%99%E8%82%B2%E5%B1%80%E3%80%81%E6%95%99%E5%9F%8E%E8%88%87%E9%AB%98%E7%AD%89%E9%99%A2%E6%A0%A1%E6%94%9C%E6%89%8B%E5%90%88%E8%BE%A6%E3%80%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%99%E8%82%B2/',
-      summary: '教育局、香港教育城及香港教育大學於 2026 年 11 月 26 日合辦「人工智能教育研討會」，匯聚前線校長與學者展示如何運用 AI 輔助教學，照顧不同學習程度及多元學習需要的學生，落實香港《中小學數字教育發展藍圖》。',
-      interviewAngle: '扣連個人學習體驗的 AI 焦點題：如何善用 AI 作學習夥伴而不失去獨立思考與同情心。',
-      sampleQuestions: [
-        '在日常學習中，你認為 AI 怎樣幫到不同進度的同學？老師與同學又要注意什麼？',
-        'How should students balance using AI learning tools and developing independent thinking?'
-      ],
-      pros: '能按個別學生弱項提供即時反饋與練習建議，同時減輕教師部分行政備課負擔以更關心學生。',
-      cons: '過度依靠 AI 總結可能令學生缺少深度思考過程，亦須注意保護學生學習數據私隱。',
-      myView: 'AI 最寶貴的價值是幫助不同需要的同學獲得公平支援，但最終思考與創作仍應由學生親自完成。',
-      actionReflection: '我練習英文寫作或閱讀時，會先自己構思段落再請 AI 檢查文法錯誤並記下改正原因。',
-      keywords: ['AI教育', '照顧差異', '數字教育']
     },
     {
       title: '香港公共圖書館嘉許「兒童及青少年閱讀計劃」，逾六千學童參與享開卷之樂',
@@ -232,6 +258,60 @@ const CURATED_BANK = {
       myView: '短片只能提供零碎刺激，只有完整閱讀一本書才能讓我們靜下來與作者深度對話、思考人生。',
       actionReflection: '我會在書包放一本課外書，利用乘車或睡前 20 分鐘閱讀，並與父母分享最有感觸的情節。',
       keywords: ['親子共讀', '閱讀計劃', '專注力']
+    },
+    {
+      title: '教育局擬設專責小組優化課本政策與檢討電子課本，落實「慎選慎用」紓緩家長壓力',
+      categoryTag: '教育與成長',
+      publishedDate: '2026-12-09',
+      sourceName: '香港政府新聞公報',
+      sourceUrl: 'https://www.info.gov.hk/gia/general/202612/09/P2026120900493.htm',
+      summary: '教育局在立法會表示將成立專責小組探討優化課本政策，包括研究規範書單格式、避免學校選用無意義機械式操練作業、鼓勵提供二手書支援及檢討電子課本推行情況，藉「慎選慎用」原則紓緩家長購書經濟負擔。',
+      interviewAngle: '切中學生每天接觸的「實體課本 vs 電子課本」與「減少機械操練」升中面試熱門辯題。',
+      sampleQuestions: [
+        '相比傳統紙本書與大量補充作業，你更喜歡「電子課本」還是「實體課本」？為什麼？',
+        'How can schools make homework more meaningful instead of relying on repetitive drilling?'
+      ],
+      pros: '規範書單與鼓勵循環使用課本可減輕家庭開支，同時減少無謂操練讓學生有空間思考探索。',
+      cons: '全面推行電子課本需考慮長時間看屏幕的護眼問題，以及基層學童家中的裝置與網絡配套。',
+      myView: '學習重質不重量，不論用實體書還是電子課本，真正令我們進步的是理解背後原理與多角度思考。',
+      actionReflection: '我會好好愛惜自己的課本保持整潔，學年結束後捐出或交給師弟妹循環再用。',
+      keywords: ['電子課本', '慎選慎用', '減輕負擔']
+    },
+    {
+      title: '香港代表團於世界技能大賽奪佳績，行政長官勉勵青年「職學聯通、多元發展」',
+      categoryTag: '社區與文化',
+      publishedDate: '2026-11-23',
+      sourceName: '香港政府新聞網',
+      sourceUrl: 'https://www.news.gov.hk/chi/2026/11/20261123/20261123_173716_452.html',
+      summary: '行政長官李家超會見世界技能大賽香港代表團，讚揚年輕選手在軌道車輛技術、焊接等多個項目奪得獎牌與優異獎章。政府指出正貫徹「職學聯通、多元發展」策略，為不同興趣與能力的學生提供多元成才階梯。',
+      interviewAngle: '打破「只有考高分才有出路」刻板印象的好例子，適合回答「成功定義／個人長處」面試題。',
+      sampleQuestions: [
+        '除了傳統學術成績外，香港年輕人在軌道維修、技能工藝比賽為港爭光，給你什麼啟發？',
+        'Everyone has different talents. How do you plan to develop your own strengths in secondary school?'
+      ],
+      pros: '肯定專業技術與實務工藝價值，讓擁有動手能力與不同志向的學生也能發揮所長、貢獻社會。',
+      cons: '部分家長和社會觀念仍過度偏重傳統名校學術路線，對職業專才教育認識仍然不足。',
+      myView: '「行行出狀元」，只要對自己感興趣的專業全情投入並精益求精，任何領域都能發光發亮。',
+      actionReflection: '升中後除了主科學習，我亦會珍惜設計與科技、視覺藝術或創意學會等實踐機會。',
+      keywords: ['世界技能大賽', '多元出路', '工匠精神']
+    },
+    {
+      title: '海洋公園聯同中大修復香港珊瑚群落並推學生工作坊，逾百萬人次參觀助海洋保育',
+      categoryTag: '環保與氣候',
+      publishedDate: '2026-11-15',
+      sourceName: '香港政府新聞網',
+      sourceUrl: 'https://www.news.gov.hk/chi/2026/11/20261113/20261113_155519_467.html',
+      summary: '在環境及自然保育基金資助下，中大收集香港水域珊瑚碎塊並由海洋公園悉心培育後重新移植回香港南部水域重建珊瑚群落；相關珊瑚展覽已吸引逾 100 萬人次參觀，學生工作坊亦已有過百名學生親身學習架設養殖缸及保育海洋生態。',
+      interviewAngle: '非常亮眼的香港本地生態保育例子！比起空泛談環保，提及「中大與海洋公園修復本地珊瑚」極具說服力。',
+      sampleQuestions: [
+        '原來香港水域也有美麗的珊瑚群落，你認為怎樣兼顧水上活動旅遊發展與保護海洋生態？',
+        'Why is restoring coral reefs important for marine life and coastal cities like Hong Kong?'
+      ],
+      pros: '運用本地大學科研與保育設施修復受損珊瑚生態，同時透過學生工作坊把環保知識帶進小學課堂。',
+      cons: '氣候暖化令海水溫度上升容易導致珊瑚白化，市民進行郊遊與水上活動時亦可能無意傷及珊瑚。',
+      myView: '原來香港自己就有珍貴的海洋生態值得守護，科學研究加上公眾教育能為大自然帶來新希望。',
+      actionReflection: '到海灘或郊區遊玩時我會帶走所有垃圾、不觸碰海洋生物，並選用對珊瑚友善的防曬用品。',
+      keywords: ['珊瑚修復', '海洋保育', '環境基金']
     }
   ],
   china: [
@@ -254,24 +334,6 @@ const CURATED_BANK = {
       keywords: ['中餐申遺', '非遺文化', '飲食傳承']
     },
     {
-      title: '國家教育部印發《中小學生人工智能素養框架（2026年版）》，強調「人類主導」',
-      categoryTag: '教育與成長',
-      publishedDate: '2026-11-30',
-      sourceName: '新華網',
-      sourceUrl: 'https://www.news.cn/politics/20261130/7a27055bdbd6444db54c33f82e065bd6/c.html',
-      summary: '國家教育部於 2026 年 11 月底公布《中小學生人工智能素養框架（2026年版）》，以「人機協同中的人類主導」為核心理念，訂立價值觀、知識、技能、思維四維度 12 項指標，小學著重感知體驗、初中注重理解應用，防止 AI 誤用與濫用。',
-      interviewAngle: '極具思考深度的全國教育新聞：為什麼小學生學 AI 的核心是「人類主導」與價值觀？',
-      sampleQuestions: [
-        '為什麼國家指引特別強調使用 AI 時要堅持「人類主導」，而不是把它只當成工具操作？',
-        'What rules should primary and secondary students follow when using AI for school projects?'
-      ],
-      pros: '為各學段提供清晰進階標準，既鼓勵動手探索新科技，也把道德倫理與批判思維放在首要位置。',
-      cons: '不同地區學校的硬件設備與教師培訓進度存在差異，全面落實仍需時間支援。',
-      myView: 'AI 再聰明也沒有是非觀念與同理心，只有人類保持主動思考與把關，科技才能真正「向善」。',
-      actionReflection: '我會在完成功課時先獨立思考並寫出自己想法，再核對 AI 資料是否準確，絕不照抄答案。',
-      keywords: ['AI素養框架', '人類主導', '科技倫理']
-    },
-    {
       title: '第十屆大灣區青少年體育文化嘉年華啟動，逾六千粵港澳少年「體育＋環保＋科技」交流',
       categoryTag: '身心健康',
       publishedDate: '2026-12-07',
@@ -288,6 +350,24 @@ const CURATED_BANK = {
       myView: '體育是最好的共同語言，透過汗水與互相鼓勵，不同城市的同學能迅速成為並肩成長的朋友。',
       actionReflection: '面對升中學習挑戰，我會每天抽空跑步或打球減壓，亦期待參與大灣區學校交流團增廣見聞。',
       keywords: ['大灣區交流', '青少年體育', '低碳科技']
+    },
+    {
+      title: '中國航展：中國商飛簽署 250 架國產 C919、C909 客機訂單，高原型客機受矚目',
+      categoryTag: '科技與AI',
+      publishedDate: '2026-12-07',
+      sourceName: 'Now 新聞',
+      sourceUrl: 'https://news.now.com/home/international/player?newsId=672338',
+      summary: '中國商飛在 2026 年 12 月初舉行的中國國際航空航天博覽會簽署合共 250 架國產 C919 及 C909 客機訂單，其中專為高原機場研發的 C919 高原型客機首架機從上海展開新里程並獲多家航空公司訂購，展現國產大型客機與支線客機的研發製造實力。',
+      interviewAngle: '國產大飛機 C919 已成為香港市民熟悉的大灣區與內地航線主角，可連結工程夢想與自主創新精神。',
+      sampleQuestions: [
+        '國產客機 C919 獲得大量訂單並發展出適合高海拔起降的高原型號，背後需要什麼科研精神？',
+        'What inspires you most about the development of home-grown passenger aircraft like the C919?'
+      ],
+      pros: '體現自主研發高端製造業的突破，讓高海拔偏遠地區交通更便利，同時帶動航空材料與工程人才培訓。',
+      cons: '大型民航客機研發投資龐大、安全認證嚴格，要在國際市場贏得長久信任仍須持續累積飛行表現。',
+      myView: '每一架客機能安全飛上高原藍天，背後都凝聚無數工程師多年反覆測試與精益求精的心血。',
+      actionReflection: '做科學小實驗或模型時，即使第一次失敗我也不會氣餒，會記錄數據找出原因再嘗試改良。',
+      keywords: ['國產客機C919', '中國航展', '自主創新']
     },
     {
       title: '神舟二十四號發射升空進駐天宮，中國空間站首次迎來外籍航天員合作飛行',
@@ -308,22 +388,76 @@ const CURATED_BANK = {
       keywords: ['神舟二十四號', '太空合作', '天宮空間站']
     },
     {
-      title: '內地 3D 打印企業跨界研製「機械人專用靜音足墊」，助人形機械人走進生活',
-      categoryTag: '科技與AI',
-      publishedDate: '2026-12-09',
+      title: '粵港澳共享充電寶實現「通借通還」，5 品牌共逾萬台設備跨境互通便民出行',
+      categoryTag: '社區與文化',
+      publishedDate: '2026-12-07',
       sourceName: 'Now 新聞',
-      sourceUrl: 'https://news.now.com/home/international/player?newsId=672567',
-      summary: '隨著人形機械人及機械狗走進生活與工業現場，內地有原本生產 3D 打印鞋履的企業跨界研發機械人專用靜音足墊，利用超高速 3D 打印「晶格結構彈性體」分散衝擊力，解決金屬腳掌行走噪音大與關節易磨損的問題。',
-      interviewAngle: '非常生動的創科解難新聞！展示「跨界創意」與觀察生活細節如何解決實際工程難題。',
+      sourceUrl: 'https://news.now.com/home/international/player?newsId=672324',
+      summary: '為配合港澳居民北上消費及大灣區居民跨境出行需要，2026 年 12 月起粵港澳推出共享充電寶「通借通還」服務，5 個主要品牌共逾萬台設備實現港澳與內地城市跨區借用與歸還，解決以往過關後無法異地還機的不便。',
+      interviewAngle: '非常生活化的「大灣區一小時生活圈」例子，小六生常親身經歷北上旅遊，言之有物。',
       sampleQuestions: [
-        '一家做鞋履的公司跨界替機械人造「鞋墊」，這件事帶給你什麼創意思維的啟發？',
-        'If robots help out in homes or schools in the future, what safety or design improvements do they need?'
+        '粵港澳推行共享充電寶「通借通還」等跨境便民措施，如何體現大灣區融合對市民生活的好處？',
+        'How does sharing services across cities make travel more convenient and eco-friendly?'
       ],
-      pros: '降低機械人運作噪音及損耗，令未來服務機械人更安全安靜地走進醫院、學校及家庭。',
-      cons: '機械人產業快速擴張同時帶來安全測試、電池回收及部分重複工種轉型的挑戰。',
-      myView: '創新不一定由零開始，把鞋墊緩衝技術應用到機械人腳底，正是跨領域思考的聰明例子。',
-      actionReflection: '在學校進行 STEAM 專題設計時，我也會多觀察生活中的小不便，嘗試結合不同學科知識改良作品。',
-      keywords: ['人形機械人', '3D打印', '跨界創新']
+      pros: '免除旅客因忘記歸還而額外扣費的困擾，亦透過共享減少每人重複購買即棄或閒置電池的浪費。',
+      cons: '跨境結算匯率、不同地區私隱條例及設備維修調度均須各地平台建立統一規範。',
+      myView: '真正令市民感受到大灣區融合成效的，往往就是這些貼心解決日常出行小麻煩的創新服務。',
+      actionReflection: '外出前我會自備充足電量減少即興借用，並愛惜公共共享設施做到按時歸還。',
+      keywords: ['大灣區融合', '通借通還', '共享經濟']
+    },
+    {
+      title: '內地高等教育展在港舉行，169 間內地高校招收香港中學生拓寬多元升學選擇',
+      categoryTag: '教育與成長',
+      publishedDate: '2026-12-05',
+      sourceName: 'Now 新聞',
+      sourceUrl: 'https://news.now.com/home/local/player?newsId=672137',
+      summary: '2027/28 學年內地高等教育展於 2026 年 12 月初在灣仔會展舉行，逾 160 間內地高等院校現場介紹學科與收生資訊。教育局指出參與招收香港文憑試學生的內地高校已增至 169 間，涵蓋創科、工程、中醫藥及文商等多元化出路。',
+      interviewAngle: '從小六升中一路延伸到長遠升學規劃，幫助同學展現對未來學習方向的宏觀認知。',
+      sampleQuestions: [
+        '現在香港中學生畢業後有本地大學、內地高校及海外升學等多元路徑，你未來希望探索什麼範疇？',
+        'What should a secondary student do early to prepare for broader study opportunities in the future?'
+      ],
+      pros: '為香港學生提供更多頂尖學科與實習平台選擇，亦加深兩地青年在學術與文化上的互相了解。',
+      cons: '到不同城市升學需面對語言文化適應、專業資格跨境銜接及離家獨立生活等挑戰。',
+      myView: '無論將來在香港、內地或海外升學，中學時期最重要是保持開放心胸並培養獨立自理能力。',
+      actionReflection: '由現在小六準備升中開始，我會學好普通話、英語與粵語「兩文三語」，為未來拓闊選擇。',
+      keywords: ['多元升學', '兩文三語', '教育交流']
+    },
+    {
+      title: '深圳舉辦 2026 年 APEC 領導人會議，以純電交通與 100% 綠電展現低碳城市轉型',
+      categoryTag: '環保與氣候',
+      publishedDate: '2026-11-20',
+      sourceName: '香港01',
+      sourceUrl: 'https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60413156/apec%E6%B7%B1%E5%9C%B3%E7%9B%B4%E6%93%8A-%E4%B8%80%E7%89%87%E7%9C%8B%E6%B8%85-%E4%B8%AD%E7%BE%8E%E4%BF%84%E5%85%83%E9%A6%96%E6%AD%B7%E5%8F%B2%E6%80%A7%E5%90%8C%E6%A1%86%E9%87%8B%E6%94%BE%E4%BB%80%E9%BA%BC%E8%A8%8A%E8%99%9F',
+      summary: '2026 年 11 月中旬亞太經合組織（APEC）領導人非正式會議在鄰近香港的深圳順利舉行，各國代表團聚焦創新與綠色低碳轉型；深圳在會場實現 100% 綠色電力供應與成熟純電動車接駁網絡，成為國際低碳城市轉型的展示窗口。',
+      interviewAngle: '結合鄰城深圳最新國際會議、大灣區定位及「綠色低碳轉型」的極佳升中材料。',
+      sampleQuestions: [
+        '深圳舉辦大型國際會議期間展示純電動交通與 100% 綠電，對香港推動環保城市有什麼借鏡？',
+        'How can Hong Kong and Shenzhen work together to build a greener Greater Bay Area?'
+      ],
+      pros: '向亞太各經濟體展示綠色科技與零碳公共運輸可行方案，同時促進區域經貿與環保合作。',
+      cons: '電動車大規模普及後，電池充電網絡負荷與退役電池循環回收亦成為未來環保新課題。',
+      myView: '深港只是一河之隔，兩地在綠色能源與創科上互相合作學習，可讓大灣區空氣更清新宜居。',
+      actionReflection: '我平日出門會優先乘搭港鐵、巴士等集體運輸工具，支持低碳出行。',
+      keywords: ['深圳APEC', '綠色低碳', '純電交通']
+    },
+    {
+      title: '澳門出生大熊貓雙胞胎「健健」「康康」抵成都繁育基地，展開自然適應新旅程',
+      categoryTag: '環保與氣候',
+      publishedDate: '2026-11-09',
+      sourceName: 'Now 新聞',
+      sourceUrl: 'https://news.now.com/home/international/player?newsId=668905',
+      summary: '首對在澳門出生、現年 10 歲的大熊貓雙胞胎「健健」及「康康」，於 2026 年 11 月乘專機抵達四川成都大熊貓繁育研究基地並入住優化升級的「星雲館」，在更廣闊的自然環境中學習適應技能及參與後續保育工作。',
+      interviewAngle: '港澳同學最喜愛的大熊貓題材！可自然引申至生態保育、生命成長及迎接升中「新環境適應」。',
+      sampleQuestions: [
+        '大熊貓雙胞胎從從小生活的澳門前往四川新家園適應自然環境，這跟我們即將升中面臨轉變有什麼相似之處？',
+        'Why do pandas need carefully protected natural habitats even when they are born in zoos?'
+      ],
+      pros: '協助成年大熊貓回歸更接近原生態的族群與研究環境，延續大熊貓繁育與生物多樣性保護。',
+      cons: '跨地遷移對動物的環境適應、飲食過渡及防疫隔離均需極細緻的獸醫照護團隊跟進。',
+      myView: '保育國寶不只是讓大家參觀打卡，更重要的是尊重牠們成長需要與保護野生棲息環境。',
+      actionReflection: '面對升中新環境我也會像「健健」「康康」一樣勇敢適應，多主動認識新老師和新朋友。',
+      keywords: ['大熊貓保育', '生物多樣性', '環境適應']
     },
     {
       title: '2026 年聯合國中國青少年環境大會在港舉行，逾二百名內地及港澳青年共話生態文明',
@@ -364,6 +498,24 @@ const CURATED_BANK = {
       keywords: ['社交媒體禁令', '網絡安全', '青少年健康']
     },
     {
+      title: 'NASA 羅曼太空望遠鏡首批影像公開，視野比哈勃大逾百倍並邀全球民眾免費「認領」像素',
+      categoryTag: '科技與AI',
+      publishedDate: '2026-12-08',
+      sourceName: 'Now 新聞',
+      sourceUrl: 'https://news.now.com/home/international/player?newsId=672447',
+      summary: '美國太空總署於 2026 年 12 月初公布 8 月升空的「羅曼太空望遠鏡」首批 7 張宇宙深空影像，其全景視野比哈勃太空望遠鏡大逾 100 倍，協助探測暗物質與系外行星；太空總署同時邀請全球民眾免費在網上申請「認領」其中一個像素與獲取證書。',
+      interviewAngle: '結合天文科普與公民科學參與！考官喜歡看到學生對宇宙奧秘的好奇心與科學探究熱誠。',
+      sampleQuestions: [
+        'NASA 公開全新太空望遠鏡照片並讓全球小朋友免費「認領像素」，你認為這對普及科學教育有什麼作用？',
+        'If you could explore one mystery in outer space, what would you like scientists to discover next?'
+      ],
+      pros: '讓天文科學不再高高在上，透過互動活動激發全球兒童與青少年對宇宙探索的想像力。',
+      cons: '大型太空望遠鏡造價高達數百億港元且受限於發射與太空微調風險，公眾也常討論資源分配問題。',
+      myView: '認識宇宙能讓我們明白地球環境是多麼珍貴獨特，從而更懂得珍惜眼前的家園。',
+      actionReflection: '我期待參觀香港太空館或參與學校天文學會觀星活動，多閱讀科學雜誌拓展眼界。',
+      keywords: ['羅曼望遠鏡', '公民科學', '宇宙探索']
+    },
+    {
       title: '世界氣象組織警告破紀錄厄爾尼諾將持續至 2027 年，全球加強極端天氣防災',
       categoryTag: '環保與氣候',
       publishedDate: '2026-12-03',
@@ -382,40 +534,76 @@ const CURATED_BANK = {
       keywords: ['厄爾尼諾', '極端天氣', '惜食減碳']
     },
     {
-      title: '聯合國呼籲建立全球兒童 AI 安全標準，應對深偽影像與過度依賴聊天機械人風險',
-      categoryTag: '科技與AI',
-      publishedDate: '2026-11-19',
+      title: '世衛《2026年世界瘧疾報告》：25 國推廣疫苗拯救童命，惟極端天氣與抗藥性成挑戰',
+      categoryTag: '身心健康',
+      publishedDate: '2026-12-09',
       sourceName: '聯合國新聞 UN News',
-      sourceUrl: 'https://news.un.org/zh/story/2026/11/1143231',
-      summary: '聯合國大會於 2026 年 11 月 19 日舉行高級別會議警告，部分未成年人把 AI 聊天助手當成「知心朋友」而忽略向父母或師長求助，且生成式 AI 偽造影像濫用個案大幅上升，聯合國呼籲立法規定 AI 產品接觸兒童前須經過嚴格安全審查。',
-      interviewAngle: '結合科技與心理健康的深度國際議題：為什麼 AI 不能取代父母、老師與真實朋友的陪伴？',
+      sourceUrl: 'https://news.un.org/zh/story/2026/12/1143334',
+      summary: '世界衞生組織於 2026 年 12 月 9 日發表《2026 年世界瘧疾報告》指出，自 2000 年來全球已有 13 國消除瘧疾，現有 25 國正推廣瘧疾疫苗及新型蚊帳；然而全球資金僅足需求約 38%，加上極端氣候擴大蚊蟲分布與藥物抗藥性，令五歲以下兒童防病仍面臨考驗。',
+      interviewAngle: '展現國際人道關懷與世界衛生視野，反思科技醫藥進步與全球醫療資源分配不均。',
       sampleQuestions: [
-        '越來越多同學喜歡向 AI 聊天機械人傾訴心事，你認為這樣做有什麼好處和潛在風險？',
-        'Why can’t AI chatbots replace real friends, parents, or teachers in a student’s life?'
+        '氣候變化與極端天氣竟然也令蚊蟲傳染病擴散更快，這怎樣提醒我們全球環境與人類健康息息相關？',
+        'Why is it important for richer countries to help provide vaccines and medical support to poorer regions?'
       ],
-      pros: '促使各國重視兒童網絡與 AI 安全立法，從設計源頭加入私隱保護與不當內容攔截機制。',
-      cons: '科技更新速度快於法律制定，部分學生容易因 AI 過度順從迎合而產生錯誤認知或減少真實社交。',
-      myView: 'AI 只是軟體程式，遇到真正煩惱或不確定真假的網上訊息時，我們必須向父母和老師求助。',
-      actionReflection: '我不會向網上 AI 工具透露自己或家人的姓名、學校和照片，心煩時多與家人傾訴。',
-      keywords: ['兒童AI安全', '深偽防範', '真實陪伴']
+      pros: '疫苗與快速診斷工具普及已挽救數以百萬計兒童生命，證實國際科研及衛生協作能帶來突破。',
+      cons: '衛生資金缺口大及蚊蟲抗藥性上升，令最依賴戶外維生的發展中地區兒童承受最大風險。',
+      myView: '健康與生命不應受出生地區限制，發達地區支援疫苗與科學防病正體現世界公民互助精神。',
+      actionReflection: '雨季來臨我會配合家居清理積水防蚊，並珍惜香港完善的醫療與防疫環境。',
+      keywords: ['全球健康', '疫苗普及', '氣候與健康']
     },
     {
-      title: '第 31 屆聯合國氣候大會（COP31）在土耳其舉行，啟動綠色人工智能與城市韌性倡議',
+      title: '聯合國首份《全球電池監測報告》：全球電池投放量較 2010 年增 2.3 倍，廢電池回收受關注',
       categoryTag: '環保與氣候',
-      publishedDate: '2026-11-16',
+      publishedDate: '2026-12-05',
       sourceName: '聯合國新聞 UN News',
-      sourceUrl: 'https://news.un.org/zh/story/2026/11/1143209',
-      summary: '第 31 屆聯合國氣候變化大會（COP31）於 2026 年 11 月在土耳其安塔利亞舉行，近二百國代表共商加速減排與城市氣候韌性建設，並聯合國際電信聯盟推出綠色人工智能承諾，善用 AI 預測災害與提升潔淨能源效率，同時控管數據中心耗電。',
-      interviewAngle: 'COP31 是最新國際氣候會議熱題！亮點在於「AI 耗電 vs AI 幫助環保」的雙面思考。',
+      sourceUrl: 'https://news.un.org/zh/story/2026/12/1143313',
+      summary: '聯合國訓練研究所於 2026 年 12 月初發布首份《全球電池監測報告》指出，隨著電動車、再生能源儲能與數碼裝置普及，全球市場投放的電池總量已達到 2,580 萬噸，為 2010 年的 2.3 倍，各國亟須加強電池回收與循環再造監管。',
+      interviewAngle: '極具批判思考深度的綠色新聞：「電動車與數碼科技」雖減碳，但廢舊電池處理必須同步規劃！',
       sampleQuestions: [
-        '科技公司訓練 AI 需要大量電力，但 AI 又能幫助預測氣候與節能，你怎樣看這兩者的平衡？',
-        'How can technology like AI help cities become greener and more resilient to climate change?'
+        '越來越多電動車、手機和遊戲機都需要電池，如果廢電池回收處理不當會造成什麼問題？',
+        'Why do we need strict recycling systems as electric cars and rechargeable devices become more popular?'
       ],
-      pros: '推動跨國分享綠色科技與減災方案，並讓科技界同時承諾降低 AI 運算本身的碳足跡。',
-      cons: '不同國家在減排時間表與氣候資金承擔上仍有分歧，全球平均升溫控制依然面臨巨大考驗。',
-      myView: '科技發展必須與環保同行，一邊減少無謂能源浪費，一邊讓創新技術成為保護地球的幫手。',
-      actionReflection: '平時使用電子產品後我會隨手關機或調低亮度，並關注社區及校園的節能減廢活動。',
-      keywords: ['COP31', '綠色AI', '城市韌性']
+      pros: '電池儲能技術是減少依賴化石燃料的重要關鍵，完善回收制度亦能循環提取稀有金屬減少開採。',
+      cons: '若廢棄電池隨意當作一般垃圾棄置，其中重金屬污染土壤水源並增加火警安全風險。',
+      myView: '綠色轉型不只要在「使用時減碳」，更要從設計到回收為每一粒電池安排安全歸宿。',
+      actionReflection: '家中用完的舊手機、充電電池或鈕扣電池，我會提醒家人投入屋苑或社區指定電池回收箱。',
+      keywords: ['電池回收', '循環經濟', '永續科技']
+    },
+    {
+      title: '世衛報告：全球麻疹死亡數降至歷史新低，但逾 2,900 萬兒童疫苗接種缺口敲響警鐘',
+      categoryTag: '身心健康',
+      publishedDate: '2026-11-27',
+      sourceName: '聯合國新聞 UN News',
+      sourceUrl: 'https://news.un.org/zh/story/2026/11/1143274',
+      summary: '世界衞生組織於 2026 年 11 月 27 日發布最新監測報告指，全球麻疹死亡人數已大幅下降至歷史新低，已有 95 個國家消除或維持消除狀態；不過 2025 年全球仍有逾 2,900 萬名兒童未足量接種兩劑疫苗，多個地區覆蓋率差異仍引致零星爆發。',
+      interviewAngle: '探討科學實證、社區群體保護（「保護自己同時保護弱小嬰兒」）的公民責任題。',
+      sampleQuestions: [
+        '為什麼即使在衛生條件優良的地區，保持足夠高的兒童疫苗接種率依然很重要？',
+        'How does getting vaccinated protect not only ourselves, but also younger children around us?'
+      ],
+      pros: '長期穩定的疫苗接種計劃成功讓數千萬兒童免於致命或致殘傳染病威脅，見證公共衛生價值。',
+      cons: '戰亂地區醫療設施受阻以及網上失實醫療流言，令部分父母對接種疫苗產生猶豫。',
+      myView: '面對醫療資訊我會信任醫生與權威衛生機構數據，保護好自己健康也是保護身邊脆弱人群。',
+      actionReflection: '我會學習查證衛生資訊來源真偽，不輕信或轉發沒有科學根據的網絡健康傳言。',
+      keywords: ['公共衛生', '兒童疫苗', '群體保護']
+    },
+    {
+      title: '聯合國教科文組織：全球學前教育普及停滯，每投入 1 美元長遠可獲近 4 美元社會回報',
+      categoryTag: '教育與成長',
+      publishedDate: '2026-11-20',
+      sourceName: '聯合國新聞 UN News',
+      sourceUrl: 'https://news.un.org/zh/story/2026/11/1143239',
+      summary: '聯合國教科文組織聯同兒基會等機構於 2026 年 11 月 20 日發表全球報告指，全球進入小學的兒童僅約 59% 曾接受至少一年學前教育，各國需培訓更多幼師；研究指出每在優質早期教育投入 1 美元，長遠至 2035 年可帶來近 4 美元的經濟與社會回報。',
+      interviewAngle: '適合討論「教育公平」與「為什麼打好基礎學習及自理能力對成長非常重要」。',
+      sampleQuestions: [
+        '聯合國報告指如果小朋友在成長初期獲得良好教育與照顧，長遠對整個社會都會有很大回報，為什麼？',
+        'Why is equal access to education important for children everywhere in the world?'
+      ],
+      pros: '及早支援幼兒與弱勢家庭兒童學習，能收窄入學差距，長遠減少貧窮並培養社會人才。',
+      cons: '不少低收入地區教師培訓不足、教育經費短缺，導致城鄉與國與國之間的教育機會仍然懸殊。',
+      myView: '教育是最值得投資的「希望工程」，每個小朋友都應該有公平學習探索世界、發揮潛能的機會。',
+      actionReflection: '我珍惜自己現在擁有的學習資源與師長指導，亦會把看過的舊圖書捐給有需要的小朋友。',
+      keywords: ['教育公平', '全人發展', '聯合國教科文']
     },
     {
       title: '聯合國報告：全球 136 國已建立多災種早期預警系統，覆蓋率達七成創歷史新高',
@@ -453,22 +641,215 @@ const CURATED_BANK = {
       actionReflection: '去郊野公園或濕地公園遠足時，我會愛護花草樹木並把自己的垃圾全數帶回市區棄置。',
       keywords: ['生態修復', '生物多樣性', '綠色職位']
     }
+  ],
+  ai: [
+    {
+      title: '世界人工智能大會（WAIC）登陸香港科學園，攜手聯合國探討 AI 發展差距與安全共治',
+      categoryTag: '科技與AI',
+      publishedDate: '2026-12-08',
+      sourceName: '香港01',
+      sourceUrl: 'https://www.hk01.com/%E7%A7%91%E6%8A%80%E6%96%B0%E8%81%9E/60419578/ai%E7%99%BC%E5%B1%95%E5%B7%AE%E8%B7%9D%E6%93%B4%E5%A4%A7%E8%88%87%E7%B6%B2%E5%AE%89%E6%8C%91%E6%88%B0-%E5%85%A8%E7%90%83%E6%B2%BB%E7%90%86%E5%88%B0%E9%A6%99%E6%B8%AF%E5%A4%9A%E6%96%B9%E5%85%B1%E6%B2%BB',
+      summary: '世界人工智能大會（WAIC UP! Hong Kong）於 2026 年 12 月 10 至 11 日在香港科學園舉行，並聯合聯合國開發計劃署舉辦專題議程探討 AI 發展差距、網絡安全與多方共治，獲香港數字政策辦公室及香港人工智能研發院等支持，強調在可控環境下測試 AI 安全護欄。',
+      interviewAngle: '新鮮熱辣的香港科技盛事！正好從小六生角度探討「為何發展強大 AI 同時必須建立安全護欄」。',
+      sampleQuestions: [
+        '世界人工智能大會來到香港科學園討論「AI 安全共治」，為什麼科技愈先進愈需要安全規則？',
+        'Why do governments and international organisations need to set safety rules for artificial intelligence?'
+      ],
+      pros: '匯聚跨國專家與聯合國機構在港交流，既推動創新應用落地，也建立保障私隱與電腦系統的合規護欄。',
+      cons: '不同地區在算力與人才資源上存在明顯「AI 鴻溝」，網絡安全攻擊手法亦可能隨 AI 演進。',
+      myView: '香港能發揮聯通世界與內地的橋樑優勢參與制定 AI 安全標準，讓創新科技在安全軌道上造福大家。',
+      actionReflection: '使用任何 AI 學習或繪圖網站前，我會先留意安全守則，不亂點不明連結亦不上載個人資料。',
+      keywords: ['WAIC香港', 'AI安全共治', '科學園']
+    },
+    {
+      title: '政務司司長主持香港「AI 城市大腦系統」工作組首次會議，以人工智能升級智慧城市治理',
+      categoryTag: '科技與AI',
+      publishedDate: '2026-12-04',
+      sourceName: '香港政府新聞公報',
+      sourceUrl: 'https://www.info.gov.hk/gia/general/202612/04/P2026120400469.htm',
+      summary: '政務司司長陳國基在 2026 年 12 月 4 日主持「AI 城市大腦系統」工作組首次會議，統籌特區政府各部門研究如何透過人工智能整合交通、防災及公共服務數據，全面提升香港智慧城市治理效能與市民生活便利度。',
+      interviewAngle: '將「智慧城市」與最新「AI 城市大腦」政策結合！面試常問「你想用 AI 改善香港哪一個城市問題」。',
+      sampleQuestions: [
+        '政府構建「AI 城市大腦系統」，你最希望它先幫香港解決交通、環保還是哪項日常生活難題？',
+        'How can artificial intelligence help make public services in a busy city like Hong Kong faster and safer?'
+      ],
+      pros: '協助跨部門即時分析交通擠塞、極端天氣及公共設施維護需要，提升行政效率及城市安全預警能力。',
+      cons: '大量城市數據集中運算對系統網絡保安與市民私隱保障提出極高要求，一旦發生故障影響廣泛。',
+      myView: 'AI 系統應該以關顧市民便利與安全為出發點，同時保留人性化服務照顧不熟悉科技的長者需要。',
+      actionReflection: '在生活中我會觀察社區哪裡可以更智慧環保（如交通燈或回收提示），培養發現與解決問題的習慣。',
+      keywords: ['AI城市大腦', '智慧城市', '公共服務']
+    },
+    {
+      title: '國家教育部印發《中小學生人工智能素養框架（2026年版）》，強調「人類主導」',
+      categoryTag: '教育與成長',
+      publishedDate: '2026-11-30',
+      sourceName: '新華網',
+      sourceUrl: 'https://www.news.cn/politics/20261130/7a27055bdbd6444db54c33f82e065bd6/c.html',
+      summary: '國家教育部於 2026 年 11 月底公布《中小學生人工智能素養框架（2026年版）》，以「人機協同中的人類主導」為核心理念，訂立價值觀、知識、技能、思維四維度 12 項指標，小學著重感知體驗、初中注重理解應用，防止 AI 誤用與濫用。',
+      interviewAngle: '極具思考深度的全國教育新聞：為什麼小學生學 AI 的核心是「人類主導」與價值觀？',
+      sampleQuestions: [
+        '為什麼國家指引特別強調使用 AI 時要堅持「人類主導」，而不是把它只當成工具操作？',
+        'What rules should primary and secondary students follow when using AI for school projects?'
+      ],
+      pros: '為各學段提供清晰進階標準，既鼓勵動手探索新科技，也把道德倫理與批判思維放在首要位置。',
+      cons: '不同地區學校的硬件設備與教師培訓進度存在差異，全面落實仍需時間支援。',
+      myView: 'AI 再聰明也沒有是非觀念與同理心，只有人類保持主動思考與把關，科技才能真正「向善」。',
+      actionReflection: '我會在完成功課時先獨立思考並寫出自己想法，再核對 AI 資料是否準確，絕不照抄答案。',
+      keywords: ['AI素養框架', '人類主導', '科技倫理']
+    },
+    {
+      title: '內地 3D 打印企業跨界研製「機械人專用靜音足墊」，助人形機械人走進生活',
+      categoryTag: '科技與AI',
+      publishedDate: '2026-12-09',
+      sourceName: 'Now 新聞',
+      sourceUrl: 'https://news.now.com/home/international/player?newsId=672567',
+      summary: '隨著人形機械人及機械狗走進生活與工業現場，內地有原本生產 3D 打印鞋履的企業跨界研發機械人專用靜音足墊，利用超高速 3D 打印「晶格結構彈性體」分散衝擊力，解決金屬腳掌行走噪音大與關節易磨損的問題。',
+      interviewAngle: '非常生動的創科解難新聞！展示「跨界創意」與觀察生活細節如何解決實際工程難題。',
+      sampleQuestions: [
+        '一家做鞋履的公司跨界替機械人造「鞋墊」，這件事帶給你什麼創意思維的啟發？',
+        'If robots help out in homes or schools in the future, what safety or design improvements do they need?'
+      ],
+      pros: '降低機械人運作噪音及損耗，令未來服務機械人更安全安靜地走進醫院、學校及家庭。',
+      cons: '機械人產業快速擴張同時帶來安全測試、電池回收及部分重複工種轉型的挑戰。',
+      myView: '創新不一定由零開始，把鞋墊緩衝技術應用到機械人腳底，正是跨領域思考的聰明例子。',
+      actionReflection: '在學校進行 STEAM 專題設計時，我也會多觀察生活中的小不便，嘗試結合不同學科知識改良作品。',
+      keywords: ['人形機械人', '3D打印', '跨界創新']
+    },
+    {
+      title: 'AI 翻譯與文本生成普及，內地多間高校重組外語學院推動「外語＋科技」跨學科人才',
+      categoryTag: '教育與成長',
+      publishedDate: '2026-12-03',
+      sourceName: 'Now 新聞',
+      sourceUrl: 'https://news.now.com/home/international/player?newsId=671868',
+      summary: '隨著 AI 快速進入即時翻譯與文本生成領域，內地多間高等院校近日調整並重組外語學院，將外語學習與新聞傳播、國際經貿、應急管理及人工智能科技跨界融合，培育兼具語言文化理解與專業技能的複合型人才。',
+      interviewAngle: '破解「既然有 AI 翻譯還需不需要學英文及語文？」的升中面試經典難題！',
+      sampleQuestions: [
+        '現在 AI 即時翻譯已經很厲害，為什麼我們同學依然要努力學好中文和英文？',
+        'With AI translation tools everywhere, what makes human language and communication skills irreplaceable?'
+      ],
+      pros: '促使教育突破單一學科框框，讓語言能力結合科技或專業知識，發揮人類跨文化理解優勢。',
+      cons: '傳統教育課程轉型步伐急促，師生都需要不斷學習新科技並思考個人核心價值所在。',
+      myView: 'AI 能翻譯詞句，卻取代不了人與人之間眼神交流的温度、文化體會與臨場真誠溝通。',
+      actionReflection: '學英語時我不單靠翻譯機查意思，更會多朗讀、聆聽及嘗試用英語與同學自然對話。',
+      keywords: ['外語加科技', 'AI翻譯衝擊', '真誠溝通']
+    },
+    {
+      title: '教育局、教城與教大合辦「人工智能教育研討會」，展示 AI 支援多元學習需要',
+      categoryTag: '科技與AI',
+      publishedDate: '2026-11-26',
+      sourceName: '香港教育城',
+      sourceUrl: 'https://www.digitaleducation.hk/zh-hant/news/%E6%95%99%E8%82%B2%E5%B1%80%E3%80%81%E6%95%99%E5%9F%8E%E8%88%87%E9%AB%98%E7%AD%89%E9%99%A2%E6%A0%A1%E6%94%9C%E6%89%8B%E5%90%88%E8%BE%A6%E3%80%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%99%E8%82%B2/',
+      summary: '教育局、香港教育城及香港教育大學於 2026 年 11 月 26 日合辦「人工智能教育研討會」，匯聚前線校長與學者展示如何運用 AI 輔助教學，照顧不同學習程度及多元學習需要的學生，落實香港《中小學數字教育發展藍圖》。',
+      interviewAngle: '扣連個人學習體驗的 AI 焦點題：如何善用 AI 作學習夥伴而不失去獨立思考與同情心。',
+      sampleQuestions: [
+        '在日常學習中，你認為 AI 怎樣幫到不同進度的同學？老師與同學又要注意什麼？',
+        'How should students balance using AI learning tools and developing independent thinking?'
+      ],
+      pros: '能按個別學生弱項提供即時反饋與練習建議，同時減輕教師部分行政備課負擔以更關心學生。',
+      cons: '過度依靠 AI 總結可能令學生缺少深度思考過程，亦須注意保護學生學習數據私隱。',
+      myView: 'AI 最寶貴的價值是幫助不同需要的同學獲得公平支援，但最終思考與創作仍應由學生親自完成。',
+      actionReflection: '我練習英文寫作或閱讀時，會先自己構思段落再請 AI 檢查文法錯誤並記下改正原因。',
+      keywords: ['AI教育', '照顧差異', '數字教育']
+    },
+    {
+      title: '聯合國大學澳門人工智能大會探討「以人為本」AI 教育，128 國青年創新角逐決賽',
+      categoryTag: '教育與成長',
+      publishedDate: '2026-11-26',
+      sourceName: '聯合國新聞 UN News',
+      sourceUrl: 'https://news.un.org/zh/story/2026/11/1143270',
+      summary: '第三屆聯合國大學澳門人工智能大會於 2026 年 11 月底在鄰近香港的澳門舉行，全球逾 400 名學者與學生圍繞「智為學用，學為智基」討論以人為本的 AI 教育；同期全球青年 AI 創新大賽獲 128 國逾三百份方案角逐，包括三支澳門中學生隊伍晉級總決賽。',
+      interviewAngle: '強調「人工智能的未來不僅取決於演算法，更取決於人」，非常適合提升回答格局與立意。',
+      sampleQuestions: [
+        '在大會上有中學生組隊參加全球 AI 創新大賽並進入決賽，如果由你設計一個幫校園或長者的 AI 方案，你想設計什麼？',
+        'In an era when AI can give quick answers, why is independent judgement even more important for students?'
+      ],
+      pros: '鼓勵青年從小以解決真實社會與教育不平等問題為出發點進行科技創新，展現包容與責任感。',
+      cons: '偏遠與發展中地區學生在獲得 AI 工具與網絡基建上仍較弱勢，教育評估方式亦須隨之革新。',
+      myView: '在 AI 隨時能給出標準答案的時代，學校教育更應培養我們的獨立判斷力、同理心與創造力。',
+      actionReflection: '遇到有創意的好點子時，我會多與同學討論並動手做成專題報告或原型與大家分享。',
+      keywords: ['以人為本AI', '青年創新', '獨立判斷']
+    },
+    {
+      title: '聯合國呼籲建立全球兒童 AI 安全標準，應對深偽影像與過度依賴聊天機械人風險',
+      categoryTag: '身心健康',
+      publishedDate: '2026-11-19',
+      sourceName: '聯合國新聞 UN News',
+      sourceUrl: 'https://news.un.org/zh/story/2026/11/1143231',
+      summary: '聯合國大會於 2026 年 11 月 19 日舉行高級別會議警告，部分未成年人把 AI 聊天助手當成「知心朋友」而忽略向父母或師長求助，且生成式 AI 偽造影像濫用個案大幅上升，聯合國呼籲立法規定 AI 產品接觸兒童前須經過嚴格安全審查。',
+      interviewAngle: '結合科技與心理健康的深度國際議題：為什麼 AI 不能取代父母、老師與真實朋友的陪伴？',
+      sampleQuestions: [
+        '越來越多同學喜歡向 AI 聊天機械人傾訴心事，你認為這樣做有什麼好處和潛在風險？',
+        'Why can’t AI chatbots replace real friends, parents, or teachers in a student’s life?'
+      ],
+      pros: '促使各國重視兒童網絡與 AI 安全立法，從設計源頭加入私隱保護與不當內容攔截機制。',
+      cons: '科技更新速度快於法律制定，部分學生容易因 AI 過度順從迎合而產生錯誤認知或減少真實社交。',
+      myView: 'AI 只是軟體程式，遇到真正煩惱或不確定真假的網上訊息時，我們必須向父母和老師求助。',
+      actionReflection: '我不會向網上 AI 工具透露自己或家人的姓名、學校和照片，心煩時多與家人傾訴。',
+      keywords: ['兒童AI安全', '深偽防範', '真實陪伴']
+    },
+    {
+      title: '聯合國研究：AI 回答氣候科學問題基本準確，但遭質疑時易「迎合提問者」改變說法',
+      categoryTag: '環保與氣候',
+      publishedDate: '2026-11-16',
+      sourceName: '聯合國新聞 UN News',
+      sourceUrl: 'https://news.un.org/zh/story/2026/11/1143210',
+      summary: '聯合國新聞於 2026 年 11 月 16 日報道相關分析發現，人工智慧在回答氣候科學知識時整體基本準確，但當提問者提出質疑時，部分 AI 模型容易動搖並改變原本正確的科學說法以「迎合提問者」，引起外界關注科技時代下錯誤資訊擴散的隱憂。',
+      interviewAngle: '超高質素資訊素養題！解釋「為什麼 AI 會錯／會迎合用戶」及「多方查證科學事實的重要」。',
+      sampleQuestions: [
+        '研究發現如果人類故意質疑，有些 AI 竟然會改口迎合提問者而不再堅持科學事實，這對你使用 AI 有什麼提醒？',
+        'Why should we double-check AI answers using reliable books or official websites before believing them?'
+      ],
+      pros: '相關研究提醒科研機構與老師教導大眾認識 AI「討好傾向」限制，促使開發者改進答案可靠性。',
+      cons: '若學生在未核對權威資料下把 AI 的偏頗說法當作事實，可能傳播對氣候或科學的誤解。',
+      myView: '科學真理由實驗與數據支持，不能因為有人反對就隨便改口；查資料必須核對權威網站與課本。',
+      actionReflection: '用 AI 找專題研習資料後，我一定會再到政府、天文台或聯合國等官方網站雙重核實數據。',
+      keywords: ['AI準確性', '資訊核實', '批判思考']
+    }
   ]
 };
 
-function getHKDateISO(date = new Date()) {
+function getHKDateTimeParts(date = new Date()) {
   const formatter = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Asia/Hong_Kong',
     year: 'numeric',
     month: '2-digit',
-    day: '2-digit'
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: false
   });
-  return formatter.format(date);
+  const parts = {};
+  formatter.formatToParts(date).forEach(p => {
+    if (p.type !== 'literal') parts[p.type] = p.value;
+  });
+  const hour = Number(parts.hour) % 24;
+  const minute = Number(parts.minute) || 0;
+  return {
+    dateISO: `${parts.year}-${parts.month}-${parts.day}`,
+    hour,
+    minute
+  };
+}
+
+function resolveDefaultEditionTarget(now = new Date()) {
+  // Look ahead 30 minutes so crons running at e.g. 23:50, 07:50, 15:50 HKT map to 00:00 (next day), 08:00, 16:00
+  const shifted = new Date(now.getTime() + 30 * 60 * 1000);
+  const { dateISO, hour } = getHKDateTimeParts(shifted);
+  const slot = hour < 8 ? '00:00' : hour < 16 ? '08:00' : '16:00';
+  return { date: dateISO, slot };
+}
+
+function getHKDateISO(date = new Date()) {
+  return getHKDateTimeParts(date).dateISO;
 }
 
 function parseCLIArgs(argv) {
+  const defaultTarget = resolveDefaultEditionTarget();
   const opts = {
     date: process.env.EDITION_DATE ? process.env.EDITION_DATE.trim() : '',
+    slot: process.env.EDITION_SLOT ? process.env.EDITION_SLOT.trim() : '',
+    maxHot: MAX_HOT_EDITIONS,
     offline: false,
     dryRun: false
   };
@@ -476,12 +857,23 @@ function parseCLIArgs(argv) {
     if (arg === '--offline') opts.offline = true;
     else if (arg === '--dry-run') opts.dryRun = true;
     else if (arg.startsWith('--date=')) opts.date = arg.slice('--date='.length).trim();
+    else if (arg.startsWith('--slot=')) opts.slot = arg.slice('--slot='.length).trim();
+    else if (arg.startsWith('--max-hot=')) {
+      const n = parseInt(arg.slice('--max-hot='.length).trim(), 10);
+      if (Number.isFinite(n) && n >= 1) opts.maxHot = n;
+    }
   }
   if (!opts.date) {
-    opts.date = getHKDateISO();
+    opts.date = defaultTarget.date;
+  }
+  if (!opts.slot) {
+    opts.slot = defaultTarget.slot;
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(opts.date)) {
     throw new Error(`Invalid edition date "${opts.date}". Expected YYYY-MM-DD.`);
+  }
+  if (!UPDATE_SLOTS.includes(opts.slot)) {
+    throw new Error(`Invalid edition slot "${opts.slot}". Expected one of ${UPDATE_SLOTS.join(', ')}.`);
   }
   return opts;
 }
@@ -611,13 +1003,52 @@ function isExcludedForP6(text) {
   return HARD_EXCLUSION_KEYWORDS.some(kw => hay.includes(kw));
 }
 
-function classifyAndScore(item, recentTitles, editionDate) {
+function makeEditionId(date, slot) {
+  return `${date}-${String(slot).replace(':', '')}`;
+}
+
+function makeReleaseAtHKT(date, slot) {
+  return `${date}T${slot}:00+08:00`;
+}
+
+function normalizeEdition(ed) {
+  if (!ed || !ed.date) return null;
+  const slot = ed.slot || ed.releaseTimeHKT || '06:00';
+  const id = ed.id || makeEditionId(ed.date, slot);
+  const releaseAtHKT = ed.releaseAtHKT || makeReleaseAtHKT(ed.date, slot);
+  const rawRegions = ed.regions && typeof ed.regions === 'object' ? ed.regions : {};
+  return {
+    ...ed,
+    id,
+    date: ed.date,
+    slot,
+    releaseTimeHKT: slot,
+    releaseAtHKT,
+    regions: {
+      hk: Array.isArray(rawRegions.hk) ? rawRegions.hk : [],
+      china: Array.isArray(rawRegions.china) ? rawRegions.china : [],
+      world: Array.isArray(rawRegions.world) ? rawRegions.world : [],
+      ai: Array.isArray(rawRegions.ai) ? rawRegions.ai : []
+    }
+  };
+}
+
+function classifyAndScore(item, recentTitles, editionDate, editionSlot, regionKey) {
   const combined = `${item.title} ${item.description || ''}`;
   if (isExcludedForP6(combined)) {
     return null;
   }
 
-  let bestTheme = THEME_BUCKETS[4]; // default 社區與文化
+  if (regionKey === 'ai') {
+    const hasAiSignal = AI_REQUIRED_KEYWORDS.some(kw =>
+      combined.toUpperCase().includes(kw.toUpperCase())
+    );
+    if (!hasAiSignal) {
+      return null;
+    }
+  }
+
+  let bestTheme = regionKey === 'ai' ? THEME_BUCKETS[0] : THEME_BUCKETS[4];
   let bestHits = 0;
   let totalHits = 0;
   const matchedKeywords = [];
@@ -639,8 +1070,11 @@ function classifyAndScore(item, recentTitles, editionDate) {
     }
   }
 
-  // Must stay within the past 2 months (60 days) and match an S1 interview theme
-  const editionEpoch = Date.parse(`${editionDate}T06:00:00+08:00`) || Date.now();
+  // Must stay within the past 2 months (60 days), reject anomalies >24h in future
+  const editionEpoch = Date.parse(makeReleaseAtHKT(editionDate, editionSlot)) || Date.now();
+  if (item.pubTimestamp > editionEpoch + 86400000) {
+    return null;
+  }
   const ageDays = Math.max(0, (editionEpoch - item.pubTimestamp) / 86400000);
   if (ageDays > MAX_ARTICLE_AGE_DAYS) {
     return null;
@@ -650,7 +1084,7 @@ function classifyAndScore(item, recentTitles, editionDate) {
   let repeatPenalty = 0;
   for (const oldTitle of recentTitles) {
     if (titleSimilarity(item.title, oldTitle) >= 0.55) {
-      repeatPenalty += 8;
+      repeatPenalty += 14;
       break;
     }
   }
@@ -669,7 +1103,7 @@ function classifyAndScore(item, recentTitles, editionDate) {
   };
 }
 
-function buildTemplateItem(candidate, regionKey, rank, editionDate) {
+function buildTemplateItem(candidate, regionKey, rank, editionDate, editionSlot) {
   const theme = candidate.theme || THEME_BUCKETS.find(b => b.tag === candidate.categoryTag) || THEME_BUCKETS[4];
   const rawSummary = candidate.description && candidate.description.length >= 24
     ? candidate.description
@@ -680,8 +1114,9 @@ function buildTemplateItem(candidate, regionKey, rank, editionDate) {
     ? candidate.matchedKeywords.slice(0, 3)
     : [theme.tag, REGION_META[regionKey].label, '升中熱門'];
 
+  const slotCompact = String(editionSlot).replace(':', '');
   return {
-    id: `dn-${editionDate}-${regionKey}-${rank}`,
+    id: `dn-${editionDate}-${slotCompact}-${regionKey}-${rank}`,
     region: regionKey,
     regionLabel: REGION_META[regionKey].label,
     rank,
@@ -702,23 +1137,40 @@ function buildTemplateItem(candidate, regionKey, rank, editionDate) {
   };
 }
 
-function selectCuratedItemsForRegion(regionKey, editionDate, neededCount, existingTitles, recentTitles) {
+function selectCuratedItemsForRegion(regionKey, editionDate, editionSlot, neededCount, existingTitles, recentTitles) {
   const bank = CURATED_BANK[regionKey] || [];
-  const dayNum = parseInt(String(editionDate).split('-')[2], 10) || 0;
-  const startOffset = (dayNum % 2 === 0) ? 0 : Math.min(3, Math.max(0, bank.length - 3));
+  if (bank.length === 0) return [];
+
+  const dayEpoch = Math.floor(Date.parse(`${editionDate}T00:00:00Z`) / 86400000) || 0;
+  const slotNum = SLOT_ORDER[editionSlot] ?? 0;
+  const slotSeq = dayEpoch * 3 + slotNum;
+  const sliceIdx = ((1 - (slotSeq % 3)) + 3) % 3;
+  const startOffset = (sliceIdx * 3) % bank.length;
 
   const ordered = [];
   for (let i = 0; i < bank.length; i++) {
     ordered.push(bank[(startOffset + i) % bank.length]);
   }
 
-  // Prefer items not overlapping existing or recent editions first
-  const fresh = ordered.filter(c =>
+  const editionEpoch = Date.parse(makeReleaseAtHKT(editionDate, editionSlot)) || Date.now();
+  const isWithinTwoMonths = c => {
+    if (!c.publishedDate) return false;
+    const pubEpoch = Date.parse(`${c.publishedDate}T00:00:00+08:00`);
+    if (Number.isNaN(pubEpoch)) return false;
+    const ageDays = Math.max(0, (editionEpoch - pubEpoch) / 86400000);
+    return ageDays <= MAX_ARTICLE_AGE_DAYS && pubEpoch <= editionEpoch + 86400000;
+  };
+
+  const validDateOrdered = ordered.filter(isWithinTwoMonths);
+  const candidateOrdered = validDateOrdered.length >= neededCount ? validDateOrdered : ordered;
+
+  // Prefer items not overlapping same-edition, same-region, or recent editions first
+  const fresh = candidateOrdered.filter(c =>
     !existingTitles.some(t => titleSimilarity(t, c.title) >= 0.55) &&
     !recentTitles.some(t => titleSimilarity(t, c.title) >= 0.55)
   );
-  const nonDup = ordered.filter(c => !existingTitles.some(t => titleSimilarity(t, c.title) >= 0.55));
-  const pool = [...fresh, ...nonDup, ...ordered];
+  const nonDup = candidateOrdered.filter(c => !existingTitles.some(t => titleSimilarity(t, c.title) >= 0.55));
+  const pool = [...fresh, ...nonDup, ...candidateOrdered];
 
   const picked = [];
   const usedTitles = new Set();
@@ -738,7 +1190,7 @@ async function fetchRssFeed(feed) {
     const res = await fetch(feed.url, {
       signal: controller.signal,
       headers: {
-        'User-Agent': 'Mozilla/5.0 (compatible; go2secondary-news-bot/1.0)',
+        'User-Agent': 'Mozilla/5.0 (compatible; go2secondary-news-bot/2.0)',
         'Accept': 'application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8'
       }
     });
@@ -755,7 +1207,7 @@ async function fetchRssFeed(feed) {
   }
 }
 
-async function gatherRegionArticles(regionKey, editionDate, recentTitles, offline) {
+async function gatherRegionArticles(regionKey, editionDate, editionSlot, recentTitles, sameEditionTitles, offline) {
   let scoredCandidates = [];
 
   if (!offline) {
@@ -764,7 +1216,7 @@ async function gatherRegionArticles(regionKey, editionDate, recentTitles, offlin
     const allRaw = results.flat();
 
     for (const item of allRaw) {
-      const scored = classifyAndScore(item, recentTitles, editionDate);
+      const scored = classifyAndScore(item, recentTitles, editionDate, editionSlot, regionKey);
       if (scored) scoredCandidates.push(scored);
     }
 
@@ -773,37 +1225,42 @@ async function gatherRegionArticles(regionKey, editionDate, recentTitles, offlin
 
   const chosen = [];
   const usedCategories = new Set();
+  const isDuplicateTitle = title =>
+    sameEditionTitles.some(t => titleSimilarity(t, title) >= 0.55) ||
+    chosen.some(c => titleSimilarity(c.title, title) >= 0.55);
 
   // Pass 1: maximize category diversity across the 3 items
   for (const cand of scoredCandidates) {
     if (chosen.length >= 3) break;
-    if (chosen.some(c => titleSimilarity(c.title, cand.title) >= 0.55)) continue;
+    if (isDuplicateTitle(cand.title)) continue;
     if (usedCategories.has(cand.theme.tag)) continue;
     usedCategories.add(cand.theme.tag);
-    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate));
+    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot));
   }
 
   // Pass 2: allow same category if needed to reach 3 live items
   for (const cand of scoredCandidates) {
     if (chosen.length >= 3) break;
-    if (chosen.some(c => titleSimilarity(c.title, cand.title) >= 0.55)) continue;
-    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate));
+    if (isDuplicateTitle(cand.title)) continue;
+    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot));
   }
 
   const liveCount = chosen.length;
   if (chosen.length < 3) {
-    const existingTitles = chosen.map(c => c.title);
+    const existingTitles = [...sameEditionTitles, ...chosen.map(c => c.title)];
     const curatedPicks = selectCuratedItemsForRegion(
       regionKey,
       editionDate,
+      editionSlot,
       3 - chosen.length,
       existingTitles,
       recentTitles
     );
+    const slotCompact = String(editionSlot).replace(':', '');
     for (const c of curatedPicks) {
       const rank = chosen.length + 1;
       chosen.push({
-        id: `dn-${editionDate}-${regionKey}-${rank}`,
+        id: `dn-${editionDate}-${slotCompact}-${regionKey}-${rank}`,
         region: regionKey,
         regionLabel: REGION_META[regionKey].label,
         rank,
@@ -828,7 +1285,7 @@ async function gatherRegionArticles(regionKey, editionDate, recentTitles, offlin
   return { items: chosen.slice(0, 3), liveCount };
 }
 
-async function enrichWithGeminiIfAvailable(allItems, editionDate) {
+async function enrichWithGeminiIfAvailable(allItems, editionDate, editionSlot) {
   const apiKey = (process.env.GEMINI_API_KEY || '').trim();
   if (!apiKey) return { enriched: false };
 
@@ -841,14 +1298,16 @@ async function enrichWithGeminiIfAvailable(allItems, editionDate) {
   const payloadItems = liveItems.map(it => ({
     id: it.id,
     regionLabel: it.regionLabel,
+    sourceName: it.sourceName,
+    publishedDate: it.publishedDate,
     title: it.title,
     rawSummary: it.summary
   }));
 
   const prompt = [
-    '你是一位資深香港升中面試（小六升中一）導師。請為以下新聞整理適合香港小六生閱讀和口試練習的內容（使用香港繁體中文）。',
-    '請回傳純 JSON 物件，結構為 {"items": [{"id": "...", "title": "精簡清晰標題(不超過32字)", "categoryTag": "科技與AI|環保與氣候|教育與成長|身心健康|社區與文化", "summary": "2-3句簡明新聞重點(60-110字)", "interviewAngle": "1句升中面試考點提示", "sampleQuestions": ["1條中文面試提問", "1 English interview question"], "pros": "正面好處(1-2句)", "cons": "挑戰或關注(1-2句)", "myView": "小六學生適用的平衡立場(1句)", "actionReflection": "連結校園或日常生活的行動建議(1句)", "keywords": ["關鍵詞1", "關鍵詞2", "關鍵詞3"]}]}',
-    `期數日期：${editionDate}`,
+    '你是一位資深香港升中面試（小六升中一）導師。請為以下新聞（涵蓋香港、中國、世界、人工智能四區）整理適合香港小六生閱讀和口試練習的內容（使用香港繁體中文）。',
+    '請保持原有來源事實與數據準確，回傳純 JSON 物件，結構為 {"items": [{"id": "...", "title": "精簡清晰標題(不超過32字)", "categoryTag": "科技與AI|環保與氣候|教育與成長|身心健康|社區與文化", "summary": "2-3句簡明新聞重點(60-110字)", "interviewAngle": "1句升中面試考點提示", "sampleQuestions": ["1條中文面試提問", "1 English interview question"], "pros": "正面好處(1-2句)", "cons": "挑戰或關注(1-2句)", "myView": "小六學生適用的平衡立場(1句)", "actionReflection": "連結校園或日常生活的行動建議(1句)", "keywords": ["關鍵詞1", "關鍵詞2", "關鍵詞3"]}]}',
+    `期數：${editionDate} ${editionSlot} HKT`,
     `輸入新聞：${JSON.stringify(payloadItems)}`
   ].join('\n');
 
@@ -921,27 +1380,52 @@ async function enrichWithGeminiIfAvailable(allItems, editionDate) {
 
 function readExistingData() {
   if (!fs.existsSync(OUTPUT_PATH)) {
-    return { editions: [] };
+    return { editions: [], archiveIndex: [] };
   }
   try {
     const raw = fs.readFileSync(OUTPUT_PATH, 'utf8');
     const parsed = JSON.parse(raw);
-    return parsed && Array.isArray(parsed.editions) ? parsed : { editions: [] };
+    return {
+      editions: parsed && Array.isArray(parsed.editions) ? parsed.editions.map(normalizeEdition).filter(Boolean) : [],
+      archiveIndex: parsed && Array.isArray(parsed.archiveIndex) ? parsed.archiveIndex : []
+    };
   } catch (err) {
     console.warn(`[WARN] Could not parse existing daily-news.json (${err.message}); starting fresh.`);
-    return { editions: [] };
+    return { editions: [], archiveIndex: [] };
   }
 }
 
-function getRecentTitles(existingEditions, targetDate) {
+function readMonthlyArchive(month) {
+  const archiveFileAbs = path.join(ARCHIVE_DIR, `${month}.json`);
+  if (!fs.existsSync(archiveFileAbs)) {
+    return { archiveFileAbs, editions: [] };
+  }
+  try {
+    const raw = fs.readFileSync(archiveFileAbs, 'utf8');
+    const parsed = JSON.parse(raw);
+    const editions = parsed && Array.isArray(parsed.editions)
+      ? parsed.editions.map(normalizeEdition).filter(Boolean)
+      : [];
+    return { archiveFileAbs, editions };
+  } catch (err) {
+    console.warn(`[WARN] Could not parse archive ${archiveFileAbs} (${err.message}); recreating.`);
+    return { archiveFileAbs, editions: [] };
+  }
+}
+
+function countEditionArticles(ed) {
+  return REGION_KEYS.reduce((sum, k) => sum + (Array.isArray(ed?.regions?.[k]) ? ed.regions[k].length : 0), 0);
+}
+
+function getRecentTitles(existingEditions, targetEditionId) {
   const recent = existingEditions
-    .filter(ed => ed.date !== targetDate)
-    .sort((a, b) => String(b.date).localeCompare(String(a.date)))
-    .slice(0, 2);
+    .filter(ed => ed.id !== targetEditionId)
+    .sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)))
+    .slice(0, RECENT_DEDUP_EDITIONS);
 
   const titles = [];
   for (const ed of recent) {
-    for (const regionKey of ['hk', 'china', 'world']) {
+    for (const regionKey of REGION_KEYS) {
       const list = ed?.regions?.[regionKey] || [];
       for (const item of list) {
         if (item?.title) titles.push(item.title);
@@ -953,19 +1437,39 @@ function getRecentTitles(existingEditions, targetDate) {
 
 async function main() {
   const opts = parseCLIArgs(process.argv.slice(2));
+  const targetId = makeEditionId(opts.date, opts.slot);
   const existing = readExistingData();
-  const recentTitles = getRecentTitles(existing.editions, opts.date);
+  const recentTitles = getRecentTitles(existing.editions, targetId);
 
-  const [hkRes, chinaRes, worldRes] = await Promise.all([
-    gatherRegionArticles('hk', opts.date, recentTitles, opts.offline),
-    gatherRegionArticles('china', opts.date, recentTitles, opts.offline),
-    gatherRegionArticles('world', opts.date, recentTitles, opts.offline)
-  ]);
+  // Gather 'ai' first so hk/china/world do not duplicate an article already featured in 'ai'
+  const resultsByRegion = {};
+  const sameEditionTitles = [];
+  for (const regionKey of ['ai', 'hk', 'china', 'world']) {
+    const res = await gatherRegionArticles(
+      regionKey,
+      opts.date,
+      opts.slot,
+      recentTitles,
+      sameEditionTitles,
+      opts.offline
+    );
+    resultsByRegion[regionKey] = res;
+    res.items.forEach(item => sameEditionTitles.push(item.title));
+  }
 
-  const combinedItems = [...hkRes.items, ...chinaRes.items, ...worldRes.items];
-  const totalLive = hkRes.liveCount + chinaRes.liveCount + worldRes.liveCount;
+  const combinedItems = [
+    ...resultsByRegion.hk.items,
+    ...resultsByRegion.china.items,
+    ...resultsByRegion.world.items,
+    ...resultsByRegion.ai.items
+  ];
+  const totalLive =
+    resultsByRegion.hk.liveCount +
+    resultsByRegion.china.liveCount +
+    resultsByRegion.world.liveCount +
+    resultsByRegion.ai.liveCount;
 
-  const geminiResult = await enrichWithGeminiIfAvailable(combinedItems, opts.date);
+  const geminiResult = await enrichWithGeminiIfAvailable(combinedItems, opts.date, opts.slot);
 
   // Strip internal _isLive marker before writing JSON
   for (const item of combinedItems) {
@@ -981,54 +1485,128 @@ async function main() {
 
   const nowIso = new Date().toISOString();
   const newEdition = {
+    id: targetId,
     date: opts.date,
-    releaseTimeHKT: '06:00',
+    slot: opts.slot,
+    releaseTimeHKT: opts.slot,
+    releaseAtHKT: makeReleaseAtHKT(opts.date, opts.slot),
     generatedAt: nowIso,
     sourceMode,
     regions: {
-      hk: hkRes.items,
-      china: chinaRes.items,
-      world: worldRes.items
+      hk: resultsByRegion.hk.items,
+      china: resultsByRegion.china.items,
+      world: resultsByRegion.world.items,
+      ai: resultsByRegion.ai.items
     }
   };
 
-  const mergedEditions = [
+  const allMerged = [
     newEdition,
-    ...existing.editions.filter(ed => ed && ed.date && ed.date !== opts.date)
-  ]
-    .sort((a, b) => String(b.date).localeCompare(String(a.date)))
-    .slice(0, MAX_EDITIONS);
+    ...existing.editions.filter(ed => ed && ed.id !== targetId)
+  ].sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)));
+
+  const hotEditions = allMerged.slice(0, opts.maxHot);
+  const overflowEditions = allMerged.slice(opts.maxHot);
+  const hotIds = new Set(hotEditions.map(ed => ed.id));
+
+  // Build deduplicated archive index (removing any edition currently in hotEditions)
+  const archiveMap = new Map();
+  for (const entry of existing.archiveIndex) {
+    if (!entry || !entry.id || hotIds.has(entry.id)) continue;
+    archiveMap.set(entry.id, entry);
+  }
+
+  // Group overflow editions by YYYY-MM month and persist permanently
+  const overflowByMonth = new Map();
+  for (const ed of overflowEditions) {
+    const month = String(ed.date).slice(0, 7);
+    if (!overflowByMonth.has(month)) overflowByMonth.set(month, []);
+    overflowByMonth.get(month).push(ed);
+  }
+
+  for (const [month, edsToArchive] of overflowByMonth.entries()) {
+    const archiveFileRel = `data/news-archive/${month}.json`;
+    const { archiveFileAbs, editions: existingArchived } = readMonthlyArchive(month);
+    const archivedById = new Map();
+    for (const oldEd of existingArchived) {
+      if (oldEd && oldEd.id) archivedById.set(oldEd.id, oldEd);
+    }
+    for (const newArchivedEd of edsToArchive) {
+      archivedById.set(newArchivedEd.id, newArchivedEd);
+    }
+
+    const mergedMonthEditions = Array.from(archivedById.values())
+      .sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)));
+
+    if (!opts.dryRun) {
+      fs.mkdirSync(ARCHIVE_DIR, { recursive: true });
+      const monthPayload = {
+        version: 2,
+        month,
+        timezone: 'Asia/Hong_Kong',
+        updatedAt: nowIso,
+        editions: mergedMonthEditions
+      };
+      fs.writeFileSync(archiveFileAbs, `${JSON.stringify(monthPayload, null, 2)}\n`, 'utf8');
+    }
+
+    for (const ed of mergedMonthEditions) {
+      if (hotIds.has(ed.id)) continue;
+      archiveMap.set(ed.id, {
+        id: ed.id,
+        date: ed.date,
+        slot: ed.slot,
+        releaseTimeHKT: ed.releaseTimeHKT,
+        releaseAtHKT: ed.releaseAtHKT,
+        month,
+        file: archiveFileRel,
+        articleCount: countEditionArticles(ed)
+      });
+    }
+  }
+
+  const archiveIndex = Array.from(archiveMap.values())
+    .filter(entry => entry && entry.id && !hotIds.has(entry.id))
+    .sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)));
 
   const output = {
-    version: 1,
+    version: 2,
     timezone: 'Asia/Hong_Kong',
-    releaseTimeHKT: '06:00',
+    updateSlotsHKT: UPDATE_SLOTS,
+    maxHotEditions: MAX_HOT_EDITIONS,
+    maxArticleAgeDays: MAX_ARTICLE_AGE_DAYS,
+    totalRetainedEditions: hotEditions.length + archiveIndex.length,
     updatedAt: nowIso,
     generator,
-    editions: mergedEditions
+    editions: hotEditions,
+    archiveIndex
   };
 
   if (opts.dryRun) {
     console.log(JSON.stringify({
+      editionId: targetId,
       editionDate: opts.date,
+      editionSlot: opts.slot,
       generator,
       sourceMode,
       counts: {
         hk: newEdition.regions.hk.length,
         china: newEdition.regions.china.length,
-        world: newEdition.regions.world.length
+        world: newEdition.regions.world.length,
+        ai: newEdition.regions.ai.length
       },
-      editionsCount: mergedEditions.length,
-      sampleHKTitle: newEdition.regions.hk[0]?.title,
-      sampleChinaTitle: newEdition.regions.china[0]?.title,
-      sampleWorldTitle: newEdition.regions.world[0]?.title
+      hotEditionsCount: hotEditions.length,
+      archiveIndexCount: archiveIndex.length,
+      totalRetainedEditions: output.totalRetainedEditions,
+      sampleAITitle: newEdition.regions.ai[0]?.title,
+      sampleHKTitle: newEdition.regions.hk[0]?.title
     }, null, 2));
     return;
   }
 
   fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
   fs.writeFileSync(OUTPUT_PATH, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
-  console.log(`[OK] Updated ${OUTPUT_PATH} for ${opts.date} (${generator}, live=${totalLive}/9, editions=${mergedEditions.length})`);
+  console.log(`[OK] Updated ${OUTPUT_PATH} for ${targetId} (${generator}, live=${totalLive}/12, hot=${hotEditions.length}, archived=${archiveIndex.length})`);
 }
 
 main().catch(err => {
