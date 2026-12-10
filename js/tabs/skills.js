@@ -359,6 +359,7 @@ function loadEtiquetteStep(index, autoPlay = true) {
 }
 
 function openEtiquetteModal(index, playAll = false) {
+  stopQuestionSpeech();
   isPlayAllMode = Boolean(playAll);
   openModal('etiquette-modal');
   loadEtiquetteStep(index, true);
@@ -468,6 +469,107 @@ function setupEtiquetteDemoModal() {
   updateSpeechButtonUI();
 }
 
+/* ---------- Question Bank TTS (Moderate Pace Demonstration) ---------- */
+let qSpeechRate = 0.9;
+let activeSpeakKey = null;
+const expandedQuestionIds = new Set();
+
+function pickBestVoice(lang) {
+  if (!isSpeechSupported()) return null;
+  const voices = window.speechSynthesis.getVoices?.() || [];
+  if (!voices.length) return null;
+
+  if (lang === 'en') {
+    return (
+      voices.find(v => /en[-_]GB/i.test(v.lang) && /Google UK|Libby|Sonia|Serena|Daniel|Martha/i.test(v.name)) ||
+      voices.find(v => /en[-_]GB/i.test(v.lang)) ||
+      voices.find(v => /en[-_]AU/i.test(v.lang)) ||
+      voices.find(v => /en[-_]US/i.test(v.lang) && /Google US|Samantha|Aria|Jenny/i.test(v.name)) ||
+      voices.find(v => /^en/i.test(v.lang)) ||
+      null
+    );
+  }
+
+  return (
+    voices.find(v => /zh[-_]HK/i.test(v.lang)) ||
+    voices.find(v => /yue/i.test(v.lang)) ||
+    voices.find(v => /zh[-_]TW/i.test(v.lang)) ||
+    voices.find(v => /^zh/i.test(v.lang)) ||
+    null
+  );
+}
+
+function sanitizeTextForSpeech(text, lang) {
+  let clean = String(text || '').trim();
+  if (lang === 'en') {
+    clean = clean
+      .replace(/\bhis\/her\b/gi, 'his or her')
+      .replace(/\bhim\/her\b/gi, 'him or her')
+      .replace(/\bhe\/she\b/gi, 'he or she')
+      .replace(/subject\(s\)/gi, 'subjects')
+      .replace(/\s*\/\s*/g, '. ');
+  } else {
+    clean = clean.replace(/\s*[／/]\s*/g, '，');
+  }
+  return clean;
+}
+
+function syncSpeakButtonsUI() {
+  document.querySelectorAll('#questions-list .btn-speak-inline').forEach(btn => {
+    const key = btn.dataset.speakKey;
+    const isSpeaking = Boolean(activeSpeakKey && key === activeSpeakKey);
+    const defaultLabel = btn.dataset.defaultLabel || '🔊 朗讀';
+    btn.classList.toggle('is-speaking', isSpeaking);
+    btn.setAttribute('aria-pressed', isSpeaking ? 'true' : 'false');
+    btn.textContent = isSpeaking ? '⏹ 停止' : defaultLabel;
+  });
+}
+
+function stopQuestionSpeech() {
+  activeSpeakKey = null;
+  if (isSpeechSupported()) {
+    window.speechSynthesis.cancel();
+  }
+  syncSpeakButtonsUI();
+}
+
+function toggleQuestionSpeech(key, rawText, lang) {
+  if (!isSpeechSupported()) {
+    showToast('此瀏覽器暫不支援語音朗讀功能');
+    return;
+  }
+
+  if (activeSpeakKey === key) {
+    stopQuestionSpeech();
+    return;
+  }
+
+  stopEtiquetteSpeech();
+  window.speechSynthesis.cancel();
+  activeSpeakKey = key;
+  syncSpeakButtonsUI();
+
+  const utter = new SpeechSynthesisUtterance(sanitizeTextForSpeech(rawText, lang));
+  utter.lang = lang === 'en' ? 'en-GB' : 'zh-HK';
+  utter.rate = qSpeechRate;
+  utter.pitch = 1.0;
+
+  const voice = pickBestVoice(lang);
+  if (voice) utter.voice = voice;
+
+  const clearIfCurrent = () => {
+    if (activeSpeakKey === key) {
+      activeSpeakKey = null;
+      syncSpeakButtonsUI();
+    }
+  };
+
+  utter.onend = clearIfCurrent;
+  utter.onerror = clearIfCurrent;
+
+  window.speechSynthesis.speak(utter);
+}
+
 export function renderQuestionBank() {
   const state = getState();
   const seedData = getSeedData();
@@ -482,7 +584,7 @@ export function renderQuestionBank() {
     const isPracticed = state.practicedQuestionIds.includes(q.id);
     if (qUnpracticedOnly && isPracticed) return false;
     if (qSearchText) {
-      const hay = `${q.question} ${q.category} ${(q.framework || []).join(' ')} ${q.tip || ''}`.toLowerCase();
+      const hay = `${q.question} ${q.category} ${q.subtopic || ''} ${q.suggestedAnswer || ''} ${(q.framework || []).join(' ')} ${q.tip || ''}`.toLowerCase();
       if (!hay.includes(qSearchText)) return false;
     }
     return true;
@@ -498,39 +600,90 @@ export function renderQuestionBank() {
 
   filtered.forEach(q => {
     const practiced = state.practicedQuestionIds.includes(q.id);
+    const isExpanded = expandedQuestionIds.has(q.id);
     const card = document.createElement('article');
     card.className = `question-card${practiced ? ' is-practiced' : ''}`;
+    card.dataset.questionId = q.id;
     const langLabel = q.lang === 'en' ? 'English' : '中文／廣東話';
     const frameworkItems = (q.framework || []).map(item => `<li>${escapeHtml(item)}</li>`).join('');
+    const qSpeakKey = `${q.id}:q`;
+    const aSpeakKey = `${q.id}:a`;
+    const subtopicBadge = q.subtopic ? `<span class="badge badge-subtopic">${escapeHtml(q.subtopic)}</span>` : '';
 
     card.innerHTML = `
       <div class="question-card-top">
         <div class="question-badges">
           <span class="badge badge-forest">${langLabel}</span>
           <span class="badge badge-amber">${escapeHtml(q.category)}</span>
+          ${subtopicBadge}
         </div>
         <button type="button" class="btn btn-sm ${practiced ? 'btn-soft' : 'btn-outline'} btn-toggle-practiced">
           ${practiced ? '✓ 已練習' : '○ 標記已練習'}
         </button>
       </div>
-      <p class="question-text">${escapeHtml(q.question)}</p>
+      <div class="question-text-row">
+        <p class="question-text">${escapeHtml(q.question)}</p>
+        <button
+          type="button"
+          class="btn btn-outline btn-sm btn-speak-inline"
+          data-speak-key="${escapeHtml(qSpeakKey)}"
+          data-default-label="🔊 朗讀題目"
+          aria-pressed="false"
+          aria-label="示範朗讀題目"
+          title="以適中語速示範朗讀題目"
+        >🔊 朗讀題目</button>
+      </div>
       <div class="question-actions">
-        <button type="button" class="btn btn-soft btn-sm btn-toggle-hint" aria-expanded="false">
-          💡 顯示答題思路 / 參考框架
+        <button type="button" class="btn btn-soft btn-sm btn-toggle-hint" aria-expanded="${isExpanded ? 'true' : 'false'}">
+          ${isExpanded ? '🙈 收合建議答案與思路' : '💡 顯示建議答案與答題思路'}
         </button>
       </div>
-      <div class="question-hint-box hidden">
+      <div class="question-hint-box${isExpanded ? '' : ' hidden'}">
+        ${q.suggestedAnswer ? `
+          <div class="suggested-answer-box">
+            <div class="suggested-answer-head">
+              <span class="suggested-answer-title">⭐ 建議參考答案</span>
+              <button
+                type="button"
+                class="btn btn-soft btn-sm btn-speak-inline"
+                data-speak-key="${escapeHtml(aSpeakKey)}"
+                data-default-label="🔊 朗讀答案"
+                aria-pressed="false"
+                aria-label="示範朗讀建議答案"
+                title="以適中語速示範朗讀建議答案"
+              >🔊 朗讀答案</button>
+            </div>
+            <p class="suggested-answer-text">${escapeHtml(q.suggestedAnswer)}</p>
+          </div>
+        ` : ''}
+        <div class="framework-section-title">📋 答題思路 / 參考框架</div>
         <ul class="framework-list">${frameworkItems}</ul>
         ${q.tip ? `<p class="tip-callout">🌟 小貼士：${escapeHtml(q.tip)}</p>` : ''}
       </div>
     `;
 
+    card.querySelector(`[data-speak-key="${qSpeakKey}"]`)?.addEventListener('click', () => {
+      toggleQuestionSpeech(qSpeakKey, q.question, q.lang);
+    });
+
+    if (q.suggestedAnswer) {
+      card.querySelector(`[data-speak-key="${aSpeakKey}"]`)?.addEventListener('click', () => {
+        toggleQuestionSpeech(aSpeakKey, q.suggestedAnswer, q.lang);
+      });
+    }
+
     const hintBtn = card.querySelector('.btn-toggle-hint');
     const hintBox = card.querySelector('.question-hint-box');
     hintBtn.addEventListener('click', () => {
       const isHidden = hintBox.classList.toggle('hidden');
+      if (isHidden) {
+        expandedQuestionIds.delete(q.id);
+        if (activeSpeakKey === aSpeakKey) stopQuestionSpeech();
+      } else {
+        expandedQuestionIds.add(q.id);
+      }
       hintBtn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
-      hintBtn.textContent = isHidden ? '💡 顯示答題思路 / 參考框架' : '🙈 收合答題思路';
+      hintBtn.textContent = isHidden ? '💡 顯示建議答案與答題思路' : '🙈 收合建議答案與思路';
     });
 
     card.querySelector('.btn-toggle-practiced').addEventListener('click', () => {
@@ -546,15 +699,23 @@ export function renderQuestionBank() {
 
     listEl.appendChild(card);
   });
+
+  syncSpeakButtonsUI();
 }
 
 export function setupSkillsTab() {
   setupEtiquetteDemoModal();
 
+  // Warm up browser voice list if supported
+  if (isSpeechSupported() && typeof window.speechSynthesis.getVoices === 'function') {
+    window.speechSynthesis.getVoices();
+  }
+
   document.querySelectorAll('#filter-lang-group .pill-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       qFilterLang = btn.dataset.lang;
       document.querySelectorAll('#filter-lang-group .pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+      stopQuestionSpeech();
       renderQuestionBank();
     });
   });
@@ -563,7 +724,18 @@ export function setupSkillsTab() {
     btn.addEventListener('click', () => {
       qFilterCat = btn.dataset.cat;
       document.querySelectorAll('#filter-cat-group .pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+      stopQuestionSpeech();
       renderQuestionBank();
+    });
+  });
+
+  document.querySelectorAll('#qbank-rate-group .pill-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const nextRate = Number(btn.dataset.rate);
+      if (!Number.isFinite(nextRate)) return;
+      qSpeechRate = nextRate;
+      document.querySelectorAll('#qbank-rate-group .pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+      showToast(`已切換示範朗讀語速：${btn.textContent.trim()}`);
     });
   });
 
@@ -589,7 +761,9 @@ export const skillsTab = {
   render: renderSkillsTab,
   onDeactivate() {
     stopEtiquetteMedia();
+    stopQuestionSpeech();
     closeModal('etiquette-modal');
   }
 };
+
 

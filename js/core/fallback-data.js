@@ -53,13 +53,15 @@ export const DEFAULT_CHECKLIST = [
 // Note: Daily News fallback lives inside js/tabs/prep-news-fallback.js (owned by Agent 05)
 export const FALLBACK_DATA = {
   questions: {
-    categories: ['個人成長', '家庭生活', '校園點滴', '處境解難', '時事創意'],
+    categories: ['個人成長', '家庭生活', '校園點滴', '朋友與社交', '寵物與動物', '處境解難', '時事創意'],
     questions: [
       {
         id: 'q01',
         lang: 'zh',
         category: '個人成長',
+        subtopic: '自我認識',
         question: '請說出自己的一個優點和一個需要改進的地方，並分享你正如何改善這個弱點。',
+        suggestedAnswer: '我覺得自己最大的優點是有耐性，例如在學校當小幫手時，我會一步步教低年級同學解決功課上的難題。不過，我認為自己需要改進的地方是有時太追求完美，做功課會花比較多時間。為了改善這一點，我現在每天放學都會先寫好時間表，並用計時器提醒自己專心完成，最近已經比以前有效率得多了！',
         framework: ['優點結合生活例子', '真誠說出一個小缺點', '重點分享你正在實踐的改善方法'],
         tip: '將缺點轉化為「正在進步的故事」，最能展現反思能力。'
       },
@@ -67,8 +69,10 @@ export const FALLBACK_DATA = {
         id: 'q10',
         lang: 'en',
         category: '個人成長',
-        question: 'What is your favourite hobby, and what valuable lesson have you learned from it?',
-        framework: ['Name your hobby clearly', 'Share a challenge you overcame', 'Connect to a positive character trait'],
+        subtopic: 'Myself',
+        question: 'What are your hobbies? What valuable lesson have you learned from your favourite hobby?',
+        suggestedAnswer: 'I have several hobbies, and my favourite ones are playing the piano and swimming. I practise the piano every day, and this year I completed my Grade 5 exam. It was challenging at first, but practising regularly taught me patience, discipline, and never to give up easily.',
+        framework: ['Name your hobbies clearly', 'Share a challenge or achievement', 'Connect to a positive character trait'],
         tip: 'Smile naturally when talking about what you truly enjoy!'
       }
     ]

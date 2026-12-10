@@ -256,9 +256,9 @@
             <div class="card-header">
               <div>
                 <h2 class="section-title">📚 分類面試題庫</h2>
-                <p class="section-desc">先自己構思答案，再按「顯示答題思路」對照參考框架，效果最好！</p>
+                <p class="section-desc">先自己構思答案，再按「顯示建議答案與答題思路」參考範例，並點擊「🔊 朗讀」以適中語速跟讀練習！</p>
               </div>
-              <span class="badge badge-mint" id="qbank-stats">顯示 16 / 16 題</span>
+              <span class="badge badge-mint" id="qbank-stats">顯示 59 / 59 題</span>
             </div>
 
             <div class="filter-toolbar">
@@ -278,13 +278,24 @@
                   <button type="button" class="pill-btn" data-cat="個人成長">個人成長</button>
                   <button type="button" class="pill-btn" data-cat="家庭生活">家庭生活</button>
                   <button type="button" class="pill-btn" data-cat="校園點滴">校園點滴</button>
+                  <button type="button" class="pill-btn" data-cat="朋友與社交">朋友與社交</button>
+                  <button type="button" class="pill-btn" data-cat="寵物與動物">寵物與動物</button>
                   <button type="button" class="pill-btn" data-cat="處境解難">處境解難</button>
                   <button type="button" class="pill-btn" data-cat="時事創意">時事創意</button>
                 </div>
               </div>
 
+              <div class="filter-row">
+                <span class="filter-label">朗讀語速：</span>
+                <div class="pill-group" id="qbank-rate-group" role="group" aria-label="示範朗讀語速">
+                  <button type="button" class="pill-btn" data-rate="0.78">🐢 較慢 (0.78x)</button>
+                  <button type="button" class="pill-btn active" data-rate="0.9">🎙️ 適中 (0.9x)</button>
+                  <button type="button" class="pill-btn" data-rate="1.0">⚡ 自然 (1.0x)</button>
+                </div>
+              </div>
+
               <div class="filter-search-row">
-                <input type="search" id="input-q-search" class="input" placeholder="搜尋題目關鍵字（例如：優點、AI、hobby、teamwork）...">
+                <input type="search" id="input-q-search" class="input" placeholder="搜尋題目或答案關鍵字（例如：優點、AI、hobby、pet、friend、school）...">
                 <label class="checkbox-inline">
                   <input type="checkbox" id="chk-unpracticed-only">
                   <span>只看未練習題目</span>
