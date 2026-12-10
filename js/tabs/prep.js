@@ -595,16 +595,52 @@ function setupDailyNews() {
     renderDailyNewsSection();
   });
 
+  const syncLatestDailyNewsIfDue = async ({ force = false } = {}) => {
+    if (setupDailyNews._syncInFlight) return { updated: false };
+    const hkInfo = getHKTimeInfo();
+    updateDailyNewsCountdownUI(hkInfo);
+
+    const prevReleased = getReleasedHotEditions(hkInfo);
+    const prevLatestId = prevReleased[0]?.id || '';
+    const slotChanged = hkInfo.activeEditionId !== getLastKnownHKActiveEditionId();
+    const isMissingCurrentSlot = prevLatestId !== hkInfo.activeEditionId;
+    const nowMs = Date.now();
+    const lastPoll = setupDailyNews._lastPendingPollEpoch || 0;
+    const pendingRetryDue = isMissingCurrentSlot && (nowMs - lastPoll >= 120000);
+
+    if (!force && !slotChanged && !pendingRetryDue) {
+      return { updated: false };
+    }
+
+    setupDailyNews._syncInFlight = true;
+    setupDailyNews._lastPendingPollEpoch = nowMs;
+    try {
+      const shouldAutoSwitch = force || !activeDailyEditionId || activeDailyEditionId === prevLatestId;
+      await loadDailyNewsData({ bustCache: true });
+      const nextReleased = getReleasedHotEditions(hkInfo);
+      const nextLatestId = nextReleased[0]?.id || '';
+      const arrivedNewEdition = Boolean(nextLatestId && nextLatestId !== prevLatestId);
+
+      if (nextReleased.length > 0 && (shouldAutoSwitch || slotChanged)) {
+        activeDailyEditionId = nextLatestId;
+      }
+      if (force || slotChanged || arrivedNewEdition) {
+        renderDailyNewsSection();
+      }
+      if (!force && ((arrivedNewEdition && nextLatestId === hkInfo.activeEditionId) || (slotChanged && arrivedNewEdition))) {
+        showToast(`🕒 ${hkInfo.activeSlot} 新一期升中時事（12 篇）已開啟！`);
+      }
+      return { updated: arrivedNewEdition, latestId: nextLatestId };
+    } finally {
+      setupDailyNews._syncInFlight = false;
+    }
+  };
+
   document.getElementById('btn-refresh-daily-news')?.addEventListener('click', async () => {
     const btn = document.getElementById('btn-refresh-daily-news');
     if (btn) btn.disabled = true;
     try {
-      await loadDailyNewsData({ bustCache: true });
-      const released = getReleasedHotEditions();
-      if (released.length > 0) {
-        activeDailyEditionId = released[0].id;
-      }
-      renderDailyNewsSection();
+      await syncLatestDailyNewsIfDue({ force: true });
       showToast('🔄 已檢查並同步最新時段（00:00 / 08:00 / 16:00）時事內容！');
     } finally {
       if (btn) btn.disabled = false;
@@ -612,19 +648,19 @@ function setupDailyNews() {
   });
 
   if (dailyNewsClockIntervalId) clearInterval(dailyNewsClockIntervalId);
-  dailyNewsClockIntervalId = setInterval(async () => {
-    const hkInfo = getHKTimeInfo();
-    updateDailyNewsCountdownUI(hkInfo);
-    if (hkInfo.activeEditionId !== getLastKnownHKActiveEditionId()) {
-      await loadDailyNewsData({ bustCache: true });
-      const released = getReleasedHotEditions(hkInfo);
-      if (released.length > 0) {
-        activeDailyEditionId = released[0].id;
-      }
-      renderDailyNewsSection();
-      showToast(`🕒 ${hkInfo.activeSlot} 新一期升中時事（12 篇）已開啟！`);
-    }
+  dailyNewsClockIntervalId = setInterval(() => {
+    void syncLatestDailyNewsIfDue();
   }, 60000);
+
+  if (setupDailyNews._visibilityHandler) {
+    document.removeEventListener('visibilitychange', setupDailyNews._visibilityHandler);
+  }
+  setupDailyNews._visibilityHandler = () => {
+    if (document.visibilityState === 'visible') {
+      void syncLatestDailyNewsIfDue();
+    }
+  };
+  document.addEventListener('visibilitychange', setupDailyNews._visibilityHandler);
 }
 
 export function setupPrep() {
