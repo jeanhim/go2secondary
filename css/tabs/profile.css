@@ -1,0 +1,118 @@
+/* ==========================================================================
+   Tab 3: Profile & Self-Intro Hub
+   ========================================================================== */
+
+.autosave-pill {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--forest-mid);
+  background: var(--bg-mint);
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.subtab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.metric-box {
+  background: var(--bg-mint-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.metric-label {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.metric-value {
+  font-family: 'Nunito', var(--font-sans);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--forest);
+}
+
+.pace-badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.84rem;
+  font-weight: 700;
+  background: var(--bg-mint);
+  color: var(--forest);
+}
+
+.pace-badge.pace-short {
+  background: #FFF3D6;
+  color: #9A5B00;
+}
+
+.pace-badge.pace-ideal {
+  background: #D4ECD7;
+  color: #1B4332;
+}
+
+.pace-badge.pace-long {
+  background: var(--amber-soft);
+  color: var(--amber-deep);
+}
+
+.metric-hint {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.intro-editor {
+  min-height: 210px;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.card-actions-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.highlight-card {
+  background: var(--bg-cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.highlight-num {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--amber-deep);
+}
+
