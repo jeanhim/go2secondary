@@ -5,8 +5,9 @@
 .autosave-pill {
   font-size: 0.82rem;
   font-weight: 700;
-  color: var(--forest-mid);
-  background: var(--bg-mint);
+  color: #7AF2CE;
+  background: rgba(60, 227, 181, 0.14);
+  border: 1px solid rgba(60, 227, 181, 0.32);
   padding: 6px 12px;
   border-radius: var(--radius-pill);
 }
@@ -60,18 +61,21 @@
 }
 
 .pace-badge.pace-short {
-  background: #FFF3D6;
-  color: #9A5B00;
+  background: rgba(255, 209, 102, 0.16);
+  color: #FFD97D;
+  border: 1px solid rgba(255, 209, 102, 0.36);
 }
 
 .pace-badge.pace-ideal {
-  background: #D4ECD7;
-  color: #1B4332;
+  background: rgba(60, 227, 181, 0.16);
+  color: #7AF2CE;
+  border: 1px solid rgba(60, 227, 181, 0.38);
 }
 
 .pace-badge.pace-long {
-  background: var(--amber-soft);
-  color: var(--amber-deep);
+  background: rgba(255, 77, 115, 0.18);
+  color: #FF9BB2;
+  border: 1px solid rgba(255, 77, 115, 0.4);
 }
 
 .metric-hint {

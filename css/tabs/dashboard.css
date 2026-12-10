@@ -3,8 +3,29 @@
    ========================================================================== */
 
 .dashboard-hero {
-  background: linear-gradient(135deg, #FFFFFF 0%, #F1F9F2 100%);
-  border-color: var(--border-strong);
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #281C4D 0%, #1C1338 56%, #2F1844 100%);
+  border-color: rgba(167, 123, 255, 0.38);
+}
+
+.dashboard-hero::before {
+  content: "";
+  position: absolute;
+  right: 120px;
+  bottom: -24px;
+  width: 240px;
+  height: 240px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M12 22 L9 9 L19 15 L22 10 L24 14 L26 10 L29 15 L39 9 L36 22 C39 25.5 40.5 29.5 39.5 34 C38 40 31.5 42.5 24 42.5 C16.5 42.5 10 40 8.5 34 C7.5 29.5 9 25.5 12 22 Z' fill='%238C6EFF'/%3E%3Cpath d='M13.5 21.5 L21.5 25 C20 27.8 15.8 27.6 13.5 24.5 Z' fill='%23FF2E5B'/%3E%3Cpath d='M34.5 21.5 L26.5 25 C28 27.8 32.2 27.6 34.5 24.5 Z' fill='%23FF2E5B'/%3E%3Cpath d='M13.5 30 Q24 34 34.5 30 C34 36 29.5 38.5 24 38.5 C18.5 38.5 14 36 13.5 30 Z' fill='%23FFFDF9'/%3E%3C/svg%3E") no-repeat center / contain;
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-main,
+#countdown-edit-form {
+  position: relative;
+  z-index: 1;
 }
 
 .hero-main {
@@ -53,9 +74,9 @@
   width: 168px;
   height: 168px;
   border-radius: 50%;
-  background: var(--surface);
-  border: 6px solid var(--bg-mint-strong);
-  box-shadow: var(--shadow-md);
+  background: radial-gradient(circle at 32% 28%, #573CA8 0%, #27194D 58%, #160E2E 100%);
+  border: 4px solid rgba(167, 123, 255, 0.58);
+  box-shadow: 0 0 30px rgba(109, 74, 255, 0.42), inset 0 0 18px rgba(255, 66, 110, 0.18);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -76,7 +97,8 @@
   font-size: 2.85rem;
   font-weight: 800;
   line-height: 1;
-  color: var(--forest);
+  color: #FFFFFF;
+  text-shadow: 0 2px 14px rgba(167, 123, 255, 0.55);
 }
 
 .countdown-unit {
@@ -128,11 +150,12 @@
   flex-shrink: 0;
   display: grid;
   place-items: center;
-  transition: background var(--transition);
+  transition: background var(--transition), border-color var(--transition);
 }
 
 .timeline-item.is-done .timeline-check {
-  background: var(--forest-mid);
+  background: var(--gengar-action);
+  border-color: var(--gengar-action-hover);
 }
 
 .timeline-body {
@@ -202,7 +225,7 @@
 
 .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--forest-mid), var(--amber));
+  background: linear-gradient(90deg, var(--gengar-action) 0%, var(--gengar-eye-hover) 100%);
   border-radius: var(--radius-pill);
   transition: width 0.35s ease;
 }
@@ -240,7 +263,7 @@
 .checklist-item input[type="checkbox"] {
   width: 21px;
   height: 21px;
-  accent-color: var(--forest-mid);
+  accent-color: var(--gengar-action);
   flex-shrink: 0;
 }
 

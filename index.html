@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>升中面試親子協作平台 | go2secondary</title>
   <meta name="description" content="專為香港小六學生與家長設計的升中面試親子協作平台，集結中英文題庫、目標中學對比、自我介紹計時計算、模擬面試計時錄音與親子打氣放鬆區。">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23E8F5E9'/%3E%3Cpath d='M20 9C13.5 11.5 10 17.5 11.5 24.5C12.8 29 16.5 31 20 31C23.5 31 27.2 29 28.5 24.5C30 17.5 26.5 11.5 20 9Z' fill='%232D6A4F'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%2321163D'/%3E%3Cpath d='M12 22 L9 9 L19 15 L22 10 L24 14 L26 10 L29 15 L39 9 L36 22 C39 25.5 40.5 29.5 39.5 34 C38 40 31.5 42.5 24 42.5 C16.5 42.5 10 40 8.5 34 C7.5 29.5 9 25.5 12 22 Z' fill='%236344A8'/%3E%3Cpath d='M13.5 21.5 L21.5 25 C20 27.8 15.8 27.6 13.5 24.5 Z' fill='%23FF2E5B'/%3E%3Cpath d='M34.5 21.5 L26.5 25 C28 27.8 32.2 27.6 34.5 24.5 Z' fill='%23FF2E5B'/%3E%3Cpath d='M13.5 30 Q24 34 34.5 30 C34 36 29.5 38.5 24 38.5 C18.5 38.5 14 36 13.5 30 Z' fill='%23FFFDF9'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
@@ -18,10 +18,18 @@
     <aside class="sidebar" aria-label="主導覽列">
       <div class="brand-box">
         <div class="brand-logo" aria-hidden="true">
-          <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
-            <rect width="40" height="40" rx="12" fill="#E8F5E9"/>
-            <path d="M20 9C13.5 11.5 10 17.5 11.5 24.5C12.8 29 16.5 31 20 31C23.5 31 27.2 29 28.5 24.5C30 17.5 26.5 11.5 20 9Z" fill="#2D6A4F"/>
-            <path d="M20 14V29M20 20L24.5 16.5M20 24L15.5 20.5" stroke="#FFFDF9" stroke-width="2" stroke-linecap="round"/>
+          <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+            <rect width="48" height="48" rx="14" fill="#21163D"/>
+            <rect x="1" y="1" width="46" height="46" rx="13" stroke="#8C6EFF" stroke-opacity="0.5" stroke-width="1.5"/>
+            <path d="M12 22 L9 9 L19 15 L22 10 L24 14 L26 10 L29 15 L39 9 L36 22 C39 25.5 40.5 29.5 39.5 34 C38 40 31.5 42.5 24 42.5 C16.5 42.5 10 40 8.5 34 C7.5 29.5 9 25.5 12 22 Z" fill="#6545B0" stroke="#987BE3" stroke-width="1"/>
+            <path d="M13.5 21.5 L21.5 25 C20 27.8 15.8 27.6 13.5 24.5 Z" fill="#FF2E5B"/>
+            <ellipse cx="18" cy="24.5" rx="1.2" ry="1.8" fill="#180D2B"/>
+            <circle cx="17.2" cy="23.8" r="0.6" fill="#FFFFFF"/>
+            <path d="M34.5 21.5 L26.5 25 C28 27.8 32.2 27.6 34.5 24.5 Z" fill="#FF2E5B"/>
+            <ellipse cx="30" cy="24.5" rx="1.2" ry="1.8" fill="#180D2B"/>
+            <circle cx="30.8" cy="23.8" r="0.6" fill="#FFFFFF"/>
+            <path d="M13.5 30 Q24 34 34.5 30 C34 36 29.5 38.5 24 38.5 C18.5 38.5 14 36 13.5 30 Z" fill="#FFFDF9"/>
+            <path d="M17.8 31.3 V36.5 M21.8 31.8 V38.2 M26.2 31.8 V38.2 M30.2 31.3 V36.5" stroke="#3B2866" stroke-width="1.3" stroke-linecap="round"/>
           </svg>
         </div>
         <div>
@@ -241,9 +249,9 @@
               <article class="etiquette-card">
                 <div class="etiquette-svg" aria-hidden="true">
                   <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-                    <rect x="10" y="6" width="22" height="36" rx="3" fill="#E8F5E9" stroke="#1B4332" stroke-width="2"/>
-                    <circle cx="27" cy="24" r="2" fill="#F4A261"/>
-                    <path d="M35 16L40 14M36 22L42 22M35 28L40 30" stroke="#F4A261" stroke-width="2.2" stroke-linecap="round"/>
+                    <rect x="10" y="6" width="22" height="36" rx="3" fill="#2B2050" stroke="#D9C9FF" stroke-width="2"/>
+                    <circle cx="27" cy="24" r="2.2" fill="#FF4D73"/>
+                    <path d="M35 16L40 14M36 22L42 22M35 28L40 30" stroke="#FFD166" stroke-width="2.2" stroke-linecap="round"/>
                   </svg>
                 </div>
                 <h3>1. 敲門進場</h3>
@@ -253,10 +261,10 @@
               <article class="etiquette-card">
                 <div class="etiquette-svg" aria-hidden="true">
                   <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-                    <circle cx="24" cy="24" r="17" fill="#E8F5E9" stroke="#1B4332" stroke-width="2"/>
-                    <circle cx="18" cy="20" r="2" fill="#1B4332"/>
-                    <circle cx="30" cy="20" r="2" fill="#1B4332"/>
-                    <path d="M17 28C19 32 29 32 31 28" stroke="#F4A261" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="24" cy="24" r="17" fill="#2B2050" stroke="#D9C9FF" stroke-width="2"/>
+                    <circle cx="18" cy="20" r="2.2" fill="#FF4D73"/>
+                    <circle cx="30" cy="20" r="2.2" fill="#FF4D73"/>
+                    <path d="M17 28C19 32 29 32 31 28" stroke="#FFFDF9" stroke-width="2.5" stroke-linecap="round"/>
                   </svg>
                 </div>
                 <h3>2. 親切問好</h3>
@@ -266,9 +274,9 @@
               <article class="etiquette-card">
                 <div class="etiquette-svg" aria-hidden="true">
                   <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-                    <circle cx="23" cy="12" r="5" fill="#F4A261"/>
-                    <path d="M18 19H27L29 30H35V40M18 19V32H28" stroke="#1B4332" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M14 24V40M14 33H27" stroke="#2D6A4F" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="23" cy="12" r="5" fill="#FFD166"/>
+                    <path d="M18 19H27L29 30H35V40M18 19V32H28" stroke="#D9C9FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M14 24V40M14 33H27" stroke="#8C6EFF" stroke-width="2.2" stroke-linecap="round"/>
                   </svg>
                 </div>
                 <h3>3. 端正坐姿</h3>
@@ -278,8 +286,8 @@
               <article class="etiquette-card">
                 <div class="etiquette-svg" aria-hidden="true">
                   <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-                    <path d="M6 24C10.5 16 17 12 24 12C31 12 37.5 16 42 24C37.5 32 31 36 24 36C17 36 10.5 32 6 24Z" fill="#E8F5E9" stroke="#1B4332" stroke-width="2"/>
-                    <circle cx="24" cy="24" r="5.5" fill="#2D6A4F"/>
+                    <path d="M6 24C10.5 16 17 12 24 12C31 12 37.5 16 42 24C37.5 32 31 36 24 36C17 36 10.5 32 6 24Z" fill="#2B2050" stroke="#D9C9FF" stroke-width="2"/>
+                    <circle cx="24" cy="24" r="5.5" fill="#FF4D73"/>
                     <circle cx="26" cy="22" r="1.8" fill="#FFFDF9"/>
                   </svg>
                 </div>
@@ -290,8 +298,8 @@
               <article class="etiquette-card">
                 <div class="etiquette-svg" aria-hidden="true">
                   <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-                    <path d="M24 39C24 39 10 30 10 19C10 14 14 10 19 10C21.8 10 23.4 11.4 24 13C24.6 11.4 26.2 10 29 10C34 10 38 14 38 19C38 30 24 39 24 39Z" fill="#F4A261" fill-opacity="0.35" stroke="#1B4332" stroke-width="2"/>
-                    <path d="M18 22L22 26L30 18" stroke="#1B4332" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M24 39C24 39 10 30 10 19C10 14 14 10 19 10C21.8 10 23.4 11.4 24 13C24.6 11.4 26.2 10 29 10C34 10 38 14 38 19C38 30 24 39 24 39Z" fill="#FF4D73" fill-opacity="0.32" stroke="#D9C9FF" stroke-width="2"/>
+                    <path d="M18 22L22 26L30 18" stroke="#3CE3B5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
                 </div>
                 <h3>5. 結束致謝</h3>
