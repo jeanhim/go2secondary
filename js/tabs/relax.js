@@ -27,7 +27,7 @@ function triggerConfetti() {
   const layer = document.getElementById('confetti-layer');
   if (!layer) return;
   layer.innerHTML = '';
-  const colors = ['#F4A261', '#2D6A4F', '#E76F51', '#74C69D', '#FFD166'];
+  const colors = ['#9B7BFF', '#FF4D73', '#3CE3B5', '#FFD166', '#E5D4FF'];
   for (let i = 0; i < 24; i++) {
     const piece = document.createElement('span');
     piece.className = 'confetti-piece';

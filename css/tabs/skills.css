@@ -21,6 +21,7 @@
 
 .etiquette-card:hover {
   transform: translateY(-2px);
+  border-color: rgba(167, 123, 255, 0.42);
   box-shadow: var(--shadow-sm);
 }
 
@@ -92,8 +93,8 @@
 }
 
 .question-card.is-practiced {
-  border-color: var(--border-strong);
-  background: var(--bg-mint-soft);
+  border-color: rgba(60, 227, 181, 0.38);
+  background: rgba(36, 27, 68, 0.9);
 }
 
 .question-card-top {
@@ -150,6 +151,7 @@
   padding: 9px 12px;
   border-radius: var(--radius-sm);
   background: var(--amber-soft);
+  border: 1px solid rgba(255, 77, 115, 0.3);
   color: var(--amber-deep);
   font-size: 0.85rem;
   font-weight: 500;

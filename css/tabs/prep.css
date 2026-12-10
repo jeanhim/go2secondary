@@ -107,9 +107,10 @@
 }
 
 .slot-pill.is-active {
-  background: var(--forest);
-  border-color: var(--forest);
+  background: var(--gengar-action);
+  border-color: var(--gengar-action);
   color: #FFFFFF;
+  box-shadow: 0 3px 12px rgba(109, 74, 255, 0.34);
 }
 
 .slot-pill.is-pending {
@@ -136,23 +137,23 @@
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 16px;
-  border-top: 4px solid var(--forest-mid);
+  border-top: 4px solid #3CE3B5;
 }
 
 .news-region-section.region-hk {
-  border-top-color: var(--forest-mid);
+  border-top-color: #3CE3B5;
 }
 
 .news-region-section.region-china {
-  border-top-color: var(--amber);
+  border-top-color: #FF4D73;
 }
 
 .news-region-section.region-world {
-  border-top-color: #3A7CA5;
+  border-top-color: #4CC9F0;
 }
 
 .news-region-section.region-ai {
-  border-top-color: #7C5CBF;
+  border-top-color: #9B7BFF;
 }
 
 .news-region-header {
@@ -202,17 +203,18 @@
 
 .news-card:hover {
   transform: translateY(-2px);
+  border-color: rgba(167, 123, 255, 0.42);
   box-shadow: var(--shadow-sm);
 }
 
 .news-card.is-read {
   background: var(--bg-mint-soft);
-  border-color: var(--border-strong);
+  border-color: rgba(60, 227, 181, 0.38);
 }
 
 .news-card.is-commenting {
-  border-color: var(--amber);
-  box-shadow: 0 0 0 2px rgba(244, 162, 97, 0.25);
+  border-color: var(--gengar-eye-hover);
+  box-shadow: 0 0 0 2px rgba(255, 66, 110, 0.32);
 }
 
 .news-card-top {
@@ -236,7 +238,7 @@
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: var(--forest);
+  background: #1B876D;
   color: #FFFFFF;
   font-family: 'Nunito', var(--font-sans);
   font-size: 0.78rem;
@@ -245,15 +247,15 @@
 }
 
 .region-china .news-rank-badge {
-  background: var(--amber-deep);
+  background: #D92B57;
 }
 
 .region-world .news-rank-badge {
-  background: #1D4E89;
+  background: #1F78B4;
 }
 
 .region-ai .news-rank-badge {
-  background: #5B3A9E;
+  background: #7A4BFF;
 }
 
 .news-read-btn {
@@ -277,8 +279,8 @@
 }
 
 .news-card.is-read .news-read-btn {
-  background: var(--forest-mid);
-  border-color: var(--forest-mid);
+  background: #1B876D;
+  border-color: #3CE3B5;
   color: #FFFFFF;
 }
 
@@ -396,6 +398,7 @@
   padding: 7px 9px;
   border-radius: 8px;
   background: var(--amber-soft);
+  border: 1px solid rgba(255, 77, 115, 0.28);
   color: var(--amber-deep);
   font-weight: 500;
   line-height: 1.5;
@@ -504,7 +507,7 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: var(--forest);
+  background: var(--gengar-action);
   color: #FFFFFF;
   font-size: 0.85rem;
   font-weight: 800;

@@ -16,7 +16,7 @@
 }
 
 .flip-card:focus-visible .flip-face {
-  box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.3);
+  box-shadow: 0 0 0 3px rgba(155, 123, 255, 0.45);
 }
 
 .flip-card-inner {
@@ -46,12 +46,13 @@
 }
 
 .flip-front {
-  background: linear-gradient(155deg, #FFFFFF 0%, #F3FAF4 100%);
+  background: linear-gradient(155deg, #291E50 0%, #191233 100%);
+  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(215, 198, 255, 0.12);
 }
 
 .flip-back {
-  background: #FFFDF8;
-  border-color: #ECC39C;
+  background: linear-gradient(155deg, #331B47 0%, #1C1336 100%);
+  border-color: rgba(255, 77, 115, 0.46);
   transform: rotateY(180deg);
   justify-content: flex-start;
   gap: 10px;
@@ -97,12 +98,14 @@
   font-size: 3.1rem;
   font-weight: 800;
   line-height: 1.05;
-  color: var(--forest);
+  color: #FFFFFF;
+  text-shadow: 0 2px 16px rgba(124, 92, 255, 0.42);
   font-variant-numeric: tabular-nums;
 }
 
 .timer-digits.timer-warning {
-  color: var(--amber-deep);
+  color: #FF5277;
+  text-shadow: 0 2px 18px rgba(255, 61, 104, 0.55);
 }
 
 .timer-status {
@@ -140,13 +143,13 @@
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: #8FA89B;
+  background: #7B6FA3;
 }
 
 .rec-badge.recording {
-  background: var(--danger-soft);
-  border-color: #F0B6B6;
-  color: var(--danger);
+  background: rgba(255, 61, 104, 0.18);
+  border-color: rgba(255, 77, 115, 0.55);
+  color: #FF8BA5;
 }
 
 .rec-badge.recording .rec-dot {

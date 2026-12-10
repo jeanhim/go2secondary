@@ -5,8 +5,8 @@
 .gacha-stage {
   position: relative;
   min-height: 196px;
-  background: linear-gradient(135deg, #FFFDF9 0%, #FFF2E3 100%);
-  border: 1px solid #F0CFB0;
+  background: linear-gradient(135deg, #251948 0%, #371B4B 100%);
+  border: 1px solid rgba(255, 77, 115, 0.36);
   border-radius: var(--radius-md);
   padding: 20px;
   display: flex;
@@ -122,7 +122,7 @@
   color: var(--forest);
 }
 
-/* Breathing Stage */
+/* Breathing Stage (Shadow Ball Orb) */
 .breath-stage {
   position: relative;
   height: 220px;
@@ -136,8 +136,8 @@
   width: 176px;
   height: 176px;
   border-radius: 50%;
-  background: rgba(232, 245, 233, 0.7);
-  border: 2px dashed var(--border-strong);
+  background: rgba(124, 92, 255, 0.14);
+  border: 2px dashed rgba(183, 156, 255, 0.42);
 }
 
 .breath-circle {
@@ -146,14 +146,14 @@
   width: 132px;
   height: 132px;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #A9DFBF 0%, #2D6A4F 100%);
+  background: radial-gradient(circle at 32% 28%, #C4AAFF 0%, #6D4AFF 50%, #2D1866 100%);
   color: #FFFFFF;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  box-shadow: 0 10px 28px rgba(45, 106, 79, 0.25);
+  box-shadow: 0 12px 34px rgba(109, 74, 255, 0.48), inset 0 0 16px rgba(255, 255, 255, 0.18);
   transform: scale(1);
   transition-property: transform, background, box-shadow;
   transition-timing-function: ease-in-out;
@@ -163,19 +163,20 @@
 .breath-circle.phase-inhale {
   transform: scale(1.36);
   transition-duration: 4s;
-  box-shadow: 0 14px 36px rgba(45, 106, 79, 0.34);
+  box-shadow: 0 16px 46px rgba(124, 92, 255, 0.62), 0 0 24px rgba(255, 77, 115, 0.25);
 }
 
 .breath-circle.phase-hold {
   transform: scale(1.36);
   transition-duration: 0.4s;
-  background: radial-gradient(circle at 35% 30%, #F8C291 0%, #2D6A4F 100%);
+  background: radial-gradient(circle at 32% 28%, #FFA3BE 0%, #9E3DFF 52%, #3D1966 100%);
+  box-shadow: 0 16px 46px rgba(232, 44, 88, 0.45);
 }
 
 .breath-circle.phase-exhale {
   transform: scale(0.84);
   transition-duration: 8s;
-  background: radial-gradient(circle at 35% 30%, #A9DFBF 0%, #2D6A4F 100%);
+  background: radial-gradient(circle at 32% 28%, #85F2D6 0%, #5843B8 55%, #23154D 100%);
 }
 
 .breath-phase {
