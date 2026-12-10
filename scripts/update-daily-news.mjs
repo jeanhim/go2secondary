@@ -20,8 +20,8 @@ const MAX_HOT_EDITIONS = 21;
 const UPDATE_SLOTS = ['00:00', '08:00', '16:00'];
 const SLOT_ORDER = { '00:00': 0, '08:00': 1, '16:00': 2 };
 const MAX_ARTICLE_AGE_DAYS = 60;
-const RECENT_DEDUP_EDITIONS = 9;
-const FETCH_TIMEOUT_MS = 10000;
+const RECENT_DEDUP_EDITIONS = 21;
+const FETCH_TIMEOUT_MS = 12000;
 const GEMINI_TIMEOUT_MS = 25000;
 
 const REGION_META = {
@@ -35,7 +35,8 @@ const REGION_KEYS = ['hk', 'china', 'world', 'ai'];
 const AI_REQUIRED_KEYWORDS = [
   'AI', '人工智能', '人工智慧', '生成式', '機械人', '機器人',
   '大模型', '演算法', '深度學習', '深偽', '聊天機械人', '智慧城市',
-  '智算', '晶片', '自動化'
+  '智算', '晶片', '自動化', 'ChatGPT', 'Gemini', 'Claude', 'OpenAI',
+  'DeepSeek', 'LLM', '機器學習', '算力', '自動駕駛'
 ];
 
 const RSS_FEEDS = {
@@ -45,8 +46,24 @@ const RSS_FEEDS = {
       fallbackSource: '香港電台'
     },
     {
+      url: 'https://www.news.gov.hk/tc/feature/index.rss.xml',
+      fallbackSource: '香港政府新聞網'
+    },
+    {
+      url: 'https://www.news.gov.hk/tc/categories/admin/html/articlelist.rss.xml',
+      fallbackSource: '香港政府新聞網'
+    },
+    {
+      url: 'https://www.news.gov.hk/tc/categories/infrastructure/html/articlelist.rss.xml',
+      fallbackSource: '香港政府新聞網'
+    },
+    {
       url: 'https://news.google.com/rss/search?q=%E9%A6%99%E6%B8%AF+(%E6%95%99%E8%82%B2+OR+%E7%A7%91%E6%8A%80+OR+AI+OR+%E7%92%B0%E4%BF%9D+OR+%E9%AB%94%E8%82%B2+OR+%E9%9D%92%E5%B0%91%E5%B9%B4+OR+%E6%96%87%E5%8C%96)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
       fallbackSource: 'Google 新聞（香港）'
+    },
+    {
+      url: 'https://news.google.com/rss/search?q=%E9%A6%99%E6%B8%AF+(%E5%AD%B8%E6%A0%A1+OR+%E5%AD%B8%E7%94%9F+OR+%E7%A4%BE%E5%8D%80+OR+%E4%BF%9D%E8%82%B2+OR+%E9%96%B1%E8%AE%80+OR+%E5%89%B5%E7%A7%91)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
+      fallbackSource: 'Google 新聞（香港校園）'
     }
   ],
   china: [
@@ -57,6 +74,15 @@ const RSS_FEEDS = {
     {
       url: 'https://news.google.com/rss/search?q=(%E4%B8%AD%E5%9C%8B+OR+%E5%85%A7%E5%9C%B0+OR+%E5%A4%A7%E7%81%A3%E5%8D%80)+(%E8%88%AA%E5%A4%A9+OR+%E7%A7%91%E6%8A%80+OR+AI+OR+%E7%92%B0%E4%BF%9D+OR+%E6%96%B0%E8%83%BD%E6%BA%90+OR+%E6%96%87%E5%8C%96+OR+%E6%95%99%E8%82%B2+OR+%E9%AB%98%E9%90%B5)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
       fallbackSource: 'Google 新聞（中國）'
+    },
+    {
+      url: 'https://news.google.com/rss/search?q=(%E5%A4%A7%E7%81%A3%E5%8D%80+OR+%E6%B7%B1%E5%9C%B3+OR+%E5%BB%A3%E6%9D%B1+OR+%E5%9C%8B%E7%94%A2)+(%E9%9D%92%E5%B0%91%E5%B9%B4+OR+%E9%AB%94%E8%82%B2+OR+%E9%9D%9E%E9%81%BA+OR+%E7%94%9F%E6%85%8B+OR+%E5%A4%A7%E7%86%8A%E8%B2%93+OR+%E5%89%B5%E6%96%B0)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
+      fallbackSource: 'Google 新聞（大灣區）'
+    },
+    {
+      url: 'https://feeds.bbci.co.uk/zhongwen/trad/rss.xml',
+      fallbackSource: 'BBC 中文',
+      requiredKeywords: ['中國', '內地', '北京', '上海', '深圳', '廣東', '大灣區', '香港', '澳門', '航天', '天宮', '高鐵']
     }
   ],
   world: [
@@ -65,11 +91,31 @@ const RSS_FEEDS = {
       fallbackSource: '香港電台'
     },
     {
+      url: 'https://news.un.org/feed/subscribe/zh/news/all/rss.xml',
+      fallbackSource: '聯合國新聞 UN News'
+    },
+    {
+      url: 'https://feeds.bbci.co.uk/zhongwen/trad/rss.xml',
+      fallbackSource: 'BBC 中文'
+    },
+    {
       url: 'https://news.google.com/rss/search?q=(%E5%9C%8B%E9%9A%9B+OR+%E5%85%A8%E7%90%83+OR+%E4%B8%96%E7%95%8C)+(AI+OR+%E6%B0%A3%E5%80%99+OR+%E7%92%B0%E4%BF%9D+OR+%E6%95%99%E8%82%B2+OR+%E7%A7%91%E6%8A%80+OR+%E9%9D%92%E5%B0%91%E5%B9%B4+OR+%E5%A4%AA%E7%A9%BA)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
       fallbackSource: 'Google 新聞（國際）'
+    },
+    {
+      url: 'https://news.google.com/rss/search?q=(%E8%81%AF%E5%90%88%E5%9C%8B+OR+NASA+OR+%E6%AD%90%E7%9B%9F+OR+%E8%8B%B1%E5%9C%8B+OR+%E6%97%A5%E6%9C%AC+OR+%E6%BE%B3%E6%B4%B2)+(%E7%92%B0%E4%BF%9D+OR+%E7%A7%91%E6%8A%80+OR+%E5%AD%B8%E7%94%9F+OR+%E5%85%92%E7%AB%A5+OR+%E6%B0%A3%E5%80%99+OR+%E9%81%8B%E5%8B%95)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
+      fallbackSource: 'Google 新聞（全球科教）'
     }
   ],
   ai: [
+    {
+      url: 'https://unwire.hk/feed/',
+      fallbackSource: 'UNWIRE.HK'
+    },
+    {
+      url: 'https://technews.tw/feed/',
+      fallbackSource: 'TechNews 科技新報'
+    },
     {
       url: 'https://news.google.com/rss/search?q=(%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+OR+AI+OR+%E7%94%9F%E6%88%90%E5%BC%8FAI+OR+%E6%A9%9F%E6%A2%B0%E4%BA%BA+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B)+(%E6%95%99%E8%82%B2+OR+%E5%AD%B8%E7%BF%92+OR+%E9%86%AB%E7%99%82+OR+%E5%AE%89%E5%85%A8+OR+%E7%A7%91%E6%8A%80+OR+%E6%A0%A1%E5%9C%92+OR+%E7%94%9F%E6%B4%BB)+when:60d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant',
       fallbackSource: 'Google 新聞（AI 科技）'
@@ -94,7 +140,7 @@ const HARD_EXCLUSION_KEYWORDS = [
 const THEME_BUCKETS = [
   {
     tag: '科技與AI',
-    keywords: ['AI', '人工智能', '機械人', '創科', 'STEAM', '數碼', '太空', '航天', '衛星', '晶片', '網安', '社交媒體', '手機', '科技', '演算法', '智慧'],
+    keywords: ['AI', '人工智能', '人工智慧', '生成式', '機械人', '機器人', 'ChatGPT', 'Gemini', 'Claude', 'OpenAI', 'DeepSeek', 'LLM', '機器學習', '算力', '自動駕駛', '創科', 'STEAM', '數碼', '太空', '航天', '衛星', '晶片', '網安', '社交媒體', '手機', '科技', '演算法', '大模型', '智慧'],
     enQuestion: 'How can young students use new technology or AI responsibly in their daily studies?',
     zhQuestion: '你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？',
     interviewAngle: '考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。',
@@ -832,8 +878,17 @@ function getHKDateTimeParts(date = new Date()) {
   };
 }
 
+function shiftDateISO(dateStr, daysDelta) {
+  const [y, m, d] = String(dateStr).split('-').map(Number);
+  const dt = new Date(Date.UTC(y, (m || 1) - 1, (d || 1) + daysDelta));
+  const yy = dt.getUTCFullYear();
+  const mm = String(dt.getUTCMonth() + 1).padStart(2, '0');
+  const dd = String(dt.getUTCDate()).padStart(2, '0');
+  return `${yy}-${mm}-${dd}`;
+}
+
 function resolveDefaultEditionTarget(now = new Date()) {
-  // Look ahead 30 minutes so crons running at e.g. 23:50, 07:50, 15:50 HKT map to 00:00 (next day), 08:00, 16:00
+  // Look ahead 30 minutes so crons running at e.g. 23:41, 07:41, 15:41 HKT map to 00:00 (next day), 08:00, 16:00
   const shifted = new Date(now.getTime() + 30 * 60 * 1000);
   const { dateISO, hour } = getHKDateTimeParts(shifted);
   const slot = hour < 8 ? '00:00' : hour < 16 ? '08:00' : '16:00';
@@ -844,31 +899,82 @@ function getHKDateISO(date = new Date()) {
   return getHKDateTimeParts(date).dateISO;
 }
 
+function resolveDataDirs(outputDirArg) {
+  const dataDir = outputDirArg ? path.resolve(ROOT_DIR, outputDirArg) : path.join(ROOT_DIR, 'data');
+  return {
+    dataDir,
+    outputPath: path.join(dataDir, 'daily-news.json'),
+    archiveDir: path.join(dataDir, 'news-archive')
+  };
+}
+
+function isTruthyEnv(val) {
+  const v = String(val || '').trim().toLowerCase();
+  return v === '1' || v === 'true' || v === 'yes';
+}
+
 function parseCLIArgs(argv) {
-  const defaultTarget = resolveDefaultEditionTarget();
+  const explicitDateEnv = (process.env.EDITION_DATE || '').trim();
+  const explicitSlotEnv = (process.env.EDITION_SLOT || '').trim();
+  const forceEnv = isTruthyEnv(process.env.FORCE_REGENERATE);
+  const feedsJsonEnv = (process.env.DAILY_NEWS_FEEDS_JSON || '').trim();
+
+  let explicitDate = explicitDateEnv;
+  let explicitSlot = explicitSlotEnv;
+  let explicitBackfill = false;
+  let nowOverride = '';
+  let outputDirArg = '';
+  let feedsJsonPath = feedsJsonEnv;
+
   const opts = {
-    date: process.env.EDITION_DATE ? process.env.EDITION_DATE.trim() : '',
-    slot: process.env.EDITION_SLOT ? process.env.EDITION_SLOT.trim() : '',
+    date: '',
+    slot: '',
     maxHot: MAX_HOT_EDITIONS,
     offline: false,
-    dryRun: false
+    dryRun: false,
+    force: forceEnv,
+    validateOnly: false,
+    backfillToday: false,
+    hasExplicitTarget: false,
+    outputDir: '',
+    feedsJson: '',
+    now: null
   };
+
   for (const arg of argv) {
     if (arg === '--offline') opts.offline = true;
     else if (arg === '--dry-run') opts.dryRun = true;
-    else if (arg.startsWith('--date=')) opts.date = arg.slice('--date='.length).trim();
-    else if (arg.startsWith('--slot=')) opts.slot = arg.slice('--slot='.length).trim();
+    else if (arg === '--force') opts.force = true;
+    else if (arg === '--validate') opts.validateOnly = true;
+    else if (arg === '--backfill-today') explicitBackfill = true;
+    else if (arg.startsWith('--date=')) explicitDate = arg.slice('--date='.length).trim();
+    else if (arg.startsWith('--slot=')) explicitSlot = arg.slice('--slot='.length).trim();
+    else if (arg.startsWith('--output-dir=')) outputDirArg = arg.slice('--output-dir='.length).trim();
+    else if (arg.startsWith('--feeds-json=')) feedsJsonPath = arg.slice('--feeds-json='.length).trim();
+    else if (arg.startsWith('--now=')) nowOverride = arg.slice('--now='.length).trim();
     else if (arg.startsWith('--max-hot=')) {
       const n = parseInt(arg.slice('--max-hot='.length).trim(), 10);
       if (Number.isFinite(n) && n >= 1) opts.maxHot = n;
     }
   }
-  if (!opts.date) {
-    opts.date = defaultTarget.date;
+
+  let now = new Date();
+  if (nowOverride) {
+    now = new Date(nowOverride);
+    if (Number.isNaN(now.getTime())) {
+      throw new Error(`Invalid --now timestamp "${nowOverride}". Expected ISO date-time.`);
+    }
   }
-  if (!opts.slot) {
-    opts.slot = defaultTarget.slot;
-  }
+  opts.now = now;
+
+  const defaultTarget = resolveDefaultEditionTarget(now);
+  opts.hasExplicitTarget = Boolean(explicitDate || explicitSlot);
+  opts.date = explicitDate || defaultTarget.date;
+  opts.slot = explicitSlot || defaultTarget.slot;
+  opts.backfillToday = explicitBackfill || !opts.hasExplicitTarget;
+  opts.outputDir = outputDirArg;
+  opts.feedsJson = feedsJsonPath;
+
   if (!/^\d{4}-\d{2}-\d{2}$/.test(opts.date)) {
     throw new Error(`Invalid edition date "${opts.date}". Expected YYYY-MM-DD.`);
   }
@@ -909,51 +1015,97 @@ function stripCdataAndHtml(raw) {
 }
 
 function extractTag(block, tagName) {
-  const re = new RegExp(`<${tagName}(?:\\s+[^>]*)?>([\\s\\S]*?)<\\/${tagName}>`, 'i');
+  const escaped = tagName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const re = new RegExp(`<${escaped}(?:\\s+[^>]*)?>([\\s\\S]*?)<\\/${escaped}>`, 'i');
   const match = block.match(re);
   return match ? match[1] : '';
 }
 
-function parseRssItems(xml, fallbackSource) {
+function extractLink(block) {
+  // 1. Standard RSS <link>url</link>
+  const rssLink = stripCdataAndHtml(extractTag(block, 'link'));
+  if (/^https?:\/\//i.test(rssLink)) {
+    return rssLink;
+  }
+
+  // 2. Atom <link href="..." rel="alternate" />
+  const linkTags = block.match(/<link\b[^>]*>/gi) || [];
+  let fallbackHref = '';
+  for (const tag of linkTags) {
+    const hrefMatch = tag.match(/\bhref\s*=\s*["']([^"']+)["']/i);
+    if (!hrefMatch) continue;
+    const href = decodeHtmlEntities(hrefMatch[1]).trim();
+    if (!/^https?:\/\//i.test(href)) continue;
+
+    const relMatch = tag.match(/\brel\s*=\s*["']([^"']+)["']/i);
+    const rel = relMatch ? relMatch[1].toLowerCase().trim() : 'alternate';
+    if (rel === 'alternate') {
+      return href;
+    }
+    if (!fallbackHref && rel !== 'self' && rel !== 'enclosure' && rel !== 'replies' && rel !== 'icon') {
+      fallbackHref = href;
+    }
+  }
+  return fallbackHref;
+}
+
+function parseFeedItems(xml, fallbackSource) {
   if (!xml || typeof xml !== 'string') return [];
   const items = [];
-  const itemMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
+  const rssBlocks = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
+  const atomBlocks = xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [];
+  const blocks = rssBlocks.length > 0 ? rssBlocks : atomBlocks;
 
-  for (const itemXml of itemMatches) {
+  for (const itemXml of blocks) {
     const rawTitle = stripCdataAndHtml(extractTag(itemXml, 'title'));
-    const rawLink = stripCdataAndHtml(extractTag(itemXml, 'link'));
-    const rawDesc = stripCdataAndHtml(extractTag(itemXml, 'description'));
-    const rawPubDate = stripCdataAndHtml(extractTag(itemXml, 'pubDate'));
+    const safeUrl = extractLink(itemXml);
+    const rawDesc =
+      stripCdataAndHtml(extractTag(itemXml, 'description')) ||
+      stripCdataAndHtml(extractTag(itemXml, 'summary')) ||
+      stripCdataAndHtml(extractTag(itemXml, 'content:encoded')) ||
+      stripCdataAndHtml(extractTag(itemXml, 'content'));
+    const rawPubDate =
+      stripCdataAndHtml(extractTag(itemXml, 'pubDate')) ||
+      stripCdataAndHtml(extractTag(itemXml, 'dc:date')) ||
+      stripCdataAndHtml(extractTag(itemXml, 'published')) ||
+      stripCdataAndHtml(extractTag(itemXml, 'updated'));
     const rawSource = stripCdataAndHtml(extractTag(itemXml, 'source'));
+    const authorBlock = extractTag(itemXml, 'author');
+    const rawAuthor =
+      stripCdataAndHtml(extractTag(authorBlock, 'name')) ||
+      stripCdataAndHtml(extractTag(itemXml, 'dc:creator')) ||
+      stripCdataAndHtml(authorBlock);
 
-    if (!rawTitle) continue;
+    if (!rawTitle || !safeUrl) continue;
+
+    // Enforce real publish date — never fake today's timestamp when undated
+    if (!rawPubDate) continue;
+    const parsedTs = Date.parse(rawPubDate);
+    if (Number.isNaN(parsedTs)) continue;
+    const publishedDate = getHKDateISO(new Date(parsedTs));
 
     let cleanTitle = rawTitle;
-    let sourceName = rawSource || fallbackSource || '新聞資訊';
+    let sourceName = rawSource || rawAuthor || fallbackSource || '新聞資訊';
 
     // Google News titles typically end with " - Publisher"
-    const publisherSplit = rawTitle.match(/^(.+?)\s+-\s+([^\-]{2,32})$/);
+    const publisherSplit = rawTitle.match(/^(.+?)\s+-\s+([^\-]{2,36})$/);
     if (publisherSplit) {
       cleanTitle = publisherSplit[1].trim();
       if (!rawSource) sourceName = publisherSplit[2].trim();
     }
 
     let cleanDesc = rawDesc;
-    if (cleanDesc === cleanTitle || cleanDesc.length < 15) {
+    const normDesc = normalizeTitleForDedup(cleanDesc);
+    const normTitle = normalizeTitleForDedup(cleanTitle);
+    const isTitleEcho =
+      !cleanDesc ||
+      cleanDesc.length < 24 ||
+      (normTitle && normDesc.startsWith(normTitle) && cleanDesc.length <= cleanTitle.length + 40) ||
+      titleSimilarity(cleanDesc, cleanTitle) >= 0.65;
+
+    if (isTitleEcho) {
       cleanDesc = '';
     }
-
-    let pubTimestamp = Date.now();
-    let publishedDate = getHKDateISO();
-    if (rawPubDate) {
-      const parsed = Date.parse(rawPubDate);
-      if (!Number.isNaN(parsed)) {
-        pubTimestamp = parsed;
-        publishedDate = getHKDateISO(new Date(parsed));
-      }
-    }
-
-    const safeUrl = /^https?:\/\//i.test(rawLink) ? rawLink : '';
 
     items.push({
       title: cleanTitle,
@@ -961,7 +1113,8 @@ function parseRssItems(xml, fallbackSource) {
       sourceName,
       sourceUrl: safeUrl,
       publishedDate,
-      pubTimestamp
+      pubTimestamp: parsedTs,
+      hasValidDate: true
     });
   }
   return items;
@@ -1033,20 +1186,52 @@ function normalizeEdition(ed) {
   };
 }
 
-function classifyAndScore(item, recentTitles, editionDate, editionSlot, regionKey) {
+function isWithinTwoMonths(pubEpoch, editionEpoch) {
+  if (!Number.isFinite(pubEpoch) || !Number.isFinite(editionEpoch)) return false;
+  // Allow +12h buffer for UTC offset/ahead clocks; reject articles aged > MAX_ARTICLE_AGE_DAYS
+  if (pubEpoch > editionEpoch + 12 * 3600 * 1000) return false;
+  const ageDays = (editionEpoch - pubEpoch) / 86400000;
+  return ageDays <= MAX_ARTICLE_AGE_DAYS;
+}
+
+function matchesAnyKeyword(haystackUpper, keywords) {
+  if (!Array.isArray(keywords) || keywords.length === 0) return false;
+  return keywords.some(kw => haystackUpper.includes(String(kw).toUpperCase()));
+}
+
+function classifyAndScore(item, recentTitles, recentUrls, editionDate, editionSlot, regionKey, feed) {
+  if (!item || !item.hasValidDate || !item.sourceUrl) {
+    return null;
+  }
+
   const combined = `${item.title} ${item.description || ''}`;
   if (isExcludedForP6(combined)) {
     return null;
   }
 
-  if (regionKey === 'ai') {
-    const hasAiSignal = AI_REQUIRED_KEYWORDS.some(kw =>
-      combined.toUpperCase().includes(kw.toUpperCase())
-    );
-    if (!hasAiSignal) {
+  const combinedUpper = combined.toUpperCase();
+  if (Array.isArray(feed?.requiredKeywords) && feed.requiredKeywords.length > 0) {
+    if (!matchesAnyKeyword(combinedUpper, feed.requiredKeywords)) {
       return null;
     }
   }
+  if (Array.isArray(feed?.excludeKeywords) && feed.excludeKeywords.length > 0) {
+    if (matchesAnyKeyword(combinedUpper, feed.excludeKeywords)) {
+      return null;
+    }
+  }
+
+  const hasAiSignal = matchesAnyKeyword(combinedUpper, AI_REQUIRED_KEYWORDS);
+  if (regionKey === 'ai' && !hasAiSignal) {
+    return null;
+  }
+
+  const editionEpoch = Date.parse(makeReleaseAtHKT(editionDate, editionSlot)) || Date.now();
+  if (!isWithinTwoMonths(item.pubTimestamp, editionEpoch)) {
+    return null;
+  }
+  const ageDays = Math.max(0, (editionEpoch - item.pubTimestamp) / 86400000);
+  const recencyBonus = ageDays <= 14 ? 3 : ageDays <= 30 ? 2 : 1;
 
   let bestTheme = regionKey === 'ai' ? THEME_BUCKETS[0] : THEME_BUCKETS[4];
   let bestHits = 0;
@@ -1056,7 +1241,7 @@ function classifyAndScore(item, recentTitles, editionDate, editionSlot, regionKe
   for (const bucket of THEME_BUCKETS) {
     let hits = 0;
     for (const kw of bucket.keywords) {
-      if (combined.toUpperCase().includes(kw.toUpperCase())) {
+      if (combinedUpper.includes(kw.toUpperCase())) {
         hits++;
         totalHits++;
         if (matchedKeywords.length < 3 && !matchedKeywords.includes(kw)) {
@@ -1070,35 +1255,25 @@ function classifyAndScore(item, recentTitles, editionDate, editionSlot, regionKe
     }
   }
 
-  // Must stay within the past 2 months (60 days), reject anomalies >24h in future
-  const editionEpoch = Date.parse(makeReleaseAtHKT(editionDate, editionSlot)) || Date.now();
-  if (item.pubTimestamp > editionEpoch + 86400000) {
-    return null;
-  }
-  const ageDays = Math.max(0, (editionEpoch - item.pubTimestamp) / 86400000);
-  if (ageDays > MAX_ARTICLE_AGE_DAYS) {
-    return null;
-  }
-  const recencyBonus = ageDays <= 14 ? 3 : ageDays <= 30 ? 2 : 1;
-
-  let repeatPenalty = 0;
-  for (const oldTitle of recentTitles) {
-    if (titleSimilarity(item.title, oldTitle) >= 0.55) {
-      repeatPenalty += 14;
-      break;
-    }
+  if (regionKey === 'ai' && bestHits === 0 && hasAiSignal) {
+    bestHits = 1;
+    bestTheme = THEME_BUCKETS[0];
   }
 
-  // Strongly prefer items that hit at least one S1 interview topic bucket
-  const score = (bestHits * 4) + (totalHits * 1.5) + recencyBonus - repeatPenalty;
-  if (bestHits === 0) {
-    return null;
-  }
+  const isRecentDup =
+    recentUrls.has(item.sourceUrl) ||
+    recentTitles.some(oldTitle => titleSimilarity(item.title, oldTitle) >= 0.50);
+
+  const isThemeMatch = bestHits >= 1;
+  const directUrlBonus = item.sourceUrl.includes('news.google.com') ? 0 : 1.5;
+  const score = (isThemeMatch ? 20 + bestHits * 4 + totalHits * 1.5 : 0) + recencyBonus + directUrlBonus;
 
   return {
     ...item,
     theme: bestTheme,
     matchedKeywords,
+    isThemeMatch,
+    isRecentDup,
     score
   };
 }
@@ -1137,7 +1312,7 @@ function buildTemplateItem(candidate, regionKey, rank, editionDate, editionSlot)
   };
 }
 
-function selectCuratedItemsForRegion(regionKey, editionDate, editionSlot, neededCount, existingTitles, recentTitles) {
+function selectCuratedItemsForRegion(regionKey, editionDate, editionSlot, neededCount, existingTitles, existingUrls, recentTitles, recentUrls) {
   const bank = CURATED_BANK[regionKey] || [];
   if (bank.length === 0) return [];
 
@@ -1153,24 +1328,26 @@ function selectCuratedItemsForRegion(regionKey, editionDate, editionSlot, needed
   }
 
   const editionEpoch = Date.parse(makeReleaseAtHKT(editionDate, editionSlot)) || Date.now();
-  const isWithinTwoMonths = c => {
-    if (!c.publishedDate) return false;
+  const validDateOrdered = ordered.filter(c => {
+    if (!c.publishedDate || !/^https?:\/\//i.test(String(c.sourceUrl || ''))) return false;
     const pubEpoch = Date.parse(`${c.publishedDate}T00:00:00+08:00`);
-    if (Number.isNaN(pubEpoch)) return false;
-    const ageDays = Math.max(0, (editionEpoch - pubEpoch) / 86400000);
-    return ageDays <= MAX_ARTICLE_AGE_DAYS && pubEpoch <= editionEpoch + 86400000;
-  };
+    return isWithinTwoMonths(pubEpoch, editionEpoch);
+  });
 
-  const validDateOrdered = ordered.filter(isWithinTwoMonths);
-  const candidateOrdered = validDateOrdered.length >= neededCount ? validDateOrdered : ordered;
+  // Strict 2-month guarantee: never fall back to expired curated items
+  if (validDateOrdered.length === 0) {
+    return [];
+  }
 
-  // Prefer items not overlapping same-edition, same-region, or recent editions first
-  const fresh = candidateOrdered.filter(c =>
-    !existingTitles.some(t => titleSimilarity(t, c.title) >= 0.55) &&
-    !recentTitles.some(t => titleSimilarity(t, c.title) >= 0.55)
+  const nonSameEd = validDateOrdered.filter(c =>
+    !existingUrls.has(c.sourceUrl) &&
+    !existingTitles.some(t => titleSimilarity(t, c.title) >= 0.50)
   );
-  const nonDup = candidateOrdered.filter(c => !existingTitles.some(t => titleSimilarity(t, c.title) >= 0.55));
-  const pool = [...fresh, ...nonDup, ...candidateOrdered];
+  const fresh = nonSameEd.filter(c =>
+    !recentUrls.has(c.sourceUrl) &&
+    !recentTitles.some(t => titleSimilarity(t, c.title) >= 0.50)
+  );
+  const pool = [...fresh, ...nonSameEd];
 
   const picked = [];
   const usedTitles = new Set();
@@ -1183,78 +1360,123 @@ function selectCuratedItemsForRegion(regionKey, editionDate, editionSlot, needed
   return picked;
 }
 
-async function fetchRssFeed(feed) {
-  const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
-  try {
-    const res = await fetch(feed.url, {
-      signal: controller.signal,
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (compatible; go2secondary-news-bot/2.0)',
-        'Accept': 'application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8'
+async function fetchFeed(feed, regionKey) {
+  let lastErr = null;
+  for (let attempt = 0; attempt <= 1; attempt++) {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+    try {
+      const res = await fetch(feed.url, {
+        signal: controller.signal,
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (compatible; go2secondary-news-bot/3.0)',
+          'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8'
+        }
+      });
+      if (!res.ok) {
+        const err = new Error(`HTTP ${res.status}`);
+        err.status = res.status;
+        throw err;
       }
-    });
-    if (!res.ok) {
-      throw new Error(`HTTP ${res.status}`);
+      const xml = await res.text();
+      const parsed = parseFeedItems(xml, feed.fallbackSource);
+      console.error(`[FEED] ${regionKey} (${feed.fallbackSource}): ${parsed.length} valid dated items`);
+      return parsed;
+    } catch (err) {
+      lastErr = err;
+      const retryable = !err.status || err.status >= 500 || err.status === 429;
+      if (attempt === 0 && retryable) {
+        await new Promise(r => setTimeout(r, 600));
+        continue;
+      }
+      break;
+    } finally {
+      clearTimeout(timeoutId);
     }
-    const xml = await res.text();
-    return parseRssItems(xml, feed.fallbackSource);
-  } catch (err) {
-    console.warn(`[WARN] Feed failed (${feed.url}): ${err.message}`);
-    return [];
-  } finally {
-    clearTimeout(timeoutId);
   }
+  console.warn(`[WARN] Feed failed (${regionKey} / ${feed.fallbackSource}): ${lastErr?.message || 'unknown error'}`);
+  return [];
 }
 
-async function gatherRegionArticles(regionKey, editionDate, editionSlot, recentTitles, sameEditionTitles, offline) {
+async function gatherRegionArticles(regionKey, editionDate, editionSlot, recentTitles, recentUrls, sameEditionTitles, sameEditionUrls, activeFeeds, offline) {
   let scoredCandidates = [];
 
   if (!offline) {
-    const feeds = RSS_FEEDS[regionKey] || [];
-    const results = await Promise.all(feeds.map(fetchRssFeed));
-    const allRaw = results.flat();
+    const feeds = activeFeeds[regionKey] || [];
+    const results = await Promise.all(
+      feeds.map(async feed => ({
+        feed,
+        items: await fetchFeed(feed, regionKey)
+      }))
+    );
 
-    for (const item of allRaw) {
-      const scored = classifyAndScore(item, recentTitles, editionDate, editionSlot, regionKey);
-      if (scored) scoredCandidates.push(scored);
+    for (const { feed, items } of results) {
+      for (const item of items) {
+        const scored = classifyAndScore(item, recentTitles, recentUrls, editionDate, editionSlot, regionKey, feed);
+        if (scored) scoredCandidates.push(scored);
+      }
     }
 
-    scoredCandidates.sort((a, b) => b.score - a.score);
+    scoredCandidates.sort((a, b) => {
+      if (a.isRecentDup !== b.isRecentDup) return a.isRecentDup ? 1 : -1;
+      return b.score - a.score;
+    });
   }
 
   const chosen = [];
   const usedCategories = new Set();
-  const isDuplicateTitle = title =>
-    sameEditionTitles.some(t => titleSimilarity(t, title) >= 0.55) ||
-    chosen.some(c => titleSimilarity(c.title, title) >= 0.55);
+  const isSameEditionDup = cand =>
+    sameEditionUrls.has(cand.sourceUrl) ||
+    chosen.some(c => c.sourceUrl === cand.sourceUrl) ||
+    sameEditionTitles.some(t => titleSimilarity(t, cand.title) >= 0.50) ||
+    chosen.some(c => titleSimilarity(c.title, cand.title) >= 0.50);
 
-  // Pass 1: maximize category diversity across the 3 items
+  // Pass 1: Fresh (!isRecentDup), theme-matched, distinct category
   for (const cand of scoredCandidates) {
     if (chosen.length >= 3) break;
-    if (isDuplicateTitle(cand.title)) continue;
+    if (cand.isRecentDup || !cand.isThemeMatch) continue;
+    if (isSameEditionDup(cand)) continue;
     if (usedCategories.has(cand.theme.tag)) continue;
     usedCategories.add(cand.theme.tag);
     chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot));
   }
 
-  // Pass 2: allow same category if needed to reach 3 live items
+  // Pass 2: Fresh (!isRecentDup), theme-matched, any category
   for (const cand of scoredCandidates) {
     if (chosen.length >= 3) break;
-    if (isDuplicateTitle(cand.title)) continue;
+    if (cand.isRecentDup || !cand.isThemeMatch) continue;
+    if (isSameEditionDup(cand)) continue;
+    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot));
+  }
+
+  // Pass 3: Fresh (!isRecentDup), P6-safe general live news (Tier 2)
+  for (const cand of scoredCandidates) {
+    if (chosen.length >= 3) break;
+    if (cand.isRecentDup) continue;
+    if (isSameEditionDup(cand)) continue;
+    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot));
+  }
+
+  // Pass 4: Fallback to older-cycle live items within 60d only if fresh pool exhausted
+  for (const cand of scoredCandidates) {
+    if (chosen.length >= 3) break;
+    if (isSameEditionDup(cand)) continue;
     chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot));
   }
 
   const liveCount = chosen.length;
   if (chosen.length < 3) {
     const existingTitles = [...sameEditionTitles, ...chosen.map(c => c.title)];
+    const existingUrls = new Set([...sameEditionUrls, ...chosen.map(c => c.sourceUrl)]);
     const curatedPicks = selectCuratedItemsForRegion(
       regionKey,
       editionDate,
       editionSlot,
       3 - chosen.length,
       existingTitles,
-      recentTitles
+      existingUrls,
+      recentTitles,
+      recentUrls
     );
     const slotCompact = String(editionSlot).replace(':', '');
     for (const c of curatedPicks) {
@@ -1266,7 +1488,7 @@ async function gatherRegionArticles(regionKey, editionDate, editionSlot, recentT
         rank,
         title: c.title,
         categoryTag: c.categoryTag,
-        publishedDate: c.publishedDate || editionDate,
+        publishedDate: c.publishedDate,
         sourceName: c.sourceName,
         sourceUrl: c.sourceUrl || '',
         summary: c.summary,
@@ -1280,6 +1502,10 @@ async function gatherRegionArticles(regionKey, editionDate, editionSlot, recentT
         _isLive: false
       });
     }
+  }
+
+  if (chosen.length < 3) {
+    throw new Error(`Insufficient <=60d articles for ${regionKey} (${editionDate} ${editionSlot}): got ${chosen.length}/3`);
   }
 
   return { items: chosen.slice(0, 3), liveCount };
@@ -1378,12 +1604,12 @@ async function enrichWithGeminiIfAvailable(allItems, editionDate, editionSlot) {
   }
 }
 
-function readExistingData() {
-  if (!fs.existsSync(OUTPUT_PATH)) {
+function readExistingData(outputPath) {
+  if (!fs.existsSync(outputPath)) {
     return { editions: [], archiveIndex: [] };
   }
   try {
-    const raw = fs.readFileSync(OUTPUT_PATH, 'utf8');
+    const raw = fs.readFileSync(outputPath, 'utf8');
     const parsed = JSON.parse(raw);
     return {
       editions: parsed && Array.isArray(parsed.editions) ? parsed.editions.map(normalizeEdition).filter(Boolean) : [],
@@ -1395,8 +1621,8 @@ function readExistingData() {
   }
 }
 
-function readMonthlyArchive(month) {
-  const archiveFileAbs = path.join(ARCHIVE_DIR, `${month}.json`);
+function readMonthlyArchive(archiveDir, month) {
+  const archiveFileAbs = path.join(archiveDir, `${month}.json`);
   if (!fs.existsSync(archiveFileAbs)) {
     return { archiveFileAbs, editions: [] };
   }
@@ -1413,48 +1639,234 @@ function readMonthlyArchive(month) {
   }
 }
 
+function loadArchivedEditionsForDedup(archiveDir, archiveIndex) {
+  const months = new Set();
+  for (const entry of archiveIndex || []) {
+    if (!entry || !entry.date) continue;
+    months.add(entry.month || String(entry.date).slice(0, 7));
+  }
+  const archived = [];
+  for (const m of Array.from(months).sort().reverse().slice(0, 2)) {
+    const { editions } = readMonthlyArchive(archiveDir, m);
+    archived.push(...editions);
+  }
+  return archived;
+}
+
 function countEditionArticles(ed) {
   return REGION_KEYS.reduce((sum, k) => sum + (Array.isArray(ed?.regions?.[k]) ? ed.regions[k].length : 0), 0);
 }
 
-function getRecentTitles(existingEditions, targetEditionId) {
-  const recent = existingEditions
-    .filter(ed => ed.id !== targetEditionId)
+function getRecentDedupContext(allKnownEditions, targetEditionId) {
+  const recent = allKnownEditions
+    .filter(ed => ed && ed.id !== targetEditionId)
     .sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)))
     .slice(0, RECENT_DEDUP_EDITIONS);
 
-  const titles = [];
+  const recentTitles = [];
+  const recentUrls = new Set();
   for (const ed of recent) {
     for (const regionKey of REGION_KEYS) {
       const list = ed?.regions?.[regionKey] || [];
       for (const item of list) {
-        if (item?.title) titles.push(item.title);
+        if (item?.title) recentTitles.push(item.title);
+        if (item?.sourceUrl) recentUrls.add(item.sourceUrl);
       }
     }
   }
-  return titles;
+  return { recentTitles, recentUrls };
 }
 
-async function main() {
-  const opts = parseCLIArgs(process.argv.slice(2));
-  const targetId = makeEditionId(opts.date, opts.slot);
-  const existing = readExistingData();
-  const recentTitles = getRecentTitles(existing.editions, targetId);
+function validateEditionObject(ed, contextLabel) {
+  if (!ed || typeof ed !== 'object') {
+    throw new Error(`Invalid edition object (${contextLabel})`);
+  }
+  if (!ed.id || !/^\d{4}-\d{2}-\d{2}$/.test(String(ed.date || '')) || !UPDATE_SLOTS.includes(ed.slot)) {
+    throw new Error(`Invalid edition metadata in ${contextLabel}: id=${ed.id} date=${ed.date} slot=${ed.slot}`);
+  }
+  const editionEpoch = Date.parse(makeReleaseAtHKT(ed.date, ed.slot));
+  const seenTitles = new Set();
+  for (const rk of REGION_KEYS) {
+    const list = ed.regions?.[rk];
+    if (!Array.isArray(list) || list.length !== 3) {
+      throw new Error(`Edition ${ed.id} (${contextLabel}) region "${rk}" expected 3 articles, got ${Array.isArray(list) ? list.length : 'non-array'}`);
+    }
+    for (let i = 0; i < list.length; i++) {
+      const it = list[i];
+      if (!it || typeof it.title !== 'string' || !it.title.trim()) {
+        throw new Error(`Missing title in ${ed.id} ${rk}[${i}]`);
+      }
+      const norm = normalizeTitleForDedup(it.title);
+      if (seenTitles.has(norm)) {
+        throw new Error(`Duplicate headline within ${ed.id}: "${it.title}"`);
+      }
+      seenTitles.add(norm);
+      if (typeof it.sourceName !== 'string' || !it.sourceName.trim()) {
+        throw new Error(`Missing sourceName in ${ed.id} ${rk}[${i}]`);
+      }
+      if (typeof it.sourceUrl !== 'string' || !/^https?:\/\//i.test(it.sourceUrl)) {
+        throw new Error(`Invalid sourceUrl "${it.sourceUrl}" in ${ed.id} ${rk}[${i}]`);
+      }
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(String(it.publishedDate || ''))) {
+        throw new Error(`Invalid publishedDate "${it.publishedDate}" in ${ed.id} ${rk}[${i}]`);
+      }
+      const pubEpoch = Date.parse(`${it.publishedDate}T00:00:00+08:00`);
+      if (!isWithinTwoMonths(pubEpoch, editionEpoch)) {
+        throw new Error(`Article outside 60-day window in ${ed.id} ${rk}[${i}]: ${it.publishedDate}`);
+      }
+      if (rk === 'ai') {
+        const aiCombined = `${it.title} ${it.summary || ''} ${(it.keywords || []).join(' ')}`.toUpperCase();
+        if (!matchesAnyKeyword(aiCombined, AI_REQUIRED_KEYWORDS)) {
+          throw new Error(`AI region item lacks AI keyword in ${ed.id}: ${it.title}`);
+        }
+      }
+      for (const field of ['summary', 'pros', 'cons', 'myView', 'actionReflection']) {
+        if (typeof it[field] !== 'string' || !it[field].trim()) {
+          throw new Error(`Missing field "${field}" in ${ed.id} ${rk}[${i}]`);
+        }
+      }
+      if (!Array.isArray(it.sampleQuestions) || it.sampleQuestions.length === 0) {
+        throw new Error(`Missing sampleQuestions in ${ed.id} ${rk}[${i}]`);
+      }
+    }
+  }
+}
+
+function validateStorePayload(payload, { archiveDir, expectedMinRetained = 0, inMemoryArchives = null }) {
+  if (!payload || typeof payload !== 'object') {
+    throw new Error('Validation failed: payload is not an object');
+  }
+  if (!Array.isArray(payload.editions) || payload.editions.length === 0) {
+    throw new Error('Validation failed: editions array must be non-empty');
+  }
+
+  const hotIds = new Set();
+  for (const rawEd of payload.editions) {
+    const ed = normalizeEdition(rawEd);
+    if (!ed) throw new Error('Validation failed: null edition in editions');
+    if (hotIds.has(ed.id)) throw new Error(`Validation failed: duplicate hot edition id "${ed.id}"`);
+    hotIds.add(ed.id);
+    validateEditionObject(ed, 'hot');
+  }
+
+  const archIndex = Array.isArray(payload.archiveIndex) ? payload.archiveIndex : [];
+  const seenArchIds = new Set();
+  const loadedMonthPayloads = new Map();
+
+  for (const entry of archIndex) {
+    if (!entry || !entry.id || !entry.date || !entry.file) {
+      throw new Error(`Validation failed: malformed archiveIndex entry ${JSON.stringify(entry)}`);
+    }
+    if (hotIds.has(entry.id) || seenArchIds.has(entry.id)) {
+      throw new Error(`Validation failed: duplicate/hot-overlapping archiveIndex id "${entry.id}"`);
+    }
+    seenArchIds.add(entry.id);
+
+    const month = entry.month || String(entry.date).slice(0, 7);
+    const expectedRel = `data/news-archive/${month}.json`;
+    if (entry.file !== expectedRel) {
+      throw new Error(`Validation failed: unexpected archive file path "${entry.file}" != "${expectedRel}"`);
+    }
+
+    let monthEditions;
+    if (inMemoryArchives && inMemoryArchives.has(month)) {
+      monthEditions = inMemoryArchives.get(month);
+    } else {
+      if (!loadedMonthPayloads.has(month)) {
+        const archiveAbs = path.join(archiveDir, `${month}.json`);
+        if (!fs.existsSync(archiveAbs)) {
+          throw new Error(`Validation failed: missing archive file on disk: ${archiveAbs}`);
+        }
+        const parsedArch = JSON.parse(fs.readFileSync(archiveAbs, 'utf8'));
+        const list = Array.isArray(parsedArch.editions) ? parsedArch.editions.map(normalizeEdition).filter(Boolean) : [];
+        loadedMonthPayloads.set(month, list);
+      }
+      monthEditions = loadedMonthPayloads.get(month);
+    }
+
+    const found = monthEditions.find(ed => ed.id === entry.id);
+    if (!found) {
+      throw new Error(`Validation failed: archiveIndex id "${entry.id}" missing inside ${expectedRel}`);
+    }
+    validateEditionObject(found, `archive:${month}`);
+  }
+
+  const expectedTotal = payload.editions.length + archIndex.length;
+  if (payload.totalRetainedEditions !== expectedTotal) {
+    throw new Error(`Validation failed: totalRetainedEditions (${payload.totalRetainedEditions}) !== ${expectedTotal}`);
+  }
+  if (expectedTotal < expectedMinRetained) {
+    throw new Error(`Validation failed: totalRetainedEditions shrunk from ${expectedMinRetained} to ${expectedTotal}`);
+  }
+}
+
+function getBackfillTargets(target, knownEditionsAndIndex, opts) {
+  if (!opts.backfillToday) {
+    return [{ date: opts.date, slot: opts.slot }];
+  }
+
+  let earliestReleaseAtHKT = '';
+  for (const item of knownEditionsAndIndex) {
+    if (item && item.releaseAtHKT && (!earliestReleaseAtHKT || item.releaseAtHKT < earliestReleaseAtHKT)) {
+      earliestReleaseAtHKT = item.releaseAtHKT;
+    }
+  }
+
+  const candidates = [];
+  const yesterday = shiftDateISO(target.date, -1);
+  if (earliestReleaseAtHKT) {
+    for (const slot of UPDATE_SLOTS) {
+      const rel = makeReleaseAtHKT(yesterday, slot);
+      if (rel >= earliestReleaseAtHKT) {
+        candidates.push({ date: yesterday, slot });
+      }
+    }
+  }
+
+  const maxTodayIdx = UPDATE_SLOTS.indexOf(target.slot);
+  for (let i = 0; i <= maxTodayIdx; i++) {
+    candidates.push({ date: target.date, slot: UPDATE_SLOTS[i] });
+  }
+
+  return candidates;
+}
+
+function loadActiveFeeds(feedsJsonPath) {
+  if (!feedsJsonPath) return RSS_FEEDS;
+  const resolved = path.resolve(ROOT_DIR, feedsJsonPath);
+  const raw = JSON.parse(fs.readFileSync(resolved, 'utf8'));
+  const merged = {};
+  for (const rk of REGION_KEYS) {
+    merged[rk] = Array.isArray(raw[rk]) ? raw[rk] : RSS_FEEDS[rk];
+  }
+  return merged;
+}
+
+async function generateSingleEdition(date, slot, knownEditions, activeFeeds, offline) {
+  const editionId = makeEditionId(date, slot);
+  const { recentTitles, recentUrls } = getRecentDedupContext(knownEditions, editionId);
 
   // Gather 'ai' first so hk/china/world do not duplicate an article already featured in 'ai'
   const resultsByRegion = {};
   const sameEditionTitles = [];
+  const sameEditionUrls = new Set();
   for (const regionKey of ['ai', 'hk', 'china', 'world']) {
     const res = await gatherRegionArticles(
       regionKey,
-      opts.date,
-      opts.slot,
+      date,
+      slot,
       recentTitles,
+      recentUrls,
       sameEditionTitles,
-      opts.offline
+      sameEditionUrls,
+      activeFeeds,
+      offline
     );
     resultsByRegion[regionKey] = res;
-    res.items.forEach(item => sameEditionTitles.push(item.title));
+    res.items.forEach(item => {
+      sameEditionTitles.push(item.title);
+      if (item.sourceUrl) sameEditionUrls.add(item.sourceUrl);
+    });
   }
 
   const combinedItems = [
@@ -1469,9 +1881,8 @@ async function main() {
     resultsByRegion.world.liveCount +
     resultsByRegion.ai.liveCount;
 
-  const geminiResult = await enrichWithGeminiIfAvailable(combinedItems, opts.date, opts.slot);
+  const geminiResult = await enrichWithGeminiIfAvailable(combinedItems, date, slot);
 
-  // Strip internal _isLive marker before writing JSON
   for (const item of combinedItems) {
     delete item._isLive;
   }
@@ -1483,14 +1894,13 @@ async function main() {
       ? 'rss+gemini'
       : 'rss+template';
 
-  const nowIso = new Date().toISOString();
-  const newEdition = {
-    id: targetId,
-    date: opts.date,
-    slot: opts.slot,
-    releaseTimeHKT: opts.slot,
-    releaseAtHKT: makeReleaseAtHKT(opts.date, opts.slot),
-    generatedAt: nowIso,
+  const edition = {
+    id: editionId,
+    date,
+    slot,
+    releaseTimeHKT: slot,
+    releaseAtHKT: makeReleaseAtHKT(date, slot),
+    generatedAt: new Date().toISOString(),
     sourceMode,
     regions: {
       hk: resultsByRegion.hk.items,
@@ -1500,23 +1910,88 @@ async function main() {
     }
   };
 
-  const allMerged = [
-    newEdition,
-    ...existing.editions.filter(ed => ed && ed.id !== targetId)
-  ].sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)));
+  return { edition, totalLive, sourceMode, generator };
+}
+
+async function main() {
+  const opts = parseCLIArgs(process.argv.slice(2));
+  const { outputPath, archiveDir } = resolveDataDirs(opts.outputDir);
+
+  if (opts.validateOnly) {
+    if (!fs.existsSync(outputPath)) {
+      throw new Error(`Cannot validate: ${outputPath} does not exist.`);
+    }
+    const rawPayload = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
+    validateStorePayload(rawPayload, { archiveDir });
+    console.log(`[OK] Validated ${outputPath} (hot=${rawPayload.editions.length}, archived=${(rawPayload.archiveIndex || []).length}, total=${rawPayload.totalRetainedEditions})`);
+    return;
+  }
+
+  const activeFeeds = loadActiveFeeds(opts.feedsJson);
+  const existing = readExistingData(outputPath);
+  const archivedForDedup = loadArchivedEditionsForDedup(archiveDir, existing.archiveIndex);
+  const priorRetainedCount = existing.editions.length + existing.archiveIndex.length;
+
+  const existingIds = new Set([
+    ...existing.editions.map(ed => ed.id),
+    ...existing.archiveIndex.map(entry => entry.id)
+  ]);
+
+  const targets = getBackfillTargets(
+    { date: opts.date, slot: opts.slot },
+    [...existing.editions, ...existing.archiveIndex],
+    opts
+  );
+
+  const mutableHotPool = [...existing.editions];
+  const dedupPool = [...existing.editions, ...archivedForDedup];
+  const generatedResults = [];
+  let updatedAny = false;
+
+  for (const tgt of targets) {
+    const id = makeEditionId(tgt.date, tgt.slot);
+    if (!opts.force && existingIds.has(id)) {
+      console.error(`[SKIP] ${id} already exists (preserved).`);
+      continue;
+    }
+
+    const gen = await generateSingleEdition(tgt.date, tgt.slot, dedupPool, activeFeeds, opts.offline);
+    const idx = mutableHotPool.findIndex(e => e.id === id);
+    if (idx >= 0) mutableHotPool[idx] = gen.edition;
+    else mutableHotPool.unshift(gen.edition);
+
+    const dedupIdx = dedupPool.findIndex(e => e.id === id);
+    if (dedupIdx >= 0) dedupPool[dedupIdx] = gen.edition;
+    else dedupPool.unshift(gen.edition);
+
+    existingIds.add(id);
+    generatedResults.push(gen);
+    updatedAny = true;
+  }
+
+  // In --dry-run, if all queued slots already existed cleanly, still exercise target slot in memory
+  if (opts.dryRun && generatedResults.length === 0) {
+    const gen = await generateSingleEdition(opts.date, opts.slot, dedupPool, activeFeeds, opts.offline);
+    const idx = mutableHotPool.findIndex(e => e.id === gen.edition.id);
+    if (idx >= 0) mutableHotPool[idx] = gen.edition;
+    else mutableHotPool.unshift(gen.edition);
+    generatedResults.push(gen);
+  }
+
+  const allMerged = mutableHotPool
+    .filter(Boolean)
+    .sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)));
 
   const hotEditions = allMerged.slice(0, opts.maxHot);
   const overflowEditions = allMerged.slice(opts.maxHot);
   const hotIds = new Set(hotEditions.map(ed => ed.id));
 
-  // Build deduplicated archive index (removing any edition currently in hotEditions)
   const archiveMap = new Map();
   for (const entry of existing.archiveIndex) {
     if (!entry || !entry.id || hotIds.has(entry.id)) continue;
     archiveMap.set(entry.id, entry);
   }
 
-  // Group overflow editions by YYYY-MM month and persist permanently
   const overflowByMonth = new Map();
   for (const ed of overflowEditions) {
     const month = String(ed.date).slice(0, 7);
@@ -1524,9 +1999,12 @@ async function main() {
     overflowByMonth.get(month).push(ed);
   }
 
+  const nowIso = new Date().toISOString();
+  const inMemoryArchives = new Map();
+
   for (const [month, edsToArchive] of overflowByMonth.entries()) {
     const archiveFileRel = `data/news-archive/${month}.json`;
-    const { archiveFileAbs, editions: existingArchived } = readMonthlyArchive(month);
+    const { archiveFileAbs, editions: existingArchived } = readMonthlyArchive(archiveDir, month);
     const archivedById = new Map();
     for (const oldEd of existingArchived) {
       if (oldEd && oldEd.id) archivedById.set(oldEd.id, oldEd);
@@ -1538,8 +2016,8 @@ async function main() {
     const mergedMonthEditions = Array.from(archivedById.values())
       .sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)));
 
-    if (!opts.dryRun) {
-      fs.mkdirSync(ARCHIVE_DIR, { recursive: true });
+    if (!opts.dryRun && updatedAny) {
+      fs.mkdirSync(archiveDir, { recursive: true });
       const monthPayload = {
         version: 2,
         month,
@@ -1548,6 +2026,8 @@ async function main() {
         editions: mergedMonthEditions
       };
       fs.writeFileSync(archiveFileAbs, `${JSON.stringify(monthPayload, null, 2)}\n`, 'utf8');
+    } else if (opts.dryRun) {
+      inMemoryArchives.set(month, mergedMonthEditions);
     }
 
     for (const ed of mergedMonthEditions) {
@@ -1569,44 +2049,86 @@ async function main() {
     .filter(entry => entry && entry.id && !hotIds.has(entry.id))
     .sort((a, b) => String(b.releaseAtHKT).localeCompare(String(a.releaseAtHKT)));
 
+  const latestGen = generatedResults[generatedResults.length - 1];
   const output = {
     version: 2,
     timezone: 'Asia/Hong_Kong',
     updateSlotsHKT: UPDATE_SLOTS,
-    maxHotEditions: MAX_HOT_EDITIONS,
+    maxHotEditions: opts.maxHot,
     maxArticleAgeDays: MAX_ARTICLE_AGE_DAYS,
     totalRetainedEditions: hotEditions.length + archiveIndex.length,
     updatedAt: nowIso,
-    generator,
+    generator: latestGen ? latestGen.generator : (existing.editions[0]?.sourceMode || 'preserved'),
     editions: hotEditions,
     archiveIndex
   };
 
+  validateStorePayload(output, {
+    archiveDir,
+    expectedMinRetained: priorRetainedCount,
+    inMemoryArchives: opts.dryRun ? inMemoryArchives : null
+  });
+
+  const sampleGen = latestGen || {
+    edition: hotEditions[0],
+    totalLive: 0,
+    sourceMode: hotEditions[0]?.sourceMode || 'preserved',
+    generator: output.generator
+  };
+  const summaryPayload = {
+    dryRun: opts.dryRun,
+    updated: Boolean(updatedAny && !opts.dryRun),
+    generatedCount: generatedResults.length,
+    generatedIds: generatedResults.map(g => g.edition.id),
+    editionId: sampleGen.edition.id,
+    editionDate: sampleGen.edition.date,
+    editionSlot: sampleGen.edition.slot,
+    generator: sampleGen.generator,
+    sourceMode: sampleGen.sourceMode,
+    totalLive: sampleGen.totalLive,
+    counts: {
+      hk: sampleGen.edition.regions.hk.length,
+      china: sampleGen.edition.regions.china.length,
+      world: sampleGen.edition.regions.world.length,
+      ai: sampleGen.edition.regions.ai.length
+    },
+    hotEditionsCount: hotEditions.length,
+    archiveIndexCount: archiveIndex.length,
+    totalRetainedEditions: output.totalRetainedEditions,
+    regionsPreview: REGION_KEYS.reduce((acc, rk) => {
+      acc[rk] = sampleGen.edition.regions[rk].map(it => ({
+        title: it.title,
+        publishedDate: it.publishedDate,
+        sourceName: it.sourceName,
+        sourceUrl: it.sourceUrl
+      }));
+      return acc;
+    }, {})
+  };
+
   if (opts.dryRun) {
-    console.log(JSON.stringify({
-      editionId: targetId,
-      editionDate: opts.date,
-      editionSlot: opts.slot,
-      generator,
-      sourceMode,
-      counts: {
-        hk: newEdition.regions.hk.length,
-        china: newEdition.regions.china.length,
-        world: newEdition.regions.world.length,
-        ai: newEdition.regions.ai.length
-      },
-      hotEditionsCount: hotEditions.length,
-      archiveIndexCount: archiveIndex.length,
-      totalRetainedEditions: output.totalRetainedEditions,
-      sampleAITitle: newEdition.regions.ai[0]?.title,
-      sampleHKTitle: newEdition.regions.hk[0]?.title
-    }, null, 2));
+    console.log(JSON.stringify(summaryPayload, null, 2));
     return;
   }
 
-  fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
-  fs.writeFileSync(OUTPUT_PATH, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
-  console.log(`[OK] Updated ${OUTPUT_PATH} for ${targetId} (${generator}, live=${totalLive}/12, hot=${hotEditions.length}, archived=${archiveIndex.length})`);
+  if (!updatedAny && fs.existsSync(outputPath)) {
+    console.error(`[OK] No missing slots; preserved existing ${outputPath} (totalRetained=${output.totalRetainedEditions}).`);
+    console.log(JSON.stringify(summaryPayload, null, 2));
+    return;
+  }
+
+  fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+  fs.writeFileSync(outputPath, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
+
+  // Re-validate written output on disk as final guard
+  const writtenCheck = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
+  validateStorePayload(writtenCheck, { archiveDir, expectedMinRetained: priorRetainedCount });
+
+  console.error(
+    `[OK] Updated ${outputPath}: generated=${generatedResults.map(g => g.edition.id).join(',') || 'none'} ` +
+    `(hot=${hotEditions.length}, archived=${archiveIndex.length}, total=${output.totalRetainedEditions})`
+  );
+  console.log(JSON.stringify(summaryPayload, null, 2));
 }
 
 main().catch(err => {

@@ -2,13 +2,20 @@ name: Thrice-Daily HKT Current Affairs Update (00:00 / 08:00 / 16:00)
 
 on:
   schedule:
-    # Each run triggers 10 minutes before HKT slot so Cloudflare Pages finishes building on time:
-    # 15:50 UTC = 23:50 HKT -> next day 00:00 HKT edition
-    # 23:50 UTC = 07:50 HKT -> today 08:00 HKT edition
-    # 07:50 UTC = 15:50 HKT -> today 16:00 HKT edition
-    - cron: '50 15 * * *'
-    - cron: '50 23 * * *'
-    - cron: '50 7 * * *'
+    # Off-peak UTC crons with preemptive launch + retry + safety-net per HKT slot (UTC+8).
+    # Idempotency & backfill in scripts/update-daily-news.mjs prevent duplicate editions:
+    # 00:00 HKT slot: 23:41 HKT (15:41 UTC), 00:11 HKT (16:11 UTC), 03:19 HKT (19:19 UTC)
+    - cron: '41 15 * * *'
+    - cron: '11 16 * * *'
+    - cron: '19 19 * * *'
+    # 08:00 HKT slot: 07:41 HKT (23:41 UTC), 08:11 HKT (00:11 UTC), 11:19 HKT (03:19 UTC)
+    - cron: '41 23 * * *'
+    - cron: '11 0 * * *'
+    - cron: '19 3 * * *'
+    # 16:00 HKT slot: 15:41 HKT (07:41 UTC), 16:11 HKT (08:11 UTC), 19:19 HKT (11:19 UTC)
+    - cron: '41 7 * * *'
+    - cron: '11 8 * * *'
+    - cron: '19 11 * * *'
   workflow_dispatch:
     inputs:
       edition_date:
@@ -25,17 +32,39 @@ on:
           - '00:00'
           - '08:00'
           - '16:00'
+      force_regenerate:
+        description: 'Force regenerate target edition even if it already exists'
+        type: boolean
+        required: false
+        default: false
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/update-daily-news.mjs'
+      - '.github/workflows/daily-news.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'scripts/update-daily-news.mjs'
+      - '.github/workflows/daily-news.yml'
+      - 'data/daily-news.json'
+      - 'js/tabs/prep*.js'
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: daily-news-update
+  group: daily-news-update-${{ github.event_name == 'pull_request' && github.head_ref || 'main' }}
   cancel-in-progress: false
 
 jobs:
-  update-daily-news:
+  verify-news-pipeline:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -45,17 +74,109 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Syntax check updater and Tab 5 frontend modules
+        run: |
+          node --check scripts/update-daily-news.mjs
+          for f in js/tabs/prep*.js; do
+            node --check --input-type=module < "$f" || exit 1
+          done
+
+      - name: Validate committed data/daily-news.json and monthly archives
+        run: node scripts/update-daily-news.mjs --validate
+
+      - name: Run LIVE RSS/Atom dry-run for current HKT slot
+        run: |
+          eval "$(node -e '
+            const hkMs = Date.now() + 8 * 3600 * 1000;
+            const d = new Date(hkMs);
+            const dateStr = d.toISOString().slice(0, 10);
+            const hr = d.getUTCHours();
+            const slot = hr < 8 ? "00:00" : hr < 16 ? "08:00" : "16:00";
+            console.log(`EDITION_DATE=${dateStr}`);
+            console.log(`EDITION_SLOT=${slot}`);
+          ')"
+          echo "Testing live fetch for HKT slot: ${EDITION_DATE} ${EDITION_SLOT}"
+          EDITION_DATE="${EDITION_DATE}" EDITION_SLOT="${EDITION_SLOT}" node scripts/update-daily-news.mjs --dry-run --force > /tmp/live-dry-run.json
+          node -e '
+            const fs = require("fs");
+            const assert = require("assert");
+            const out = JSON.parse(fs.readFileSync("/tmp/live-dry-run.json", "utf8"));
+            console.log("Dry-run summary:", JSON.stringify({
+              editionId: out.editionId,
+              generator: out.generator,
+              sourceMode: out.sourceMode,
+              totalLive: out.totalLive,
+              counts: out.counts,
+              hotEditionsCount: out.hotEditionsCount,
+              archiveIndexCount: out.archiveIndexCount,
+              totalRetainedEditions: out.totalRetainedEditions
+            }, null, 2));
+            console.log("regionsPreview:", JSON.stringify(out.regionsPreview, null, 2));
+            assert.strictEqual(out.sourceMode, "live", `Expected sourceMode=live, got ${out.sourceMode}`);
+            assert.ok(out.totalLive >= 9, `Expected totalLive >= 9, got ${out.totalLive}`);
+            assert.deepStrictEqual(out.counts, { hk: 3, china: 3, world: 3, ai: 3 });
+          '
+
+      - name: Test isolated archive rollover, idempotency, and validation
+        run: |
+          rm -rf /tmp/news-ci-test && mkdir -p /tmp/news-ci-test
+          printf '{"hk":[],"china":[],"world":[],"ai":[]}' > /tmp/news-ci-empty-feeds.json
+          FIXED_NOW="2026-12-10T09:00:00Z"
+          node scripts/update-daily-news.mjs --offline --output-dir=/tmp/news-ci-test --max-hot=2 --now="${FIXED_NOW}" --feeds-json=/tmp/news-ci-empty-feeds.json > /tmp/news-ci-run1.json
+          node scripts/update-daily-news.mjs --validate --output-dir=/tmp/news-ci-test
+          cp /tmp/news-ci-test/daily-news.json /tmp/news-ci-before.json
+          node scripts/update-daily-news.mjs --offline --output-dir=/tmp/news-ci-test --max-hot=2 --now="${FIXED_NOW}" --feeds-json=/tmp/news-ci-empty-feeds.json > /tmp/news-ci-run2.json
+          node scripts/update-daily-news.mjs --validate --output-dir=/tmp/news-ci-test
+          cmp -s /tmp/news-ci-before.json /tmp/news-ci-test/daily-news.json
+          node -e '
+            const fs = require("fs");
+            const assert = require("assert");
+            const r1 = JSON.parse(fs.readFileSync("/tmp/news-ci-run1.json", "utf8"));
+            const r2 = JSON.parse(fs.readFileSync("/tmp/news-ci-run2.json", "utf8"));
+            assert.ok(r1.hotEditionsCount <= 2, `Expected hotEditionsCount <= 2, got ${r1.hotEditionsCount}`);
+            assert.ok(r1.archiveIndexCount >= 1, `Expected archiveIndexCount >= 1, got ${r1.archiveIndexCount}`);
+            assert.strictEqual(r2.generatedCount, 0, `Expected idempotent 2nd run generatedCount=0, got ${r2.generatedCount}`);
+            assert.strictEqual(r2.totalRetainedEditions, r1.totalRetainedEditions);
+            console.log("Isolated archive rollover + idempotency passed:", {
+              run1Total: r1.totalRetainedEditions,
+              hot: r1.hotEditionsCount,
+              archivedMonths: r1.archiveIndexCount,
+              run2Generated: r2.generatedCount
+            });
+          '
+
+  update-daily-news:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Record prior retained edition count
+        run: |
+          BEFORE_COUNT=$(node -e "const fs = require('fs'); const p = 'data/daily-news.json'; console.log(fs.existsSync(p) ? (JSON.parse(fs.readFileSync(p, 'utf8')).totalRetainedEditions || 0) : 0);")
+          echo "BEFORE_COUNT=${BEFORE_COUNT}" >> "$GITHUB_ENV"
+
       - name: Fetch and update HKT slot current affairs (00:00 / 08:00 / 16:00)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
           EDITION_DATE: ${{ inputs.edition_date }}
           EDITION_SLOT: ${{ inputs.edition_slot }}
+          FORCE_REGENERATE: ${{ inputs.force_regenerate || 'false' }}
         run: node scripts/update-daily-news.mjs
 
-      - name: Validate data/daily-news.json structure (4 regions x 3 articles)
+      - name: Validate data/daily-news.json structure and retention monotonic growth
         run: |
-          node -e "const fs = require('fs'); const d = JSON.parse(fs.readFileSync('data/daily-news.json', 'utf8')); if (!d.editions || !d.editions.length) process.exit(1); const ed = d.editions[0]; const r = ed.regions; if (!r || r.hk.length !== 3 || r.china.length !== 3 || r.world.length !== 3 || r.ai.length !== 3) process.exit(1); console.log('Validated edition:', ed.id, 'slot:', ed.slot, 'totalRetained:', d.totalRetainedEditions, 'sourceMode:', ed.sourceMode);"
+          node scripts/update-daily-news.mjs --validate
+          node -e "const fs = require('fs'); const d = JSON.parse(fs.readFileSync('data/daily-news.json', 'utf8')); if (!d.editions || !d.editions.length) process.exit(1); const ed = d.editions[0]; const r = ed.regions; if (!r || r.hk.length !== 3 || r.china.length !== 3 || r.world.length !== 3 || r.ai.length !== 3) process.exit(1); const afterCount = d.totalRetainedEditions || 0; const beforeCount = Number(process.env.BEFORE_COUNT || '0'); if (afterCount < beforeCount) { console.error('Regression: totalRetainedEditions decreased', beforeCount, '->', afterCount); process.exit(1); } console.log('Validated edition:', ed.id, 'slot:', ed.slot, 'totalRetained:', afterCount, 'sourceMode:', ed.sourceMode);"
 
       - name: Commit and push updated news and archives if changed
         run: |
@@ -71,4 +192,12 @@ jobs:
             git add data/news-archive
           fi
           git commit -m "chore(news): update ${EDITION_ID} HKT current affairs"
-          git push origin HEAD
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt ${attempt} failed; rebasing onto latest origin/main..."
+            sleep 3
+            git pull --rebase --autostash origin main
+          done
+          git push origin HEAD:main
