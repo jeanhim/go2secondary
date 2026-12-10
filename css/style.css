@@ -1577,12 +1577,37 @@ body {
 
 .news-meta {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
   gap: 8px;
   flex-wrap: wrap;
-  font-size: 0.78rem;
+  font-size: 0.79rem;
   color: var(--muted);
+  padding: 6px 9px;
+  background: var(--bg-cream);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.news-source-meta {
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.news-source-inline {
+  color: var(--forest-mid);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.news-source-inline:hover {
+  text-decoration: underline;
+  color: var(--forest);
+}
+
+.news-date-meta {
+  white-space: nowrap;
+  font-weight: 600;
 }
 
 .news-summary {
