@@ -27,7 +27,7 @@
 |---|---|---|---|
 | `coordinator` | 核心殼層、整合與路由 | `index.html`、`js/app.js`、`js/core/*`、`css/style.css`、`css/core/*`、`_headers`、`wrangler.jsonc`、`.assetsignore`、`AGENTS.md`、`agents/coordinator.md` | 全部檔案 |
 | `area-01-dashboard` | Tab 1：總覽與日程 | `js/tabs/dashboard.js`、`css/tabs/dashboard.css`、`agents/01-dashboard.md` | `js/core/*`、`index.html` (`#tab-dashboard`) |
-| `area-02-skills` | Tab 2：面試技巧與題庫 | `js/tabs/skills.js`、`css/tabs/skills.css`、`data/questions.json`、`agents/02-skills.md` | `js/core/*`、`index.html` (`#tab-skills`) |
+| `area-02-skills` | Tab 2：面試技巧與題庫 | `js/tabs/skills.js`、`css/tabs/skills.css`、`data/questions.json`、`assets/etiquette/*`、`agents/02-skills.md` | `js/core/*`、`index.html` (`#tab-skills`, `#etiquette-modal`) |
 | `area-03-profile` | Tab 3：我的個人檔案與自介 | `js/tabs/profile.js`、`css/tabs/profile.css`、`agents/03-profile.md` | `js/core/*`、`index.html` (`#tab-profile`) |
 | `area-04-schools` | Tab 4：目標中學資訊區 | `js/tabs/schools.js`、`css/tabs/schools.css`、`data/schools.json`、`agents/04-schools.md` | `js/core/*`、`index.html` (`#tab-schools`, `#school-modal`) |
 | `area-05-prep-news` | Tab 5：預備區（每日三更時事・AI・好書） | `js/tabs/prep.js`、`js/tabs/prep-news-service.js`、`js/tabs/prep-news-fallback.js`、`css/tabs/prep.css`、`data/prep.json`、`data/daily-news.json`、`data/news-archive/*`、`scripts/update-daily-news.mjs`、`.github/workflows/daily-news.yml`、`agents/05-prep-news.md` | `js/core/*`、`index.html` (`#tab-prep`, `#book-modal`, `#topic-modal`) |

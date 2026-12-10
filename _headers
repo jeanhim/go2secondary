@@ -3,3 +3,7 @@
 
 /data/news-archive/*
   Cache-Control: public, max-age=300, must-revalidate
+
+/assets/etiquette/*
+  Cache-Control: public, max-age=604800
+

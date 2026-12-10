@@ -7,15 +7,17 @@
 - `js/tabs/skills.js`
 - `css/tabs/skills.css`
 - `data/questions.json`
+- `assets/etiquette/*`
 - `agents/02-skills.md`
 
 ## Owned DOM & State Keys
-- DOM：`#tab-skills`（`#filter-lang-group`、`#filter-cat-group`、`#input-q-search`、`#chk-unpracticed-only`、`#questions-list`、`#qbank-stats`）
+- DOM：`#tab-skills`（`#etiquette-grid`、`#btn-play-all-etiquette`、`#filter-lang-group`、`#filter-cat-group`、`#input-q-search`、`#chk-unpracticed-only`、`#questions-list`、`#qbank-stats`）與 `#etiquette-modal`（影音示範燈箱）
 - State Key：`getState().practicedQuestionIds`
 - Seed Dataset：`getSeedData().questions`
 
 ## Allowed Core APIs
 - `../core/store.js`: `getState`, `getSeedData`, `saveState`
+- `../core/ui.js`: `openModal`, `closeModal`, `showToast`
 - `../core/utils.js`: `escapeHtml`
 
 ## Forbidden Actions
