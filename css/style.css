@@ -542,6 +542,12 @@ body {
   border: 1px solid #C2DBF2;
 }
 
+.badge-violet {
+  background: #F3EEFF;
+  color: #5B3A9E;
+  border: 1px solid #D8C7FA;
+}
+
 .pill-group {
   display: flex;
   flex-wrap: wrap;
@@ -1414,6 +1420,72 @@ body {
   color: var(--forest-mid);
 }
 
+.daily-news-retained-text {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: 3px 10px;
+}
+
+.daily-news-slot-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  background: var(--bg-cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.slot-bar-label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--forest);
+  margin-right: 4px;
+}
+
+.slot-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 34px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--forest);
+  font-family: inherit;
+  font-size: 0.83rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.slot-pill.is-available:hover {
+  background: var(--bg-mint);
+  border-color: var(--forest-mid);
+}
+
+.slot-pill.is-active {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: #FFFFFF;
+}
+
+.slot-pill.is-pending {
+  border-style: dashed;
+  border-color: var(--border);
+  background: var(--bg-cream);
+  color: var(--muted);
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+
 .daily-news-filter-bar {
   margin-bottom: 18px;
 }
@@ -1442,6 +1514,10 @@ body {
 
 .news-region-section.region-world {
   border-top-color: #3A7CA5;
+}
+
+.news-region-section.region-ai {
+  border-top-color: #7C5CBF;
 }
 
 .news-region-header {
@@ -1539,6 +1615,10 @@ body {
 
 .region-world .news-rank-badge {
   background: #1D4E89;
+}
+
+.region-ai .news-rank-badge {
+  background: #5B3A9E;
 }
 
 .news-read-btn {
@@ -2775,6 +2855,23 @@ body {
   .daily-news-select {
     flex: 1;
     min-width: 0;
+  }
+
+  .daily-news-slot-bar {
+    gap: 6px;
+    padding: 10px;
+  }
+
+  .slot-bar-label {
+    width: 100%;
+    margin-bottom: 2px;
+  }
+
+  .slot-pill {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 5px 8px;
+    font-size: 0.8rem;
   }
 }
 
