@@ -8,10 +8,338 @@
   ],
   "maxHotEditions": 21,
   "maxArticleAgeDays": 60,
-  "totalRetainedEditions": 12,
-  "updatedAt": "2026-12-13T00:44:05.704Z",
+  "totalRetainedEditions": 13,
+  "updatedAt": "2026-12-13T09:26:04.975Z",
   "generator": "rss+template",
   "editions": [
+    {
+      "id": "2026-12-13-1600",
+      "date": "2026-12-13",
+      "slot": "16:00",
+      "releaseTimeHKT": "16:00",
+      "releaseAtHKT": "2026-12-13T16:00:00+08:00",
+      "generatedAt": "2026-12-13T09:26:04.974Z",
+      "sourceMode": "live",
+      "regions": {
+        "hk": [
+          {
+            "id": "dn-2026-12-13-1600-hk-1",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 1,
+            "title": "蔡若蓮：教育局一直致力推動歷史教育 引導學生深入認識國家歷史",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-13",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881355-20261213.htm",
+            "summary": "南京大屠殺死難者國家公祭日，教育局局長蔡若蓮在本港出席學生悼念儀式致辭時表示，教育局一直致力推動歷史教育，通過舉辦多元學習活動，引導學生深入認識國家歷史，體會先輩的付出與犧牲，反思個人責任和承擔。 蔡若蓮表示必須銘記歷史，又指繁榮安定的日子來之不易，要好好珍惜，感恩先輩為國家、為民族浴血奮戰和…",
+            "interviewAngle": "教育類新聞最能展現同學的學習熱情、跨科探索精神及個人成長反思。",
+            "sampleQuestions": [
+              "如果這項教育或校園新措施在你的中學推行，你最期待參與哪部分？為什麼？",
+              "What kind of school activity helps students grow best outside regular textbooks?"
+            ],
+            "pros": "打破傳統課本限制，培養自主學習、團隊協作及解難能力，讓學習更貼近生活。",
+            "cons": "若活動或功課安排過多，可能增加學生時間管理壓力，需注意學習與休息平衡。",
+            "myView": "我很認同讓學生在實踐中學習的理念，因為親身體驗往往比單純背誦更深刻。",
+            "actionReflection": "升中後我會主動訂立時間表，積極參與課外閱讀與學會活動，發掘個人潛能。",
+            "keywords": [
+              "教育",
+              "學生",
+              "學習"
+            ]
+          },
+          {
+            "id": "dn-2026-12-13-1600-hk-2",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 2,
+            "title": "孫東：不排除明年黎家盈返港 特區政府會積極配合國家安排",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-13",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881351-20261213.htm",
+            "summary": "香港載荷專家黎家盈早前順利完成航天任務返回地球。創新科技及工業局局長孫東在一個電視節目說，按照相關安排，黎家盈現時正進行隔離醫學檢查及健康恢復，當局正與內地方面保持密切聯繫，不排除明年黎家盈會返港，特區政府會積極配合國家安排，相信隨著未來國家宇航事業不斷進步，日後總有機會再次在港澳地區選拔宇航…",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "創科",
+              "航天",
+              "科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-13-1600-hk-3",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 3,
+            "title": "香港故宮文化博物館 | 系統升級通告",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-08",
+            "sourceName": "Hong Kong Palace Museum",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HeGdIdjdRWDBKY0lqd2l4LWZYcm1SX2NyT3VlbHJRcE1ZUzF6TjdHdXFoU05iMGs4Um9YQVVfXzA4WFpxMk9WamZ3NXo0RmZQZGQ4Vy1Ja2ZZNldVb3Nn?oc=5",
+            "summary": "近期備受關注的香港焦點議題：「香港故宮文化博物館 | 系統升級通告」，與社區與文化及青少年日常生活息息相關。",
+            "interviewAngle": "透過社區共融、交通基建或文化傳承題材，展現同理心、公民意識與視野。",
+            "sampleQuestions": [
+              "這項社區或文化發展如何令城市更有溫度？年輕人可以扮演什麼角色？",
+              "Why is it important for young people to learn about local culture and serve the community?"
+            ],
+            "pros": "連繫不同世代與地域交流，保育珍貴文化記憶，同時提升市民生活便利度與歸屬感。",
+            "cons": "發展過程中須平衡保育與現代化需求，並確保長者及弱勢社群同樣受惠。",
+            "myView": "城市進步不單靠高樓大廈，更在於人與人之間的關懷及對自身文化根源的尊重。",
+            "actionReflection": "我期待參加學校義工服務與文化導賞活動，多關心身邊長者及鄰里需要。",
+            "keywords": [
+              "文化",
+              "博物館",
+              "故宮"
+            ]
+          }
+        ],
+        "china": [
+          {
+            "id": "dn-2026-12-13-1600-china-1",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 1,
+            "title": "航天科技集團攜全鏈條低空經濟成果亮相中國航展--經濟·科技--人民網",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-10",
+            "sourceName": "人民网财经",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HaDZXZE5lQ2FVeUd4b0xYOTZXQVRpbWFpZFdmMGVCdnFuRkY4X19kbUFDUjZGQzFhclVFZk5GcGNsdVEzOF83T2hBa2V6Sm9qdDE2Ym5zRHM2SHNwcWVUT29EaU1LUHFMa3Q3SXYxd0V1NjN1?oc=5",
+            "summary": "近期備受關注的中國焦點議題：「航天科技集團攜全鏈條低空經濟成果亮相中國航展--經濟·科技--人民網」，與科技與AI及青少年日常生活息息相關。",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "航天",
+              "科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-13-1600-china-2",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 2,
+            "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-13",
+            "sourceName": "BBC 中文",
+            "sourceUrl": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&at_campaign=rss",
+            "summary": "中國車的全球化，看似在重複四十多年前日本車的劇本，但面對的已是另一個時代。12月9日，美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至2042年。一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？",
+            "interviewAngle": "透過社區共融、交通基建或文化傳承題材，展現同理心、公民意識與視野。",
+            "sampleQuestions": [
+              "這項社區或文化發展如何令城市更有溫度？年輕人可以扮演什麼角色？",
+              "Why is it important for young people to learn about local culture and serve the community?"
+            ],
+            "pros": "連繫不同世代與地域交流，保育珍貴文化記憶，同時提升市民生活便利度與歸屬感。",
+            "cons": "發展過程中須平衡保育與現代化需求，並確保長者及弱勢社群同樣受惠。",
+            "myView": "城市進步不單靠高樓大廈，更在於人與人之間的關懷及對自身文化根源的尊重。",
+            "actionReflection": "我期待參加學校義工服務與文化導賞活動，多關心身邊長者及鄰里需要。",
+            "keywords": [
+              "社區與文化",
+              "中國",
+              "升中熱門"
+            ]
+          },
+          {
+            "id": "dn-2026-12-13-1600-china-3",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 3,
+            "title": "華為鴻蒙生態串連大灣區（方保僑）",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-11-23",
+            "sourceName": "EJ Tech",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYUp6VTg5TzBvX05vMW9YTnBaUDhZN2ZDaW9kZ0ktT2RYbHI3cmJ0eHF0eHVieE52aUY3WTd4dkx2b3N1cHk3cmpJbHhBRUJ3Z3dITERPSTRWLWQ1bzFNYlFTTTRGTnYzdUROczZ4Q044cml0WGdRbkloZm1TSjAtRXlDWElYMG5JV2Y2U2xYa2dfd05hX0laa3pLVlB6cks3UHpCV0JTQmlPMk9KN0xrV3VrbGlBQnVzMkQ2b3RTalNvODM1VnVrOXhUeFEwalprTjlrYURhN09TRWU3LXZ2WkI2ODY2SmpSUzBrZ2NmOU04UQ?oc=5",
+            "summary": "近期備受關注的中國焦點議題：「華為鴻蒙生態串連大灣區（方保僑）」，與環保與氣候及青少年日常生活息息相關。",
+            "interviewAngle": "環保與可持續發展是升中面試必考主題，重點在於將宏觀議題連結到個人日常行動。",
+            "sampleQuestions": [
+              "面對這項環保或生態議題，你認為小學生和學校可以怎樣出一分力？",
+              "What small eco-friendly habit can students practise every day to help protect our planet?"
+            ],
+            "pros": "減少資源浪費與碳排放，保護生態多樣性，讓城市與地球保持可持續發展。",
+            "cons": "部分綠色措施初期需要市民適應生活習慣改變，推行成本與配套亦需時間完善。",
+            "myView": "雖然起步時需要一點適應與耐性，但為了下一代的居住環境，這是非常值得支持的方向。",
+            "actionReflection": "我會堅持自備水樽與餐具、珍惜食物不浪費，並鼓勵家人一起實踐垃圾分類。",
+            "keywords": [
+              "生態",
+              "大灣區"
+            ]
+          }
+        ],
+        "world": [
+          {
+            "id": "dn-2026-12-13-1600-world-1",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 1,
+            "title": "【文匯面對面】中美非零和博弈 科技創新可雙贏 產業數碼轉型專家接受本報專訪 暢談兩國芯片AI等前景",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-13",
+            "sourceName": "香港文匯報",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PMFY1X1hYbV9MeHFudHJoM2dYV0t3ZkxMaDg4blVkaDZ0VkxRUU9CV3hXMGo3aElQRVJfU1hRakZvMFNaMFVFNElHRXNsOFJ5MUwxZkZtank4LUM3RzYyRFdiaDZzZWF1M1JXcERnZXZYczdJQUpR?oc=5",
+            "summary": "近期備受關注的世界焦點議題：「【文匯面對面】中美非零和博弈 科技創新可雙贏 產業數碼轉型專家接受本報專訪 暢談兩國芯片AI等前景」，與科技與AI及青少年日常生活息息相關。",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "數碼",
+              "科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-13-1600-world-2",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 2,
+            "title": "謝鋒稱習近平年內二度訪美實現中美關係歷史性「大年」圓滿收官",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-13",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881344-20261213.htm",
+            "summary": "中國駐美國大使謝鋒在人民日報發表署名文章，指出中美元首將在邁阿密書寫兩國交往的又一時代新篇，要沿著兩國元首指明的方向，不斷推動中美建設性戰略穩定關係取得新進展。 文章題為《不斷推動中美建設性戰略穩定關係取得新進展》。謝鋒在文中說，國家主席習近平應美國總統特朗普邀請，今日至星期四赴美國邁阿密出席…",
+            "interviewAngle": "環保與可持續發展是升中面試必考主題，重點在於將宏觀議題連結到個人日常行動。",
+            "sampleQuestions": [
+              "面對這項環保或生態議題，你認為小學生和學校可以怎樣出一分力？",
+              "What small eco-friendly habit can students practise every day to help protect our planet?"
+            ],
+            "pros": "減少資源浪費與碳排放，保護生態多樣性，讓城市與地球保持可持續發展。",
+            "cons": "部分綠色措施初期需要市民適應生活習慣改變，推行成本與配套亦需時間完善。",
+            "myView": "雖然起步時需要一點適應與耐性，但為了下一代的居住環境，這是非常值得支持的方向。",
+            "actionReflection": "我會堅持自備水樽與餐具、珍惜食物不浪費，並鼓勵家人一起實踐垃圾分類。",
+            "keywords": [
+              "可持續",
+              "歷史"
+            ]
+          },
+          {
+            "id": "dn-2026-12-13-1600-world-3",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 3,
+            "title": "世卫组织：高收入国家人均公共卫生支出是低收入国家的300多倍",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-12-11",
+            "sourceName": "联合国新闻 - 全球视野, 常人故事",
+            "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143345",
+            "summary": "世界卫生组织最新报告指出，全球公共卫生资金差距持续扩大，正危及全民健康覆盖的进程。2024年，高收入国家政府人均卫生支出平均为2814美元，而低收入国家仅为9美元，两者相差超过300倍。",
+            "interviewAngle": "中學重視抗逆力與身心健康管理，考官會留意同學如何舒緩壓力與關顧情緒。",
+            "sampleQuestions": [
+              "在面對學業壓力或轉變時，你認為保持運動和身心健康有什麼重要性？",
+              "How do you balance busy schoolwork with physical exercise and rest?"
+            ],
+            "pros": "強健體魄並釋放學習壓力，促進同儕交流與團隊精神，令專注力更持久。",
+            "cons": "部分青少年可能因沉迷電子屏幕或功課繁重而忽略睡眠及恆常運動。",
+            "myView": "身心健康是一切學習的基礎，有充足休息與運動，思考才會更清晰有活力。",
+            "actionReflection": "我會每天安排適量運動與遠望休息時間，遇到壓力時主動與父母或師長分享。",
+            "keywords": [
+              "身心健康",
+              "世界",
+              "升中熱門"
+            ]
+          }
+        ],
+        "ai": [
+          {
+            "id": "dn-2026-12-13-1600-ai-1",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 1,
+            "title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-13",
+            "sourceName": "TechNews 編輯台",
+            "sourceUrl": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
+            "summary": "美國團隊開發出一套人工智慧（AI）模型，只需分析腹部 3D 外型，就能估算內臟脂肪，並預測心臟衰竭、慢性腎臟病 […]",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "人工智慧",
+              "智慧"
+            ]
+          },
+          {
+            "id": "dn-2026-12-13-1600-ai-2",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 2,
+            "title": "鴻海揭醫療模型布局，「把名醫的腦袋變成 AI！」拚三年內完成系列取證",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-12-13",
+            "sourceName": "遠見雜誌",
+            "sourceUrl": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/",
+            "summary": "「最好的診斷是在名醫的腦袋中，最好的臨床經驗是在老師傅的傳承。」姜志雄 12 月 3 日出席第五屆台灣數位健康 […]",
+            "interviewAngle": "中學重視抗逆力與身心健康管理，考官會留意同學如何舒緩壓力與關顧情緒。",
+            "sampleQuestions": [
+              "在面對學業壓力或轉變時，你認為保持運動和身心健康有什麼重要性？",
+              "How do you balance busy schoolwork with physical exercise and rest?"
+            ],
+            "pros": "強健體魄並釋放學習壓力，促進同儕交流與團隊精神，令專注力更持久。",
+            "cons": "部分青少年可能因沉迷電子屏幕或功課繁重而忽略睡眠及恆常運動。",
+            "myView": "身心健康是一切學習的基礎，有充足休息與運動，思考才會更清晰有活力。",
+            "actionReflection": "我會每天安排適量運動與遠望休息時間，遇到壓力時主動與父母或師長分享。",
+            "keywords": [
+              "AI",
+              "老師",
+              "健康"
+            ]
+          },
+          {
+            "id": "dn-2026-12-13-1600-ai-3",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 3,
+            "title": "科技｜馬斯克料兩三年內AI代理Token用量達人類千倍 成算力需求主力",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-11",
+            "sourceName": "Yahoo 財經",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPSTBvVWJPSmdXbWYtdVFROVFWdlFocmRVcFZlbE9LWENfenNENEdIaXJneW0zdVlLZXo5dER5NHVXMUVqbzB1SVM4TzBkWUoyejFUZ1NWMG5fVmFwY1MwSFNMWkEzLWhkUENfTUZXQnV2TXZhRXRTa1BMcVZGQ3oxZ2EySzJiTUxBRi1pUFFXUERIS1NWX2tWeVk5YXF3dHdjZzF5aXZGRHBYNHdIaWhmTU1xSlRsaVlCV2dsYVgzakhqVTRQeDYyYWtFY3dlcHpPeFFja1M4ZzhkQkhVVV9wM0d2ZzAxazNXWS1nR29YTzYtR3dDc29fRk5uYUNCXzJvTUVZaUxOOHlUcjFyR2RiOU5HSngwUmV2QXRIb3M2RkFyNUtkck5MRmVkU3VHRm1qOHF2cHg2WE9BdWdMUWhNT24zV1RVTkhZSU9ma1JZSEpqVDFnMVBLa3lVWGxGQ0JMYnZZWDUtVXFSVTJCZUUwQklEMzFTZk1XTHRiWjgxV21LSFVmdGt5a1JrcU90VGZQN0ZJVTJ4Q1h3VXlCSm0tcmN3?oc=5",
+            "summary": "近期備受關注的人工智能焦點議題：「科技｜馬斯克料兩三年內AI代理Token用量達人類千倍 成算力需求主力」，與科技與AI及青少年日常生活息息相關。",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "算力",
+              "科技"
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-13-0800",
       "date": "2026-12-13",
