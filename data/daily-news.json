@@ -8,10 +8,338 @@
   ],
   "maxHotEditions": 21,
   "maxArticleAgeDays": 60,
-  "totalRetainedEditions": 15,
-  "updatedAt": "2026-12-14T00:37:32.003Z",
+  "totalRetainedEditions": 16,
+  "updatedAt": "2026-12-14T10:04:51.024Z",
   "generator": "rss+template",
   "editions": [
+    {
+      "id": "2026-12-14-1600",
+      "date": "2026-12-14",
+      "slot": "16:00",
+      "releaseTimeHKT": "16:00",
+      "releaseAtHKT": "2026-12-14T16:00:00+08:00",
+      "generatedAt": "2026-12-14T10:04:51.024Z",
+      "sourceMode": "live",
+      "regions": {
+        "hk": [
+          {
+            "id": "dn-2026-12-14-1600-hk-1",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 1,
+            "title": "【樂齡科技博覽暨高峰會 GIES 2026】12月17至20日約定你 免費入場 探索樂齡科技新趨勢 年度樂齡科技盛事隆重揭幕，第十屆樂齡科技博覽暨高峰會將於2026年12月17至20日（星期四至日）一連四天在香港會議展覽中心舉行。此盛事由香港特區政府與社聯合辦，香港科技園公司協辦，雲集超過270個參展單位，展出1,000款來自本港、中國內地和全球各地的樂齡科技產品及應用方案。博覽分設「居家自用」及「機構、院舍專用」兩大分區，方便不同需要的入場人士參觀合適的產品，親身體驗科技如何支援使用者日常生活，了解樂齡科技發展的新趨勢。 博覽內容精彩豐富，適逢博覽十周年，特設四大特色主題館「前沿科技館」、「樂齡生活公園」、「照護食港灣」及「多元腦袋 共創多樣未來」，並連同香港科技園公司展館多間創科企業，分別聚焦前沿科技與服務創新、健康老齡化與共融社區、照護食、腦神經多元等熱門議題，透過模擬場景及互動體驗，呈現樂齡科技如何回應長者、殘疾人士、照顧者及業界的不同需要，支援日常生活與照顧服務，提升使用者的生活質素和福祉。博覽同時設有連串精彩活動，包括專題講座、樂齡科技花生Show、機械人見面會及「照護食」試食等。 值得一提，樂齡科技博覽是全港最大型樂齡科技公眾教育活動，免費入場，歡迎預先登記！為方便在職照顧者到場參觀，今年大會更將星期四及星期五的閉館時間延長至晚上七時。誠邀大家到場近距離體驗創新科技方案，親身體驗科技如何為不同需要人士帶來更貼心的支援，提升生活質素！ 【樂齡科技博覽暨高峰會2026】 日期︰2026年12月17至20日（星期四至星期日） 地點：灣仔香港會議展覽中心 展覽廳1A-C 開放時間： 12月17日（四）上午11:00 –下午7:00 12月18日（五）上午10:00 –下午7:00 12月19日（六）上午10:00 –下午6:00 12月20日（日）上午10:00 –下午5:00（最後入場時間為每日閉館前30分鐘） 【免費入場 歡迎預先登記】 活動網站：https://gies.hk/ 預先登記：https://gies.hk/pre-registration ==================== 【GIES焦點】 · 設兩大分區「居家自用」及「機構、院舍專用」︰適合不同需要的入場人士 · 四大特色主題館︰ 1. 「前沿科技館」 2. 「樂齡生",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-14",
+            "sourceName": "Facebook",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMitAZBVV95cUxPUTFPQmJ0bTc2NW5YTnp1SWgwZXQxTmlPT2MtWnBheDdyenNFRHZId2JVd3lPY1JBeHpxM0ZfdFBMQV9CNkF1WGpOUzJ5bWJDM0JpUVhlUC1VMXpsVTJQSGxKTG16NHhkUUZXQ1FiLXVySEtCWEpHbjl2LW5WNEJjLWlCcE92NW5uVFhydWlfaHpKVnZXOHRXVkEwaUlnNndnczROWmJVWU04QXBrS2swVmtfcm1NRjFvakRWbmtkNDFQQk1lUHpQZGxHcE9wS3N1WV9FQmRPOUxFRjA1eW1QZ3EzY3pIZlkzUFdIMnJkYW5Rdk42QlVsTFBicWxmZFNpMU55a2tVNGhma1RBV2lMOEJrQlZhYkFNT01qS0QzMER5MldnNTB5NzBpUVA2enUyLXVhV3U3T0hNQ180c0RiQmhvSGZqMzlxU2xLRmhVeDVOOURHcllXZDhpNlBvdVlyYzUzbTZRNXZkaEc3d3Q5TTk5UVpmZ0p5ZVVZSzNpN3BZdkFLQU1BRmlyRExqdjFRcGtxd3N4eXBtNnN5TkZxTkFDS09pOEUyYlJzVlQ0Q19xU3FjSDQzQmt4QXowOXY5Vk11eFJkMkZ6WTNxWFBXdmctcEVYXzNPNG1McGZMcFo2SmZjWGJDNUdCTVhBR1RWem8tYUNIZjhZU193U003QUhzM2ctcEtDakcxSXVxTldZdVI5czNEZ0pTRDJfVFByTnl2RWFPd3pzbG9NQzRSNC1MNWQ3c3h4RkZ4cUNlYmwtcW5JVWtha0Y1cWtwSEcwb3RrLWZTZXdCczBiNkVNNFRtbW0xUTBFdjVIb0JxOWI3NlVvZkJETG45QmpRTTdGNThDMTNBYXNNVktyOFV2REtRVXpJTFAyM3JEWE1OTE81MFlwNDNfdnpydHJ0b01EWEdSQzRjTEN4LWxBQkdvNG8yaklwSTRTcnFrWUJMcFBLbkJuYTlNUmsza1dzM0J6Tkd4MnRvOWlZZEZ5Ym5RM3RKdHh1aE5WTlFybmJlaklDd3NqWllGTXBsdmVXVWZvMFlHbTZ6c1RVbmVIa2pwdDhlYkJjRkNibWVub0VrXzRDd2I1?oc=5",
+            "summary": "近期備受關注的香港焦點議題：「【樂齡科技博覽暨高峰會 GIES 2026】12月17至20日約定你 免費入場 探索樂齡科技新趨勢 年度樂齡科技盛事隆重揭幕，第十屆樂齡科技博覽暨高峰會將於2026年12月17至20日（星期四至日）一連四天在香港會議展覽中心舉行。此盛事由香港特區政府與社聯合辦，香…",
+            "interviewAngle": "透過社區共融、交通基建或文化傳承題材，展現同理心、公民意識與視野。",
+            "sampleQuestions": [
+              "這項社區或文化發展如何令城市更有溫度？年輕人可以扮演什麼角色？",
+              "Why is it important for young people to learn about local culture and serve the community?"
+            ],
+            "pros": "連繫不同世代與地域交流，保育珍貴文化記憶，同時提升市民生活便利度與歸屬感。",
+            "cons": "發展過程中須平衡保育與現代化需求，並確保長者及弱勢社群同樣受惠。",
+            "myView": "城市進步不單靠高樓大廈，更在於人與人之間的關懷及對自身文化根源的尊重。",
+            "actionReflection": "我期待參加學校義工服務與文化導賞活動，多關心身邊長者及鄰里需要。",
+            "keywords": [
+              "機械人",
+              "創科",
+              "科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-1600-hk-2",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 2,
+            "title": "孫東：新開設人工智能專員既要戰略部署亦要統籌繁瑣工作",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-14",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881476-20261214.htm",
+            "summary": "立法會一個委員會討論開設人工智能專員及前沿科技專組組長職位，創新科技及工業局孫東表示， 人工智能專員專責推動「AI+」產業轉型、加快AI在政府及公共服務中的應用、完善算力及數據基礎設施、支援中小企數碼轉型，以及加強AI人才培訓和風險治理，亦會配合政府上月公布的18項強化網絡安全措施，確保安全應…",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "人工智能",
+              "算力"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-1600-hk-3",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 3,
+            "title": "葉玉如續任科大校長五年 校董會讚揚葉玉如高瞻遠矚帶領大學向前",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-14",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881429-20261214.htm",
+            "summary": "香港科技大學校董會宣布，現任校長葉玉如獲續任五年，新任期將於2027年10月19日生效，至2032年10月18日。 科大校董會主席沈向洋宣布這項任命，讚揚葉玉如任內憑藉卓越的領導才能及高瞻遠矚的視野，帶領大學持續向前發展，在其任內推動多項重要成果，為科大的長遠發展奠定堅實基礎。他同時高度肯定葉…",
+            "interviewAngle": "教育類新聞最能展現同學的學習熱情、跨科探索精神及個人成長反思。",
+            "sampleQuestions": [
+              "如果這項教育或校園新措施在你的中學推行，你最期待參與哪部分？為什麼？",
+              "What kind of school activity helps students grow best outside regular textbooks?"
+            ],
+            "pros": "打破傳統課本限制，培養自主學習、團隊協作及解難能力，讓學習更貼近生活。",
+            "cons": "若活動或功課安排過多，可能增加學生時間管理壓力，需注意學習與休息平衡。",
+            "myView": "我很認同讓學生在實踐中學習的理念，因為親身體驗往往比單純背誦更深刻。",
+            "actionReflection": "升中後我會主動訂立時間表，積極參與課外閱讀與學會活動，發掘個人潛能。",
+            "keywords": [
+              "科技",
+              "教育",
+              "學校"
+            ]
+          }
+        ],
+        "china": [
+          {
+            "id": "dn-2026-12-14-1600-china-1",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 1,
+            "title": "野村:美國晶片出口管制加速自主研發進程 料中國AI投資未見頂",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-14",
+            "sourceName": "AAstocks",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YZlJxendWMm51YVNYS05Samw5VDRWVHN0NGhIczN0QTZLNnZnUm1hZmFyd21Ha3BuenBFUlVwc1JKQTVTaDJvM0xQcTcyS2k4MG1nT3JmRWRmUy12MnozS1MtQzloSUlCcnA2amRwVlBrQ1U?oc=5",
+            "summary": "近期備受關注的中國焦點議題：「野村:美國晶片出口管制加速自主研發進程 料中國AI投資未見頂」，與科技與AI及青少年日常生活息息相關。",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "晶片"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-1600-china-2",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 2,
+            "title": "內地促進閱讀文化部門合推措施助實體書店營運 經營者稱有幫助",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-14",
+            "sourceName": "香港電台新聞網",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ET0JkVURrVF8wZWE1SThnX01IRjBGeFFpNEF3WktDX182Qk93a0lnTXJ3Tk02TEZ4eERwc3Vsdy1UbnFnWlF2UVk2QXlEeGFVS3Q1Wkc5MFlXVDEyclM2X0ttZjEtLVpFUGZVSVhpTQ?oc=5",
+            "summary": "近期備受關注的中國焦點議題：「內地促進閱讀文化部門合推措施助實體書店營運 經營者稱有幫助」，與教育與成長及青少年日常生活息息相關。",
+            "interviewAngle": "教育類新聞最能展現同學的學習熱情、跨科探索精神及個人成長反思。",
+            "sampleQuestions": [
+              "如果這項教育或校園新措施在你的中學推行，你最期待參與哪部分？為什麼？",
+              "What kind of school activity helps students grow best outside regular textbooks?"
+            ],
+            "pros": "打破傳統課本限制，培養自主學習、團隊協作及解難能力，讓學習更貼近生活。",
+            "cons": "若活動或功課安排過多，可能增加學生時間管理壓力，需注意學習與休息平衡。",
+            "myView": "我很認同讓學生在實踐中學習的理念，因為親身體驗往往比單純背誦更深刻。",
+            "actionReflection": "升中後我會主動訂立時間表，積極參與課外閱讀與學會活動，發掘個人潛能。",
+            "keywords": [
+              "閱讀",
+              "文化"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-1600-china-3",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 3,
+            "title": "廣東體博會規模創歷屆新高- 體育",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-12-09",
+            "sourceName": "香港文匯報",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wMlpETnhtSG5XaTJqdnd0RUplQXVwdFU4T09zeExEMGIxY1RISXc1QXJsY3lCQ3BnZjZ2X1RNcjlnYmdwTTNzZm5ZNTlDNGtLdmw5dHg4RUVBUVFHaGRXWVlkRWdZazJxdVcwQzRad3ZEb3hyR0Nj?oc=5",
+            "summary": "近期備受關注的中國焦點議題：「廣東體博會規模創歷屆新高- 體育」，與身心健康及青少年日常生活息息相關。",
+            "interviewAngle": "中學重視抗逆力與身心健康管理，考官會留意同學如何舒緩壓力與關顧情緒。",
+            "sampleQuestions": [
+              "在面對學業壓力或轉變時，你認為保持運動和身心健康有什麼重要性？",
+              "How do you balance busy schoolwork with physical exercise and rest?"
+            ],
+            "pros": "強健體魄並釋放學習壓力，促進同儕交流與團隊精神，令專注力更持久。",
+            "cons": "部分青少年可能因沉迷電子屏幕或功課繁重而忽略睡眠及恆常運動。",
+            "myView": "身心健康是一切學習的基礎，有充足休息與運動，思考才會更清晰有活力。",
+            "actionReflection": "我會每天安排適量運動與遠望休息時間，遇到壓力時主動與父母或師長分享。",
+            "keywords": [
+              "身心健康",
+              "中國",
+              "升中熱門"
+            ]
+          }
+        ],
+        "world": [
+          {
+            "id": "dn-2026-12-14-1600-world-1",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 1,
+            "title": "從DeepSeek的IPO傳聞，看全球AI基座大模型的資本化野望",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-11",
+            "sourceName": "財華網",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FYXhTTF9YMzJRR0VBbUdqSVQtdnBjekxULVJDOGppUFA5dmV2SV9BckpFNnF4c3dhRHBtdWxxX2FDbXVPencxZm9ad2RHUXB6SmZEb0xkWjRsejgxTllaenBQc21JaGlneTh4ZWVMOVY2M09uNmNRRg?oc=5",
+            "summary": "近期備受關注的世界焦點議題：「從DeepSeek的IPO傳聞，看全球AI基座大模型的資本化野望」，與科技與AI及青少年日常生活息息相關。",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "DeepSeek",
+              "大模型"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-1600-world-2",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 2,
+            "title": "外交部指東海岸鐵路順利建成通車是馬來西亞交通發展史上新里程碑",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-14",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881479-20261214.htm",
+            "summary": "馬來西亞東海岸鐵路項目早前舉行營運啟動儀式。在北京，外交部發言人郭嘉昆表示，東海岸鐵路是中國與馬來西亞高質量共建「一帶一路」的旗艦項目，順利建成通車是馬來西亞交通發展史上新的里程碑，亦是中馬全方位高質量合作的又一個重要象徵，將為馬來西亞可持續發展注入新動能，有力促進地區互聯互通和區域經濟一體化…",
+            "interviewAngle": "環保與可持續發展是升中面試必考主題，重點在於將宏觀議題連結到個人日常行動。",
+            "sampleQuestions": [
+              "面對這項環保或生態議題，你認為小學生和學校可以怎樣出一分力？",
+              "What small eco-friendly habit can students practise every day to help protect our planet?"
+            ],
+            "pros": "減少資源浪費與碳排放，保護生態多樣性，讓城市與地球保持可持續發展。",
+            "cons": "部分綠色措施初期需要市民適應生活習慣改變，推行成本與配套亦需時間完善。",
+            "myView": "雖然起步時需要一點適應與耐性，但為了下一代的居住環境，這是非常值得支持的方向。",
+            "actionReflection": "我會堅持自備水樽與餐具、珍惜食物不浪費，並鼓勵家人一起實踐垃圾分類。",
+            "keywords": [
+              "可持續",
+              "交通"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-1600-world-3",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 3,
+            "title": "習近平：歐盟「去風險」不應減合作 多元化不應「去中國化」",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-12-14",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881420-20261214.htm",
+            "summary": "國家主席習近平在邁阿密出席二十國集團峰會期間，會見歐洲理事會主席科斯塔和歐盟委員會主席馮德萊恩。 習近平指出，中歐合作大於競爭、共識大於分歧，一時的困難和矛盾不會阻礙中歐關係向前發展大勢。 習近平說，中國不是歐洲所面臨問題的製造者，而是可以幫助歐洲解決問題、應對挑戰的同路人。歐盟「去風險」不應…",
+            "interviewAngle": "中學重視抗逆力與身心健康管理，考官會留意同學如何舒緩壓力與關顧情緒。",
+            "sampleQuestions": [
+              "在面對學業壓力或轉變時，你認為保持運動和身心健康有什麼重要性？",
+              "How do you balance busy schoolwork with physical exercise and rest?"
+            ],
+            "pros": "強健體魄並釋放學習壓力，促進同儕交流與團隊精神，令專注力更持久。",
+            "cons": "部分青少年可能因沉迷電子屏幕或功課繁重而忽略睡眠及恆常運動。",
+            "myView": "身心健康是一切學習的基礎，有充足休息與運動，思考才會更清晰有活力。",
+            "actionReflection": "我會每天安排適量運動與遠望休息時間，遇到壓力時主動與父母或師長分享。",
+            "keywords": [
+              "身心健康",
+              "世界",
+              "升中熱門"
+            ]
+          }
+        ],
+        "ai": [
+          {
+            "id": "dn-2026-12-14-1600-ai-1",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 1,
+            "title": "AI 支出飆、網路泡沫重演？美銀存疑：差異在獲利",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-14",
+            "sourceName": "MoneyDJ",
+            "sourceUrl": "https://finance.technews.tw/2026/12/14/bofa-sees-real-earnings-supporting-ai-stocks/",
+            "summary": "美國科技巨擘大舉投資人工智慧（AI），2027 年資本支出有望突破 1 兆美元，超越標準普爾 500 指數其餘 […]",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "人工智慧",
+              "科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-1600-ai-2",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 2,
+            "title": "AI時代 教育應如何改變？ 學生要有思維 懂得用AI而非被AI利用",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-11-28",
+            "sourceName": "香港學校網",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQdjFzTkxJNUJUZXZoM2N4YWJ2RHJSang2REptWEhYd1h1SElqdXlPODhtSFFsTG54cUNWVWZwclV1MnNOTXpYWm5BZDlvT1h6QU93SGh1UTU0NG1ZTnczaWxPZkpTQ2RLVGRickFYdXRabWR5YkVoMDBPay1pOUItUVB1bzZlS19JUjVEYm1tNUxJcUFEWW1PTGtYYjh3cUtWdTkyMXo3Z3VaaUoyZkJzbmFabGpjLTRBa2hlQkh5emNwZHRUMU55NHBrYzlsVEtLMnV3UUpCZ2xfVHRLcUJLdGhhdnMwT2xQUkp3T245OFZNQk9ENk84TDVsS2tOLXVKa25RNmxSc3hRNXpLTEVxeUkyUGhmU2M2S1VLNWFfODQ5NjZ4R0I3Y3JGVEhFZEEyVTJhSl9ROGM3dUktTmZfZmJn?oc=5",
+            "summary": "近期備受關注的人工智能焦點議題：「AI時代 教育應如何改變？ 學生要有思維 懂得用AI而非被AI利用」，與教育與成長及青少年日常生活息息相關。",
+            "interviewAngle": "教育類新聞最能展現同學的學習熱情、跨科探索精神及個人成長反思。",
+            "sampleQuestions": [
+              "如果這項教育或校園新措施在你的中學推行，你最期待參與哪部分？為什麼？",
+              "What kind of school activity helps students grow best outside regular textbooks?"
+            ],
+            "pros": "打破傳統課本限制，培養自主學習、團隊協作及解難能力，讓學習更貼近生活。",
+            "cons": "若活動或功課安排過多，可能增加學生時間管理壓力，需注意學習與休息平衡。",
+            "myView": "我很認同讓學生在實踐中學習的理念，因為親身體驗往往比單純背誦更深刻。",
+            "actionReflection": "升中後我會主動訂立時間表，積極參與課外閱讀與學會活動，發掘個人潛能。",
+            "keywords": [
+              "AI",
+              "教育",
+              "學生"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-1600-ai-3",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 3,
+            "title": "Google Gemini 智能眼鏡外媒實測 不用拿手機但 AI 有時插嘴",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-14",
+            "sourceName": "森焱",
+            "sourceUrl": "https://unwire.hk/2026/12/14/google-gemini-intelligent-eyewear-hands-free-review/ai/?utm_source=rss&utm_medium=rss&utm_campaign=google-gemini-intelligent-eyewear-hands-free-review",
+            "summary": "Google Gemini 智能眼鏡 Intelligent Eyewear 已開售，外媒實測發現，不用拿出手 […]",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "Gemini",
+              "手機"
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-14-0800",
       "date": "2026-12-14",
