@@ -8,10 +8,339 @@
   ],
   "maxHotEditions": 21,
   "maxArticleAgeDays": 60,
-  "totalRetainedEditions": 14,
-  "updatedAt": "2026-12-13T16:40:48.345Z",
+  "totalRetainedEditions": 15,
+  "updatedAt": "2026-12-14T00:37:32.003Z",
   "generator": "rss+template",
   "editions": [
+    {
+      "id": "2026-12-14-0800",
+      "date": "2026-12-14",
+      "slot": "08:00",
+      "releaseTimeHKT": "08:00",
+      "releaseAtHKT": "2026-12-14T08:00:00+08:00",
+      "generatedAt": "2026-12-14T00:37:32.003Z",
+      "sourceMode": "live",
+      "regions": {
+        "hk": [
+          {
+            "id": "dn-2026-12-14-0800-hk-1",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 1,
+            "title": "香港科技園「全民AI」普惠計劃匯聚業界與生態圈力量開拓青年創科多元出路- 資訊",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-11-23",
+            "sourceName": "大公文匯網",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tYi1JdnlBVDlFaUkwOGZwSzRPNlBZcTBoOUxwUWhjdUxsME9nUElfVnpDMDJ2T28yT01ReEFVWnhpTVItZ0R6dnlXTVJ4TVFSajU5OU9xd3JWalNhc2F2QXJuOEhFclEyaHZGdTh0QzU?oc=5",
+            "summary": "近期備受關注的香港焦點議題：「香港科技園「全民AI」普惠計劃匯聚業界與生態圈力量開拓青年創科多元出路- 資訊」，與科技與AI及青少年日常生活息息相關。",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "創科",
+              "科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-0800-hk-2",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 2,
+            "title": "第六屆香港創科展接受報名首邀內地及亞太學生參展促進跨地域創科交流- 教育科研",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-11-23",
+            "sourceName": "香港文匯報",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NS1VVZEFvQzBoQXZFR0JrMWZzZVFmcldsYlJhZFA0elpZN3JPenZGREZhUW16Y0prQTRsOWF0WmNqaW1relhRSEwyYkFLaFlvT2N0OU9GMi01dllPUnFHbVFUeU9Gci1LUHJaVnBqdE11TUpIWEpN?oc=5",
+            "summary": "近期備受關注的香港焦點議題：「第六屆香港創科展接受報名首邀內地及亞太學生參展促進跨地域創科交流- 教育科研」，與教育與成長及青少年日常生活息息相關。",
+            "interviewAngle": "教育類新聞最能展現同學的學習熱情、跨科探索精神及個人成長反思。",
+            "sampleQuestions": [
+              "如果這項教育或校園新措施在你的中學推行，你最期待參與哪部分？為什麼？",
+              "What kind of school activity helps students grow best outside regular textbooks?"
+            ],
+            "pros": "打破傳統課本限制，培養自主學習、團隊協作及解難能力，讓學習更貼近生活。",
+            "cons": "若活動或功課安排過多，可能增加學生時間管理壓力，需注意學習與休息平衡。",
+            "myView": "我很認同讓學生在實踐中學習的理念，因為親身體驗往往比單純背誦更深刻。",
+            "actionReflection": "升中後我會主動訂立時間表，積極參與課外閱讀與學會活動，發掘個人潛能。",
+            "keywords": [
+              "創科",
+              "教育",
+              "學生"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-0800-hk-3",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 3,
+            "title": "三專營巴士營辦商加價申請獲批",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-08",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261208/20261208_150819_145.html",
+            "summary": "行政長官會同行政會議今日批准九巴、城巴和新大嶼山巴士分別加價7.3%、9%和8.5%，下月3日實施。龍運巴士的加價申請則被否決。專營巴士票價調整安排將維持不變，並更新生產力因素以反映市場變化。 新票價生效後，99.9%通勤路線的每程加幅為兩元或以下，逾九成通勤路線的每程加幅為一元或以下。適用於…",
+            "interviewAngle": "透過社區共融、交通基建或文化傳承題材，展現同理心、公民意識與視野。",
+            "sampleQuestions": [
+              "這項社區或文化發展如何令城市更有溫度？年輕人可以扮演什麼角色？",
+              "Why is it important for young people to learn about local culture and serve the community?"
+            ],
+            "pros": "連繫不同世代與地域交流，保育珍貴文化記憶，同時提升市民生活便利度與歸屬感。",
+            "cons": "發展過程中須平衡保育與現代化需求，並確保長者及弱勢社群同樣受惠。",
+            "myView": "城市進步不單靠高樓大廈，更在於人與人之間的關懷及對自身文化根源的尊重。",
+            "actionReflection": "我期待參加學校義工服務與文化導賞活動，多關心身邊長者及鄰里需要。",
+            "keywords": [
+              "可持續",
+              "長者",
+              "交通"
+            ]
+          }
+        ],
+        "china": [
+          {
+            "id": "dn-2026-12-14-0800-china-1",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 1,
+            "title": "珠海航展｜中國與哈薩克斯坦航天合作新突破首購中國通信衛星- 兩岸",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-08",
+            "sourceName": "dotdotnews",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oQjFjZjdtUFlQTWtUTk1RMWhXNkd6Z2gwdzRQVGRxeTVIUE9zRUFOZF95MGNPLXFCbDhGR0RLS2NBS0RXU0txVjdoOHpFdnlDNzRqUkxFT25WVDFBN2JxeWtMUU5Vc2ZnaUowb0dQX1dQbE5sQ2FHbHZn?oc=5",
+            "summary": "近期備受關注的中國焦點議題：「珠海航展｜中國與哈薩克斯坦航天合作新突破首購中國通信衛星- 兩岸」，與科技與AI及青少年日常生活息息相關。",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "航天",
+              "衛星"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-0800-china-2",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 2,
+            "title": "香港2027/28學年內地高等教育展在會展中心舉行",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-05",
+            "sourceName": "hkcna.hk",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lV3ZEX3ZiNnNwNDIweUNUWTVZSlBPUktBbGhRcnZTRVpOSVhtWU4xQ1FHZGR3NWlxX25XTmZadUU3UkRsR09GTjZLV0RQRkx2Nk9hRThySzlyRU9fUkE0MDVMd0J4WFVtZXFDbXc1SQ?oc=5",
+            "summary": "近期備受關注的中國焦點議題：「香港2027/28學年內地高等教育展在會展中心舉行」，與教育與成長及青少年日常生活息息相關。",
+            "interviewAngle": "教育類新聞最能展現同學的學習熱情、跨科探索精神及個人成長反思。",
+            "sampleQuestions": [
+              "如果這項教育或校園新措施在你的中學推行，你最期待參與哪部分？為什麼？",
+              "What kind of school activity helps students grow best outside regular textbooks?"
+            ],
+            "pros": "打破傳統課本限制，培養自主學習、團隊協作及解難能力，讓學習更貼近生活。",
+            "cons": "若活動或功課安排過多，可能增加學生時間管理壓力，需注意學習與休息平衡。",
+            "myView": "我很認同讓學生在實踐中學習的理念，因為親身體驗往往比單純背誦更深刻。",
+            "actionReflection": "升中後我會主動訂立時間表，積極參與課外閱讀與學會活動，發掘個人潛能。",
+            "keywords": [
+              "教育與成長",
+              "中國",
+              "升中熱門"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-0800-china-3",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 3,
+            "title": "灣區熱搜：披肩魚燈歌舞瓷器 款待APEC國際級來賓 延續熱度 廣東非遺謀產業化 - 20261209 - 港聞",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-10",
+            "sourceName": "明報新聞網",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMijgRBVV95cUxOaHg0NDVrdDc0VU9wU2FZbE5TWHB0akR2eEx4WUZNWFdxcHB5RS1uNnR3Z2pBR3FZZ0I1Zjh2Uk5VVkZkN0xpeHQ1THVfc1dqbmJWUU5DazdKLUh5Y0hsMTRYQUVqLW9uUTZScGlvd2xOck91aHdTNDJLZlZuZkZDelgxUG9TLWpEanFMcXlpMTFERkNqVG55ZEFuQ3Rva2hXcEk1M25HRWF4SjV0amFFZF9Ndms2by1GWUMxZFpiSUVLcG5iTDVLNmlDU3RmbFN4Ukc5WVlvMXNXXzNwY3hVdGpZTFd1TEdGOGxjb2xHQ3hsNXFHOVBpM3YzV1VEODFOeXcxTUMwcENlOUM4RUE3VzhQMmpJRGhrYjc0cXJvT1B1bm10bUNqSHp6eFk3LWV0OFR2Ujh2VmhCM19OMzJCazdabEVGb05qQ3h1b1RQb29JZEVmV3lTRXROLWJNQVRQNjBJVnQyTnZLRFdMTndDTHRuazhoSHpod0U3SUJCVVUwcGFuVTVTYnlHa0hlU3BQT1JtRmcxMUkxakZLb2pEa2lLWFlCYWpra2tQaHBFa2ZiaGJITGJEWS1ZWTFxRnJxT2lVenljWDVweVl6YURVQTkxcGpIZV9wRXhMSnQxNmc3UkpCMm0zekNfeUROMHVoeTVIWllwel9kckZaUklqMFcwQ2FwYVQ4aURHX1lB?oc=5",
+            "summary": "近期備受關注的中國焦點議題：「灣區熱搜：披肩魚燈歌舞瓷器 款待APEC國際級來賓 延續熱度 廣東非遺謀產業化 - 20261209 - 港聞」，與社區與文化及青少年日常生活息息相關。",
+            "interviewAngle": "透過社區共融、交通基建或文化傳承題材，展現同理心、公民意識與視野。",
+            "sampleQuestions": [
+              "這項社區或文化發展如何令城市更有溫度？年輕人可以扮演什麼角色？",
+              "Why is it important for young people to learn about local culture and serve the community?"
+            ],
+            "pros": "連繫不同世代與地域交流，保育珍貴文化記憶，同時提升市民生活便利度與歸屬感。",
+            "cons": "發展過程中須平衡保育與現代化需求，並確保長者及弱勢社群同樣受惠。",
+            "myView": "城市進步不單靠高樓大廈，更在於人與人之間的關懷及對自身文化根源的尊重。",
+            "actionReflection": "我期待參加學校義工服務與文化導賞活動，多關心身邊長者及鄰里需要。",
+            "keywords": [
+              "社區與文化",
+              "中國",
+              "升中熱門"
+            ]
+          }
+        ],
+        "world": [
+          {
+            "id": "dn-2026-12-14-0800-world-1",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 1,
+            "title": "中美AI對話據報因美國晶片出口新限制及黃仁勳事件陷入停滯",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-14",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881382-20261214.htm",
+            "summary": "中美元首即將在二十國集團領導人邁阿密峰會期間，舉行今年第四次雙邊會晤，但據報兩國在人工智能領域的對話進展甚微，原定在峰會期間舉行的正式AI對話亦陷入停滯。 英國《金融時報》報道，華盛頓與北京9月曾經達成共識，同意建立雙邊溝通渠道應對AI相關事件，並就相關風險和效益展開正式討論，但雙方原定上月在…",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "人工智能",
+              "晶片"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-0800-world-2",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 2,
+            "title": "难民高专呼吁推动长期流离失所问题解决",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-07",
+            "sourceName": "联合国新闻 - 全球视野, 常人故事",
+            "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143322",
+            "summary": "联合国难民事务高级专员萨利赫周一在日内瓦表示，国际社会必须加大力度解决长期流离失所问题，帮助难民实现自力更生，并通过国际合作推动持久解决方案。他呼吁各国加强庇护体系，扩大难民就业和教育机会，将保护承诺转化为实际行动。",
+            "interviewAngle": "教育類新聞最能展現同學的學習熱情、跨科探索精神及個人成長反思。",
+            "sampleQuestions": [
+              "如果這項教育或校園新措施在你的中學推行，你最期待參與哪部分？為什麼？",
+              "What kind of school activity helps students grow best outside regular textbooks?"
+            ],
+            "pros": "打破傳統課本限制，培養自主學習、團隊協作及解難能力，讓學習更貼近生活。",
+            "cons": "若活動或功課安排過多，可能增加學生時間管理壓力，需注意學習與休息平衡。",
+            "myView": "我很認同讓學生在實踐中學習的理念，因為親身體驗往往比單純背誦更深刻。",
+            "actionReflection": "升中後我會主動訂立時間表，積極參與課外閱讀與學會活動，發掘個人潛能。",
+            "keywords": [
+              "教育與成長",
+              "世界",
+              "升中熱門"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-0800-world-3",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 3,
+            "title": "減排挑戰｜全球氣候合作面對甚麼分歧？各國應如何共同應對氣候變化？｜學習新體驗",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-07",
+            "sourceName": "TVB",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOT2lrZVdidlBuUXFVVldnYk82ZVBFNVZMWnZ1cUVvNHB3bERoZmRnOG5LcmxKNjVmQUROaWs3aDYzTVBFQlI1R05Fcjd2aHlhaGFLTkV6S2p0c3RSN2YxMDQ0clViLWxFSG9wRW5pX0NoLXMtUmNVcXBkME44ZGtSbUpIcHJVazJRZkNPNHhwaG1wX2lDUDdwdXZwbjVCdGxGSmVZR0t2YlZYNTJ3SnJlUGJUa0gzcUNaV3VWM21fd1VrZGlaQzlGSEtLWHJuTWVLWVdGUm9FNHJiOG1QaHRFVHU4cEZfWF9OWld4UFZobDJBRmpadkdfT3E0Q2hfVzdBaEVicHh4d3k5c0hWek5JR2U2aVQ3YW04a0NtNEdpMDllUS1fX044UXktM2t1TXk3VkQ4N1JQNTlSeExLZEhmTURNZ2xjN2JfVFROd1Q4VlVycENqX01fbXpNSXU3aDhkei1jcmdCYmRyR0pWSGtnaGZJTGpqSjdpNFVBeEpNT2Z3SzB2akFmQ19JRkJzY09JSGthc2dVa0xHRE5ZMndPVE9DS0s2LXJKU0VGdDFnZGFIVFpacEgyVHk0cWVjYUp2TGhtbVVtdTRIcGpnMl9CenJFbVlzeFBvbGZPSURWbw?oc=5",
+            "summary": "近期備受關注的世界焦點議題：「減排挑戰｜全球氣候合作面對甚麼分歧？各國應如何共同應對氣候變化？｜學習新體驗」，與環保與氣候及青少年日常生活息息相關。",
+            "interviewAngle": "環保與可持續發展是升中面試必考主題，重點在於將宏觀議題連結到個人日常行動。",
+            "sampleQuestions": [
+              "面對這項環保或生態議題，你認為小學生和學校可以怎樣出一分力？",
+              "What small eco-friendly habit can students practise every day to help protect our planet?"
+            ],
+            "pros": "減少資源浪費與碳排放，保護生態多樣性，讓城市與地球保持可持續發展。",
+            "cons": "部分綠色措施初期需要市民適應生活習慣改變，推行成本與配套亦需時間完善。",
+            "myView": "雖然起步時需要一點適應與耐性，但為了下一代的居住環境，這是非常值得支持的方向。",
+            "actionReflection": "我會堅持自備水樽與餐具、珍惜食物不浪費，並鼓勵家人一起實踐垃圾分類。",
+            "keywords": [
+              "氣候",
+              "學習"
+            ]
+          }
+        ],
+        "ai": [
+          {
+            "id": "dn-2026-12-14-0800-ai-1",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 1,
+            "title": "OpenAI 首款消費級 AI 硬體 傳延至 2027 年亮相",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-14",
+            "sourceName": "MoneyDJ",
+            "sourceUrl": "https://ccc.technews.tw/2026/12/14/openai-first-consumer-ai-hardware-delayed-2027/",
+            "summary": "人工智慧（AI）巨頭 OpenAI 跨足消費性電子市場的計畫出現變數。美國《財富雜誌》（Fortune）11 […]",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "人工智慧",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-0800-ai-2",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 2,
+            "title": "資工不再是鐵飯碗？AI 改寫升學版圖，美國大學生改選資安、醫療與實體技職",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-14",
+            "sourceName": "TechNews 編輯台",
+            "sourceUrl": "https://technews.tw/2026/12/14/ai-implementation-talent-truth/",
+            "summary": "人工智慧（AI）持續重塑全球勞動市場，也正提早改變年輕世代的升學選擇。最新觀察顯示，如今學生挑選科系時，不再只 […]",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "人工智慧",
+              "智慧"
+            ]
+          },
+          {
+            "id": "dn-2026-12-14-0800-ai-3",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 3,
+            "title": "經民聯今日就推動香港人工智能發展，舉行記者會提出10項建議 https://www.am730.com.hk/article/1068406 #經民聯 #新田科技城 #人工智能 #AI #am730",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-10",
+            "sourceName": "Facebook",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQa25qTmF1dm1WdlY5NFRFblJHRFhtX25rYTBmeDV3VlVwMFRwREdvUmJ4QzkxQkk2OHk0ZUtnQThCbkF4WnNETnVsdlBZRjR1WnpYWUlwVlU1UnN5NE1Ndk1yWnlESTFzRkkzY29Oc0FvVUVWSUNaRktvclN4LWhwZllhTlFQQ3M5NExzZHgwVTQ1Wm1wdGp5eS1sRlpncVJ1M092c1dienhfNGU3bVZJcDlxRjJNclMyX19ZY1RZY094N3VqTkZYdTFCai1xMFV4ZUpMUEdhdkk5ZndOMFlJZ2Nuc1lLdXZycXBiVk9pTVhhbm5WcXdzaEJTSXpMcjRsRDJLRUJ6ZFdkNzZ5S3RVUVd1VVFuZFhTNUE1ak1CdFc2b1FmNlRRcU43QXA2b2dhU3FPaEhNeXRmRVI3YWEtWFg1UUkwa3doMTFaVmhVSi1JZzNWSmJvYkI2ekMzbW8yNE5Va3RJZW1hcmUzZjE5RnBMWWxTZ2pCR3RmUlVGWGc0Qzl2UU01TjZ2ZVVpNDJ4bkNpT3VNdVp5ODNFVDR1cGxTU2RzM0pSY0hHNFBmV1ZETkJ1X2l6ejRaVGM5UkE5T1FUOS14TEh5SjNCU1NyZHZkSHlmMVVKNDBxWnhXS1d2TmNkSmZjb2UzaS04Zm9Jb1BGNmd0V2RpZDNGclpBUjVZQl9EV3MwVDI1QXN5WFBXY0Jsd2w2eXFUaXZ6aThJeTBDMzFrNHZYRW05bDlkNjI4SmRlSzhNcVhHc040NXNoeXc?oc=5",
+            "summary": "近期備受關注的人工智能焦點議題：「經民聯今日就推動香港人工智能發展，舉行記者會提出10項建議 https://www.am730.com.hk/article/1068406 #經民聯 #新田科技城 #人工智能 #AI #am730」，與科技與AI及青少年日常生活息息相關。",
+            "interviewAngle": "考官常透過科技新知觀察同學對 AI、數碼素養及獨立思考的態度。",
+            "sampleQuestions": [
+              "你認為這項科技發展對中學生日常學習帶來什麼好處與需要注意的地方？",
+              "How can young students use new technology or AI responsibly in their daily studies?"
+            ],
+            "pros": "提升解決問題與學習效率，開拓創意思維，並協助人類完成重複或高難度工作。",
+            "cons": "過度依賴容易削弱獨立思考，亦需關注私隱保障、資訊真確性與使用時間管理。",
+            "myView": "科技是輔助工具而非主角，我們應該保持好奇心去學習，同時堅守誠信與獨立判斷。",
+            "actionReflection": "作為準中學生，我會先自己思考動手，再善用數碼工具查證與改良作品。",
+            "keywords": [
+              "AI",
+              "人工智能",
+              "科技"
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-14-0000",
       "date": "2026-12-14",
