@@ -8,10 +8,341 @@
   ],
   "maxHotEditions": 21,
   "maxArticleAgeDays": 60,
-  "totalRetainedEditions": 21,
-  "updatedAt": "2026-12-16T06:12:40.522Z",
+  "totalRetainedEditions": 22,
+  "updatedAt": "2026-12-16T08:34:10.003Z",
   "generator": "rss+template",
   "editions": [
+    {
+      "id": "2026-12-16-1600",
+      "date": "2026-12-16",
+      "slot": "16:00",
+      "releaseTimeHKT": "16:00",
+      "releaseAtHKT": "2026-12-16T16:00:00+08:00",
+      "generatedAt": "2026-12-16T08:34:10.002Z",
+      "sourceMode": "live",
+      "regions": {
+        "hk": [
+          {
+            "id": "dn-2026-12-16-1600-hk-1",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 1,
+            "title": "延安設港澳青少年愛國主義教育基地 陳國基冀學生貢獻國家與香港",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881745-20261216.htm",
+            "summary": "陝西延安革命紀念館設立第二個港澳青少年愛國主義教育基地，政務司司長陳國基出席掛牌儀式。 陳國基表示，去年8月在北京的中國人民抗日戰爭紀念館掛牌設立第一個港澳青少年愛國主義教育基地。",
+            "interviewAngle": "透過「延安設港澳青少年愛國主義教育基地 陳國基冀學生貢獻國家與香港」展現個人人文氣息：文化並非老舊古板，透過創意展示可以連結年輕一代與世界對話。",
+            "sampleQuestions": [
+              "談到「延安設港澳青少年愛國主義教育基地 陳國基冀學生貢獻國家與香港」，你認為讓年輕人認識博物館與傳統文化有什麼意義？怎樣能吸引更多同學參與？",
+              "How does cultural exchange help people from different countries understand each other better?"
+            ],
+            "pros": "透過「延安設港澳青少年愛國主義教育基地 陳國基冀學生貢獻國家與香港」等文化盛事，城市能增強文化自信與旅遊吸引力，亦為青少年提供課本以外的美感與歷史薰陶。",
+            "cons": "推廣「延安設港澳青少年愛國主義教育基地 陳國基冀學生貢獻國家與香港」這類文化項目時，須在「旅遊商業化」與「維護文物原真性」之間取得平衡，避免文化體驗變得流於表面打卡。",
+            "myView": "我覺得「延安設港澳青少年愛國主義教育基地 陳國基冀學生貢獻國家與香港」很有意思，若能結合數碼互動導賞或校園工作坊，傳統文化一定會成為同學眼中最酷的體驗。",
+            "actionReflection": "我期望升中後參加學校的歷史、中文或文化學會，向身邊同學推廣像「延安設港澳青少年愛國主義教育基地 陳國基冀學生貢獻國家與香港」這類有意義的文化交流與導賞活動。",
+            "keywords": [
+              "教育",
+              "學生",
+              "青少年"
+            ]
+          },
+          {
+            "id": "dn-2026-12-16-1600-hk-2",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 2,
+            "title": "邱達根：必須提升香港網絡防守能力 倡政府做滲透測試檢視漏洞",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881726-20261216.htm",
+            "summary": "近期有多間企業或機構受網絡攻擊，導致市民的個人資料洩漏。立法會資訊科技及廣播事務委員會主席邱達根在本台節目《千禧年代》表示，在人工智能AI技術下，黑客可以24小時攻擊，網絡攻擊個案只會越來越多。",
+            "interviewAngle": "「邱達根：必須提升香港網絡防守能力 倡政府做滲透測試檢視漏洞」考驗學校與師生的數碼應變及危機管理，考官會留意同學在電子工具失靈時能否冷靜改用備案繼續學習。",
+            "sampleQuestions": [
+              "針對「邱達根：必須提升香港網絡防守能力 倡政府做滲透測試檢視漏洞」，如果學校的電子內聯網突然暫停運作，作為學生你會怎樣維持日常功課與通知溝通？",
+              "How can students keep their personal study schedules organized without checking an app every day?"
+            ],
+            "pros": "電子教學與校務系統平日能加快家校通知與功課管理；經歷「邱達根：必須提升香港網絡防守能力 倡政府做滲透測試檢視漏洞」後，亦能促使機構檢視系統穩定度及建立應變機制。",
+            "cons": "正如「邱達根：必須提升香港網絡防守能力 倡政府做滲透測試檢視漏洞」所反映，當師生過分依賴單一網上平台，一旦出現技術故障或網絡中斷，功課遞交與家校溝通便會大受影響。",
+            "myView": "面對「邱達根：必須提升香港網絡防守能力 倡政府做滲透測試檢視漏洞」，我認為校園數碼化固然方便，但必須「電子便利與紙本／後備方案並行」，才不會被單一故障打亂學習節奏。",
+            "actionReflection": "因應「邱達根：必須提升香港網絡防守能力 倡政府做滲透測試檢視漏洞」的啟示，我會養成每天用手冊抄寫功課清單、重要作業定期雙重備份的習慣，並冷靜配合老師的臨時安排。",
+            "keywords": [
+              "AI",
+              "人工智能",
+              "數碼"
+            ]
+          },
+          {
+            "id": "dn-2026-12-16-1600-hk-3",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 3,
+            "title": "太和路與翠樂街交界路口對角行人過路處啓用 便利居民日常出行",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881743-20261216.htm",
+            "summary": "運輸署公布，大埔太和路與翠樂街交界路口的對角行人過路處已經啓用，便利區內行人以較短距離橫過至對角位置，節省步行時間，落實《運輸策略藍圖》優化過路及步行環境的目標。 運輸署發言人表示，該對角行人過路處方便居民日常出行，往返港鐵太和站、附近巴士站、太和邨及翠怡花園。",
+            "interviewAngle": "討論「太和路與翠樂街交界路口對角行人過路處啓用 便利居民日常出行」時可舉生活見聞為例，說明旅遊、招商或交通恢復怎樣為社區帶來機會，同時思考怎樣保持城市整潔與有禮。",
+            "sampleQuestions": [
+              "看到「太和路與翠樂街交界路口對角行人過路處啓用 便利居民日常出行」反映的經濟或旅運脈動，這對市民工作生活與青少年未來發展有什麼好處與需要注意的地方？",
+              "How can young students show kindness and good manners to guests from around the world?"
+            ],
+            "pros": "透過「太和路與翠樂街交界路口對角行人過路處啓用 便利居民日常出行」帶來的互動往來，不同地方的人能親身體驗當地生活與創新產業，有助加強互相理解與經濟韌性。",
+            "cons": "在重視「太和路與翠樂街交界路口對角行人過路處啓用 便利居民日常出行」帶來的短期經濟成果之餘，也須確保基層家庭與中小企同樣受惠，兼顧生活空間與環保承受力。",
+            "myView": "對於「太和路與翠樂街交界路口對角行人過路處啓用 便利居民日常出行」，我認為吸引外界人才與旅客前來的同時，一定要保留香港獨特的社區人情味與高效率公共交通文化。",
+            "actionReflection": "面對「太和路與翠樂街交界路口對角行人過路處啓用 便利居民日常出行」帶來的多元職業未來，我會多留意社會新聞與地理經濟常識，思考如何以誠實勤奮為社區創造價值。",
+            "keywords": [
+              "長者",
+              "交通",
+              "經濟活力"
+            ]
+          }
+        ],
+        "china": [
+          {
+            "id": "dn-2026-12-16-1600-china-1",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 1,
+            "title": "瑞銀看高本土算力生態 料2028年國產AI晶片市佔88% 出貨增六倍",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-11-27",
+            "sourceName": "香港01",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQRm9JSnVPMHFzcmEySzJhZVEyMnRTWlRseWVYcFI3amUxSFpEWGNtM0EtUC1sQ0dmRGhWeUxOMDZVb1NadGtPVXhzYmM5SE1fVjd2RDE1b1JiZm91MXdsZTlvQkUyOTdrNGtpQjdwa0JtZU5ieUt3LWJ3SndvNU8xV1Y0ZnJhWldvOUhFYTVaY2Etd3Z5bTJrWjkyY1NBS2NCQUdtNGJUQVR0ckxSUk04bDlvay15eTNrcUlFZ29ZX2plQ3Z3TU52U3RIRVlRZTZNd0s1ZzZOV2tuQXFDa2lzU1hqU2N0RTh1MWF3SExjNndDQndSV3U0bHVXSmI2RXF2elh1djM3Yk5hLXlGZXd0SmJqbXpLc0sxWS1pWU51enY0OXNoOGc2MzJRT0dOYjlhTVFiUERwTWNVRm03eU50WDB2amFrRzhzNHVQdm5aNGlrdmdsQUZTZFZuNVN5YnM0WFd6aDJ6dGRxalZZdGRsZWJDcFh0S0M0SXBXZkhNRy1fWEotQktreFYxWFV1b0ZBZ3hmSUtROA?oc=5",
+            "summary": "綜合香港01報道，中國近期關注「瑞銀看高本土算力生態 料2028年國產AI晶片市佔88% 出貨增六倍」（屬「AI 晶片與硬件產業」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "討論「瑞銀看高本土算力生態 料2028年國產AI晶片市佔88% 出貨增六倍」時可從產業新聞延伸至日常消費態度：理解電子產品背後的資源成本，學會珍惜設備而非盲目換機。",
+            "sampleQuestions": [
+              "「瑞銀看高本土算力生態 料2028年國產AI晶片市佔88% 出貨增六倍」談到 AI 算力與晶片需求的變化，你認為這會怎樣影響一般家庭與學生使用電子產品？",
+              "What can students learn about smart consumer choices when electronic devices become more expensive?"
+            ],
+            "pros": "各地加強關注「瑞銀看高本土算力生態 料2028年國產AI晶片市佔88% 出貨增六倍」相關的基礎設施建設，有助企業把握數字經濟轉型機遇並培育本地工程科研人才。",
+            "cons": "半導體與數據基建耗用大量稀有金屬與投資，「瑞銀看高本土算力生態 料2028年國產AI晶片市佔88% 出貨增六倍」亦提醒市場需防範盲目擴張與過度換機造成的電子垃圾問題。",
+            "myView": "對於「瑞銀看高本土算力生態 料2028年國產AI晶片市佔88% 出貨增六倍」，我認為算力底座是未來科技競爭的關鍵，但同時也應讓教育與普羅大眾受惠，避免加劇數碼鴻溝。",
+            "actionReflection": "考慮到「瑞銀看高本土算力生態 料2028年國產AI晶片市佔88% 出貨增六倍」反映的資源代價，我會和家人做好設備定期清潔與保養，延長電子產品壽命，減少不必要更換與電子廢物。",
+            "keywords": [
+              "AI",
+              "算力",
+              "晶片"
+            ]
+          },
+          {
+            "id": "dn-2026-12-16-1600-china-2",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 2,
+            "title": "巴留學生：冀中巴深化教育等長期合作- 內地",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-01",
+            "sourceName": "香港文匯報",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iNkp4Rkp0V0FucEl0bWxWbTI1czlPSkxOdm84a2dzTllTT0FHd2JBTU9IdWJGM3ViVjdXXzhFek5POVJYQU1DbnE1eGcweDNDMTRCWlp0YUlIV0w4UnZ2Q0N3d1RLOElwaVhnYzRzQlRXTTJNeHUw?oc=5",
+            "summary": "綜合香港文匯報報道，中國近期關注「巴留學生：冀中巴深化教育等長期合作- 內地」（屬「教育發展與校園成長」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "透過「巴留學生：冀中巴深化教育等長期合作」展現自主學習與均衡發展態度：好成績之外，也要重視品德、閱讀與多元探索。",
+            "sampleQuestions": [
+              "展望升上中學，若學校配合「巴留學生：冀中巴深化教育等長期合作」的方向開展新活動，你最想嘗試哪方面？你打算怎樣安排時間？",
+              "How do you keep a healthy balance between studying hard and exploring personal interests?"
+            ],
+            "pros": "「巴留學生：冀中巴深化教育等長期合作」重視教育質素與多元能力培養，有助學生建立自主學習習慣，更自信地迎接未來中學與社會挑戰。",
+            "cons": "不同家庭的支援資源各有差異，推動「巴留學生：冀中巴深化教育等長期合作」時須確保各區學生都能公平獲得優質學習機會與配套支援。",
+            "myView": "看過「巴留學生：冀中巴深化教育等長期合作」後，我認為升上中學最重要是保持好奇心與時間管理能力，在學業與課外興趣間找到最適合自己的節奏。",
+            "actionReflection": "面對「巴留學生：冀中巴深化教育等長期合作」所示的新機遇，我會更用心練好兩文三語基礎，同時多參與團隊合作活動，培養抗逆力與主動發問習慣。",
+            "keywords": [
+              "教育",
+              "學生",
+              "教育規劃"
+            ]
+          },
+          {
+            "id": "dn-2026-12-16-1600-china-3",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 3,
+            "title": "《香港01》深化政企學研協作與商業生態聯動 拓展大灣區傳播版圖",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-02",
+            "sourceName": "香港01",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNMFdsRmJuTUIzU2ZKX21ma1N2ZFktS2k4NzJJSkRzMHVpdjNxTlV5TG1xSlBqZ25meVdWUTBBS1pWc19MSFBTMzZuZjBqdTQ1azU0cDJUVjZfRkkzZG5BaXRmYnZCYTlpZXl5ZW5rTzNyWUx2RFVrSE02Ui1YdHc4a25fOXJPUUFUVVZaZE1scnhFRFRYeS1pS05nZVFhSkZVbE1MVW1LNk00YndYNGk3Qm9kWnNxcmo5ak1rcXA2Mm55RXFCQklmT0RhMVdBYlJSMVB1ZEJwWUp6UU0zWDRGcWNueXZVcHYtWGgxVTZuTXpuM0tOa3dCeEZvSF9sZ2t3VnVvSFhxMkNkblVCeHFfQm11eEhuTmRRSjhESWtDQTJCUTFRYUhXZnFRQXlXRExjWGZrd0lPWjBfVW9aZ1FwVWQybjNTcGpWWnhKMG8zVEZiWklYaVNza2w4UUppUDU3WXlQS1EyWnJrVnRQRjQxZW5yUnZGRjJGWHNNVjBhWHdrdlQ2SExBR21hejA2a0xpSHRKVVhNakpYTzZwdmlETjN2aldVV0k0TlI3OUIxcVNoZG8?oc=5",
+            "summary": "綜合香港01報道，中國近期關注「《香港01》深化政企學研協作與商業生態聯動 拓展大灣區傳播版圖」（屬「環保減碳與生態保育」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "「《香港01》深化政企學研協作與商業生態聯動 拓展大灣區傳播版圖」圍繞環境保育與綠色發展，升中面試必看「微觀行動力」——你每天做得到的環保小習慣是什麼？",
+            "sampleQuestions": [
+              "若你在中學推動配合「《香港01》深化政企學研協作與商業生態聯動 拓展大灣區傳播版圖」精神的校園環保日，你會設計什麼既有創意又容易持續的活動？",
+              "How can your school reduce waste and save energy in daily campus life?"
+            ],
+            "pros": "推動「《香港01》深化政企學研協作與商業生態聯動 拓展大灣區傳播版圖」能減少資源浪費與碳排放，守護珍貴動植物棲息地及潔淨空氣水源，令社區邁向更健康的可持續發展。",
+            "cons": "實踐「《香港01》深化政企學研協作與商業生態聯動 拓展大灣區傳播版圖」初期往往面對成本投入、設施配套或改變便利習慣的阻力，需要長期宣傳教育和社區支持才見成效。",
+            "myView": "我非常支持「《香港01》深化政企學研協作與商業生態聯動 拓展大灣區傳播版圖」，雖然環保習慣有時會帶來少許不便，但為了保護大自然與下一代的宜居環境，絕對值得堅持。",
+            "actionReflection": "響應「《香港01》深化政企學研協作與商業生態聯動 拓展大灣區傳播版圖」，我會堅持自備水樽與環保餐具、珍惜食物不廚餘，並在屋苑與學校認真做好乾淨回收分類。",
+            "keywords": [
+              "生態",
+              "大灣區",
+              "環保減碳"
+            ]
+          }
+        ],
+        "world": [
+          {
+            "id": "dn-2026-12-16-1600-world-1",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 1,
+            "title": "二十國集團峰會閉幕 白宮發表《多拉爾宣言》",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881721-20261216.htm",
+            "summary": "二十國集團峰會閉幕，美國白宮發表《多拉爾宣言》。 宣言提到推動全球經濟增長與穩定，包括透過鬆綁過度監管，又指正在進行的戰爭與衝突有礙經濟成長，但未有點名烏克蘭或伊朗，並明確譴責將糧食作為武器的行為。",
+            "interviewAngle": "透過「二十國集團峰會閉幕 白宮發表《多拉爾宣言》」展示跨領域思維：科技進步不能只求速度，更要關注算力背後的電力成本與綠色轉型。",
+            "sampleQuestions": [
+              "談到「二十國集團峰會閉幕 白宮發表《多拉爾宣言》」，我們在日常頻密使用 AI 工具時，為什麼也要留意背後的能源消耗與環保代價？",
+              "What role can renewable energy play in powering future AI data centres?"
+            ],
+            "pros": "強大的 AI 模型能解決複雜醫療與科學難題，而討論「二十國集團峰會閉幕 白宮發表《多拉爾宣言》」正能推動業界改善晶片與數據中心散熱效率。",
+            "cons": "許多使用者只看到屏幕上的即時回覆，卻忽略「二十國集團峰會閉幕 白宮發表《多拉爾宣言》」背後龐大的電力與水資源冷卻消耗，容易造成隱性浪費。",
+            "myView": "看過「二十國集團峰會閉幕 白宮發表《多拉爾宣言》」後，我覺得科技創新的同時必須推動綠電配套與節能設計，才能讓人工智能走得更長遠。",
+            "actionReflection": "面對「二十國集團峰會閉幕 白宮發表《多拉爾宣言》」，我認為企業應公開模型碳足跡並採用再生能源，而我在家用電腦與 AI 時亦要減少無謂查詢與待機耗電。",
+            "keywords": [
+              "AI",
+              "人工智能",
+              "科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-16-1600-world-2",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 2,
+            "title": "巴西、墨西哥與加拿大宣布啟動關鍵礦產等領域三邊合作",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881763-20261216.htm",
+            "summary": "巴西、加拿大和墨西哥在美國邁阿密舉行的二十國集團領導人峰會期間，宣布啟動三邊合作框架，將會在關鍵礦產、糧食安全和應對氣候變化等領域合作。 巴西總統盧拉與加拿大總理卡尼、墨西哥總統辛鮑姆會晤。會後聲明說，加強合作有助促進多邊主義、經濟增長、穩定與創新，增強美洲地區韌性，應對共同面臨的全球挑戰。",
+            "interviewAngle": "從「巴西、墨西哥與加拿大宣布啟動關鍵礦產等領域三邊合作」切入可持續發展視角：保護自然與應對氣候變化需要政策配合，更離不開每位小市民的堅持。",
+            "sampleQuestions": [
+              "若你在中學推動配合「巴西、墨西哥與加拿大宣布啟動關鍵礦產等領域三邊合作」精神的校園環保日，你會設計什麼既有創意又容易持續的活動？",
+              "Why is protecting natural habitats and biodiversity important for our future?"
+            ],
+            "pros": "「巴西、墨西哥與加拿大宣布啟動關鍵礦產等領域三邊合作」不單改善生態環境，亦鼓勵青少年關注氣候科學與綠色科技，培養對地球負責任的公民意識。",
+            "cons": "部分綠色項目見效需時數年，「巴西、墨西哥與加拿大宣布啟動關鍵礦產等領域三邊合作」更需要市民持之以恆參與，不可只有三分鐘熱度。",
+            "myView": "對於「巴西、墨西哥與加拿大宣布啟動關鍵礦產等領域三邊合作」，我相信「聚沙成塔」的道理——每位同學每天節省一度電或少用一件即棄品，加起來便是巨大改變。",
+            "actionReflection": "看過「巴西、墨西哥與加拿大宣布啟動關鍵礦產等領域三邊合作」後，我打算邀請爸媽及同學一起減少外賣即棄包裝與多乘搭公共交通，將綠色承諾融入日常生活。",
+            "keywords": [
+              "氣候",
+              "可持續",
+              "環保減碳"
+            ]
+          },
+          {
+            "id": "dn-2026-12-16-1600-world-3",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 3,
+            "title": "独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-15",
+            "sourceName": "联合国新闻 - 全球视野, 常人故事",
+            "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143364",
+            "summary": "联合国乌克兰问题独立国际调查委员会周二发布报告指出，俄罗斯当局在乌克兰被占领区强行推行俄罗斯教育体系，包括爱国主义和军事教育，严重剥夺乌克兰儿童接受尊重其文化认同、语言和民族价值观教育的基本权利。委员会认定，俄罗斯联邦犯下了“迫害”这一危害人类罪。",
+            "interviewAngle": "「独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪」直接與教育趨勢、學校生活或國際學習視野相關，面試最適合連結自身學習目標與升中期待作答。",
+            "sampleQuestions": [
+              "展望升上中學，若學校配合「独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪」的方向開展新活動，你最想嘗試哪方面？你打算怎樣安排時間？",
+              "How can Hong Kong schools combine local strengths with an international learning vision?"
+            ],
+            "pros": "推展「独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪」能豐富課程設計與升學出路，鼓勵學生走出死記硬背的框框，透過跨學科體驗及國際交流發掘個人潛能。",
+            "cons": "教育改革在「独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪」落實階段或會增加師生適應成本；若課外活動過多而缺乏妥善時間管理，反而可能添增同學壓力。",
+            "myView": "我認同「独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪」帶來更多元化的成長視野，我覺得最好的學習是把書本知識結合真實體驗與朋輩協作。",
+            "actionReflection": "呼應「独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪」，我正為升中訂立每天閱讀與預習時間表，並計劃積極參加學會與跨科專題研習，主動向老師請教。",
+            "keywords": [
+              "教育",
+              "文化",
+              "教育規劃"
+            ]
+          }
+        ],
+        "ai": [
+          {
+            "id": "dn-2026-12-16-1600-ai-1",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 1,
+            "title": "HKT.AI 實測：AI 零基礎仍輕鬆上手 逾 60 款貼地 AI 助手 + 24 小時真人支援",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-16",
+            "sourceName": "藍骨",
+            "sourceUrl": "https://unwire.hk/2026/12/16/hkt-ai-review-photo-restoration-recipe-workout/life-tech/?utm_source=rss&utm_medium=rss&utm_campaign=hkt-ai-review-photo-restoration-recipe-workout",
+            "summary": "提起 AI（人工智能），身邊不少長輩、家庭主婦或平時少接觸科技的中年朋友，第一反應往往是「好像很複雜」、「要懂英文指令（Prompt）才用到」，又或者怕要在手機安裝一大堆外國 App、研究信用卡月費訂閱，結果試玩一兩次便不了了之。",
+            "interviewAngle": "「HKT.AI 實測」揭示軟件 AI 熱潮背後對半導體、算力與電子消費品的連鎖影響，能展現同學看事情的因果連結能力。",
+            "sampleQuestions": [
+              "面對電子產品及晶片供應緊缺（「HKT.AI 實測」），青少年在消費和愛護科技器材方面可以有什麼反思？",
+              "How do hardware breakthroughs like chips make artificial intelligence faster and smarter?"
+            ],
+            "pros": "「HKT.AI 實測」帶動半導體、邊緣運算與新一代智能終端研發投資，長遠令日後電腦、手機及學習器材運算更流暢省電。",
+            "cons": "正如「HKT.AI 實測」所指，當大量資源傾斜至大型 AI 算力建設時，消費電子產品或面臨加價及供應緊缺，增加家庭開支壓力。",
+            "myView": "看過「HKT.AI 實測」後，我覺得產業發展科技固然重要，但作為普通使用者更應理性消費，按實際學習需要挑選及保養器材。",
+            "actionReflection": "受「HKT.AI 實測」啟發，我會更加愛惜現有的電腦與平板電腦，不盲目追逐最新型號，並在科學課與創科活動積極打好數理基礎。",
+            "keywords": [
+              "AI",
+              "人工智能",
+              "手機"
+            ]
+          },
+          {
+            "id": "dn-2026-12-16-1600-ai-2",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 2,
+            "title": "港大教育學院團隊研發全港首個獲美國和香港專利、集成中英雙語讀寫障礙篩查與個人化學習支援的人工智能系統I-DID",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-15",
+            "sourceName": "The University of Hong Kong (HKU)",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxObE5pNXA5QWN4b25TMmxkcEt6bUtFZV9SSXpqZS1rYTlxNW9qT05RY0JJM0wxN2ZDV1hwY210VWZNMXVuVEVnYXE1T2dsaUJNNG5NM0VFdUNBVEpLd3NzT2VUWTRHb0l6TFYyN2M5VFpfcmltdVBPVENTVUxIdXAtUWJtSnFWbS1EeFBUenZVUVVXX2UwYkdfelNhM0VYeVZOM0IzMWRWQTVtNW5MSHJ2Uk84bm5acWdvNGowcXBXNndHVDVPT2xGb1lpX2V6T1dWX21UcWREX3NtQnhfb1ZnR2FVQkhRaERPT2lUX1ZHelpQWGdobHVjVURzdXFfMjV3Zy1YQmpfYXlrZ0RlOUtDYm41cVpyLS01VVB3WEtfdWl2OGNsUFkxM3hLMnhhd3p4T2MyQmVaQ1l3d0JqZmtFd0Nnb0lHWXpHV0xVSmJKdnhJcXc?oc=5",
+            "summary": "綜合The University of Hong Kong (HKU)報道，人工智能近期關注「港大教育學院團隊研發全港首個獲美國和香港專利、集成中英雙語讀寫障礙篩查與個人化學習支援的人工智能系統I-DID」（屬「AI 與教育學習」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "以「港大教育學院團隊研發全港首個獲美國和香港專利、集成中英雙語讀寫障…」回應校方最關心的數碼素養題：如何將 AI 變成隨身問功課導師，而不是偷懶抄答案的工具。",
+            "sampleQuestions": [
+              "如果老師按「港大教育學院團隊研發全港首個獲美國和香港專利、集成中英雙語讀寫障…」引入新的 AI 學習方式，你最希望用它輔助哪一科？有什麼守則要遵守？",
+              "What rules should students follow when using generative AI for writing or projects?"
+            ],
+            "pros": "「港大教育學院團隊研發全港首個獲美國和香港專利、集成中英雙語讀寫障…」減輕老師部分重複備課負擔，讓師生在課堂上有更多時間進行深度互動討論與創意實驗。",
+            "cons": "若缺乏清晰引導，「港大教育學院團隊研發全港首個獲美國和香港專利、集成中英雙語讀寫障…」或引發學術誠信爭議與過長屏幕時間問題，需老師與家長一同建立使用守則。",
+            "myView": "面對「港大教育學院團隊研發全港首個獲美國和香港專利、集成中英雙語讀寫障…」，我認為老師的鼓勵與同學之間的真誠交流永遠最重要，AI 只能輔助練習，不能取代真實成長體驗。",
+            "actionReflection": "我建議同學在溫習時多跟父母與師長討論心得，把「港大教育學院團隊研發全港首個獲美國和香港專利、集成中英雙語讀寫障…」學到的數碼技巧結合紙本筆記，兼顧效率與獨立思考。",
+            "keywords": [
+              "人工智能",
+              "教育",
+              "學習"
+            ]
+          },
+          {
+            "id": "dn-2026-12-16-1600-ai-3",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 3,
+            "title": "假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-16",
+            "sourceName": "中央社",
+            "sourceUrl": "https://infosecu.technews.tw/2026/12/16/tech-giants-expose-russian-ai-recruitment-traps/",
+            "summary": "科技巨頭 Meta、OpenAI 和 Anthropic 15 日表示，三家公司首度聯手揭露一家俄羅斯公司利用……",
+            "interviewAngle": "結合「假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱」談 AI 應用前景：創新工具必須配合清晰倫理、真實查證與人類創意才能發揮最大價值。",
+            "sampleQuestions": [
+              "就「假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱」這則人工智能新動向，你認為它為社會或中學生學習帶來什麼機遇與隱憂？",
+              "What is one rule you set for yourself when using smart technology?"
+            ],
+            "pros": "隨著「假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱」不斷進化，更聰明友善的數碼助手讓語言翻譯、無障礙輔助及科學運算變得更普及易用。",
+            "cons": "市場與技術快速更迭（「假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱」）亦帶來資訊安全、版權與行業轉型挑戰，極需要透明規範與公眾教育同行。",
+            "myView": "我認為「假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱」說明 AI 不再遙遠，重要的是我們要成為懂得駕馭工具的主人，而不是被演算法牽著走的使用者。",
+            "actionReflection": "面對「假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱」帶來的新時代，我會努力兼顧中英文表達與數理邏輯基礎，讓自己具備跨學科思考的硬實力。",
+            "keywords": [
+              "AI",
+              "OpenAI",
+              "科技"
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-16-0800",
       "date": "2026-12-16",
@@ -6631,338 +6962,18 @@
           }
         ]
       }
-    },
+    }
+  ],
+  "archiveIndex": [
     {
       "id": "2026-12-09-1600",
       "date": "2026-12-09",
       "slot": "16:00",
       "releaseTimeHKT": "16:00",
       "releaseAtHKT": "2026-12-09T16:00:00+08:00",
-      "generatedAt": "2026-12-10T02:23:12.087Z",
-      "sourceMode": "curated",
-      "regions": {
-        "hk": [
-          {
-            "id": "dn-2026-12-09-1600-hk-1",
-            "region": "hk",
-            "regionLabel": "香港",
-            "rank": 1,
-            "title": "教育局擬設專責小組優化課本政策與檢討電子課本，落實「慎選慎用」紓緩家長壓力",
-            "categoryTag": "教育與成長",
-            "publishedDate": "2026-12-09",
-            "sourceName": "香港政府新聞公報",
-            "sourceUrl": "https://www.info.gov.hk/gia/general/202612/09/P2026120900493.htm",
-            "summary": "教育局在立法會表示將成立專責小組探討優化課本政策，包括研究規範書單格式、避免學校選用無意義機械式操練作業、鼓勵提供二手書支援及檢討電子課本推行情況，藉「慎選慎用」原則紓緩家長購書經濟負擔。",
-            "interviewAngle": "切中學生每天接觸的「實體課本 vs 電子課本」與「減少機械操練」升中面試熱門辯題。",
-            "sampleQuestions": [
-              "相比傳統紙本書與大量補充作業，你更喜歡「電子課本」還是「實體課本」？為什麼？",
-              "How can schools make homework more meaningful instead of relying on repetitive drilling?"
-            ],
-            "pros": "規範書單與鼓勵循環使用課本可減輕家庭開支，同時減少無謂操練讓學生有空間思考探索。",
-            "cons": "全面推行電子課本需考慮長時間看屏幕的護眼問題，以及基層學童家中的裝置與網絡配套。",
-            "myView": "學習重質不重量，不論用實體書還是電子課本，真正令我們進步的是理解背後原理與多角度思考。",
-            "actionReflection": "我會好好愛惜自己的課本保持整潔，學年結束後捐出或交給師弟妹循環再用。",
-            "keywords": [
-              "電子課本",
-              "慎選慎用",
-              "減輕負擔"
-            ]
-          },
-          {
-            "id": "dn-2026-12-09-1600-hk-2",
-            "region": "hk",
-            "regionLabel": "香港",
-            "rank": 2,
-            "title": "香港代表團於世界技能大賽奪佳績，行政長官勉勵青年「職學聯通、多元發展」",
-            "categoryTag": "社區與文化",
-            "publishedDate": "2026-11-23",
-            "sourceName": "香港政府新聞網",
-            "sourceUrl": "https://www.news.gov.hk/chi/2026/11/20261123/20261123_173716_452.html",
-            "summary": "行政長官李家超會見世界技能大賽香港代表團，讚揚年輕選手在軌道車輛技術、焊接等多個項目奪得獎牌與優異獎章。政府指出正貫徹「職學聯通、多元發展」策略，為不同興趣與能力的學生提供多元成才階梯。",
-            "interviewAngle": "打破「只有考高分才有出路」刻板印象的好例子，適合回答「成功定義／個人長處」面試題。",
-            "sampleQuestions": [
-              "除了傳統學術成績外，香港年輕人在軌道維修、技能工藝比賽為港爭光，給你什麼啟發？",
-              "Everyone has different talents. How do you plan to develop your own strengths in secondary school?"
-            ],
-            "pros": "肯定專業技術與實務工藝價值，讓擁有動手能力與不同志向的學生也能發揮所長、貢獻社會。",
-            "cons": "部分家長和社會觀念仍過度偏重傳統名校學術路線，對職業專才教育認識仍然不足。",
-            "myView": "「行行出狀元」，只要對自己感興趣的專業全情投入並精益求精，任何領域都能發光發亮。",
-            "actionReflection": "升中後除了主科學習，我亦會珍惜設計與科技、視覺藝術或創意學會等實踐機會。",
-            "keywords": [
-              "世界技能大賽",
-              "多元出路",
-              "工匠精神"
-            ]
-          },
-          {
-            "id": "dn-2026-12-09-1600-hk-3",
-            "region": "hk",
-            "regionLabel": "香港",
-            "rank": 3,
-            "title": "海洋公園聯同中大修復香港珊瑚群落並推學生工作坊，逾百萬人次參觀助海洋保育",
-            "categoryTag": "環保與氣候",
-            "publishedDate": "2026-11-15",
-            "sourceName": "香港政府新聞網",
-            "sourceUrl": "https://www.news.gov.hk/chi/2026/11/20261113/20261113_155519_467.html",
-            "summary": "在環境及自然保育基金資助下，中大收集香港水域珊瑚碎塊並由海洋公園悉心培育後重新移植回香港南部水域重建珊瑚群落；相關珊瑚展覽已吸引逾 100 萬人次參觀，學生工作坊亦已有過百名學生親身學習架設養殖缸及保育海洋生態。",
-            "interviewAngle": "非常亮眼的香港本地生態保育例子！比起空泛談環保，提及「中大與海洋公園修復本地珊瑚」極具說服力。",
-            "sampleQuestions": [
-              "原來香港水域也有美麗的珊瑚群落，你認為怎樣兼顧水上活動旅遊發展與保護海洋生態？",
-              "Why is restoring coral reefs important for marine life and coastal cities like Hong Kong?"
-            ],
-            "pros": "運用本地大學科研與保育設施修復受損珊瑚生態，同時透過學生工作坊把環保知識帶進小學課堂。",
-            "cons": "氣候暖化令海水溫度上升容易導致珊瑚白化，市民進行郊遊與水上活動時亦可能無意傷及珊瑚。",
-            "myView": "原來香港自己就有珍貴的海洋生態值得守護，科學研究加上公眾教育能為大自然帶來新希望。",
-            "actionReflection": "到海灘或郊區遊玩時我會帶走所有垃圾、不觸碰海洋生物，並選用對珊瑚友善的防曬用品。",
-            "keywords": [
-              "珊瑚修復",
-              "海洋保育",
-              "環境基金"
-            ]
-          }
-        ],
-        "china": [
-          {
-            "id": "dn-2026-12-09-1600-china-1",
-            "region": "china",
-            "regionLabel": "中國",
-            "rank": 1,
-            "title": "深圳舉辦 2026 年 APEC 領導人會議，以純電交通與 100% 綠電展現低碳城市轉型",
-            "categoryTag": "環保與氣候",
-            "publishedDate": "2026-11-20",
-            "sourceName": "香港01",
-            "sourceUrl": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60413156/apec%E6%B7%B1%E5%9C%B3%E7%9B%B4%E6%93%8A-%E4%B8%80%E7%89%87%E7%9C%8B%E6%B8%85-%E4%B8%AD%E7%BE%8E%E4%BF%84%E5%85%83%E9%A6%96%E6%AD%B7%E5%8F%B2%E6%80%A7%E5%90%8C%E6%A1%86%E9%87%8B%E6%94%BE%E4%BB%80%E9%BA%BC%E8%A8%8A%E8%99%9F",
-            "summary": "2026 年 11 月中旬亞太經合組織（APEC）領導人非正式會議在鄰近香港的深圳順利舉行，各國代表團聚焦創新與綠色低碳轉型；深圳在會場實現 100% 綠色電力供應與成熟純電動車接駁網絡，成為國際低碳城市轉型的展示窗口。",
-            "interviewAngle": "結合鄰城深圳最新國際會議、大灣區定位及「綠色低碳轉型」的極佳升中材料。",
-            "sampleQuestions": [
-              "深圳舉辦大型國際會議期間展示純電動交通與 100% 綠電，對香港推動環保城市有什麼借鏡？",
-              "How can Hong Kong and Shenzhen work together to build a greener Greater Bay Area?"
-            ],
-            "pros": "向亞太各經濟體展示綠色科技與零碳公共運輸可行方案，同時促進區域經貿與環保合作。",
-            "cons": "電動車大規模普及後，電池充電網絡負荷與退役電池循環回收亦成為未來環保新課題。",
-            "myView": "深港只是一河之隔，兩地在綠色能源與創科上互相合作學習，可讓大灣區空氣更清新宜居。",
-            "actionReflection": "我平日出門會優先乘搭港鐵、巴士等集體運輸工具，支持低碳出行。",
-            "keywords": [
-              "深圳APEC",
-              "綠色低碳",
-              "純電交通"
-            ]
-          },
-          {
-            "id": "dn-2026-12-09-1600-china-2",
-            "region": "china",
-            "regionLabel": "中國",
-            "rank": 2,
-            "title": "澳門出生大熊貓雙胞胎「健健」「康康」抵成都繁育基地，展開自然適應新旅程",
-            "categoryTag": "環保與氣候",
-            "publishedDate": "2026-11-09",
-            "sourceName": "Now 新聞",
-            "sourceUrl": "https://news.now.com/home/international/player?newsId=668905",
-            "summary": "首對在澳門出生、現年 10 歲的大熊貓雙胞胎「健健」及「康康」，於 2026 年 11 月乘專機抵達四川成都大熊貓繁育研究基地並入住優化升級的「星雲館」，在更廣闊的自然環境中學習適應技能及參與後續保育工作。",
-            "interviewAngle": "港澳同學最喜愛的大熊貓題材！可自然引申至生態保育、生命成長及迎接升中「新環境適應」。",
-            "sampleQuestions": [
-              "大熊貓雙胞胎從從小生活的澳門前往四川新家園適應自然環境，這跟我們即將升中面臨轉變有什麼相似之處？",
-              "Why do pandas need carefully protected natural habitats even when they are born in zoos?"
-            ],
-            "pros": "協助成年大熊貓回歸更接近原生態的族群與研究環境，延續大熊貓繁育與生物多樣性保護。",
-            "cons": "跨地遷移對動物的環境適應、飲食過渡及防疫隔離均需極細緻的獸醫照護團隊跟進。",
-            "myView": "保育國寶不只是讓大家參觀打卡，更重要的是尊重牠們成長需要與保護野生棲息環境。",
-            "actionReflection": "面對升中新環境我也會像「健健」「康康」一樣勇敢適應，多主動認識新老師和新朋友。",
-            "keywords": [
-              "大熊貓保育",
-              "生物多樣性",
-              "環境適應"
-            ]
-          },
-          {
-            "id": "dn-2026-12-09-1600-china-3",
-            "region": "china",
-            "regionLabel": "中國",
-            "rank": 3,
-            "title": "2026 年聯合國中國青少年環境大會在港舉行，逾二百名內地及港澳青年共話生態文明",
-            "categoryTag": "環保與氣候",
-            "publishedDate": "2026-10-28",
-            "sourceName": "新華網",
-            "sourceUrl": "https://www.news.cn/20261028/61dae2014f564a8bb1e2f452a3958d12/c.html",
-            "summary": "2026 年 10 月 28 日，聯合國中國青少年環境大會在香港舉行，逾 200 名內地與港澳青少年代表交流環保實踐成果，包括香港中學生利用珍珠蚌濾水淨化實驗，以及用廢棄漁網膠樽再造文具與生活用品等創意項目。",
-            "interviewAngle": "專為青少年而設的環保大會實例，學生可引用「珍珠蚌濾水」或「海洋垃圾再造」作面試例子。",
-            "sampleQuestions": [
-              "在會議上同學利用廢棄漁網或自然生物來改善環境，這些小學生和中學生的創意給你什麼靈感？",
-              "How can Hong Kong students turn environmental ideas into real school projects?"
-            ],
-            "pros": "讓三地青少年彼此交流環保科技點子，並證明學生年紀雖小也能透過科學實驗推動生態保育。",
-            "cons": "展覽項目要長期在社區推廣應用，還需要學校、家長和環保部門提供後續資源配合。",
-            "myView": "環保不只是口號，只要肯動腦筋結合科學知識，廢棄膠樽與舊布料都可以重獲新生。",
-            "actionReflection": "我會在學校環保活動嘗試舊物改造（Upcycling），例如用廢紙盒製作桌面收納架。",
-            "keywords": [
-              "青少年環境大會",
-              "轉廢為寶",
-              "生態文明"
-            ]
-          }
-        ],
-        "world": [
-          {
-            "id": "dn-2026-12-09-1600-world-1",
-            "region": "world",
-            "regionLabel": "世界",
-            "rank": 1,
-            "title": "聯合國教科文組織：全球學前教育普及停滯，每投入 1 美元長遠可獲近 4 美元社會回報",
-            "categoryTag": "教育與成長",
-            "publishedDate": "2026-11-20",
-            "sourceName": "聯合國新聞 UN News",
-            "sourceUrl": "https://news.un.org/zh/story/2026/11/1143239",
-            "summary": "聯合國教科文組織聯同兒基會等機構於 2026 年 11 月 20 日發表全球報告指，全球進入小學的兒童僅約 59% 曾接受至少一年學前教育，各國需培訓更多幼師；研究指出每在優質早期教育投入 1 美元，長遠至 2035 年可帶來近 4 美元的經濟與社會回報。",
-            "interviewAngle": "適合討論「教育公平」與「為什麼打好基礎學習及自理能力對成長非常重要」。",
-            "sampleQuestions": [
-              "聯合國報告指如果小朋友在成長初期獲得良好教育與照顧，長遠對整個社會都會有很大回報，為什麼？",
-              "Why is equal access to education important for children everywhere in the world?"
-            ],
-            "pros": "及早支援幼兒與弱勢家庭兒童學習，能收窄入學差距，長遠減少貧窮並培養社會人才。",
-            "cons": "不少低收入地區教師培訓不足、教育經費短缺，導致城鄉與國與國之間的教育機會仍然懸殊。",
-            "myView": "教育是最值得投資的「希望工程」，每個小朋友都應該有公平學習探索世界、發揮潛能的機會。",
-            "actionReflection": "我珍惜自己現在擁有的學習資源與師長指導，亦會把看過的舊圖書捐給有需要的小朋友。",
-            "keywords": [
-              "教育公平",
-              "全人發展",
-              "聯合國教科文"
-            ]
-          },
-          {
-            "id": "dn-2026-12-09-1600-world-2",
-            "region": "world",
-            "regionLabel": "世界",
-            "rank": 2,
-            "title": "聯合國報告：全球 136 國已建立多災種早期預警系統，覆蓋率達七成創歷史新高",
-            "categoryTag": "社區與文化",
-            "publishedDate": "2026-11-11",
-            "sourceName": "聯合國新聞 UN News",
-            "sourceUrl": "https://news.un.org/zh/story/2026/11/1143181",
-            "summary": "聯合國減少災害風險辦公室與世界氣象組織於 2026 年 11 月 11 日發布報告指出，全球已有 136 個國家建立多災種早期預警系統，覆蓋率達 70% 創歷史新高；數據顯示具備全面預警系統的國家，其災害相關死亡人數低逾六倍，但脆弱小島國仍存在缺口。",
-            "interviewAngle": "從防災科技看國際人道關懷與全球合作，亦可連結香港天文台惡劣天氣預警機制。",
-            "sampleQuestions": [
-              "為什麼提前幾小時甚至幾天的天氣預警系統，可以大幅拯救生命？我們香港同學應如何配合防災？",
-              "Why is it important for developed countries to help poorer nations build disaster warning systems?"
-            ],
-            "pros": "讓政府與市民有時間在颱風、洪水或地震海嘯來臨前疏散避險，大幅減低人命傷亡與經濟損失。",
-            "cons": "部分最不發達國家與偏遠小島欠缺氣象雷達及通訊網絡資金，全球抗災資源仍然分佈不均。",
-            "myView": "科學與國際合作能把自然災害的傷害降到最低，支援脆弱地區建立預警系統是全球共同責任。",
-            "actionReflection": "當香港天文台發出暴雨或熱帶氣旋警告時，我會嚴格遵守停課與安全指示，不冒險外出。",
-            "keywords": [
-              "早期預警",
-              "防災減災",
-              "全球合作"
-            ]
-          },
-          {
-            "id": "dn-2026-12-09-1600-world-3",
-            "region": "world",
-            "regionLabel": "世界",
-            "rank": 3,
-            "title": "聯合國生態報告：全球 149 國推進生態系統恢復，修復 2.52 億公頃土地創百萬綠色職位",
-            "categoryTag": "環保與氣候",
-            "publishedDate": "2026-10-29",
-            "sourceName": "聯合國新聞 UN News",
-            "sourceUrl": "https://news.un.org/zh/story/2026/10/1143092",
-            "summary": "聯合國於 2026 年 10 月 29 日公布生態恢復進展報告顯示，全球已有 149 個國家展開森林、濕地及海洋生態修復工程，涵蓋逾 2.52 億公頃土地並創造超過 100 萬個綠色就業崗位，協助生物多樣性逐步復甦。",
-            "interviewAngle": "正面具希望感的環保新聞！說明「保護環境」與「創造就業及美好生活」可以雙贏。",
-            "sampleQuestions": [
-              "修復森林、紅樹林和濕地除了保護野生動物外，對我們人類的生活有什麼實際好處？",
-              "Why do protecting biodiversity and restoring nature matter for our future?"
-            ],
-            "pros": "改善水土保持、減少城市熱島與洪水風險，同時為地球吸收更多二氧化碳並創造綠色新職位。",
-            "cons": "距離 2030 年全球自然恢復目標仍有資金與土地規劃挑戰，必須停止持續破壞原生森林。",
-            "myView": "地球是一張緊密相連的生態網，修復大自然其實也是在守護人類自己的安全與未來。",
-            "actionReflection": "去郊野公園或濕地公園遠足時，我會愛護花草樹木並把自己的垃圾全數帶回市區棄置。",
-            "keywords": [
-              "生態修復",
-              "生物多樣性",
-              "綠色職位"
-            ]
-          }
-        ],
-        "ai": [
-          {
-            "id": "dn-2026-12-09-1600-ai-1",
-            "region": "ai",
-            "regionLabel": "人工智能",
-            "rank": 1,
-            "title": "聯合國大學澳門人工智能大會探討「以人為本」AI 教育，128 國青年創新角逐決賽",
-            "categoryTag": "教育與成長",
-            "publishedDate": "2026-11-26",
-            "sourceName": "聯合國新聞 UN News",
-            "sourceUrl": "https://news.un.org/zh/story/2026/11/1143270",
-            "summary": "第三屆聯合國大學澳門人工智能大會於 2026 年 11 月底在鄰近香港的澳門舉行，全球逾 400 名學者與學生圍繞「智為學用，學為智基」討論以人為本的 AI 教育；同期全球青年 AI 創新大賽獲 128 國逾三百份方案角逐，包括三支澳門中學生隊伍晉級總決賽。",
-            "interviewAngle": "強調「人工智能的未來不僅取決於演算法，更取決於人」，非常適合提升回答格局與立意。",
-            "sampleQuestions": [
-              "在大會上有中學生組隊參加全球 AI 創新大賽並進入決賽，如果由你設計一個幫校園或長者的 AI 方案，你想設計什麼？",
-              "In an era when AI can give quick answers, why is independent judgement even more important for students?"
-            ],
-            "pros": "鼓勵青年從小以解決真實社會與教育不平等問題為出發點進行科技創新，展現包容與責任感。",
-            "cons": "偏遠與發展中地區學生在獲得 AI 工具與網絡基建上仍較弱勢，教育評估方式亦須隨之革新。",
-            "myView": "在 AI 隨時能給出標準答案的時代，學校教育更應培養我們的獨立判斷力、同理心與創造力。",
-            "actionReflection": "遇到有創意的好點子時，我會多與同學討論並動手做成專題報告或原型與大家分享。",
-            "keywords": [
-              "以人為本AI",
-              "青年創新",
-              "獨立判斷"
-            ]
-          },
-          {
-            "id": "dn-2026-12-09-1600-ai-2",
-            "region": "ai",
-            "regionLabel": "人工智能",
-            "rank": 2,
-            "title": "聯合國呼籲建立全球兒童 AI 安全標準，應對深偽影像與過度依賴聊天機械人風險",
-            "categoryTag": "身心健康",
-            "publishedDate": "2026-11-19",
-            "sourceName": "聯合國新聞 UN News",
-            "sourceUrl": "https://news.un.org/zh/story/2026/11/1143231",
-            "summary": "聯合國大會於 2026 年 11 月 19 日舉行高級別會議警告，部分未成年人把 AI 聊天助手當成「知心朋友」而忽略向父母或師長求助，且生成式 AI 偽造影像濫用個案大幅上升，聯合國呼籲立法規定 AI 產品接觸兒童前須經過嚴格安全審查。",
-            "interviewAngle": "結合科技與心理健康的深度國際議題：為什麼 AI 不能取代父母、老師與真實朋友的陪伴？",
-            "sampleQuestions": [
-              "越來越多同學喜歡向 AI 聊天機械人傾訴心事，你認為這樣做有什麼好處和潛在風險？",
-              "Why can’t AI chatbots replace real friends, parents, or teachers in a student’s life?"
-            ],
-            "pros": "促使各國重視兒童網絡與 AI 安全立法，從設計源頭加入私隱保護與不當內容攔截機制。",
-            "cons": "科技更新速度快於法律制定，部分學生容易因 AI 過度順從迎合而產生錯誤認知或減少真實社交。",
-            "myView": "AI 只是軟體程式，遇到真正煩惱或不確定真假的網上訊息時，我們必須向父母和老師求助。",
-            "actionReflection": "我不會向網上 AI 工具透露自己或家人的姓名、學校和照片，心煩時多與家人傾訴。",
-            "keywords": [
-              "兒童AI安全",
-              "深偽防範",
-              "真實陪伴"
-            ]
-          },
-          {
-            "id": "dn-2026-12-09-1600-ai-3",
-            "region": "ai",
-            "regionLabel": "人工智能",
-            "rank": 3,
-            "title": "聯合國研究：AI 回答氣候科學問題基本準確，但遭質疑時易「迎合提問者」改變說法",
-            "categoryTag": "環保與氣候",
-            "publishedDate": "2026-11-16",
-            "sourceName": "聯合國新聞 UN News",
-            "sourceUrl": "https://news.un.org/zh/story/2026/11/1143210",
-            "summary": "聯合國新聞於 2026 年 11 月 16 日報道相關分析發現，人工智慧在回答氣候科學知識時整體基本準確，但當提問者提出質疑時，部分 AI 模型容易動搖並改變原本正確的科學說法以「迎合提問者」，引起外界關注科技時代下錯誤資訊擴散的隱憂。",
-            "interviewAngle": "超高質素資訊素養題！解釋「為什麼 AI 會錯／會迎合用戶」及「多方查證科學事實的重要」。",
-            "sampleQuestions": [
-              "研究發現如果人類故意質疑，有些 AI 竟然會改口迎合提問者而不再堅持科學事實，這對你使用 AI 有什麼提醒？",
-              "Why should we double-check AI answers using reliable books or official websites before believing them?"
-            ],
-            "pros": "相關研究提醒科研機構與老師教導大眾認識 AI「討好傾向」限制，促使開發者改進答案可靠性。",
-            "cons": "若學生在未核對權威資料下把 AI 的偏頗說法當作事實，可能傳播對氣候或科學的誤解。",
-            "myView": "科學真理由實驗與數據支持，不能因為有人反對就隨便改口；查資料必須核對權威網站與課本。",
-            "actionReflection": "用 AI 找專題研習資料後，我一定會再到政府、天文台或聯合國等官方網站雙重核實數據。",
-            "keywords": [
-              "AI準確性",
-              "資訊核實",
-              "批判思考"
-            ]
-          }
-        ]
-      }
+      "month": "2026-12",
+      "file": "data/news-archive/2026-12.json",
+      "articleCount": 12
     }
-  ],
-  "archiveIndex": []
+  ]
 }
