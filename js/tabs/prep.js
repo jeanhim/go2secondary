@@ -86,6 +86,8 @@ function buildCommentaryTopicFromNews(item, edition = null) {
     actionReflection: item.actionReflection || '作為小六學生，我可以從日常生活小事做起。',
     sampleNote: '',
     _isDailyNews: true,
+    _newsItemId: item.id,
+    _editionId: edition?.id || '',
     _regionLabel: item.regionLabel || '',
     _editionLabel: editionLabel,
     _publishedDate: item.publishedDate || '',
@@ -97,13 +99,68 @@ function buildCommentaryTopicFromNews(item, edition = null) {
   };
 }
 
+function buildLiveRuntimeTopic(item, edition = null) {
+  const topic = buildCommentaryTopicFromNews(item, edition);
+  const collidingTopic = getAllTopics().find(t => t.id === item.id && t.title !== item.title);
+  if (collidingTopic) {
+    topic.id = `${item.id}::live`;
+  }
+  return topic;
+}
+
+function flashCommentaryDetailCard() {
+  const detailEl = document.getElementById('ca-topic-detail');
+  if (!detailEl) return;
+  detailEl.classList.remove('is-updated-flash');
+  void detailEl.offsetWidth;
+  detailEl.classList.add('is-updated-flash');
+}
+
 function openDailyNewsInCommentary(item, edition = null) {
-  selectedDailyTopicForCommentary = buildCommentaryTopicFromNews(item, edition);
-  activeTopicId = item.id;
+  const topic = buildLiveRuntimeTopic(item, edition);
+  selectedDailyTopicForCommentary = topic;
+  activeTopicId = topic.id;
   renderFormulaAndTopics();
   renderDailyNewsSection();
-  document.getElementById('ca-commentary-card')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const scrollTarget =
+    document.querySelector('#ca-commentary-card .topic-selector-header') ||
+    document.getElementById('ca-topic-detail');
+  scrollTarget?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  flashCommentaryDetailCard();
   showToast(`📰 已將「${item.title}」載入時事點評區！`);
+}
+
+function reconcileDailyCommentaryWithLatestData() {
+  if (!selectedDailyTopicForCommentary) return false;
+  const targetNewsId = selectedDailyTopicForCommentary._newsItemId || String(selectedDailyTopicForCommentary.id || '').replace(/::live$/, '');
+  if (!targetNewsId) return false;
+
+  const releasedHot = getReleasedHotEditions();
+  const loadedArch = Array.from(getLoadedArchivedEditions().values());
+  const allEditions = [...releasedHot, ...loadedArch];
+
+  let matchedEdition = null;
+  let matchedItem = null;
+  for (const ed of allEditions) {
+    const found = getEditionItems(ed).find(it => it.id === targetNewsId);
+    if (found) {
+      matchedEdition = ed;
+      matchedItem = found;
+      break;
+    }
+  }
+  if (!matchedItem) return false;
+
+  const refreshed = buildLiveRuntimeTopic(matchedItem, matchedEdition);
+  const wasActive =
+    activeTopicId === selectedDailyTopicForCommentary.id ||
+    activeTopicId === targetNewsId ||
+    activeTopicId === `${targetNewsId}::live`;
+  selectedDailyTopicForCommentary = refreshed;
+  if (wasActive) {
+    activeTopicId = refreshed.id;
+  }
+  return true;
 }
 
 export function renderDailyNewsSection() {
@@ -267,7 +324,9 @@ export function renderDailyNewsSection() {
     } else {
       articles.forEach((item, idx) => {
         const isRead = readSet.has(item.id);
-        const isCommenting = activeTopicId === item.id;
+        const isCommenting =
+          activeTopicId === item.id ||
+          (selectedDailyTopicForCommentary?._newsItemId === item.id && activeTopicId === selectedDailyTopicForCommentary.id);
         const safeUrl = safeHttpUrl(item.sourceUrl);
         const questions = Array.isArray(item.sampleQuestions) ? item.sampleQuestions : [];
         const keywords = Array.isArray(item.keywords) ? item.keywords : [];
@@ -404,8 +463,9 @@ export function renderFormulaAndTopics() {
   const savedNote = state.prep.topicNotes[current.id] !== undefined
     ? state.prep.topicNotes[current.id]
     : (current.sampleNote || '');
+  const rawBaseId = current._newsItemId || String(current.id || '').replace(/::live$/, '');
   const alreadySavedCustom = (state.prep.customTopics || []).some(
-    t => t.id === current.id || t.title === current.title
+    t => t.title === current.title || (t.id === rawBaseId && t.title === current.title)
   );
   const sampleQuestions = Array.isArray(current._sampleQuestions) ? current._sampleQuestions : [];
   const currentSafeUrl = safeHttpUrl(current._sourceUrl);
@@ -473,12 +533,22 @@ export function renderFormulaAndTopics() {
   `;
 
   detailEl.querySelector('#btn-save-daily-to-custom')?.addEventListener('click', () => {
-    if ((state.prep.customTopics || []).some(t => t.id === current.id || t.title === current.title)) {
+    const customList = state.prep.customTopics || [];
+    if (customList.some(t => t.title === current.title || (t.id === rawBaseId && t.title === current.title))) {
       showToast('此話題已收藏在自訂列表中。');
       return;
     }
+    const idTakenByOtherTitle = customList.some(t => t.id === rawBaseId && t.title !== current.title);
+    const saveId = idTakenByOtherTitle ? `ca-news-${Date.now()}` : rawBaseId;
+    if (
+      current.id !== saveId &&
+      state.prep.topicNotes[current.id] !== undefined &&
+      state.prep.topicNotes[saveId] === undefined
+    ) {
+      state.prep.topicNotes[saveId] = state.prep.topicNotes[current.id];
+    }
     const savedCopy = {
-      id: current.id,
+      id: saveId,
       title: current.title,
       tag: current.tag,
       summary: current.summary,
@@ -602,6 +672,12 @@ function setupDailyNews() {
 
     const prevReleased = getReleasedHotEditions(hkInfo);
     const prevLatestId = prevReleased[0]?.id || '';
+    const getEditionFingerprint = ed => {
+      if (!ed) return '';
+      const items = getEditionItems(ed);
+      return `${ed.id}|${ed.generatedAt || ''}|${items.map(it => `${it.title}:${it.pros}`).join('|')}`;
+    };
+    const prevFingerprint = getEditionFingerprint(prevReleased[0]);
     const slotChanged = hkInfo.activeEditionId !== getLastKnownHKActiveEditionId();
     const isMissingCurrentSlot = prevLatestId !== hkInfo.activeEditionId;
     const nowMs = Date.now();
@@ -619,18 +695,25 @@ function setupDailyNews() {
       await loadDailyNewsData({ bustCache: true });
       const nextReleased = getReleasedHotEditions(hkInfo);
       const nextLatestId = nextReleased[0]?.id || '';
+      const nextFingerprint = getEditionFingerprint(nextReleased[0]);
       const arrivedNewEdition = Boolean(nextLatestId && nextLatestId !== prevLatestId);
+      const contentUpdated = Boolean(nextFingerprint && nextFingerprint !== prevFingerprint);
 
       if (nextReleased.length > 0 && (shouldAutoSwitch || slotChanged)) {
         activeDailyEditionId = nextLatestId;
       }
-      if (force || slotChanged || arrivedNewEdition) {
+      if (force || slotChanged || arrivedNewEdition || contentUpdated) {
+        const reconciled = reconcileDailyCommentaryWithLatestData();
         renderDailyNewsSection();
+        renderFormulaAndTopics();
+        if (reconciled) {
+          flashCommentaryDetailCard();
+        }
       }
       if (!force && ((arrivedNewEdition && nextLatestId === hkInfo.activeEditionId) || (slotChanged && arrivedNewEdition))) {
         showToast(`🕒 ${hkInfo.activeSlot} 新一期升中時事（12 篇）已開啟！`);
       }
-      return { updated: arrivedNewEdition, latestId: nextLatestId };
+      return { updated: arrivedNewEdition || contentUpdated, latestId: nextLatestId };
     } finally {
       setupDailyNews._syncInFlight = false;
     }

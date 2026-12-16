@@ -934,6 +934,7 @@ function parseCLIArgs(argv) {
     dryRun: false,
     force: forceEnv,
     validateOnly: false,
+    refreshCommentary: false,
     backfillToday: false,
     hasExplicitTarget: false,
     outputDir: '',
@@ -946,6 +947,7 @@ function parseCLIArgs(argv) {
     else if (arg === '--dry-run') opts.dryRun = true;
     else if (arg === '--force') opts.force = true;
     else if (arg === '--validate') opts.validateOnly = true;
+    else if (arg === '--refresh-commentary') opts.refreshCommentary = true;
     else if (arg === '--backfill-today') explicitBackfill = true;
     else if (arg.startsWith('--date=')) explicitDate = arg.slice('--date='.length).trim();
     else if (arg.startsWith('--slot=')) explicitSlot = arg.slice('--slot='.length).trim();
@@ -1278,36 +1280,798 @@ function classifyAndScore(item, recentTitles, recentUrls, editionDate, editionSl
   };
 }
 
-function buildTemplateItem(candidate, regionKey, rank, editionDate, editionSlot) {
-  const theme = candidate.theme || THEME_BUCKETS.find(b => b.tag === candidate.categoryTag) || THEME_BUCKETS[4];
-  const rawSummary = candidate.description && candidate.description.length >= 24
-    ? candidate.description
-    : `近期備受關注的${REGION_META[regionKey].label}焦點議題：「${candidate.title}」，與${theme.tag}及青少年日常生活息息相關。`;
-  const summary = rawSummary.length > 150 ? `${rawSummary.slice(0, 147)}…` : rawSummary;
+function hashString(input) {
+  let h = 2166136261;
+  const str = String(input || '');
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
 
-  const keywords = candidate.matchedKeywords && candidate.matchedKeywords.length >= 2
-    ? candidate.matchedKeywords.slice(0, 3)
-    : [theme.tag, REGION_META[regionKey].label, '升中熱門'];
+function extractArticleSubject(title) {
+  let s = String(title || '').trim();
+  s = s.replace(/（只有中文）|（附圖）|（短片）|（圖）/g, '');
+  s = s.replace(/\\[^-\s]+\s*-\s*[^\s\-]{1,16}$/, '');
+  s = s.replace(/\s*-\s+[^\s\-]{1,20}$/, '');
+  s = s.replace(/-[^\s\-]{1,8}$/, '');
+  s = s.replace(/\s+文[：:]\s*.*$/, '');
+  s = s.replace(/^《[^》]{1,12}》[：:]\s*/, '');
+  s = s.replace(/\s+/g, ' ').trim();
 
-  const slotCompact = String(editionSlot).replace(':', '');
+  if (s.length > 36) {
+    const parts = s.split(/[：:｜|；;，,—]+/).map(p => p.trim()).filter(Boolean);
+    if (parts.length > 0 && parts[0].length >= 8 && parts[0].length <= 36) {
+      s = parts[0];
+    } else if (parts.length >= 2 && `${parts[0]}：${parts[1]}`.length <= 36) {
+      s = `${parts[0]}：${parts[1]}`;
+    } else {
+      let cut = s.slice(0, 32).trim();
+      if (/[A-Za-z0-9]$/.test(cut) && /^[A-Za-z0-9]/.test(s.slice(32))) {
+        cut = cut.replace(/[A-Za-z0-9-]+$/, '').trim() || cut;
+      }
+      s = `${cut}…`;
+    }
+  }
+
+  // Close any unmatched Chinese corner quotes left by clause trimming
+  const openCount = (s.match(/「/g) || []).length;
+  const closeCount = (s.match(/」/g) || []).length;
+  if (openCount > closeCount) {
+    s = s.replace(/」?$/, '」');
+  }
+  return s || '近期時事發展';
+}
+
+function cleanNewsSummary(rawSummary, title, regionLabel, sourceName, profileLabel) {
+  let text = String(rawSummary || '').replace(/\s+/g, ' ').trim();
+  const isGenericOld = text.startsWith('近期備受關注的') && text.includes('焦點議題：');
+  const normTitle = normalizeTitleForDedup(title);
+  const normText = normalizeTitleForDedup(text);
+  const isEcho = !text || text.length < 24 || isGenericOld ||
+    (normTitle && normText.startsWith(normTitle) && text.length <= title.length + 40);
+
+  if (isEcho) {
+    const src = sourceName || '新聞資訊';
+    return `綜合${src}報道，${regionLabel}近期關注「${title}」（屬「${profileLabel}」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。`;
+  }
+
+  text = text
+    .replace(/\s*\[\s*(?:…|\.{3})\s*\]\s*/g, '……')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  if (text.length > 155) {
+    const slice = text.slice(0, 152);
+    const punctIdx = Math.max(
+      slice.lastIndexOf('。'),
+      slice.lastIndexOf('！'),
+      slice.lastIndexOf('？'),
+      slice.lastIndexOf('；')
+    );
+    text = punctIdx >= 70 ? slice.slice(0, punctIdx + 1) : `${slice.trim()}…`;
+  }
+  return text;
+}
+
+const SUBTOPIC_PROFILES = [
+  {
+    id: 'campus-digital-incident',
+    label: '校園數碼系統與應變',
+    categoryTag: '教育與成長',
+    keywords: ['校園數碼', '危機應變', '資訊安全'],
+    match: text => /故障|事故|恢復服務|當機|停頓|網絡安全|系統異常|eClass|停課|緊急應變/i.test(text),
+    angles: [
+      s => `「${s}」考驗學校與師生的數碼應變及危機管理，考官會留意同學在電子工具失靈時能否冷靜改用備案繼續學習。`,
+      s => `從「${s}」探討校園過度依賴單一電子平台的風險，重點在於展現自律備份與溝通協作能力。`
+    ],
+    zhQuestions: [
+      s => `針對「${s}」，如果學校的電子內聯網突然暫停運作，作為學生你會怎樣維持日常功課與通知溝通？`,
+      s => `從「${s}」事件中，你認為學校推行電子學習時應同時做好哪些後備方案和資訊保安？`
+    ],
+    enQuestions: [
+      'What should students and schools do to stay prepared if a digital learning platform suddenly goes down?',
+      'Do you think schools rely too much on online platforms for homework and notices? Why or why not?',
+      'How can students keep their personal study schedules organized without checking an app every day?',
+      'What lesson about backup planning can schools learn from technology outages?'
+    ],
+    pros: [
+      s => `電子教學與校務系統平日能加快家校通知與功課管理；經歷「${s}」後，亦能促使機構檢視系統穩定度及建立應變機制。`,
+      s => `推動校園數碼化有助提升行政與學習效率，而處理「${s}」的經驗亦讓學校與科技供應商更重視系統備份與修復能力。`
+    ],
+    cons: [
+      s => `正如「${s}」所反映，當師生過分依賴單一網上平台，一旦出現技術故障或網絡中斷，功課遞交與家校溝通便會大受影響。`,
+      s => `若缺乏離線備案及定期檢查機制，「${s}」這類事故容易令師生手忙腳亂，亦提醒大家關注系統安全與資料備份。`
+    ],
+    myViews: [
+      s => `面對「${s}」，我認為校園數碼化固然方便，但必須「電子便利與紙本／後備方案並行」，才不會被單一故障打亂學習節奏。`,
+      s => `對於「${s}」，我覺得科技工具只是輔助，保持良好的紙本記錄與離線應變習慣，才能令學習更加穩妥。`
+    ],
+    actions: [
+      s => `因應「${s}」的啟示，我會養成每天用手冊抄寫功課清單、重要作業定期雙重備份的習慣，並冷靜配合老師的臨時安排。`,
+      s => `經歷「${s}」後，我建議學校保留傳統公告與緊急聯絡渠道，而我自己亦會減少臨近限期才上網交功課的習慣。`
+    ]
+  },
+  {
+    id: 'ai-energy-climate',
+    label: 'AI 算力與能源耗用',
+    categoryTag: '科技與AI',
+    keywords: ['AI耗電', '綠色算力', '節能環保'],
+    match: text =>
+      /(?:AI|人工智能|人工智慧|Gemini|ChatGPT|Claude|算力|大模型|數據中心)/i.test(text) &&
+      /(?:耗電|吃電|電力|能源|用電|散熱|碳排|綠電)/i.test(text),
+    angles: [
+      s => `「${s}」將人工智能發展與能源消耗扣連，考官喜歡學生能同時思考科技便利與環保節能的平衡。`,
+      s => `透過「${s}」展示跨領域思維：科技進步不能只求速度，更要關注算力背後的電力成本與綠色轉型。`
+    ],
+    zhQuestions: [
+      s => `談到「${s}」，我們在日常頻密使用 AI 工具時，為什麼也要留意背後的能源消耗與環保代價？`,
+      s => `針對「${s}」揭示的算力用電問題，你認為科技公司與學生用戶各自可以怎樣節能減碳？`
+    ],
+    enQuestions: [
+      'Why is energy consumption becoming a major challenge as more people use AI tools every day?',
+      'How can we balance the convenience of powerful AI models with protecting the environment?',
+      'Should students think before sending unnecessary prompts to AI if computing uses a lot of electricity?',
+      'What role can renewable energy play in powering future AI data centres?'
+    ],
+    pros: [
+      s => `認識「${s}」有助公眾看清生成式及推理型 AI 的真實能源代價，並鼓勵科研人員研發更省電高效的演算法與清潔能源方案。`,
+      s => `強大的 AI 模型能解決複雜醫療與科學難題，而討論「${s}」正能推動業界改善晶片與數據中心散熱效率。`
+    ],
+    cons: [
+      s => `「${s}」提醒我們，無節制地訓練與重複呼叫大型推理模型會急劇推高用電量與碳排放，加劇電網與環境負擔。`,
+      s => `許多使用者只看到屏幕上的即時回覆，卻忽略「${s}」背後龐大的電力與水資源冷卻消耗，容易造成隱性浪費。`
+    ],
+    myViews: [
+      s => `就「${s}」而言，我支持「聰明並有節制地用 AI」——善用它解決真正需要的問題，而非把高耗能模型當成玩具濫用。`,
+      s => `看過「${s}」後，我覺得科技創新的同時必須推動綠電配套與節能設計，才能讓人工智能走得更長遠。`
+    ],
+    actions: [
+      s => `記住「${s}」的提醒，我會把簡單查詞交給普通字典或基礎工具，只於深入複習時才精準提問 AI，並實踐日常節約用電。`,
+      s => `面對「${s}」，我認為企業應公開模型碳足跡並採用再生能源，而我在家用電腦與 AI 時亦要減少無謂查詢與待機耗電。`
+    ]
+  },
+  {
+    id: 'ai-healthcare',
+    label: '智慧醫療與 AI 應用',
+    categoryTag: '科技與AI',
+    keywords: ['智慧醫療', '醫療AI', '健康科技'],
+    match: text =>
+      /(?:AI|人工智能|人工智慧|機械人|機器人|大模型|演算法)/i.test(text) &&
+      /(?:醫療|醫院|診斷|臨床|醫護|病變|Healthcare|照護)/i.test(text),
+    angles: [
+      s => `「${s}」是把前沿人工智能轉化為造福人類健康的具體例子，適合強調「科技向善」及醫護專業仍不可取代。`,
+      s => `討論「${s}」時可點出 AI 幫助醫護分擔分析重擔，但關懷病人與最終臨床決定仍須由醫生把關。`
+    ],
+    zhQuestions: [
+      s => `關於「${s}」，AI 參與醫療診斷與照護能為醫生和病人帶來什麼實際幫助？又有哪些風險要防範？`,
+      s => `如果未來醫院更多應用「${s}」提到的技術，你認為人與科技應如何分工合作？`
+    ],
+    enQuestions: [
+      'How can artificial intelligence help doctors and hospitals care for patients better?',
+      'Why must human doctors always make the final decision even when using medical AI?',
+      'What privacy protections are needed when hospitals use AI to analyse patient data?',
+      'In what ways can technology improve healthcare for elderly people in Hong Kong?'
+    ],
+    pros: [
+      s => `透過「${s}」，AI 能快速比對大量醫學影像與健康數據，協助醫護更早發現病徵並減輕前線工作壓力，讓更多病人及時受惠。`,
+      s => `「${s}」展現跨界醫療創科的潛力，有助提升診斷準確度與偏遠地區照護覆蓋率，把先進科技直接用於守護生命。`
+    ],
+    cons: [
+      s => `推動「${s}」時必須高度保障病人醫療私隱，亦要防止演算法誤判，因此絕不能讓機器完全取代真實醫生的檢查與判斷。`,
+      s => `先進醫療系統造價與維護門檻較高，「${s}」在普及過程中亦需注意醫療資源公平分配與醫護人員的培訓成本。`
+    ],
+    myViews: [
+      s => `我十分支持「${s}」所示的智慧醫療方向，但前提是把 AI 定位為醫生的得力助手，讓醫生省下文書時間，更專心關懷病人。`,
+      s => `對於「${s}」，我認為科技在醫療上能大派用場，只要配合嚴格的私隱規範與臨床覆核，便能安全地提升整體健康質素。`
+    ],
+    actions: [
+      s => `受「${s}」啟發，我認識到未來醫療既需要程式編寫人才，也需要有同理心的醫護人員；我會努力學好科學與英文為未來準備。`,
+      s => `面對「${s}」，我也提醒自己科技再先進仍重在預防疾病，因此我會堅持均衡飲食、睡眠充足與適量運動，保護好自己身體。`
+    ]
+  },
+  {
+    id: 'ai-governance-safety',
+    label: 'AI 治理與數碼安全',
+    categoryTag: '科技與AI',
+    keywords: ['AI監管', '數碼安全', '科技倫理'],
+    match: text =>
+      /(?:AI|人工智能|人工智慧|OpenAI|大模型|生成式|深度學習)/i.test(text) &&
+      /(?:監管|專責機構|提案|治理|法規|立法|安全|網安|資安|深偽|私隱|風險|規範|標準|倫理)/i.test(text),
+    angles: [
+      s => `「${s}」聚焦人工智能治理、監管機制與網絡安全，考官最看重學生是否具備批判思考與自我保護的數碼素養。`,
+      s => `以「${s}」切入科技倫理題：創新速度很快，因此法律規範與安全護欄必須同步跟上。`
+    ],
+    zhQuestions: [
+      s => `看過「${s}」後，你認為為什麼全球各地都需要為人工智能設立清晰的監管或安全標準？`,
+      s => `在「${s}」提到的 AI 與網安時代，中學生上網時應該怎樣防範假資訊與私隱外洩？`
+    ],
+    enQuestions: [
+      'Why do governments and technology companies need clear safety rules for artificial intelligence?',
+      'What online risks should young students watch out for in the age of generative AI?',
+      'How can schools teach students to verify whether an AI-generated picture or story is real?',
+      'Do safety regulations slow down innovation, or do they help technology grow safely?'
+    ],
+    pros: [
+      s => `推動「${s}」能為快速演進的人工智能建立清晰安全底線，協助防範深偽詐騙、網絡攻擊與私隱濫用，令市民更安心使用新科技。`,
+      s => `「${s}」促進政府、業界與學界共同制定負責任的 AI 標準，有助兼顧創科競爭力與公眾利益。`
+    ],
+    cons: [
+      s => `如果缺乏國際協調，各國在「${s}」上的標準不一，可能令規管出現漏洞，或令小型創科團隊面對較高的合規成本。`,
+      s => `技術變化往往比立法快，「${s}」若只靠條文而忽略公眾與青少年安全教育，執行成效仍會打折扣。`
+    ],
+    myViews: [
+      s => `針對「${s}」，我認為自由創新與安全監管並非對立，正如馬路要有交通燈，AI 有明確安全規則才能讓社會放心使用。`,
+      s => `我支持像「${s}」一樣及早討論 AI 治理，因為科技發展最終要以人的安全、誠信與尊嚴為核心。`
+    ],
+    actions: [
+      s => `結合「${s}」，我會時刻記住「多方求證、不亂上傳個人與同學相片資料」，亦不會輕信來歷不明的 AI 影片與訊息。`,
+      s => `我建議學校多舉辦配合「${s}」議題的資訊素養工作坊，教導同學辨識假新聞與深偽陷阱，並保護帳號密碼安全。`
+    ]
+  },
+  {
+    id: 'ai-chips-hardware',
+    label: 'AI 晶片與硬件產業',
+    categoryTag: '科技與AI',
+    keywords: ['AI算力', '晶片產業', '科技供應鏈'],
+    match: text =>
+      /(?:AI|人工智能|算力|大模型|邊緣AI|Edge AI)/i.test(text) &&
+      /(?:晶片|芯片|漲價|產能|半導體|手機|電腦|主機|硬件|硬體|人機介面|算力底座|股)/i.test(text),
+    angles: [
+      s => `「${s}」揭示軟件 AI 熱潮背後對半導體、算力與電子消費品的連鎖影響，能展現同學看事情的因果連結能力。`,
+      s => `討論「${s}」時可從產業新聞延伸至日常消費態度：理解電子產品背後的資源成本，學會珍惜設備而非盲目換機。`
+    ],
+    zhQuestions: [
+      s => `「${s}」談到 AI 算力與晶片需求的變化，你認為這會怎樣影響一般家庭與學生使用電子產品？`,
+      s => `面對電子產品及晶片供應緊缺（「${s}」），青少年在消費和愛護科技器材方面可以有什麼反思？`
+    ],
+    enQuestions: [
+      'Why does high demand for AI computing affect the price and supply of everyday computers and phones?',
+      'What can students learn about smart consumer choices when electronic devices become more expensive?',
+      'How do hardware breakthroughs like chips make artificial intelligence faster and smarter?',
+      'Why is taking good care of our existing digital devices good for both our families and the planet?'
+    ],
+    pros: [
+      s => `「${s}」帶動半導體、邊緣運算與新一代智能終端研發投資，長遠令日後電腦、手機及學習器材運算更流暢省電。`,
+      s => `各地加強關注「${s}」相關的基礎設施建設，有助企業把握數字經濟轉型機遇並培育本地工程科研人才。`
+    ],
+    cons: [
+      s => `正如「${s}」所指，當大量資源傾斜至大型 AI 算力建設時，消費電子產品或面臨加價及供應緊缺，增加家庭開支壓力。`,
+      s => `半導體與數據基建耗用大量稀有金屬與投資，「${s}」亦提醒市場需防範盲目擴張與過度換機造成的電子垃圾問題。`
+    ],
+    myViews: [
+      s => `看過「${s}」後，我覺得產業發展科技固然重要，但作為普通使用者更應理性消費，按實際學習需要挑選及保養器材。`,
+      s => `對於「${s}」，我認為算力底座是未來科技競爭的關鍵，但同時也應讓教育與普羅大眾受惠，避免加劇數碼鴻溝。`
+    ],
+    actions: [
+      s => `受「${s}」啟發，我會更加愛惜現有的電腦與平板電腦，不盲目追逐最新型號，並在科學課與創科活動積極打好數理基礎。`,
+      s => `考慮到「${s}」反映的資源代價，我會和家人做好設備定期清潔與保養，延長電子產品壽命，減少不必要更換與電子廢物。`
+    ]
+  },
+  {
+    id: 'ai-robotics-industry',
+    label: '機械人與智慧產業',
+    categoryTag: '科技與AI',
+    keywords: ['機械人', '大灣區創科', '產業落地'],
+    match: text => /機械人|機器人|人形|自動駕駛|無人機|自動化|投資回報|產業落地/i.test(text),
+    angles: [
+      s => `「${s}」展現機械人技術走出實驗室並走進生活場景，考官常問：未來哪些工作仍最需要人類的情感與創意？`,
+      s => `藉「${s}」連繫大灣區或全球創科合作，重點在於思考機械人應協助人類做危險或重複工作，而非取代人的價值。`
+    ],
+    zhQuestions: [
+      s => `就「${s}」提到的機械人發展，你認為未來生活中有哪些工作適合交給機械人？哪些地方一定要由人類負責？`,
+      s => `面對機械人與自動化普及（「${s}」），中學生現在應培養什麼難以被機器取代的能力？`
+    ],
+    enQuestions: [
+      'Which jobs or tasks are best suited for robots, and what should always be done by humans?',
+      'What human qualities cannot be replaced by robots or automation in the future?',
+      'How can robots help communities care for elderly citizens or improve workplace safety?',
+      'What skills should students build today to work well alongside intelligent machines?'
+    ],
+    pros: [
+      s => `「${s}」推進機械人在物流、巡檢、長者照護及精準製造等場景落地，能替人類承擔高危或繁瑣工作並提升城市效率。`,
+      s => `透過區域協作實踐「${s}」，工程師與科研人才可共享測試場景，加快創新成果惠及民生。`
+    ],
+    cons: [
+      s => `隨著「${s}」逐步普及，部分重複性工種可能轉型，社會須協助勞工再培訓，並確保智能設備操作安全無誤。`,
+      s => `技術落地成本高昂且法規仍在完善，「${s}」亦需經過充分安全測試才可廣泛進入街道、校園與家庭環境。`
+    ],
+    myViews: [
+      s => `我十分期待「${s}」帶來的便利，但我更相信「人類創造力＋機械人執行力」的拍檔模式，創意、溝通與愛心永遠屬於人類。`,
+      s => `對「${s}」的發展我抱正面態度，只要加強安全驗證與職業轉型支援，智能機械人可以成為改善生活的好幫手。`
+    ],
+    actions: [
+      s => `看到「${s}」的趨勢，我會多參加學校的 STEM 編程、演說與小組合作項目，鍛煉無法被機械取代的創意與解難能力。`,
+      s => `因應「${s}」，我對科學背後的工程設計更感興趣，平日遇到生活小難題會先動手嘗試設計改善方法，培養創科思維。`
+    ]
+  },
+  {
+    id: 'ai-education-learning',
+    label: 'AI 與教育學習',
+    categoryTag: '科技與AI',
+    keywords: ['AI學習', '數碼素養', '獨立思考'],
+    match: text =>
+      /(?:AI|人工智能|人工智慧|生成式)/i.test(text) &&
+      /(?:教育|學校|學生|學習|寫作|課堂|教學|素養|校園)/i.test(text),
+    angles: [
+      s => `「${s}」貼近同學日常溫習與功課經驗，面試時切忌空談功能，務必要強調「先自己思考、保持學術誠信」。`,
+      s => `以「${s}」回應校方最關心的數碼素養題：如何將 AI 變成隨身問功課導師，而不是偷懶抄答案的工具。`
+    ],
+    zhQuestions: [
+      s => `就「${s}」討論的校園人工智能應用，你認為同學應怎樣使用 AI 幫助溫習而又不會變成抄襲？`,
+      s => `如果老師按「${s}」引入新的 AI 學習方式，你最希望用它輔助哪一科？有什麼守則要遵守？`
+    ],
+    enQuestions: [
+      'How can students use AI tools as a helpful study coach without cheating on homework?',
+      'What rules should students follow when using generative AI for writing or projects?',
+      'Do you think AI can replace classroom teachers? Why or why not?',
+      'How do you double-check information when an AI assistant gives you an answer?'
+    ],
+    pros: [
+      s => `實踐「${s}」能讓同學隨時獲得度身訂造的重點提示、練習題與英語對話機會，有助縮小不同學習起點的差距。`,
+      s => `「${s}」減輕老師部分重複備課負擔，讓師生在課堂上有更多時間進行深度互動討論與創意實驗。`
+    ],
+    cons: [
+      s => `推展「${s}」時最怕學生過度依賴生成工具直接代做功課，導致大腦懶於思考，同時 AI 亦可能輸出錯誤資料誤導學習。`,
+      s => `若缺乏清晰引導，「${s}」或引發學術誠信爭議與過長屏幕時間問題，需老師與家長一同建立使用守則。`
+    ],
+    myViews: [
+      s => `我認同「${s}」提倡人機協作學習的方向，但堅持「AI 只作參考與校對教練」，文章結構與觀點必須由自己原創思考。`,
+      s => `面對「${s}」，我認為老師的鼓勵與同學之間的真誠交流永遠最重要，AI 只能輔助練習，不能取代真實成長體驗。`
+    ],
+    actions: [
+      s => `實踐「${s}」的正確態度，我用 AI 查英文文法或整理重點時會堅持「先動筆、再比較、必查證」，並標明參考工具。`,
+      s => `我建議同學在溫習時多跟父母與師長討論心得，把「${s}」學到的數碼技巧結合紙本筆記，兼顧效率與獨立思考。`
+    ]
+  },
+  {
+    id: 'culture-heritage-museum',
+    label: '文化藝術與歷史保育',
+    categoryTag: '社區與文化',
+    keywords: ['文化傳承', '博物館', '非物質文化遺產'],
+    match: text => /故宮|博物館|非遺|非物質文化遺產|西九|文化區|藝術|歷史(?:文物|古蹟|遺產|展覽|建築|記憶|故事|文化)|展覽|文學|戲曲|館長|文明交流/i.test(text),
+    angles: [
+      s => `「${s}」緊扣中華文化承傳與香港文化地標建設，面試時若能說出一件印象深刻的展品或傳統手藝經驗，會極具說服力。`,
+      s => `透過「${s}」展現個人人文氣息：文化並非老舊古板，透過創意展示可以連結年輕一代與世界對話。`
+    ],
+    zhQuestions: [
+      s => `談到「${s}」，你認為讓年輕人認識博物館與傳統文化有什麼意義？怎樣能吸引更多同學參與？`,
+      s => `如果由你向海外小學生介紹「${s}」提到的文化亮點或香港文化景點，你會怎樣推介？`
+    ],
+    enQuestions: [
+      'Why is it meaningful for young people to visit museums and learn about traditional culture?',
+      'How can traditional cultural heritage be presented in an exciting way for primary and secondary students?',
+      'Which museum or cultural activity in Hong Kong or China would you recommend to a visitor?',
+      'How does cultural exchange help people from different countries understand each other better?'
+    ],
+    pros: [
+      s => `推進「${s}」有助保育珍貴歷史記憶與傳統工藝智慧，並讓市民及學生不用遠行也能近距離欣賞高質素展覽及跨國文化交流。`,
+      s => `透過「${s}」等文化盛事，城市能增強文化自信與旅遊吸引力，亦為青少年提供課本以外的美感與歷史薰陶。`
+    ],
+    cons: [
+      s => `營運與保育像「${s}」這類文化項目需長期資源投入，也要思考如何用生動導賞吸引忙於學業的青少年主動走進場館。`,
+      s => `推廣「${s}」這類文化項目時，須在「旅遊商業化」與「維護文物原真性」之間取得平衡，避免文化體驗變得流於表面打卡。`
+    ],
+    myViews: [
+      s => `我很欣賞「${s}」對文化承傳的重視，因為只有認識自己的文化根源，我們走向國際時才能自信地分享自己的故事。`,
+      s => `我覺得「${s}」很有意思，若能結合數碼互動導賞或校園工作坊，傳統文化一定會成為同學眼中最酷的體驗。`
+    ],
+    actions: [
+      s => `配合「${s}」，我計劃趁假期與家人參觀博物館或文化展覽，並把最喜歡的展品故事寫成閱讀筆記，在面試分享見聞。`,
+      s => `我期望升中後參加學校的歷史、中文或文化學會，向身邊同學推廣像「${s}」這類有意義的文化交流與導賞活動。`
+    ]
+  },
+  {
+    id: 'environment-ecology',
+    label: '環保減碳與生態保育',
+    categoryTag: '環保與氣候',
+    keywords: ['環保減碳', '生態保育', '可持續發展'],
+    match: text => /環保|氣候|碳中和|減碳|回收|廚餘|走塑|新能源|電動車|太陽能|風電|海洋|珊瑚|熊貓|國家公園|生態|綠化|節能|水資源/i.test(text),
+    angles: [
+      s => `「${s}」圍繞環境保育與綠色發展，升中面試必看「微觀行動力」——你每天做得到的環保小習慣是什麼？`,
+      s => `從「${s}」切入可持續發展視角：保護自然與應對氣候變化需要政策配合，更離不開每位小市民的堅持。`
+    ],
+    zhQuestions: [
+      s => `關於「${s}」，這項環保或生態發展為地球與社區帶來什麼好處？小學生可以從哪件日常小事呼應？`,
+      s => `若你在中學推動配合「${s}」精神的校園環保日，你會設計什麼既有創意又容易持續的活動？`
+    ],
+    enQuestions: [
+      'What small eco-friendly habits can you practise every day to support environmental protection?',
+      'Why is protecting natural habitats and biodiversity important for our future?',
+      'How can your school reduce waste and save energy in daily campus life?',
+      'What challenges might people face when switching to greener lifestyles, and how can we help?'
+    ],
+    pros: [
+      s => `推動「${s}」能減少資源浪費與碳排放，守護珍貴動植物棲息地及潔淨空氣水源，令社區邁向更健康的可持續發展。`,
+      s => `「${s}」不單改善生態環境，亦鼓勵青少年關注氣候科學與綠色科技，培養對地球負責任的公民意識。`
+    ],
+    cons: [
+      s => `實踐「${s}」初期往往面對成本投入、設施配套或改變便利習慣的阻力，需要長期宣傳教育和社區支持才見成效。`,
+      s => `部分綠色項目見效需時數年，「${s}」更需要市民持之以恆參與，不可只有三分鐘熱度。`
+    ],
+    myViews: [
+      s => `我非常支持「${s}」，雖然環保習慣有時會帶來少許不便，但為了保護大自然與下一代的宜居環境，絕對值得堅持。`,
+      s => `對於「${s}」，我相信「聚沙成塔」的道理——每位同學每天節省一度電或少用一件即棄品，加起來便是巨大改變。`
+    ],
+    actions: [
+      s => `響應「${s}」，我會堅持自備水樽與環保餐具、珍惜食物不廚餘，並在屋苑與學校認真做好乾淨回收分類。`,
+      s => `看過「${s}」後，我打算邀請爸媽及同學一起減少外賣即棄包裝與多乘搭公共交通，將綠色承諾融入日常生活。`
+    ]
+  },
+  {
+    id: 'education-policy-hub',
+    label: '教育發展與校園成長',
+    categoryTag: '教育與成長',
+    keywords: ['教育規劃', '全人發展', '學習體驗'],
+    match: text => /教育|課程|學校|學生|大學|中學|小學|閱讀|圖書館|書展|課本|獎學金|技能大賽|STEM|STEAM|教育樞紐|考評|升學/i.test(text),
+    angles: [
+      s => `「${s}」直接與教育趨勢、學校生活或國際學習視野相關，面試最適合連結自身學習目標與升中期待作答。`,
+      s => `透過「${s}」展現自主學習與均衡發展態度：好成績之外，也要重視品德、閱讀與多元探索。`
+    ],
+    zhQuestions: [
+      s => `看到「${s}」，你認為這項教育發展對中小學生培養長遠學習能力有什麼啟發？`,
+      s => `展望升上中學，若學校配合「${s}」的方向開展新活動，你最想嘗試哪方面？你打算怎樣安排時間？`
+    ],
+    enQuestions: [
+      'How do educational programmes outside textbooks help students discover their strengths?',
+      'What new learning opportunity or club are you most excited to join in secondary school?',
+      'How can Hong Kong schools combine local strengths with an international learning vision?',
+      'How do you keep a healthy balance between studying hard and exploring personal interests?'
+    ],
+    pros: [
+      s => `推展「${s}」能豐富課程設計與升學出路，鼓勵學生走出死記硬背的框框，透過跨學科體驗及國際交流發掘個人潛能。`,
+      s => `「${s}」重視教育質素與多元能力培養，有助學生建立自主學習習慣，更自信地迎接未來中學與社會挑戰。`
+    ],
+    cons: [
+      s => `教育改革在「${s}」落實階段或會增加師生適應成本；若課外活動過多而缺乏妥善時間管理，反而可能添增同學壓力。`,
+      s => `不同家庭的支援資源各有差異，推動「${s}」時須確保各區學生都能公平獲得優質學習機會與配套支援。`
+    ],
+    myViews: [
+      s => `我認同「${s}」帶來更多元化的成長視野，我覺得最好的學習是把書本知識結合真實體驗與朋輩協作。`,
+      s => `看過「${s}」後，我認為升上中學最重要是保持好奇心與時間管理能力，在學業與課外興趣間找到最適合自己的節奏。`
+    ],
+    actions: [
+      s => `呼應「${s}」，我正為升中訂立每天閱讀與預習時間表，並計劃積極參加學會與跨科專題研習，主動向老師請教。`,
+      s => `面對「${s}」所示的新機遇，我會更用心練好兩文三語基礎，同時多參與團隊合作活動，培養抗逆力與主動發問習慣。`
+    ]
+  },
+  {
+    id: 'health-sports-wellbeing',
+    label: '體育運動與身心健康',
+    categoryTag: '身心健康',
+    keywords: ['主動健康', '體育精神', '減壓作息'],
+    match: text => /運動|體育|主動健康|健康|奧運|全運會|精神健康|心理|睡眠|飲食|減壓|視力|體能|跑步/i.test(text),
+    angles: [
+      s => `「${s}」聚焦主動健康與體育活力，考官很喜歡聽到小六同學在繁重功課中如何透過運動與作息保持開朗與專注。`,
+      s => `藉「${s}」分享個人運動或抗逆經驗：健康不只是沒有生病，更包括情緒管理與與隊友並肩作戰的精神。`
+    ],
+    zhQuestions: [
+      s => `就「${s}」的理念，你認為「主動健康」與規律運動怎樣幫助面對升中壓力的同學提升專注力？`,
+      s => `如果要在繁忙的功課時間表中實踐「${s}」的精神，你會怎樣安排每日運動與休息？`
+    ],
+    enQuestions: [
+      'How does regular exercise help students stay focused and positive during busy exam weeks?',
+      'What does taking active care of your own health mean to you as a growing teenager?',
+      'What sport or physical activity do you enjoy most, and how does it help your teamwork or resilience?',
+      'How can schools encourage students to spend less time on screens and move more every day?'
+    ],
+    pros: [
+      s => `提倡「${s}」有助增強青少年的體能抵抗力並釋放讀書壓力，更可在團隊運動中學會溝通合作與面對輸贏的體育精神。`,
+      s => `將「${s}」的理念融入生活能幫助學生改善睡眠與情緒質素，精力充沛地應對中學階段更充實的課程。`
+    ],
+    cons: [
+      s => `雖然大家都明白「${s}」的重要，但不少香港學生仍受功課繁重或長時間使用手機電腦影響，往往犧牲了睡眠與運動時間。`,
+      s => `若缺乏合適場地配套或只是一時熱潮，「${s}」便難以幫助不愛運動的同學真正養成恆常鍛煉的好習慣。`
+    ],
+    myViews: [
+      s => `我非常支持「${s}」強調主動照顧健康的想法，因為身體與情緒穩定是一切學習的基石，休息與運動絕非浪費時間。`,
+      s => `對於「${s}」，我認為體育不一定要爭奪獎牌，最重要是享受揮汗的快樂，以及在挑戰中學會不輕言放棄。`
+    ],
+    actions: [
+      s => `響應「${s}」，我會每天抽空進行半小時跳繩、跑步或伸展運動，並遵守每溫習四十分鐘就遠望護眼的原則。`,
+      s => `受「${s}」鼓勵，遇到測驗緊張時我會用深呼吸與運動減壓，並主動找父母、老師或好朋友傾訴心事，照顧情緒健康。`
+    ]
+  },
+  {
+    id: 'diplomacy-global-coop',
+    label: '國際交流與公共協作',
+    categoryTag: '社區與文化',
+    keywords: ['國際協作', '跨界交流', '世界視野'],
+    match: text => /峰會|外交|會見|晤|國際刑警|聯合國|合作|協議|公約|多邊|全球|夥伴關係|G20|APEC|代表團|論壇/i.test(text),
+    angles: [
+      s => `「${s}」反映香港與各地在國際舞台及區域協作上的連繫，考官喜歡學生能用平和、雙贏與溝通的角度看國際合作。`,
+      s => `借「${s}」展示宏觀世界視野：無論科技創新、治安防護或全球挑戰，都需要不同國家與專業團隊共同協作。`
+    ],
+    zhQuestions: [
+      s => `就「${s}」所見的國際或跨地合作，你認為不同地方加強溝通與經驗交流有什麼正面價值？`,
+      s => `香港常扮演「超級聯繫人」與國際交流平台角色（見「${s}」），中學生應培養哪些能力把握機會？`
+    ],
+    enQuestions: [
+      'Why is international cooperation so important for solving global or technological challenges today?',
+      'How can Hong Kong act as a bridge connecting China and the rest of the world?',
+      'What skills help young students communicate respectfully with people from different cultures?',
+      'Why do leaders and experts from different countries meet regularly at international summits?'
+    ],
+    pros: [
+      s => `透過「${s}」加強跨境交流與高層對話，能共享專業知識、科技創新及執法或治理經驗，推動更穩定共贏的合作關係。`,
+      s => `香港及各地代表參與「${s}」，有助拓展國際網絡並讓本地專業團隊與世界最新標準接軌，增強城市影響力。`
+    ],
+    cons: [
+      s => `跨國及跨界協作在「${s}」推進過程中，難免因各地制度、文化與利益差異而需較長時間協調磨合。`,
+      s => `高層會議與合作協議之後，仍須考驗實際落地執行力與持續溝通，「${s}」的成效需要長遠追蹤檢視。`
+    ],
+    myViews: [
+      s => `看過「${s}」，我覺得無論大至國際合作還是小至校園小組作業，多聆聽不同意見、求同存異才能真正共同進步。`,
+      s => `對於「${s}」，我認為香港憑藉雙語優勢與開放視野，應該積極參與國際合作，為世界與國家貢獻專業力量。`
+    ],
+    actions: [
+      s => `受「${s}」啟發，我會更用心學好中文、普通話與英語，平時多閱讀國際時事，培養尊重多元文化與自信表達的能力。`,
+      s => `在學校的小組合作與領袖訓練中，我會實踐「${s}」般的合作精神——分工互信、清晰溝通，讓團隊發揮一加一大於二的力量。`
+    ]
+  },
+  {
+    id: 'economy-trade-transport',
+    label: '經濟發展與社區脈動',
+    categoryTag: '社區與文化',
+    keywords: ['經濟活力', '跨境交流', '城市發展'],
+    match: text => /招商|引資|駐港公司|航空|客量|旅遊|高鐵|港鐵|交通|經濟|貿易|自貿|盛事|免簽|消費|市場|投資/i.test(text),
+    angles: [
+      s => `「${s}」反映地區經濟動能、旅運往來或城市便利度，考官期望同學看到「發展同時兼顧市民生活質素與可持續」的平衡思考。`,
+      s => `討論「${s}」時可舉生活見聞為例，說明旅遊、招商或交通恢復怎樣為社區帶來機會，同時思考怎樣保持城市整潔與有禮。`
+    ],
+    zhQuestions: [
+      s => `看到「${s}」反映的經濟或旅運脈動，這對市民工作生活與青少年未來發展有什麼好處與需要注意的地方？`,
+      s => `在城市對外吸引企業與旅客（「${s}」）的同時，我們作為香港年輕人怎樣展現好客與有禮一面？`
+    ],
+    enQuestions: [
+      'How do business growth and convenient travel bring new opportunities to a city and its citizens?',
+      'What problems might happen if tourism grows very quickly, and how can a city manage them well?',
+      'What makes Hong Kong an attractive place for international companies and visitors?',
+      'How can young students show kindness and good manners to guests from around the world?'
+    ],
+    pros: [
+      s => `「${s}」的正面數據帶動就業機會、企業投資與民間商業交流，亦方便市民外出探索世界及促進城市保持繁榮活力。`,
+      s => `透過「${s}」帶來的互動往來，不同地方的人能親身體驗當地生活與創新產業，有助加強互相理解與經濟韌性。`
+    ],
+    cons: [
+      s => `商業與人流急增（如「${s}」）有時亦會帶來物價上升、交通擠迫或環境衛生壓力，需城市做好基建分流與配套支援。`,
+      s => `在重視「${s}」帶來的短期經濟成果之餘，也須確保基層家庭與中小企同樣受惠，兼顧生活空間與環保承受力。`
+    ],
+    myViews: [
+      s => `我樂見「${s}」展現的活力，因為社會繁榮能創造更多學習和工作機會，但城市的真正溫度更在於有禮共融與環保秩序。`,
+      s => `對於「${s}」，我認為吸引外界人才與旅客前來的同時，一定要保留香港獨特的社區人情味與高效率公共交通文化。`
+    ],
+    actions: [
+      s => `呼應「${s}」的城市精神，日常生活中我會做到乘搭交通工具讓座守禮、愛護市區整潔，向海內外朋友呈現香港良好形象。`,
+      s => `面對「${s}」帶來的多元職業未來，我會多留意社會新聞與地理經濟常識，思考如何以誠實勤奮為社區創造價值。`
+    ]
+  },
+  {
+    id: 'science-space-research',
+    label: '科學探索與前沿創科',
+    categoryTag: '科技與AI',
+    keywords: ['科學探索', 'STEM創科', '前沿研究'],
+    match: text => /太空|航天|衛星|望遠鏡|科研|實驗室|發明|海洋探索|生物科技|低空經濟|數據中心/i.test(text),
+    angles: [
+      s => `「${s}」呈現科學家與工程師勇於突破未知的精神，非常適合用來展示你對科學探索的熱情及不怕失敗的實驗態度。`,
+      s => `以「${s}」回應科學創科題：科研背後需要反覆驗證與團隊合作，我們亦可學習這種嚴謹求真的態度。`
+    ],
+    zhQuestions: [
+      s => `就「${s}」這項科研或創科突破，為什麼社會值得投入資源支持需要多年研究的科學探索？`,
+      s => `你最想體驗或參與像「${s}」這類哪一方面的科學實驗？研究失敗時你會怎樣面對？`
+    ],
+    enQuestions: [
+      'Why is it worthwhile to invest time and money in long-term scientific discovery and exploration?',
+      'What scientific mystery would you love to explore if you were a young researcher?',
+      'How do patience and learning from failed experiments help scientists succeed?',
+      'How has a recent scientific discovery or space photo inspired your curiosity?'
+    ],
+    pros: [
+      s => `推進「${s}」有助人類解答宇宙與自然奧秘，累積的尖端材料與精密技術日後更可轉化應用於通訊、防災與日常生活。`,
+      s => `「${s}」等前沿科研成果能點燃青少年的好奇心，鼓勵同學投身數理工程與交叉學科探索。`
+    ],
+    cons: [
+      s => `尖端科學研究（「${s}」）往往投入資金龐大且成果並非立竿見影，需向公眾耐心解釋科研價值並注意研究倫理。`,
+      s => `在追求高科技突破的同時，「${s}」亦提醒我們科技研發必須顧及環境影響與數據開放安全，讓成果公平服務人類。`
+    ],
+    myViews: [
+      s => `我很佩服推動「${s}」的科研團隊，科學最迷人的地方就是人類願意為了探索未知而反覆嘗試、永不放棄。`,
+      s => `對於「${s}」，我相信基礎科學探索是未來所有實用發明的種子，社會應該既照顧民生急需，也保留長遠創科視野。`
+    ],
+    actions: [
+      s => `受「${s}」啟發，我會在自然科學與常識課上多問「為什麼」，做實驗或解難遇到挫折時記錄數據、調整方法再試一次。`,
+      s => `我看完「${s}」後會主動多看科普書與科學館展覽，保持對新知識的敏銳觀察力，為中學數理科學習打好基礎。`
+    ]
+  },
+  {
+    id: 'ai-general',
+    label: '人工智能與創新應用',
+    categoryTag: '科技與AI',
+    keywords: ['人工智能', '數碼素養', '創新科技'],
+    match: (_text, regionKey) => regionKey === 'ai',
+    angles: [
+      s => `圍繞「${s}」，面試官期待聽到你對人工智能急速演變的理性觀察：看見便利與機會之餘，亦知道人的獨立判斷才是主角。`,
+      s => `結合「${s}」談 AI 應用前景：創新工具必須配合清晰倫理、真實查證與人類創意才能發揮最大價值。`
+    ],
+    zhQuestions: [
+      s => `就「${s}」這則人工智能新動向，你認為它為社會或中學生學習帶來什麼機遇與隱憂？`,
+      s => `隨著「${s}」這類 AI 技術日益普及，你認為未來年輕人最應裝備哪一項能力？`
+    ],
+    enQuestions: [
+      'How is this new AI development likely to change the way people learn or work in the near future?',
+      'Why is critical thinking more important than ever in an era full of AI tools?',
+      'How can young students stay curious about new technology while using it safely?',
+      'What is one rule you set for yourself when using smart technology?'
+    ],
+    pros: [
+      s => `聚焦「${s}」，新一輪 AI 創新能加速資料整理與工具結盟，提升跨界研發與個人學習效率，協助人類專注更具創意的工作。`,
+      s => `隨著「${s}」不斷進化，更聰明友善的數碼助手讓語言翻譯、無障礙輔助及科學運算變得更普及易用。`
+    ],
+    cons: [
+      s => `然而「${s}」亦反映 AI 演進飛快，一般使用者若欠缺辨別真偽的數碼素養或過度依賴，容易削弱思考習慣與警覺性。`,
+      s => `市場與技術快速更迭（「${s}」）亦帶來資訊安全、版權與行業轉型挑戰，極需要透明規範與公眾教育同行。`
+    ],
+    myViews: [
+      s => `針對「${s}」，我抱持開放而審慎的態度——樂於認識新 AI 工具的強處，同時牢記「思考、查證與創作主導權屬於人類」。`,
+      s => `我認為「${s}」說明 AI 不再遙遠，重要的是我們要成為懂得駕馭工具的主人，而不是被演算法牽著走的使用者。`
+    ],
+    actions: [
+      s => `看過「${s}」後，我在接觸新科技時會堅持「先獨立構思、再善用工具檢視」，同時留意私隱設定與資料來源真確性。`,
+      s => `面對「${s}」帶來的新時代，我會努力兼顧中英文表達與數理邏輯基礎，讓自己具備跨學科思考的硬實力。`
+    ]
+  },
+  {
+    id: 'community-civic-general',
+    label: '社會民生與公民視野',
+    categoryTag: '社區與文化',
+    keywords: ['社會焦點', '公民意識', '生活觀察'],
+    match: () => true,
+    angles: [
+      s => `面對「${s}」這類社會民生話題，考官會觀察同學能否從持份者（市民、學校、政府）角度分析影響，並連結生活態度。`,
+      s => `藉「${s}」展現公民關心度：留意身邊新聞並不困難，關鍵是思考「為什麼會發生」以及「我們可以怎樣令社區更好」。`
+    ],
+    zhQuestions: [
+      s => `談到「${s}」，這項發展怎樣影響不同年齡層市民或同學的日常生活？你整體支持嗎？`,
+      s => `如果請你為「${s}」相關的社區議題提出一個實際小建議，你會優先照顧誰的需要？`
+    ],
+    enQuestions: [
+      'How does this community news affect people of different ages in our city?',
+      'When a city introduces a new plan or policy, why is it important to listen to residents first?',
+      'How can young students show care for neighbours and contribute to a better community?',
+      'What local issue do you care about most, and what small improvement would you suggest?'
+    ],
+    pros: [
+      s => `推進「${s}」有助回應社會當下關注，提升公共服務質素與生活便利度，亦能喚起市民對社區公共事務的關心與參與。`,
+      s => `正視「${s}」能讓不同持份者展開討論與合作，為社區累積解決實際生活問題的經驗，讓城市發展更有溫度。`
+    ],
+    cons: [
+      s => `在落實「${s}」的過程中，必須平衡不同市民群體的訴求，尤其要照顧長者、兒童與基層家庭的實際適應困難。`,
+      s => `任何社區措施（如「${s}」）皆可能涉及預算分配與執行細節挑戰，推行後亦需收集公眾回饋作持續微調。`
+    ],
+    myViews: [
+      s => `就「${s}」來說，我支持能切實改善市民福祉的方向，但覺得政策與社區行動最重要是「多聆聽、肯微調、兼顧弱勢需要」。`,
+      s => `對於「${s}」，我認為良好的城市發展不單講求速度或規模，更看重居民的安心感與彼此守望相助的氛圍。`
+    ],
+    actions: [
+      s => `關注「${s}」之餘，我會在生活中多觀察鄰里需要、主動禮讓並愛護公共設施，從小事開始實踐負責任的公民精神。`,
+      s => `面對「${s}」，我期待參加學校義工及社區探訪活動，並練習和父母就時事新聞分享個人看法，鍛煉公民思考與表達力。`
+    ]
+  }
+];
+
+function matchSubtopicProfile(combinedText, regionKey) {
+  for (const profile of SUBTOPIC_PROFILES) {
+    if (profile.match(combinedText, regionKey)) {
+      return profile;
+    }
+  }
+  return regionKey === 'ai'
+    ? SUBTOPIC_PROFILES.find(p => p.id === 'ai-general')
+    : SUBTOPIC_PROFILES[SUBTOPIC_PROFILES.length - 1];
+}
+
+function pickVariant(list, hash, offset = 0) {
+  if (!Array.isArray(list) || list.length === 0) return null;
+  const idx = (hash + offset) % list.length;
+  return list[idx];
+}
+
+function synthesizeArticleCommentary({
+  id,
+  title,
+  rawSummary = '',
+  regionKey = 'hk',
+  regionLabel = '',
+  sourceName = '',
+  rank = 1,
+  candidateKeywords = [],
+  usedEnQuestions = null
+}) {
+  const effectiveRegionLabel = regionLabel || REGION_META[regionKey]?.label || '時事';
+  const combined = `${title} ${rawSummary}`;
+  const profile = matchSubtopicProfile(combined, regionKey);
+  const subject = extractArticleSubject(title);
+  const hash = hashString(`${id}|${title}`);
+
+  const summary = cleanNewsSummary(rawSummary, title, effectiveRegionLabel, sourceName, profile.label);
+  const interviewAngle = pickVariant(profile.angles, hash, rank)(subject, effectiveRegionLabel);
+  const zhQuestion = pickVariant(profile.zhQuestions, hash, rank * 2)(subject, effectiveRegionLabel);
+
+  const enList = profile.enQuestions;
+  let enQuestion = pickVariant(enList, hash, rank);
+  if (usedEnQuestions && usedEnQuestions.has(enQuestion)) {
+    const unused = enList.find(q => !usedEnQuestions.has(q));
+    if (unused) enQuestion = unused;
+  }
+  if (usedEnQuestions && enQuestion) usedEnQuestions.add(enQuestion);
+
+  const pros = pickVariant(profile.pros, hash, rank)(subject, effectiveRegionLabel);
+  const cons = pickVariant(profile.cons, hash, rank * 3)(subject, effectiveRegionLabel);
+  const myView = pickVariant(profile.myViews, hash, rank * 5)(subject, effectiveRegionLabel);
+  const actionReflection = pickVariant(profile.actions, hash, rank * 7)(subject, effectiveRegionLabel);
+
+  const cleanedCandidateKws = Array.isArray(candidateKeywords)
+    ? candidateKeywords.map(k => String(k || '').trim()).filter(Boolean)
+    : [];
+  const kwPool = [];
+  for (const kw of [...cleanedCandidateKws, ...profile.keywords]) {
+    if (kw && !kwPool.includes(kw)) kwPool.push(kw);
+    if (kwPool.length >= 3) break;
+  }
+  if (regionKey === 'ai' && !matchesAnyKeyword(`${title} ${summary} ${kwPool.join(' ')}`.toUpperCase(), AI_REQUIRED_KEYWORDS)) {
+    kwPool.unshift('AI');
+    kwPool.splice(3);
+  }
+
   return {
-    id: `dn-${editionDate}-${slotCompact}-${regionKey}-${rank}`,
+    categoryTag: profile.categoryTag,
+    summary,
+    interviewAngle,
+    sampleQuestions: [zhQuestion, enQuestion],
+    pros,
+    cons,
+    myView,
+    actionReflection,
+    keywords: kwPool.slice(0, 3)
+  };
+}
+
+function buildTemplateItem(candidate, regionKey, rank, editionDate, editionSlot, usedEnQuestions = null) {
+  const slotCompact = String(editionSlot).replace(':', '');
+  const itemId = `dn-${editionDate}-${slotCompact}-${regionKey}-${rank}`;
+  const regionLabel = REGION_META[regionKey].label;
+  const sourceName = candidate.sourceName || '新聞資訊';
+  const synth = synthesizeArticleCommentary({
+    id: itemId,
+    title: candidate.title,
+    rawSummary: candidate.description || '',
+    regionKey,
+    regionLabel,
+    sourceName,
+    rank,
+    candidateKeywords: candidate.matchedKeywords || [],
+    usedEnQuestions
+  });
+
+  return {
+    id: itemId,
     region: regionKey,
-    regionLabel: REGION_META[regionKey].label,
+    regionLabel,
     rank,
     title: candidate.title,
-    categoryTag: theme.tag,
+    categoryTag: synth.categoryTag,
     publishedDate: candidate.publishedDate || editionDate,
-    sourceName: candidate.sourceName || '新聞資訊',
+    sourceName,
     sourceUrl: candidate.sourceUrl || '',
-    summary,
-    interviewAngle: theme.interviewAngle,
-    sampleQuestions: [theme.zhQuestion, theme.enQuestion],
-    pros: theme.pros,
-    cons: theme.cons,
-    myView: theme.myView,
-    actionReflection: theme.actionReflection,
-    keywords,
+    summary: synth.summary,
+    interviewAngle: synth.interviewAngle,
+    sampleQuestions: synth.sampleQuestions,
+    pros: synth.pros,
+    cons: synth.cons,
+    myView: synth.myView,
+    actionReflection: synth.actionReflection,
+    keywords: synth.keywords,
     _isLive: true
   };
 }
@@ -1398,7 +2162,7 @@ async function fetchFeed(feed, regionKey) {
   return [];
 }
 
-async function gatherRegionArticles(regionKey, editionDate, editionSlot, recentTitles, recentUrls, sameEditionTitles, sameEditionUrls, activeFeeds, offline) {
+async function gatherRegionArticles(regionKey, editionDate, editionSlot, recentTitles, recentUrls, sameEditionTitles, sameEditionUrls, activeFeeds, offline, usedEnQuestions = null) {
   let scoredCandidates = [];
 
   if (!offline) {
@@ -1438,7 +2202,7 @@ async function gatherRegionArticles(regionKey, editionDate, editionSlot, recentT
     if (isSameEditionDup(cand)) continue;
     if (usedCategories.has(cand.theme.tag)) continue;
     usedCategories.add(cand.theme.tag);
-    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot));
+    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot, usedEnQuestions));
   }
 
   // Pass 2: Fresh (!isRecentDup), theme-matched, any category
@@ -1446,7 +2210,7 @@ async function gatherRegionArticles(regionKey, editionDate, editionSlot, recentT
     if (chosen.length >= 3) break;
     if (cand.isRecentDup || !cand.isThemeMatch) continue;
     if (isSameEditionDup(cand)) continue;
-    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot));
+    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot, usedEnQuestions));
   }
 
   // Pass 3: Fresh (!isRecentDup), P6-safe general live news (Tier 2)
@@ -1454,14 +2218,14 @@ async function gatherRegionArticles(regionKey, editionDate, editionSlot, recentT
     if (chosen.length >= 3) break;
     if (cand.isRecentDup) continue;
     if (isSameEditionDup(cand)) continue;
-    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot));
+    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot, usedEnQuestions));
   }
 
   // Pass 4: Fallback to older-cycle live items within 60d only if fresh pool exhausted
   for (const cand of scoredCandidates) {
     if (chosen.length >= 3) break;
     if (isSameEditionDup(cand)) continue;
-    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot));
+    chosen.push(buildTemplateItem(cand, regionKey, chosen.length + 1, editionDate, editionSlot, usedEnQuestions));
   }
 
   const liveCount = chosen.length;
@@ -1850,6 +2614,7 @@ async function generateSingleEdition(date, slot, knownEditions, activeFeeds, off
   const resultsByRegion = {};
   const sameEditionTitles = [];
   const sameEditionUrls = new Set();
+  const usedEnQuestions = new Set();
   for (const regionKey of ['ai', 'hk', 'china', 'world']) {
     const res = await gatherRegionArticles(
       regionKey,
@@ -1860,7 +2625,8 @@ async function generateSingleEdition(date, slot, knownEditions, activeFeeds, off
       sameEditionTitles,
       sameEditionUrls,
       activeFeeds,
-      offline
+      offline,
+      usedEnQuestions
     );
     resultsByRegion[regionKey] = res;
     res.items.forEach(item => {
@@ -1913,6 +2679,121 @@ async function generateSingleEdition(date, slot, knownEditions, activeFeeds, off
   return { edition, totalLive, sourceMode, generator };
 }
 
+function refreshEditionLiveCommentary(ed) {
+  if (!ed || ed.sourceMode !== 'live' || !ed.regions) return false;
+  const usedEnQuestions = new Set();
+  let updatedArticles = 0;
+
+  for (const regionKey of REGION_KEYS) {
+    const list = Array.isArray(ed.regions[regionKey]) ? ed.regions[regionKey] : [];
+    for (let i = 0; i < list.length; i++) {
+      const it = list[i];
+      if (!it || !it.title) continue;
+      const synth = synthesizeArticleCommentary({
+        id: it.id,
+        title: it.title,
+        rawSummary: it.summary || '',
+        regionKey,
+        regionLabel: it.regionLabel || REGION_META[regionKey].label,
+        sourceName: it.sourceName || '',
+        rank: it.rank || i + 1,
+        candidateKeywords: it.keywords || [],
+        usedEnQuestions
+      });
+      it.categoryTag = synth.categoryTag;
+      it.summary = synth.summary;
+      it.interviewAngle = synth.interviewAngle;
+      it.sampleQuestions = synth.sampleQuestions;
+      it.pros = synth.pros;
+      it.cons = synth.cons;
+      it.myView = synth.myView;
+      it.actionReflection = synth.actionReflection;
+      it.keywords = synth.keywords;
+      updatedArticles++;
+    }
+  }
+  return updatedArticles > 0;
+}
+
+function refreshLiveCommentaryInStore({ outputPath, archiveDir, dryRun }) {
+  if (!fs.existsSync(outputPath)) {
+    throw new Error(`Cannot refresh commentary: ${outputPath} does not exist.`);
+  }
+
+  const rawPayload = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
+  const priorRetained = (rawPayload.editions?.length || 0) + (rawPayload.archiveIndex?.length || 0);
+  validateStorePayload(rawPayload, { archiveDir });
+
+  let refreshedHotEditions = 0;
+  for (const ed of rawPayload.editions) {
+    if (refreshEditionLiveCommentary(ed)) {
+      refreshedHotEditions++;
+    }
+  }
+
+  const months = Array.from(new Set(
+    (rawPayload.archiveIndex || []).map(entry => entry.month || String(entry.date).slice(0, 7)).filter(Boolean)
+  ));
+
+  let refreshedArchiveEditions = 0;
+  const inMemoryArchives = new Map();
+  const modifiedArchivePayloads = [];
+
+  for (const month of months) {
+    const archiveAbs = path.join(archiveDir, `${month}.json`);
+    if (!fs.existsSync(archiveAbs)) continue;
+    const archPayload = JSON.parse(fs.readFileSync(archiveAbs, 'utf8'));
+    let monthChanged = false;
+    if (Array.isArray(archPayload.editions)) {
+      for (const ed of archPayload.editions) {
+        if (refreshEditionLiveCommentary(ed)) {
+          refreshedArchiveEditions++;
+          monthChanged = true;
+        }
+      }
+      if (dryRun) {
+        inMemoryArchives.set(month, archPayload.editions.map(normalizeEdition).filter(Boolean));
+      } else if (monthChanged) {
+        archPayload.updatedAt = new Date().toISOString();
+        modifiedArchivePayloads.push({ archiveAbs, archPayload });
+      }
+    }
+  }
+
+  rawPayload.updatedAt = new Date().toISOString();
+  validateStorePayload(rawPayload, {
+    archiveDir,
+    expectedMinRetained: priorRetained,
+    inMemoryArchives: dryRun ? inMemoryArchives : null
+  });
+
+  if (!dryRun) {
+    for (const { archiveAbs, archPayload } of modifiedArchivePayloads) {
+      fs.writeFileSync(archiveAbs, `${JSON.stringify(archPayload, null, 2)}\n`, 'utf8');
+    }
+    fs.writeFileSync(outputPath, `${JSON.stringify(rawPayload, null, 2)}\n`, 'utf8');
+    const verified = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
+    validateStorePayload(verified, { archiveDir, expectedMinRetained: priorRetained });
+  }
+
+  const latestEd = rawPayload.editions[0];
+  const summary = {
+    mode: 'refresh-commentary',
+    dryRun: Boolean(dryRun),
+    refreshedHotEditions,
+    refreshedArchiveEditions,
+    totalRefreshedEditions: refreshedHotEditions + refreshedArchiveEditions,
+    hotEditionsCount: rawPayload.editions.length,
+    archiveIndexCount: (rawPayload.archiveIndex || []).length,
+    totalRetainedEditions: rawPayload.totalRetainedEditions,
+    latestEditionId: latestEd?.id || ''
+  };
+  console.error(
+    `[OK] Refreshed commentary in ${outputPath}: hot=${refreshedHotEditions}, archived=${refreshedArchiveEditions}, totalRetained=${rawPayload.totalRetainedEditions}`
+  );
+  console.log(JSON.stringify(summary, null, 2));
+}
+
 async function main() {
   const opts = parseCLIArgs(process.argv.slice(2));
   const { outputPath, archiveDir } = resolveDataDirs(opts.outputDir);
@@ -1924,6 +2805,11 @@ async function main() {
     const rawPayload = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
     validateStorePayload(rawPayload, { archiveDir });
     console.log(`[OK] Validated ${outputPath} (hot=${rawPayload.editions.length}, archived=${(rawPayload.archiveIndex || []).length}, total=${rawPayload.totalRetainedEditions})`);
+    return;
+  }
+
+  if (opts.refreshCommentary) {
+    refreshLiveCommentaryInStore({ outputPath, archiveDir, dryRun: opts.dryRun });
     return;
   }
 

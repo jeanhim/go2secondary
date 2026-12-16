@@ -532,11 +532,27 @@
   color: var(--muted);
 }
 
+.topic-selector-header {
+  scroll-margin-top: 16px;
+}
+
 .topic-pills {
   margin-bottom: 16px;
 }
 
+@keyframes caTopicFlash {
+  0% {
+    box-shadow: 0 0 0 3px rgba(60, 227, 181, 0.55), 0 0 22px rgba(155, 123, 255, 0.45);
+    border-color: var(--accent-mint, #3CE3B5);
+  }
+  100% {
+    box-shadow: none;
+    border-color: var(--border);
+  }
+}
+
 .topic-detail-card {
+  scroll-margin-top: 16px;
   background: var(--bg-cream);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -544,6 +560,10 @@
   display: flex;
   flex-direction: column;
   gap: 14px;
+}
+
+.topic-detail-card.is-updated-flash {
+  animation: caTopicFlash 0.9s ease-out;
 }
 
 .topic-pros-cons {
