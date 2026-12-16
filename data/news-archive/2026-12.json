@@ -2,8 +2,339 @@
   "version": 2,
   "month": "2026-12",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-16T08:34:10.003Z",
+  "updatedAt": "2026-12-16T16:15:06.961Z",
   "editions": [
+    {
+      "id": "2026-12-10-0000",
+      "date": "2026-12-10",
+      "slot": "00:00",
+      "releaseTimeHKT": "00:00",
+      "releaseAtHKT": "2026-12-10T00:00:00+08:00",
+      "generatedAt": "2026-12-10T02:23:12.232Z",
+      "sourceMode": "curated",
+      "regions": {
+        "hk": [
+          {
+            "id": "dn-2026-12-10-0000-hk-1",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 1,
+            "title": "教育局「一分鐘拍住上」親子任務挑戰賽接逾 700 份作品，推動正向家長教育與親子協作",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-12-08",
+            "sourceName": "香港政府新聞公報",
+            "sourceUrl": "https://www.info.gov.hk/gia/general/202612/08/P2026120800192.htm",
+            "summary": "教育局推動正向家長運動舉辦「一分鐘拍住上」親子任務挑戰賽，鼓勵學生與家長合作完成一分鐘趣味任務，幼稚園及中小學三組共收到逾 700 份參賽作品，並於 12 月 8 日至 18 日展開網上「最具人氣獎」公眾投票。",
+            "interviewAngle": "最貼近親子關係與抗逆力的新聞！面試官常問「遇困難時如何與家人溝通協作」。",
+            "sampleQuestions": [
+              "如果請你和父母合作拍攝一分鐘「親子挑戰」，你會設計什麼任務？你們平日怎樣分工合作？",
+              "How does doing small activities together with parents help you handle school stress?"
+            ],
+            "pros": "鼓勵家長與子女放下學業分數壓力，在輕鬆合作中培養默契、創意與正向家庭溝通氛圍。",
+            "cons": "現代家庭工作與補習時間緊湊，部分親子往往難以每天抽出共同相處與傾談的空檔。",
+            "myView": "升中預備不只是學生一個人的事，父母一句鼓勵與一起完成的小任務能令我們更有信心。",
+            "actionReflection": "我會每天晚上抽 15 分鐘與爸媽分享當天校園見聞，遇到擔心時主動傾訴而非獨自承受。",
+            "keywords": [
+              "正向家長教育",
+              "親子協作",
+              "情緒支援"
+            ]
+          },
+          {
+            "id": "dn-2026-12-10-0000-hk-2",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 2,
+            "title": "香港首位載荷專家黎家盈隨神舟二十三號平安返地，教育局與師生共同見證",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-11-30",
+            "sourceName": "香港政府新聞公報",
+            "sourceUrl": "https://www.info.gov.hk/gia/general/202611/30/P2026113000269.htm",
+            "summary": "香港首位國家載荷專家黎家盈博士於空間站駐留 189 天後，在 2026 年 11 月 30 日乘神舟二十三號返回艙平安着陸，並以廣東話勉勵港澳青年「抬頭追夢、埋頭努力」。教育局局長蔡若蓮與師生一同見證歷史時刻，鼓勵學校乘勢推廣航天與創科教育。",
+            "interviewAngle": "2026 年底香港最振奮人心的科普教育新聞，適合談香港青年夢想、堅毅精神與 STEAM 學習。",
+            "sampleQuestions": [
+              "黎家盈博士成為首位香港載荷專家順利完成太空任務，對你訂立個人學習目標有什麼啟發？",
+              "What qualities did Hong Kong’s first payload specialist show during her space mission?"
+            ],
+            "pros": "讓香港學生看見本地科研人才也可參與國家頂尖航天任務，大大提升對科學、數學與工程的興趣。",
+            "cons": "科研與航天訓練道路漫長且挑戰極大，需要長年累積紮實學科基礎與強大心理抗壓能力。",
+            "myView": "「抬頭追夢、埋頭努力」提醒我們夢想不能只靠空想，更要靠每天踏實學習與永不放棄的堅持。",
+            "actionReflection": "我會在科學及數學課保持好奇心多提問，遇到難題時不輕易退縮，逐步打好創科基礎。",
+            "keywords": [
+              "黎家盈",
+              "航天教育",
+              "抬頭追夢"
+            ]
+          },
+          {
+            "id": "dn-2026-12-10-0000-hk-3",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 3,
+            "title": "香港公共圖書館嘉許「兒童及青少年閱讀計劃」，逾六千學童參與享開卷之樂",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-11-21",
+            "sourceName": "香港政府新聞公報",
+            "sourceUrl": "https://www.info.gov.hk/gia/general/202611/21/P2026112000279.htm",
+            "summary": "康文署香港公共圖書館於 2026 年 11 月 21 日舉行儀式，表揚逾六千名參與「兒童及青少年閱讀計劃」的會員，並頒發「閱讀超新星」及「樂讀小菁英」獎項，鼓勵學生透過實體閱讀報告與親子共讀培養終身閱讀習慣。",
+            "interviewAngle": "可完美銜接升中面試必問的「閱讀習慣／好書分享」，展現重視深度思考與文字品味。",
+            "sampleQuestions": [
+              "在手機短片流行的時代，為什麼我們依然需要保持閱讀長篇文章與實體書的習慣？",
+              "How does reading regularly help you prepare for secondary school life?"
+            ],
+            "pros": "培養專注力、同理心與寫作表達能力，並透過圖書館活動促進親子共讀與同輩交流。",
+            "cons": "課外活動繁忙或電子娛樂吸引，常令不少同學難以抽出固定靜心閱讀的時間。",
+            "myView": "短片只能提供零碎刺激，只有完整閱讀一本書才能讓我們靜下來與作者深度對話、思考人生。",
+            "actionReflection": "我會在書包放一本課外書，利用乘車或睡前 20 分鐘閱讀，並與父母分享最有感觸的情節。",
+            "keywords": [
+              "親子共讀",
+              "閱讀計劃",
+              "專注力"
+            ]
+          }
+        ],
+        "china": [
+          {
+            "id": "dn-2026-12-10-0000-china-1",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 1,
+            "title": "神舟二十四號發射升空進駐天宮，中國空間站首次迎來外籍航天員合作飛行",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-11-25",
+            "sourceName": "香港01",
+            "sourceUrl": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60414860/%E7%A5%9E%E8%88%9F%E5%BB%BF%E5%9B%9B%E8%99%9F%E9%80%B2%E9%A7%90%E5%A4%A9%E5%AE%AE%E5%85%A8%E5%93%A1%E7%86%B1%E6%83%85%E6%93%81%E6%8A%B1-%E5%BC%B5%E5%BF%97%E9%81%A0%E6%8B%89%E6%89%8B%E5%8A%A9%E5%B7%B4%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%93%A1%E9%80%B2%E8%89%99",
+            "summary": "2026 年 11 月 25 日，神舟二十四號載人飛船發射並順利對接「天宮」空間站，與神舟二十三號乘組完成太空會師。除中國航天員外，巴基斯坦航天員齊尚·阿里亦首次進入中國空間站開展國際科學實驗，實現中外航天員在軌合作。",
+            "interviewAngle": "可從「太空農業、國際科研合作、開放共享」角度回應國家航天成就題，展現國際視野。",
+            "sampleQuestions": [
+              "中國空間站首次迎來外籍航天員一起進行實驗，這件事怎樣體現國際合作的重要性？",
+              "Why do countries need to cooperate in space science instead of working completely alone?"
+            ],
+            "pros": "匯聚不同國家科學家的智慧進行微重力及太空農業研究，推動和平利用太空並共享科研成果。",
+            "cons": "多國協作對語言溝通、操作標準統一及極高精度的安全測試都提出更嚴格要求。",
+            "myView": "宇宙探索屬於全人類，開放合作的太空站不僅提升科研速度，也增進各國之間的互信與友誼。",
+            "actionReflection": "我會努力學好兩文三語與數理知識，將來無論從事什麼專業都希望能跟世界各地的人合作交流。",
+            "keywords": [
+              "神舟二十四號",
+              "太空合作",
+              "天宮空間站"
+            ]
+          },
+          {
+            "id": "dn-2026-12-10-0000-china-2",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 2,
+            "title": "粵港澳共享充電寶實現「通借通還」，5 品牌共逾萬台設備跨境互通便民出行",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-07",
+            "sourceName": "Now 新聞",
+            "sourceUrl": "https://news.now.com/home/international/player?newsId=672324",
+            "summary": "為配合港澳居民北上消費及大灣區居民跨境出行需要，2026 年 12 月起粵港澳推出共享充電寶「通借通還」服務，5 個主要品牌共逾萬台設備實現港澳與內地城市跨區借用與歸還，解決以往過關後無法異地還機的不便。",
+            "interviewAngle": "非常生活化的「大灣區一小時生活圈」例子，小六生常親身經歷北上旅遊，言之有物。",
+            "sampleQuestions": [
+              "粵港澳推行共享充電寶「通借通還」等跨境便民措施，如何體現大灣區融合對市民生活的好處？",
+              "How does sharing services across cities make travel more convenient and eco-friendly?"
+            ],
+            "pros": "免除旅客因忘記歸還而額外扣費的困擾，亦透過共享減少每人重複購買即棄或閒置電池的浪費。",
+            "cons": "跨境結算匯率、不同地區私隱條例及設備維修調度均須各地平台建立統一規範。",
+            "myView": "真正令市民感受到大灣區融合成效的，往往就是這些貼心解決日常出行小麻煩的創新服務。",
+            "actionReflection": "外出前我會自備充足電量減少即興借用，並愛惜公共共享設施做到按時歸還。",
+            "keywords": [
+              "大灣區融合",
+              "通借通還",
+              "共享經濟"
+            ]
+          },
+          {
+            "id": "dn-2026-12-10-0000-china-3",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 3,
+            "title": "內地高等教育展在港舉行，169 間內地高校招收香港中學生拓寬多元升學選擇",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-05",
+            "sourceName": "Now 新聞",
+            "sourceUrl": "https://news.now.com/home/local/player?newsId=672137",
+            "summary": "2027/28 學年內地高等教育展於 2026 年 12 月初在灣仔會展舉行，逾 160 間內地高等院校現場介紹學科與收生資訊。教育局指出參與招收香港文憑試學生的內地高校已增至 169 間，涵蓋創科、工程、中醫藥及文商等多元化出路。",
+            "interviewAngle": "從小六升中一路延伸到長遠升學規劃，幫助同學展現對未來學習方向的宏觀認知。",
+            "sampleQuestions": [
+              "現在香港中學生畢業後有本地大學、內地高校及海外升學等多元路徑，你未來希望探索什麼範疇？",
+              "What should a secondary student do early to prepare for broader study opportunities in the future?"
+            ],
+            "pros": "為香港學生提供更多頂尖學科與實習平台選擇，亦加深兩地青年在學術與文化上的互相了解。",
+            "cons": "到不同城市升學需面對語言文化適應、專業資格跨境銜接及離家獨立生活等挑戰。",
+            "myView": "無論將來在香港、內地或海外升學，中學時期最重要是保持開放心胸並培養獨立自理能力。",
+            "actionReflection": "由現在小六準備升中開始，我會學好普通話、英語與粵語「兩文三語」，為未來拓闊選擇。",
+            "keywords": [
+              "多元升學",
+              "兩文三語",
+              "教育交流"
+            ]
+          }
+        ],
+        "world": [
+          {
+            "id": "dn-2026-12-10-0000-world-1",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 1,
+            "title": "世衛《2026年世界瘧疾報告》：25 國推廣疫苗拯救童命，惟極端天氣與抗藥性成挑戰",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-12-09",
+            "sourceName": "聯合國新聞 UN News",
+            "sourceUrl": "https://news.un.org/zh/story/2026/12/1143334",
+            "summary": "世界衞生組織於 2026 年 12 月 9 日發表《2026 年世界瘧疾報告》指出，自 2000 年來全球已有 13 國消除瘧疾，現有 25 國正推廣瘧疾疫苗及新型蚊帳；然而全球資金僅足需求約 38%，加上極端氣候擴大蚊蟲分布與藥物抗藥性，令五歲以下兒童防病仍面臨考驗。",
+            "interviewAngle": "展現國際人道關懷與世界衛生視野，反思科技醫藥進步與全球醫療資源分配不均。",
+            "sampleQuestions": [
+              "氣候變化與極端天氣竟然也令蚊蟲傳染病擴散更快，這怎樣提醒我們全球環境與人類健康息息相關？",
+              "Why is it important for richer countries to help provide vaccines and medical support to poorer regions?"
+            ],
+            "pros": "疫苗與快速診斷工具普及已挽救數以百萬計兒童生命，證實國際科研及衛生協作能帶來突破。",
+            "cons": "衛生資金缺口大及蚊蟲抗藥性上升，令最依賴戶外維生的發展中地區兒童承受最大風險。",
+            "myView": "健康與生命不應受出生地區限制，發達地區支援疫苗與科學防病正體現世界公民互助精神。",
+            "actionReflection": "雨季來臨我會配合家居清理積水防蚊，並珍惜香港完善的醫療與防疫環境。",
+            "keywords": [
+              "全球健康",
+              "疫苗普及",
+              "氣候與健康"
+            ]
+          },
+          {
+            "id": "dn-2026-12-10-0000-world-2",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 2,
+            "title": "聯合國首份《全球電池監測報告》：全球電池投放量較 2010 年增 2.3 倍，廢電池回收受關注",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-05",
+            "sourceName": "聯合國新聞 UN News",
+            "sourceUrl": "https://news.un.org/zh/story/2026/12/1143313",
+            "summary": "聯合國訓練研究所於 2026 年 12 月初發布首份《全球電池監測報告》指出，隨著電動車、再生能源儲能與數碼裝置普及，全球市場投放的電池總量已達到 2,580 萬噸，為 2010 年的 2.3 倍，各國亟須加強電池回收與循環再造監管。",
+            "interviewAngle": "極具批判思考深度的綠色新聞：「電動車與數碼科技」雖減碳，但廢舊電池處理必須同步規劃！",
+            "sampleQuestions": [
+              "越來越多電動車、手機和遊戲機都需要電池，如果廢電池回收處理不當會造成什麼問題？",
+              "Why do we need strict recycling systems as electric cars and rechargeable devices become more popular?"
+            ],
+            "pros": "電池儲能技術是減少依賴化石燃料的重要關鍵，完善回收制度亦能循環提取稀有金屬減少開採。",
+            "cons": "若廢棄電池隨意當作一般垃圾棄置，其中重金屬污染土壤水源並增加火警安全風險。",
+            "myView": "綠色轉型不只要在「使用時減碳」，更要從設計到回收為每一粒電池安排安全歸宿。",
+            "actionReflection": "家中用完的舊手機、充電電池或鈕扣電池，我會提醒家人投入屋苑或社區指定電池回收箱。",
+            "keywords": [
+              "電池回收",
+              "循環經濟",
+              "永續科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-10-0000-world-3",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 3,
+            "title": "世衛報告：全球麻疹死亡數降至歷史新低，但逾 2,900 萬兒童疫苗接種缺口敲響警鐘",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-11-27",
+            "sourceName": "聯合國新聞 UN News",
+            "sourceUrl": "https://news.un.org/zh/story/2026/11/1143274",
+            "summary": "世界衞生組織於 2026 年 11 月 27 日發布最新監測報告指，全球麻疹死亡人數已大幅下降至歷史新低，已有 95 個國家消除或維持消除狀態；不過 2025 年全球仍有逾 2,900 萬名兒童未足量接種兩劑疫苗，多個地區覆蓋率差異仍引致零星爆發。",
+            "interviewAngle": "探討科學實證、社區群體保護（「保護自己同時保護弱小嬰兒」）的公民責任題。",
+            "sampleQuestions": [
+              "為什麼即使在衛生條件優良的地區，保持足夠高的兒童疫苗接種率依然很重要？",
+              "How does getting vaccinated protect not only ourselves, but also younger children around us?"
+            ],
+            "pros": "長期穩定的疫苗接種計劃成功讓數千萬兒童免於致命或致殘傳染病威脅，見證公共衛生價值。",
+            "cons": "戰亂地區醫療設施受阻以及網上失實醫療流言，令部分父母對接種疫苗產生猶豫。",
+            "myView": "面對醫療資訊我會信任醫生與權威衛生機構數據，保護好自己健康也是保護身邊脆弱人群。",
+            "actionReflection": "我會學習查證衛生資訊來源真偽，不輕信或轉發沒有科學根據的網絡健康傳言。",
+            "keywords": [
+              "公共衛生",
+              "兒童疫苗",
+              "群體保護"
+            ]
+          }
+        ],
+        "ai": [
+          {
+            "id": "dn-2026-12-10-0000-ai-1",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 1,
+            "title": "內地 3D 打印企業跨界研製「機械人專用靜音足墊」，助人形機械人走進生活",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-09",
+            "sourceName": "Now 新聞",
+            "sourceUrl": "https://news.now.com/home/international/player?newsId=672567",
+            "summary": "隨著人形機械人及機械狗走進生活與工業現場，內地有原本生產 3D 打印鞋履的企業跨界研發機械人專用靜音足墊，利用超高速 3D 打印「晶格結構彈性體」分散衝擊力，解決金屬腳掌行走噪音大與關節易磨損的問題。",
+            "interviewAngle": "非常生動的創科解難新聞！展示「跨界創意」與觀察生活細節如何解決實際工程難題。",
+            "sampleQuestions": [
+              "一家做鞋履的公司跨界替機械人造「鞋墊」，這件事帶給你什麼創意思維的啟發？",
+              "If robots help out in homes or schools in the future, what safety or design improvements do they need?"
+            ],
+            "pros": "降低機械人運作噪音及損耗，令未來服務機械人更安全安靜地走進醫院、學校及家庭。",
+            "cons": "機械人產業快速擴張同時帶來安全測試、電池回收及部分重複工種轉型的挑戰。",
+            "myView": "創新不一定由零開始，把鞋墊緩衝技術應用到機械人腳底，正是跨領域思考的聰明例子。",
+            "actionReflection": "在學校進行 STEAM 專題設計時，我也會多觀察生活中的小不便，嘗試結合不同學科知識改良作品。",
+            "keywords": [
+              "人形機械人",
+              "3D打印",
+              "跨界創新"
+            ]
+          },
+          {
+            "id": "dn-2026-12-10-0000-ai-2",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 2,
+            "title": "AI 翻譯與文本生成普及，內地多間高校重組外語學院推動「外語＋科技」跨學科人才",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-03",
+            "sourceName": "Now 新聞",
+            "sourceUrl": "https://news.now.com/home/international/player?newsId=671868",
+            "summary": "隨著 AI 快速進入即時翻譯與文本生成領域，內地多間高等院校近日調整並重組外語學院，將外語學習與新聞傳播、國際經貿、應急管理及人工智能科技跨界融合，培育兼具語言文化理解與專業技能的複合型人才。",
+            "interviewAngle": "破解「既然有 AI 翻譯還需不需要學英文及語文？」的升中面試經典難題！",
+            "sampleQuestions": [
+              "現在 AI 即時翻譯已經很厲害，為什麼我們同學依然要努力學好中文和英文？",
+              "With AI translation tools everywhere, what makes human language and communication skills irreplaceable?"
+            ],
+            "pros": "促使教育突破單一學科框框，讓語言能力結合科技或專業知識，發揮人類跨文化理解優勢。",
+            "cons": "傳統教育課程轉型步伐急促，師生都需要不斷學習新科技並思考個人核心價值所在。",
+            "myView": "AI 能翻譯詞句，卻取代不了人與人之間眼神交流的温度、文化體會與臨場真誠溝通。",
+            "actionReflection": "學英語時我不單靠翻譯機查意思，更會多朗讀、聆聽及嘗試用英語與同學自然對話。",
+            "keywords": [
+              "外語加科技",
+              "AI翻譯衝擊",
+              "真誠溝通"
+            ]
+          },
+          {
+            "id": "dn-2026-12-10-0000-ai-3",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 3,
+            "title": "教育局、教城與教大合辦「人工智能教育研討會」，展示 AI 支援多元學習需要",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-11-26",
+            "sourceName": "香港教育城",
+            "sourceUrl": "https://www.digitaleducation.hk/zh-hant/news/%E6%95%99%E8%82%B2%E5%B1%80%E3%80%81%E6%95%99%E5%9F%8E%E8%88%87%E9%AB%98%E7%AD%89%E9%99%A2%E6%A0%A1%E6%94%9C%E6%89%8B%E5%90%88%E8%BE%A6%E3%80%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%99%E8%82%B2/",
+            "summary": "教育局、香港教育城及香港教育大學於 2026 年 11 月 26 日合辦「人工智能教育研討會」，匯聚前線校長與學者展示如何運用 AI 輔助教學，照顧不同學習程度及多元學習需要的學生，落實香港《中小學數字教育發展藍圖》。",
+            "interviewAngle": "扣連個人學習體驗的 AI 焦點題：如何善用 AI 作學習夥伴而不失去獨立思考與同情心。",
+            "sampleQuestions": [
+              "在日常學習中，你認為 AI 怎樣幫到不同進度的同學？老師與同學又要注意什麼？",
+              "How should students balance using AI learning tools and developing independent thinking?"
+            ],
+            "pros": "能按個別學生弱項提供即時反饋與練習建議，同時減輕教師部分行政備課負擔以更關心學生。",
+            "cons": "過度依靠 AI 總結可能令學生缺少深度思考過程，亦須注意保護學生學習數據私隱。",
+            "myView": "AI 最寶貴的價值是幫助不同需要的同學獲得公平支援，但最終思考與創作仍應由學生親自完成。",
+            "actionReflection": "我練習英文寫作或閱讀時，會先自己構思段落再請 AI 檢查文法錯誤並記下改正原因。",
+            "keywords": [
+              "AI教育",
+              "照顧差異",
+              "數字教育"
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-09-1600",
       "date": "2026-12-09",
