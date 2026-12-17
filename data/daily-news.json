@@ -8,10 +8,341 @@
   ],
   "maxHotEditions": 21,
   "maxArticleAgeDays": 60,
-  "totalRetainedEditions": 23,
-  "updatedAt": "2026-12-16T16:15:06.961Z",
+  "totalRetainedEditions": 24,
+  "updatedAt": "2026-12-17T00:07:01.427Z",
   "generator": "rss+template",
   "editions": [
+    {
+      "id": "2026-12-17-0800",
+      "date": "2026-12-17",
+      "slot": "08:00",
+      "releaseTimeHKT": "08:00",
+      "releaseAtHKT": "2026-12-17T08:00:00+08:00",
+      "generatedAt": "2026-12-17T00:07:01.427Z",
+      "sourceMode": "live",
+      "regions": {
+        "hk": [
+          {
+            "id": "dn-2026-12-17-0800-hk-1",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 1,
+            "title": "第二個港澳愛國主義教育基地設立",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261216/20261216_160829_266.html",
+            "summary": "政務司司長陳國基今早在陝西省的延安革命紀念館，出席設立第二個港澳青少年愛國主義教育基地儀式。他在儀式上致辭時感謝中央政府一直以來對香港特區政府推動愛國主義教育的支持。",
+            "interviewAngle": "透過「第二個港澳愛國主義教育基地設立」展現個人人文氣息：文化並非老舊古板，透過創意展示可以連結年輕一代與世界對話。",
+            "sampleQuestions": [
+              "談到「第二個港澳愛國主義教育基地設立」，你認為讓年輕人認識博物館與傳統文化有什麼意義？怎樣能吸引更多同學參與？",
+              "How does cultural exchange help people from different countries understand each other better?"
+            ],
+            "pros": "透過「第二個港澳愛國主義教育基地設立」等文化盛事，城市能增強文化自信與旅遊吸引力，亦為青少年提供課本以外的美感與歷史薰陶。",
+            "cons": "推廣「第二個港澳愛國主義教育基地設立」這類文化項目時，須在「旅遊商業化」與「維護文物原真性」之間取得平衡，避免文化體驗變得流於表面打卡。",
+            "myView": "我覺得「第二個港澳愛國主義教育基地設立」很有意思，若能結合數碼互動導賞或校園工作坊，傳統文化一定會成為同學眼中最酷的體驗。",
+            "actionReflection": "我期望升中後參加學校的歷史、中文或文化學會，向身邊同學推廣像「第二個港澳愛國主義教育基地設立」這類有意義的文化交流與導賞活動。",
+            "keywords": [
+              "創科",
+              "保育",
+              "教育"
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0800-hk-2",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 2,
+            "title": "立法會發展新質生產力小組委員會參觀數碼港創科加速器平台",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881806-20261216.htm",
+            "summary": "立法會發展新質生產力小組委員會委員下午參觀數碼港創科加速器平台，了解平台如何協助初創企業擴大市場規模，加快創科成果轉化及落地應用。 立法會秘書處表示，議員了解到數‍碼港匯聚逾2400間企業，透過設立出海服務中心，整合企業、科技、投資和專業服務網絡，協助進駐公司對接本港企業和投資資金，並提供上市支援，將業…",
+            "interviewAngle": "「立法會發展新質生產力小組委員會參觀數碼港創科加速器平台」反映地區經濟動能、旅運往來或城市便利度，考官期望同學看到「發展同時兼顧市民生活質素與可持續」的平衡思考。",
+            "sampleQuestions": [
+              "看到「立法會發展新質生產力小組委員會參觀數碼港創科加速器平台」反映的經濟或旅運脈動，這對市民工作生活與青少年未來發展有什麼好處與需要注意的地方？",
+              "How do business growth and convenient travel bring new opportunities to a city and its citizens?"
+            ],
+            "pros": "「立法會發展新質生產力小組委員會參觀數碼港創科加速器平台」的正面數據帶動就業機會、企業投資與民間商業交流，亦方便市民外出探索世界及促進城市保持繁榮活力。",
+            "cons": "商業與人流急增（如「立法會發展新質生產力小組委員會參觀數碼港創科加速器平台」）有時亦會帶來物價上升、交通擠迫或環境衛生壓力，需城市做好基建分流與配套支援。",
+            "myView": "我樂見「立法會發展新質生產力小組委員會參觀數碼港創科加速器平台」展現的活力，因為社會繁榮能創造更多學習和工作機會，但城市的真正溫度更在於有禮共融與環保秩序。",
+            "actionReflection": "呼應「立法會發展新質生產力小組委員會參觀數碼港創科加速器平台」的城市精神，日常生活中我會做到乘搭交通工具讓座守禮、愛護市區整潔，向海內外朋友呈現香港良好形象。",
+            "keywords": [
+              "創科",
+              "數碼",
+              "科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0800-hk-3",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 3,
+            "title": "啟德綠色運輸系統招標結果公布",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261216/20261216_163628_134.html",
+            "summary": "運輸及物流局公布，啟德智慧綠色集體運輸系統項目的評標工作完成。綠色智軌集團有限公司在技術和價格建議取得最高合併評分，獲批項目，中標價為33億元。運輸及物流局局長陳美寶今日見證政府與綠色智軌簽署臨時協議。 綠色智軌的母公司為新鴻基地產發展有限公司和載通國際控股有限公司。",
+            "interviewAngle": "藉「啟德綠色運輸系統招標結果公布」分享個人運動或抗逆經驗：健康不只是沒有生病，更包括情緒管理與與隊友並肩作戰的精神。",
+            "sampleQuestions": [
+              "就「啟德綠色運輸系統招標結果公布」的理念，你認為「主動健康」與規律運動怎樣幫助面對升中壓力的同學提升專注力？",
+              "What does taking active care of your own health mean to you as a growing teenager?"
+            ],
+            "pros": "將「啟德綠色運輸系統招標結果公布」的理念融入生活能幫助學生改善睡眠與情緒質素，精力充沛地應對中學階段更充實的課程。",
+            "cons": "若缺乏合適場地配套或只是一時熱潮，「啟德綠色運輸系統招標結果公布」便難以幫助不愛運動的同學真正養成恆常鍛煉的好習慣。",
+            "myView": "對於「啟德綠色運輸系統招標結果公布」，我認為體育不一定要爭奪獎牌，最重要是享受揮汗的快樂，以及在挑戰中學會不輕言放棄。",
+            "actionReflection": "受「啟德綠色運輸系統招標結果公布」鼓勵，遇到測驗緊張時我會用深呼吸與運動減壓，並主動找父母、老師或好朋友傾訴心事，照顧情緒健康。",
+            "keywords": [
+              "智慧",
+              "體育",
+              "啟德體育園"
+            ]
+          }
+        ],
+        "china": [
+          {
+            "id": "dn-2026-12-17-0800-china-1",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 1,
+            "title": "文化體育局代表團赴渝參與第四屆中國—東盟國民體質與健康促進國際學術會議深化大灣區體質健康交流",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-12-15",
+            "sourceName": "澳門特別行政區政府入口網站",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HZkx2SWtZR3JiTjNES0lBVXgzNkM1Tm1Vd19NaTI4NHlNNEgyd2FzRkRsUmt2ZXJvTGVoM2JJWC01RXNoT2FRa3hQNmg5d2U2U2c?oc=5",
+            "summary": "綜合澳門特別行政區政府入口網站報道，中國近期關注「文化體育局代表團赴渝參與第四屆中國—東盟國民體質與健康促進國際學術會議深化大灣區體質健康交流」（屬「體育運動與身心健康」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "藉「文化體育局代表團赴渝參與第四屆中國」分享個人運動或抗逆經驗：健康不只是沒有生病，更包括情緒管理與與隊友並肩作戰的精神。",
+            "sampleQuestions": [
+              "就「文化體育局代表團赴渝參與第四屆中國」的理念，你認為「主動健康」與規律運動怎樣幫助面對升中壓力的同學提升專注力？",
+              "How can schools encourage students to spend less time on screens and move more every day?"
+            ],
+            "pros": "將「文化體育局代表團赴渝參與第四屆中國」的理念融入生活能幫助學生改善睡眠與情緒質素，精力充沛地應對中學階段更充實的課程。",
+            "cons": "若缺乏合適場地配套或只是一時熱潮，「文化體育局代表團赴渝參與第四屆中國」便難以幫助不愛運動的同學真正養成恆常鍛煉的好習慣。",
+            "myView": "對於「文化體育局代表團赴渝參與第四屆中國」，我認為體育不一定要爭奪獎牌，最重要是享受揮汗的快樂，以及在挑戰中學會不輕言放棄。",
+            "actionReflection": "受「文化體育局代表團赴渝參與第四屆中國」鼓勵，遇到測驗緊張時我會用深呼吸與運動減壓，並主動找父母、老師或好朋友傾訴心事，照顧情緒健康。",
+            "keywords": [
+              "交流",
+              "健康",
+              "體育"
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0800-china-2",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 2,
+            "title": "商湯夥科技園組生態聯盟在港建國產智算中心Token工廠明年投用藉港優勢推動算力出海- 財經",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-01",
+            "sourceName": "香港文匯報",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Lc3dlRnIzTXFsMkJDQlJGTl9OMUlVb1pyR3BQUW1YMlFKenVlclpRTDQ0SEFnNWhKTzNfN1MwbW1CbHpJTzkzLUc2bkZkMjJJUmk0ZlE0ekMzMm44TG5uZ1BjeEx2dTVwazktYVpwdEplZ0JQaDNN?oc=5",
+            "summary": "綜合香港文匯報報道，中國近期關注「商湯夥科技園組生態聯盟在港建國產智算中心Token工廠明年投用藉港優勢推動算力出海- 財經」（屬「環保減碳與生態保育」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "從「商湯夥科技園組生態聯盟在港建國產智算中心Token工廠明年投用藉…」切入可持續發展視角：保護自然與應對氣候變化需要政策配合，更離不開每位小市民的堅持。",
+            "sampleQuestions": [
+              "若你在中學推動配合「商湯夥科技園組生態聯盟在港建國產智算中心Token工廠明年投用藉…」精神的校園環保日，你會設計什麼既有創意又容易持續的活動？",
+              "Why is protecting natural habitats and biodiversity important for our future?"
+            ],
+            "pros": "「商湯夥科技園組生態聯盟在港建國產智算中心Token工廠明年投用藉…」不單改善生態環境，亦鼓勵青少年關注氣候科學與綠色科技，培養對地球負責任的公民意識。",
+            "cons": "部分綠色項目見效需時數年，「商湯夥科技園組生態聯盟在港建國產智算中心Token工廠明年投用藉…」更需要市民持之以恆參與，不可只有三分鐘熱度。",
+            "myView": "對於「商湯夥科技園組生態聯盟在港建國產智算中心Token工廠明年投用藉…」，我相信「聚沙成塔」的道理——每位同學每天節省一度電或少用一件即棄品，加起來便是巨大改變。",
+            "actionReflection": "看過「商湯夥科技園組生態聯盟在港建國產智算中心Token工廠明年投用藉…」後，我打算邀請爸媽及同學一起減少外賣即棄包裝與多乘搭公共交通，將綠色承諾融入日常生活。",
+            "keywords": [
+              "算力",
+              "科技",
+              "生態"
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0800-china-3",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 3,
+            "title": "深港同心共築未來第三屆「深港澳創新人才服務大灣區」主題交流活動成功舉辦- 資訊",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-16",
+            "sourceName": "大公文匯網",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94bWh1YjR3SWFoNnY4WGNfOEVQVGZMcDZ4djF2aWlkZk45amhPbG05WkFwMHpsMTVjb25oZnVueE5lbmtFR2tldlRqcU9ScVljM1ExT2VTVHVlYjRsdnRQZWxZZ190d3BuVFFaQzlyZjI?oc=5",
+            "summary": "綜合大公文匯網報道，中國近期關注「深港同心共築未來第三屆「深港澳創新人才服務大灣區」主題交流活動成功舉辦- 資訊」（屬「社會民生與公民視野」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "藉「深港同心共築未來第三屆「深港澳創新人才服務大灣區」主題交流活動成功舉辦」展現公民關心度：留意身邊新聞並不困難，關鍵是思考「為什麼會發生」以及「我們可以怎樣令社區更好」。",
+            "sampleQuestions": [
+              "談到「深港同心共築未來第三屆「深港澳創新人才服務大灣區」主題交流活動成功舉辦」，這項發展怎樣影響不同年齡層市民或同學的日常生活？你整體支持嗎？",
+              "When a city introduces a new plan or policy, why is it important to listen to residents first?"
+            ],
+            "pros": "正視「深港同心共築未來第三屆「深港澳創新人才服務大灣區」主題交流活動成功舉辦」能讓不同持份者展開討論與合作，為社區累積解決實際生活問題的經驗，讓城市發展更有溫度。",
+            "cons": "任何社區措施（如「深港同心共築未來第三屆「深港澳創新人才服務大灣區」主題交流活動成功舉辦」）皆可能涉及預算分配與執行細節挑戰，推行後亦需收集公眾回饋作持續微調。",
+            "myView": "對於「深港同心共築未來第三屆「深港澳創新人才服務大灣區」主題交流活動成功舉辦」，我認為良好的城市發展不單講求速度或規模，更看重居民的安心感與彼此守望相助的氛圍。",
+            "actionReflection": "面對「深港同心共築未來第三屆「深港澳創新人才服務大灣區」主題交流活動成功舉辦」，我期待參加學校義工及社區探訪活動，並練習和父母就時事新聞分享個人看法，鍛煉公民思考與表達力。",
+            "keywords": [
+              "交流",
+              "大灣區",
+              "社會焦點"
+            ]
+          }
+        ],
+        "world": [
+          {
+            "id": "dn-2026-12-17-0800-world-1",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 1,
+            "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-16",
+            "sourceName": "BBC 中文",
+            "sourceUrl": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS&at_campaign=rss",
+            "summary": "在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。",
+            "interviewAngle": "以「G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點」切入科技倫理題：創新速度很快，因此法律規範與安全護欄必須同步跟上。",
+            "sampleQuestions": [
+              "看過「G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點」後，你認為為什麼全球各地都需要為人工智能設立清晰的監管或安全標準？",
+              "Do safety regulations slow down innovation, or do they help technology grow safely?"
+            ],
+            "pros": "「G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點」促進政府、業界與學界共同制定負責任的 AI 標準，有助兼顧創科競爭力與公眾利益。",
+            "cons": "技術變化往往比立法快，「G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點」若只靠條文而忽略公眾與青少年安全教育，執行成效仍會打折扣。",
+            "myView": "我支持像「G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點」一樣及早討論 AI 治理，因為科技發展最終要以人的安全、誠信與尊嚴為核心。",
+            "actionReflection": "我建議學校多舉辦配合「G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點」議題的資訊素養工作坊，教導同學辨識假新聞與深偽陷阱，並保護帳號密碼安全。",
+            "keywords": [
+              "AI",
+              "人工智能",
+              "AI監管"
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0800-world-2",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 2,
+            "title": "韓亞航空最後一日營運 明日起正式併入大韓航空",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881799-20261216.htm",
+            "summary": "有38年歷史的韓亞航空今日最後一日營運，明日起正式併入大韓航空。韓亞航空在官方網站感謝顧客多年來支持。 韓亞航空成立於1988年，初期只有兩架飛機，營運首爾往返釜山及光州的國內航線。經過近40年發展，公司已成為主要的國際航空公司，截至今年第三季，累積載客量超過4億 4450萬人次。",
+            "interviewAngle": "「韓亞航空最後一日營運 明日起正式併入大韓航空」反映地區經濟動能、旅運往來或城市便利度，考官期望同學看到「發展同時兼顧市民生活質素與可持續」的平衡思考。",
+            "sampleQuestions": [
+              "看到「韓亞航空最後一日營運 明日起正式併入大韓航空」反映的經濟或旅運脈動，這對市民工作生活與青少年未來發展有什麼好處與需要注意的地方？",
+              "What makes Hong Kong an attractive place for international companies and visitors?"
+            ],
+            "pros": "「韓亞航空最後一日營運 明日起正式併入大韓航空」的正面數據帶動就業機會、企業投資與民間商業交流，亦方便市民外出探索世界及促進城市保持繁榮活力。",
+            "cons": "商業與人流急增（如「韓亞航空最後一日營運 明日起正式併入大韓航空」）有時亦會帶來物價上升、交通擠迫或環境衛生壓力，需城市做好基建分流與配套支援。",
+            "myView": "我樂見「韓亞航空最後一日營運 明日起正式併入大韓航空」展現的活力，因為社會繁榮能創造更多學習和工作機會，但城市的真正溫度更在於有禮共融與環保秩序。",
+            "actionReflection": "呼應「韓亞航空最後一日營運 明日起正式併入大韓航空」的城市精神，日常生活中我會做到乘搭交通工具讓座守禮、愛護市區整潔，向海內外朋友呈現香港良好形象。",
+            "keywords": [
+              "歷史",
+              "經濟活力",
+              "跨境交流"
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0800-world-3",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 3,
+            "title": "少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-15",
+            "sourceName": "BBC 中文",
+            "sourceUrl": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad?at_medium=RSS&at_campaign=rss",
+            "summary": "女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。",
+            "interviewAngle": "面對「少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道」這類社會民生話題，考官會觀察同學能否從持份者（市民、學校、政府）角度分析影響，並連結生活態度。",
+            "sampleQuestions": [
+              "如果請你為「少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道」相關的社區議題提出一個實際小建議，你會優先照顧誰的需要？",
+              "How does this community news affect people of different ages in our city?"
+            ],
+            "pros": "推進「少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道」有助回應社會當下關注，提升公共服務質素與生活便利度，亦能喚起市民對社區公共事務的關心與參與。",
+            "cons": "在落實「少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道」的過程中，必須平衡不同市民群體的訴求，尤其要照顧長者、兒童與基層家庭的實際適應困難。",
+            "myView": "就「少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道」來說，我支持能切實改善市民福祉的方向，但覺得政策與社區行動最重要是「多聆聽、肯微調、兼顧弱勢需要」。",
+            "actionReflection": "關注「少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道」之餘，我會在生活中多觀察鄰里需要、主動禮讓並愛護公共設施，從小事開始實踐負責任的公民精神。",
+            "keywords": [
+              "校園",
+              "社會焦點",
+              "公民意識"
+            ]
+          }
+        ],
+        "ai": [
+          {
+            "id": "dn-2026-12-17-0800-ai-1",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 1,
+            "title": "新創 Sabi 推出 BrainLLM，號稱可用腦電波推斷使用者真實想法",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-17",
+            "sourceName": "TechNews 編輯台",
+            "sourceUrl": "https://technews.tw/2026/12/17/sabi-launches-brainllm-an-ai-model-that-decodes-eeg/",
+            "summary": "美國神經科技新創 Sabi 3 日發表 AI 模型 BrainLLM 研究預覽版，宣稱這套模型能從頭皮測得的腦……",
+            "interviewAngle": "結合「新創 Sabi 推出 BrainLLM，號稱可用腦電波推斷使用者真實想法」談 AI 應用前景：創新工具必須配合清晰倫理、真實查證與人類創意才能發揮最大價值。",
+            "sampleQuestions": [
+              "就「新創 Sabi 推出 BrainLLM，號稱可用腦電波推斷使用者真實想法」這則人工智能新動向，你認為它為社會或中學生學習帶來什麼機遇與隱憂？",
+              "What is one rule you set for yourself when using smart technology?"
+            ],
+            "pros": "隨著「新創 Sabi 推出 BrainLLM，號稱可用腦電波推斷使用者真實想法」不斷進化，更聰明友善的數碼助手讓語言翻譯、無障礙輔助及科學運算變得更普及易用。",
+            "cons": "市場與技術快速更迭（「新創 Sabi 推出 BrainLLM，號稱可用腦電波推斷使用者真實想法」）亦帶來資訊安全、版權與行業轉型挑戰，極需要透明規範與公眾教育同行。",
+            "myView": "我認為「新創 Sabi 推出 BrainLLM，號稱可用腦電波推斷使用者真實想法」說明 AI 不再遙遠，重要的是我們要成為懂得駕馭工具的主人，而不是被演算法牽著走的使用者。",
+            "actionReflection": "面對「新創 Sabi 推出 BrainLLM，號稱可用腦電波推斷使用者真實想法」帶來的新時代，我會努力兼顧中英文表達與數理邏輯基礎，讓自己具備跨學科思考的硬實力。",
+            "keywords": [
+              "AI",
+              "LLM",
+              "科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0800-ai-2",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 2,
+            "title": "科大 AI 教育論壇提醒學生勿過度依賴 AI",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-02",
+            "sourceName": "Techritual",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03TGpadFJfQS1HUHJmTHZRZkVQLTBzNGxpZDc3dnJ0X0lqeXdTZmd1d0tEZDhvdTltUzZ3ZENRcUl2ZzRNQmtRTkxMN1YxVVZycTJIVkQyRlk?oc=5",
+            "summary": "綜合Techritual報道，人工智能近期關注「科大 AI 教育論壇提醒學生勿過度依賴 AI」（屬「AI 與教育學習」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "以「科大 AI 教育論壇提醒學生勿過度依賴 AI」回應校方最關心的數碼素養題：如何將 AI 變成隨身問功課導師，而不是偷懶抄答案的工具。",
+            "sampleQuestions": [
+              "如果老師按「科大 AI 教育論壇提醒學生勿過度依賴 AI」引入新的 AI 學習方式，你最希望用它輔助哪一科？有什麼守則要遵守？",
+              "What rules should students follow when using generative AI for writing or projects?"
+            ],
+            "pros": "「科大 AI 教育論壇提醒學生勿過度依賴 AI」減輕老師部分重複備課負擔，讓師生在課堂上有更多時間進行深度互動討論與創意實驗。",
+            "cons": "若缺乏清晰引導，「科大 AI 教育論壇提醒學生勿過度依賴 AI」或引發學術誠信爭議與過長屏幕時間問題，需老師與家長一同建立使用守則。",
+            "myView": "面對「科大 AI 教育論壇提醒學生勿過度依賴 AI」，我認為老師的鼓勵與同學之間的真誠交流永遠最重要，AI 只能輔助練習，不能取代真實成長體驗。",
+            "actionReflection": "我建議同學在溫習時多跟父母與師長討論心得，把「科大 AI 教育論壇提醒學生勿過度依賴 AI」學到的數碼技巧結合紙本筆記，兼顧效率與獨立思考。",
+            "keywords": [
+              "AI",
+              "教育",
+              "學生"
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0800-ai-3",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 3,
+            "title": "奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越AI商業化企業”",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-15",
+            "sourceName": "TradingView",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IcXFqU2thNWdmYXp6UWhLSWZ1R1AxOHU3eER2UGlZSXUycVVkNHVJM0ktdzlQdU1VM3FYODh6aEV6S1o0alpqNFhnQm5kLTh6a1VqT1lrV2gtMnNFcmI0SXc3UWQ0WVdmaVhv?oc=5",
+            "summary": "綜合TradingView報道，人工智能近期關注「奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越AI商業化企業”」（屬「人工智能與創新應用」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "結合「奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越…」談 AI 應用前景：創新工具必須配合清晰倫理、真實查證與人類創意才能發揮最大價值。",
+            "sampleQuestions": [
+              "就「奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越…」這則人工智能新動向，你認為它為社會或中學生學習帶來什麼機遇與隱憂？",
+              "How is this new AI development likely to change the way people learn or work in the near future?"
+            ],
+            "pros": "隨著「奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越…」不斷進化，更聰明友善的數碼助手讓語言翻譯、無障礙輔助及科學運算變得更普及易用。",
+            "cons": "市場與技術快速更迭（「奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越…」）亦帶來資訊安全、版權與行業轉型挑戰，極需要透明規範與公眾教育同行。",
+            "myView": "我認為「奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越…」說明 AI 不再遙遠，重要的是我們要成為懂得駕馭工具的主人，而不是被演算法牽著走的使用者。",
+            "actionReflection": "面對「奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越…」帶來的新時代，我會努力兼顧中英文表達與數理邏輯基礎，讓自己具備跨學科思考的硬實力。",
+            "keywords": [
+              "AI",
+              "人工智能",
+              "科技"
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-17-0000",
       "date": "2026-12-17",
@@ -6631,340 +6962,19 @@
           }
         ]
       }
-    },
+    }
+  ],
+  "archiveIndex": [
     {
       "id": "2026-12-10-0800",
       "date": "2026-12-10",
       "slot": "08:00",
       "releaseTimeHKT": "08:00",
       "releaseAtHKT": "2026-12-10T08:00:00+08:00",
-      "generatedAt": "2026-12-10T02:23:12.371Z",
-      "sourceMode": "curated",
-      "regions": {
-        "hk": [
-          {
-            "id": "dn-2026-12-10-0800-hk-1",
-            "region": "hk",
-            "regionLabel": "香港",
-            "rank": 1,
-            "title": "行政長官晤國際奧委會主席，香港首辦國際奧委會協會大會推「體育＋盛事」",
-            "categoryTag": "身心健康",
-            "publishedDate": "2026-12-09",
-            "sourceName": "香港政府新聞網",
-            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261209/20261209_173708_277.html",
-            "summary": "行政長官李家超會見來港出席第 28 屆國家及地區奧委會協會全體代表大會的國際奧委會主席考文垂。該大型國際體壇會議首次在香港舉辦，特區政府表示將繼續善用啟德體育園及「M」品牌計劃推動「體育＋盛事」並支援運動員培訓。",
-            "interviewAngle": "結合香港最新國際體育盛事、啟德體育園基建及體育精神，非常適合連結自身運動與團隊經歷作答。",
-            "sampleQuestions": [
-              "香港首次主辦大型國際奧委會協會會議並推動「體育＋盛事」，對香港和青少年有什麼好處？",
-              "Which sport do you enjoy most, and what values has it taught you?"
-            ],
-            "pros": "提升香港國際形象與體壇交流機會，同時鼓勵更多青少年投入運動並帶動旅遊經濟活力。",
-            "cons": "籌辦大型國際盛事需妥善安排場館交通及人流疏導，亦要兼顧社區日常運動場地使用。",
-            "myView": "香港能吸引世界級體育組織來港交流令人鼓舞，更重要的是把熱愛運動的風氣帶進校園與社區。",
-            "actionReflection": "我會每週堅持戶外運動強健體魄，並在班際或校隊比賽中學習尊重對手及團結精神。",
-            "keywords": [
-              "體育盛事",
-              "啟德體育園",
-              "奧林匹克精神"
-            ]
-          },
-          {
-            "id": "dn-2026-12-10-0800-hk-2",
-            "region": "hk",
-            "regionLabel": "香港",
-            "rank": 2,
-            "title": "環保署提前達成公屋廚餘回收「一座一桶」，每日廚餘收集量倍增至 400 公噸",
-            "categoryTag": "環保與氣候",
-            "publishedDate": "2026-12-02",
-            "sourceName": "香港政府新聞公報",
-            "sourceUrl": "https://www.info.gov.hk/gia/general/202612/02/P2026113000451.htm",
-            "summary": "環保署於 2026 年 11 月底提前達成全港 223 個公共屋邨共設逾 1,400 個智能廚餘回收桶的「一座一桶」目標，加上「綠在區區」及「綠綠賞」電子積分計劃推動，香港整體每日廚餘收集量由 2021 年約 130 公噸增至 2026 年上半年約 400 公噸。",
-            "interviewAngle": "香港最新減廢與智慧環保里程碑，考官常看重小六同學能否提出從源頭「惜食減廢」的做法。",
-            "sampleQuestions": [
-              "政府在屋邨增設智能廚餘機後，為什麼我們仍然要先從源頭「減少浪費食物」做起？",
-              "How can families and students use smart recycling facilities like GREEN$ to help Hong Kong?"
-            ],
-            "pros": "大大方便市民將廚餘轉廢為能或堆肥，顯著減輕堆填區壓力並提升市民參與環保回收意欲。",
-            "cons": "智能回收桶需要定期清潔維修避免氣味問題，亦須顧及長者使用電子應用程式時的支援需要。",
-            "myView": "回收配套愈方便，大家就愈容易養成綠色習慣，但「食幾多、買幾多」的源頭減廢同樣關鍵。",
-            "actionReflection": "我每次吃飯都會做到「光盤行動」不浪費食物，亦會和家人一起把可回收物帶到「綠在區區」。",
-            "keywords": [
-              "廚餘回收",
-              "一座一桶",
-              "綠綠賞"
-            ]
-          },
-          {
-            "id": "dn-2026-12-10-0800-hk-3",
-            "region": "hk",
-            "regionLabel": "香港",
-            "rank": 3,
-            "title": "教育局：不會「一刀切」校園禁手機，重點提升學生資訊素養與 AI 管治",
-            "categoryTag": "教育與成長",
-            "publishedDate": "2026-12-02",
-            "sourceName": "香港文匯報",
-            "sourceUrl": "https://www.wenweipo.com/a/202612/03/AP6b1085f5e4b028ec01968b47.html",
-            "summary": "教育局局長蔡若蓮於立法會回應質詢時強調，不會「一刀切」禁止校園使用手機，指出「禁用不等於自動善用」，政策重點應是提高學生運用手機與 AI 的素養，並依校本情況管理；政府同時審視逾 600 條法例研擬規管 AI 風險及保護兒童。",
-            "interviewAngle": "直資及官津中學高頻辯論／立場題：「一刀切禁止」vs「培養自律與數碼素養」正反論點清晰。",
-            "sampleQuestions": [
-              "你同意學校不應「一刀切」禁帶手機，而應教導學生自律善用嗎？請說出正反意見。",
-              "Why is digital literacy more important than simply banning smartphones for teenagers?"
-            ],
-            "pros": "容許校本彈性處理緊急聯絡及電子學習需要，同時幫助同學在真實數碼環境中練習自律與判斷。",
-            "cons": "若缺乏清晰課堂管理規則，部分學生仍可能因分心、網上沉迷或不良社交資訊而受影響。",
-            "myView": "我認同教導我們分辨真假資訊與自我管理比單純禁止更長遠有效，但上課時仍應專心不可私自玩手機。",
-            "actionReflection": "溫習及上課時我會把手機調至靜音並收進書包，減少對短片與聊天訊息的依賴。",
-            "keywords": [
-              "資訊素養",
-              "校園手機",
-              "AI管治"
-            ]
-          }
-        ],
-        "china": [
-          {
-            "id": "dn-2026-12-10-0800-china-1",
-            "region": "china",
-            "regionLabel": "中國",
-            "rank": 1,
-            "title": "「中餐」成功列入聯合國教科文組織非物質文化遺產，中國非遺總數達 46 項",
-            "categoryTag": "社區與文化",
-            "publishedDate": "2026-12-01",
-            "sourceName": "新華網",
-            "sourceUrl": "https://www.news.cn/politics/20261201/40ab98badc09459998088fc9971b1bee/c.html",
-            "summary": "2026 年 12 月 1 日於福建廈門舉行的聯合國教科文組織非遺政府間委員會第 21 屆常會上，中國申報的「中餐——中國人關於食物烹飪及享用的知識和實踐」歷經 18 年成功列入人類非物質文化遺產代表作名錄，涵蓋廣東、四川等多地烹飪技藝與共餐文化。",
-            "interviewAngle": "新鮮出爐的文化熱題！從日常飲食切入「非遺保護、敬老禮儀與中華文化走向世界」。",
-            "sampleQuestions": [
-              "「中餐」不只講求味道，更包含什麼傳統智慧與家庭文化，值得列入世界非遺？",
-              "If you could introduce one traditional Chinese or Cantonese dish to foreign friends, what would you choose?"
-            ],
-            "pros": "讓世界各地更深入了解中華飲食背後的順應時節、共享團圓與烹飪工藝，促進跨文化交流與傳承。",
-            "cons": "快餐文化普及下，不少年輕人缺乏動手煮食或認識傳統食材與飲食禮儀的機會。",
-            "myView": "「民以食為天」，中餐入遺提醒我們珍惜一家人圍坐吃飯的溫暖時光及師傅傳承的匠心技藝。",
-            "actionReflection": "這個週末我想和爸爸媽媽一起學煮一道家常菜，同時多了解香港本土點心與節慶飲食故事。",
-            "keywords": [
-              "中餐申遺",
-              "非遺文化",
-              "飲食傳承"
-            ]
-          },
-          {
-            "id": "dn-2026-12-10-0800-china-2",
-            "region": "china",
-            "regionLabel": "中國",
-            "rank": 2,
-            "title": "第十屆大灣區青少年體育文化嘉年華啟動，逾六千粵港澳少年「體育＋環保＋科技」交流",
-            "categoryTag": "身心健康",
-            "publishedDate": "2026-12-07",
-            "sourceName": "央廣網",
-            "sourceUrl": "https://www.cnr.cn/gd/meiliguangdong/20261207/t20261207_527896470.shtml",
-            "summary": "第十屆大灣區青少年體育文化嘉年華於 2026 年 12 月初在深圳鹽田生物圈三號碳中和園區舉行，吸引逾 6,000 名粵港澳青少年參與，活動結合攀岩、匹克球、AI 體育互動、低碳環保科普與長幼懷舊運動同行，奧運冠軍與少年代表共同發出體育發展倡議。",
-            "interviewAngle": "融合大灣區青少年交流、體育強身、碳中和園區與長幼同樂，內容豐富又極貼合小六生。",
-            "sampleQuestions": [
-              "透過體育嘉年華讓粵港澳三地青少年同場切磋並體驗環保科技，有什麼特別意義？",
-              "What can young people from Hong Kong and the Greater Bay Area learn from each other through sports?"
-            ],
-            "pros": "以運動促進三地青年建立友誼，同時將低碳環保與科技互動融入趣味體驗，做到「身上有汗、眼裡有光」。",
-            "cons": "跨城大型活動需妥善安排交通接駁與安全保障，並確保日常校園體育課時同樣充足。",
-            "myView": "體育是最好的共同語言，透過汗水與互相鼓勵，不同城市的同學能迅速成為並肩成長的朋友。",
-            "actionReflection": "面對升中學習挑戰，我會每天抽空跑步或打球減壓，亦期待參與大灣區學校交流團增廣見聞。",
-            "keywords": [
-              "大灣區交流",
-              "青少年體育",
-              "低碳科技"
-            ]
-          },
-          {
-            "id": "dn-2026-12-10-0800-china-3",
-            "region": "china",
-            "regionLabel": "中國",
-            "rank": 3,
-            "title": "中國航展：中國商飛簽署 250 架國產 C919、C909 客機訂單，高原型客機受矚目",
-            "categoryTag": "科技與AI",
-            "publishedDate": "2026-12-07",
-            "sourceName": "Now 新聞",
-            "sourceUrl": "https://news.now.com/home/international/player?newsId=672338",
-            "summary": "中國商飛在 2026 年 12 月初舉行的中國國際航空航天博覽會簽署合共 250 架國產 C919 及 C909 客機訂單，其中專為高原機場研發的 C919 高原型客機首架機從上海展開新里程並獲多家航空公司訂購，展現國產大型客機與支線客機的研發製造實力。",
-            "interviewAngle": "國產大飛機 C919 已成為香港市民熟悉的大灣區與內地航線主角，可連結工程夢想與自主創新精神。",
-            "sampleQuestions": [
-              "國產客機 C919 獲得大量訂單並發展出適合高海拔起降的高原型號，背後需要什麼科研精神？",
-              "What inspires you most about the development of home-grown passenger aircraft like the C919?"
-            ],
-            "pros": "體現自主研發高端製造業的突破，讓高海拔偏遠地區交通更便利，同時帶動航空材料與工程人才培訓。",
-            "cons": "大型民航客機研發投資龐大、安全認證嚴格，要在國際市場贏得長久信任仍須持續累積飛行表現。",
-            "myView": "每一架客機能安全飛上高原藍天，背後都凝聚無數工程師多年反覆測試與精益求精的心血。",
-            "actionReflection": "做科學小實驗或模型時，即使第一次失敗我也不會氣餒，會記錄數據找出原因再嘗試改良。",
-            "keywords": [
-              "國產客機C919",
-              "中國航展",
-              "自主創新"
-            ]
-          }
-        ],
-        "world": [
-          {
-            "id": "dn-2026-12-10-0800-world-1",
-            "region": "world",
-            "regionLabel": "世界",
-            "rank": 1,
-            "title": "英國宣布 2027 年 5 月起禁 16 歲以下兒童用社交媒體，全球青少年網管成熱議",
-            "categoryTag": "教育與成長",
-            "publishedDate": "2026-12-08",
-            "sourceName": "香港01",
-            "sourceUrl": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419360/%E8%8B%B1%E5%9C%8B%E7%A6%8116%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%E7%94%A8%E7%A4%BE%E4%BA%A4%E5%AA%92%E9%AB%94-2027-5-26%E7%94%9F%E6%95%88",
-            "summary": "繼澳洲推行未成年人社媒禁令後，英國最新宣布將於 2027 年 5 月起禁止 16 歲以下青少年使用主流社交媒體，以減低網絡欺凌與心理健康風險；不過近期美國大學研究亦指出部分澳洲青少年會設法繞過限制，引發全球對「封禁還是疏導」的熱議。",
-            "interviewAngle": "2026 年底全球最火熱的青少年教育辯題，結合「英國立法」與「實際執行難度」思考更具深度。",
-            "sampleQuestions": [
-              "澳洲和英國先後立法限制 16 歲以下人士使用社交媒體，但研究發現仍有不少人繞過限制，你認為香港應該立法禁止還是加強教育？",
-              "Do you agree with banning social media for children under 16? Why or why not?"
-            ],
-            "pros": "清晰劃出保護未成年人的法律底線，促請科企承擔把關責任，減少有害演算法對青少年的傷害。",
-            "cons": "嚴格年齡認證可能涉及私隱爭議，部分青少年亦可能轉往較難監管的私密平台或使用假帳號。",
-            "myView": "我認為平台嚴格把關與學校家庭的數碼素養教育必須雙管齊下，單靠禁令難以解決所有問題。",
-            "actionReflection": "我會培養運動、音樂與實體閱讀等興趣，不把社交媒體的按讚數字當成衡量自己的標準。",
-            "keywords": [
-              "社交媒體禁令",
-              "網絡安全",
-              "青少年健康"
-            ]
-          },
-          {
-            "id": "dn-2026-12-10-0800-world-2",
-            "region": "world",
-            "regionLabel": "世界",
-            "rank": 2,
-            "title": "NASA 羅曼太空望遠鏡首批影像公開，視野比哈勃大逾百倍並邀全球民眾免費「認領」像素",
-            "categoryTag": "科技與AI",
-            "publishedDate": "2026-12-08",
-            "sourceName": "Now 新聞",
-            "sourceUrl": "https://news.now.com/home/international/player?newsId=672447",
-            "summary": "美國太空總署於 2026 年 12 月初公布 8 月升空的「羅曼太空望遠鏡」首批 7 張宇宙深空影像，其全景視野比哈勃太空望遠鏡大逾 100 倍，協助探測暗物質與系外行星；太空總署同時邀請全球民眾免費在網上申請「認領」其中一個像素與獲取證書。",
-            "interviewAngle": "結合天文科普與公民科學參與！考官喜歡看到學生對宇宙奧秘的好奇心與科學探究熱誠。",
-            "sampleQuestions": [
-              "NASA 公開全新太空望遠鏡照片並讓全球小朋友免費「認領像素」，你認為這對普及科學教育有什麼作用？",
-              "If you could explore one mystery in outer space, what would you like scientists to discover next?"
-            ],
-            "pros": "讓天文科學不再高高在上，透過互動活動激發全球兒童與青少年對宇宙探索的想像力。",
-            "cons": "大型太空望遠鏡造價高達數百億港元且受限於發射與太空微調風險，公眾也常討論資源分配問題。",
-            "myView": "認識宇宙能讓我們明白地球環境是多麼珍貴獨特，從而更懂得珍惜眼前的家園。",
-            "actionReflection": "我期待參觀香港太空館或參與學校天文學會觀星活動，多閱讀科學雜誌拓展眼界。",
-            "keywords": [
-              "羅曼望遠鏡",
-              "公民科學",
-              "宇宙探索"
-            ]
-          },
-          {
-            "id": "dn-2026-12-10-0800-world-3",
-            "region": "world",
-            "regionLabel": "世界",
-            "rank": 3,
-            "title": "世界氣象組織警告破紀錄厄爾尼諾將持續至 2027 年，全球加強極端天氣防災",
-            "categoryTag": "環保與氣候",
-            "publishedDate": "2026-12-03",
-            "sourceName": "聯合國新聞 UN News",
-            "sourceUrl": "https://news.un.org/zh/story/2026/12/1143300",
-            "summary": "世界氣象組織於 2026 年 12 月 3 日發布最新通報指，2026/2027 年厄爾尼諾現象成為 1950 年現代氣象紀錄以來最強的一次，於 12 月至翌年 1 月達峰值，料加劇全球極端高溫、乾旱與暴雨洪災，可能令全球額外 4,900 萬人面臨糧食安全風險。",
-            "interviewAngle": "最即時的全球氣候危機新聞，把「氣候變化、節約能源與珍惜糧食」三大升中主題一次串連。",
-            "sampleQuestions": [
-              "厄爾尼諾加劇全球極端天氣並影響糧食供應，我們在香港日常生活中可以怎樣減少碳排放與惜食？",
-              "How does extreme weather around the world affect food supply and our daily lives?"
-            ],
-            "pros": "氣象機構提前發出準確科學預警，有助各國政府及救援機構提早儲備食水、防洪及援助脆弱地區。",
-            "cons": "極端天氣頻發令農作物失收、能源負擔增加，貧窮與小島嶼地區承受的衝擊尤為嚴重。",
-            "myView": "氣候變化不再只是遙遠科學數據，而是提醒每一個人節約能源與珍惜糧食的警鐘。",
-            "actionReflection": "在炎熱天氣下我會保持冷氣於環保溫度，並時刻珍惜餐桌上每一粒飯，減少食物浪費。",
-            "keywords": [
-              "厄爾尼諾",
-              "極端天氣",
-              "惜食減碳"
-            ]
-          }
-        ],
-        "ai": [
-          {
-            "id": "dn-2026-12-10-0800-ai-1",
-            "region": "ai",
-            "regionLabel": "人工智能",
-            "rank": 1,
-            "title": "世界人工智能大會（WAIC）登陸香港科學園，攜手聯合國探討 AI 發展差距與安全共治",
-            "categoryTag": "科技與AI",
-            "publishedDate": "2026-12-08",
-            "sourceName": "香港01",
-            "sourceUrl": "https://www.hk01.com/%E7%A7%91%E6%8A%80%E6%96%B0%E8%81%9E/60419578/ai%E7%99%BC%E5%B1%95%E5%B7%AE%E8%B7%9D%E6%93%B4%E5%A4%A7%E8%88%87%E7%B6%B2%E5%AE%89%E6%8C%91%E6%88%B0-%E5%85%A8%E7%90%83%E6%B2%BB%E7%90%86%E5%88%B0%E9%A6%99%E6%B8%AF%E5%A4%9A%E6%96%B9%E5%85%B1%E6%B2%BB",
-            "summary": "世界人工智能大會（WAIC UP! Hong Kong）於 2026 年 12 月 10 至 11 日在香港科學園舉行，並聯合聯合國開發計劃署舉辦專題議程探討 AI 發展差距、網絡安全與多方共治，獲香港數字政策辦公室及香港人工智能研發院等支持，強調在可控環境下測試 AI 安全護欄。",
-            "interviewAngle": "新鮮熱辣的香港科技盛事！正好從小六生角度探討「為何發展強大 AI 同時必須建立安全護欄」。",
-            "sampleQuestions": [
-              "世界人工智能大會來到香港科學園討論「AI 安全共治」，為什麼科技愈先進愈需要安全規則？",
-              "Why do governments and international organisations need to set safety rules for artificial intelligence?"
-            ],
-            "pros": "匯聚跨國專家與聯合國機構在港交流，既推動創新應用落地，也建立保障私隱與電腦系統的合規護欄。",
-            "cons": "不同地區在算力與人才資源上存在明顯「AI 鴻溝」，網絡安全攻擊手法亦可能隨 AI 演進。",
-            "myView": "香港能發揮聯通世界與內地的橋樑優勢參與制定 AI 安全標準，讓創新科技在安全軌道上造福大家。",
-            "actionReflection": "使用任何 AI 學習或繪圖網站前，我會先留意安全守則，不亂點不明連結亦不上載個人資料。",
-            "keywords": [
-              "WAIC香港",
-              "AI安全共治",
-              "科學園"
-            ]
-          },
-          {
-            "id": "dn-2026-12-10-0800-ai-2",
-            "region": "ai",
-            "regionLabel": "人工智能",
-            "rank": 2,
-            "title": "政務司司長主持香港「AI 城市大腦系統」工作組首次會議，以人工智能升級智慧城市治理",
-            "categoryTag": "科技與AI",
-            "publishedDate": "2026-12-04",
-            "sourceName": "香港政府新聞公報",
-            "sourceUrl": "https://www.info.gov.hk/gia/general/202612/04/P2026120400469.htm",
-            "summary": "政務司司長陳國基在 2026 年 12 月 4 日主持「AI 城市大腦系統」工作組首次會議，統籌特區政府各部門研究如何透過人工智能整合交通、防災及公共服務數據，全面提升香港智慧城市治理效能與市民生活便利度。",
-            "interviewAngle": "將「智慧城市」與最新「AI 城市大腦」政策結合！面試常問「你想用 AI 改善香港哪一個城市問題」。",
-            "sampleQuestions": [
-              "政府構建「AI 城市大腦系統」，你最希望它先幫香港解決交通、環保還是哪項日常生活難題？",
-              "How can artificial intelligence help make public services in a busy city like Hong Kong faster and safer?"
-            ],
-            "pros": "協助跨部門即時分析交通擠塞、極端天氣及公共設施維護需要，提升行政效率及城市安全預警能力。",
-            "cons": "大量城市數據集中運算對系統網絡保安與市民私隱保障提出極高要求，一旦發生故障影響廣泛。",
-            "myView": "AI 系統應該以關顧市民便利與安全為出發點，同時保留人性化服務照顧不熟悉科技的長者需要。",
-            "actionReflection": "在生活中我會觀察社區哪裡可以更智慧環保（如交通燈或回收提示），培養發現與解決問題的習慣。",
-            "keywords": [
-              "AI城市大腦",
-              "智慧城市",
-              "公共服務"
-            ]
-          },
-          {
-            "id": "dn-2026-12-10-0800-ai-3",
-            "region": "ai",
-            "regionLabel": "人工智能",
-            "rank": 3,
-            "title": "國家教育部印發《中小學生人工智能素養框架（2026年版）》，強調「人類主導」",
-            "categoryTag": "教育與成長",
-            "publishedDate": "2026-11-30",
-            "sourceName": "新華網",
-            "sourceUrl": "https://www.news.cn/politics/20261130/7a27055bdbd6444db54c33f82e065bd6/c.html",
-            "summary": "國家教育部於 2026 年 11 月底公布《中小學生人工智能素養框架（2026年版）》，以「人機協同中的人類主導」為核心理念，訂立價值觀、知識、技能、思維四維度 12 項指標，小學著重感知體驗、初中注重理解應用，防止 AI 誤用與濫用。",
-            "interviewAngle": "極具思考深度的全國教育新聞：為什麼小學生學 AI 的核心是「人類主導」與價值觀？",
-            "sampleQuestions": [
-              "為什麼國家指引特別強調使用 AI 時要堅持「人類主導」，而不是把它只當成工具操作？",
-              "What rules should primary and secondary students follow when using AI for school projects?"
-            ],
-            "pros": "為各學段提供清晰進階標準，既鼓勵動手探索新科技，也把道德倫理與批判思維放在首要位置。",
-            "cons": "不同地區學校的硬件設備與教師培訓進度存在差異，全面落實仍需時間支援。",
-            "myView": "AI 再聰明也沒有是非觀念與同理心，只有人類保持主動思考與把關，科技才能真正「向善」。",
-            "actionReflection": "我會在完成功課時先獨立思考並寫出自己想法，再核對 AI 資料是否準確，絕不照抄答案。",
-            "keywords": [
-              "AI素養框架",
-              "人類主導",
-              "科技倫理"
-            ]
-          }
-        ]
-      }
-    }
-  ],
-  "archiveIndex": [
+      "month": "2026-12",
+      "file": "data/news-archive/2026-12.json",
+      "articleCount": 12
+    },
     {
       "id": "2026-12-10-0000",
       "date": "2026-12-10",
