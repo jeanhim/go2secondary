@@ -329,9 +329,11 @@
 
 .news-summary {
   margin: 0;
-  font-size: 0.88rem;
-  line-height: 1.6;
+  font-size: 0.89rem;
+  line-height: 1.68;
   color: var(--forest);
+  word-break: break-word;
+  overflow-wrap: anywhere;
 }
 
 .news-keywords {
@@ -405,12 +407,133 @@
 }
 
 .news-questions-list {
-  margin: 0;
-  padding-left: 18px;
+  list-style: none;
+  margin: 6px 0 0;
+  padding-left: 0;
   color: var(--forest);
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 10px;
+}
+
+.news-q-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.news-q-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.news-q-lang-badge {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  border-radius: 999px;
+  padding: 2px 8px;
+  margin-top: 2px;
+}
+
+.news-q-lang-badge.is-zh {
+  background: rgba(187, 163, 255, 0.16);
+  color: var(--forest-mid);
+  border: 1px solid rgba(187, 163, 255, 0.36);
+}
+
+.news-q-lang-badge.is-en {
+  background: rgba(60, 227, 181, 0.14);
+  color: var(--gengar-ectoplasm);
+  border: 1px solid rgba(60, 227, 181, 0.34);
+}
+
+.news-q-text {
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--forest);
+  overflow-wrap: anywhere;
+}
+
+.news-answer-guide {
+  background: var(--bg-mint-soft);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 9px;
+}
+
+.news-answer-guide summary {
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--gengar-gold);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.news-answer-guide summary::-webkit-details-marker {
+  display: none;
+}
+
+.news-answer-guide summary::after {
+  content: '▾';
+  font-size: 0.8rem;
+  color: var(--muted);
+  transition: transform 0.2s ease;
+}
+
+.news-answer-guide[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.news-guide-body {
+  margin-top: 7px;
+  padding-top: 7px;
+  border-top: 1px dashed var(--border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.news-guide-block {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.news-guide-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--gengar-ectoplasm);
+  letter-spacing: 0.02em;
+}
+
+.news-guide-strategy,
+.news-guide-sample {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--forest);
+  overflow-wrap: anywhere;
+}
+
+.news-guide-sample {
+  background: rgba(17, 11, 31, 0.45);
+  border-left: 3px solid var(--gengar-action);
+  border-radius: 0 6px 6px 0;
+  padding: 6px 9px;
 }
 
 .news-drawer-pros-cons {

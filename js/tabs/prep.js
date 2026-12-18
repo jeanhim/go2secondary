@@ -71,10 +71,95 @@ function toggleNewsReadStatus(newsId) {
   renderDailyNewsSection();
 }
 
+function getArticleQuestionGuides(item) {
+  if (!item || typeof item !== 'object') return [];
+  const rawGuides = Array.isArray(item.questionGuides)
+    ? item.questionGuides
+    : (Array.isArray(item._questionGuides) ? item._questionGuides : []);
+  const validGuides = rawGuides
+    .filter(g => g && g.question && g.strategy && g.sampleAnswer)
+    .map(g => ({
+      lang: g.lang === 'en' ? 'en' : 'zh',
+      question: String(g.question).trim(),
+      strategy: String(g.strategy).trim(),
+      sampleAnswer: String(g.sampleAnswer).trim()
+    }));
+  if (validGuides.length > 0) {
+    return validGuides;
+  }
+
+  // Graceful fallback for older saved customTopics without precomputed _questionGuides
+  const rawQuestions = Array.isArray(item.sampleQuestions)
+    ? item.sampleQuestions
+    : (Array.isArray(item._sampleQuestions) ? item._sampleQuestions : []);
+  return rawQuestions
+    .map((qText, idx) => {
+      const q = String(qText || '').trim();
+      if (!q) return null;
+      const isEn = idx === 1 || !/[\u4e00-\u9fff]/.test(q);
+      if (isEn) {
+        return {
+          lang: 'en',
+          question: q,
+          strategy: 'Approach: 1. State a clear viewpoint linked directly to this news story; 2. Give one benefit and one challenge; 3. Connect to one practical student habit.',
+          sampleAnswer: `From this news about ${item.title || 'recent events'}, I think young students should stay curious, think from both sides, and practise small positive actions at school and at home.`
+        };
+      }
+      const pros = item.pros || '從正面角度說明事件對社會與學習的積極價值。';
+      const cons = item.cons || '同時客觀留意推展過程中須平衡的挑戰與保障。';
+      const myView = item.myView || '保持理性平衡看法，兼顧長遠發展。';
+      const action = item.actionReflection || '作為小六學生，我可以從日常生活小事做起。';
+      return {
+        lang: 'zh',
+        question: q,
+        strategy: '作答步驟：1. 直接回應題目焦點與事件影響；2. 用一正一反觀點分析利弊；3. 結合小六生日常校園或家庭生活行動總結。',
+        sampleAnswer: `針對這條題目，我認為：${pros}${cons}${myView}${action}`
+      };
+    })
+    .filter(Boolean);
+}
+
+function renderQuestionGuidesHtml(guides, { openByDefault = false } = {}) {
+  if (!Array.isArray(guides) || guides.length === 0) return '';
+  return `
+    <ol class="news-questions-list">
+      ${guides.map(g => {
+        const isEn = g.lang === 'en';
+        const badgeLabel = isEn ? 'EN' : '中文';
+        const summaryLabel = isEn ? '💡 英文建議作答方法與範例（EN）' : '💡 中文建議作答方法與範例';
+        const strategyLabel = isEn ? '🧭 Strategy' : '🧭 作答方法';
+        const sampleLabel = isEn ? '🗣️ Sample Answer' : '🗣️ 參考作答範例';
+        return `
+          <li class="news-q-item">
+            <div class="news-q-header">
+              <span class="news-q-lang-badge ${isEn ? 'is-en' : 'is-zh'}">${badgeLabel}</span>
+              <span class="news-q-text">${escapeHtml(g.question)}</span>
+            </div>
+            <details class="news-answer-guide"${openByDefault ? ' open' : ''}>
+              <summary>${summaryLabel}</summary>
+              <div class="news-guide-body">
+                <div class="news-guide-block">
+                  <span class="news-guide-label">${strategyLabel}</span>
+                  <p class="news-guide-strategy">${escapeHtml(g.strategy)}</p>
+                </div>
+                <div class="news-guide-block">
+                  <span class="news-guide-label">${sampleLabel}</span>
+                  <p class="news-guide-sample">${escapeHtml(g.sampleAnswer)}</p>
+                </div>
+              </div>
+            </details>
+          </li>
+        `;
+      }).join('')}
+    </ol>
+  `;
+}
+
 function buildCommentaryTopicFromNews(item, edition = null) {
   const editionLabel = edition && edition.date
     ? `${edition.date} ${edition.slot || edition.releaseTimeHKT || ''} 期`.trim()
     : (item.publishedDate || '');
+  const guides = getArticleQuestionGuides(item);
   return {
     id: item.id,
     title: item.title,
@@ -95,6 +180,7 @@ function buildCommentaryTopicFromNews(item, edition = null) {
     _sourceUrl: safeHttpUrl(item.sourceUrl),
     _interviewAngle: item.interviewAngle || '',
     _sampleQuestions: Array.isArray(item.sampleQuestions) ? item.sampleQuestions.slice() : [],
+    _questionGuides: guides,
     _keywords: Array.isArray(item.keywords) ? item.keywords.slice() : []
   };
 }
@@ -328,7 +414,7 @@ export function renderDailyNewsSection() {
           activeTopicId === item.id ||
           (selectedDailyTopicForCommentary?._newsItemId === item.id && activeTopicId === selectedDailyTopicForCommentary.id);
         const safeUrl = safeHttpUrl(item.sourceUrl);
-        const questions = Array.isArray(item.sampleQuestions) ? item.sampleQuestions : [];
+        const questionGuides = getArticleQuestionGuides(item);
         const keywords = Array.isArray(item.keywords) ? item.keywords : [];
 
         const card = document.createElement('article');
@@ -357,15 +443,13 @@ export function renderDailyNewsSection() {
             </div>
           ` : ''}
           <details class="news-interview-drawer"${dailyNewsAllExpanded ? ' open' : ''}>
-            <summary>🎯 升中面試考點（題目・正反思考）</summary>
+            <summary>🎯 升中面試考點（中英提問・作答方法・正反思考）</summary>
             <div class="news-drawer-body">
               ${item.interviewAngle ? `<p class="news-drawer-angle">💡 ${escapeHtml(item.interviewAngle)}</p>` : ''}
-              ${questions.length ? `
+              ${questionGuides.length ? `
                 <div>
-                  <strong>考官可能提問：</strong>
-                  <ol class="news-questions-list">
-                    ${questions.map(q => `<li>${escapeHtml(q)}</li>`).join('')}
-                  </ol>
+                  <strong>考官可能提問（附中英作答方法）：</strong>
+                  ${renderQuestionGuidesHtml(questionGuides, { openByDefault: false })}
                 </div>
               ` : ''}
               <div class="news-drawer-pros-cons">
@@ -468,6 +552,7 @@ export function renderFormulaAndTopics() {
     t => t.title === current.title || (t.id === rawBaseId && t.title === current.title)
   );
   const sampleQuestions = Array.isArray(current._sampleQuestions) ? current._sampleQuestions : [];
+  const questionGuides = getArticleQuestionGuides(current);
   const currentSafeUrl = safeHttpUrl(current._sourceUrl);
 
   detailEl.innerHTML = `
@@ -477,7 +562,7 @@ export function renderFormulaAndTopics() {
         <h3 class="subsection-title" style="margin-top:6px;margin-bottom:0;">${escapeHtml(current.title)}</h3>
       </div>
     </div>
-    ${(current._isDailyNews || sampleQuestions.length > 0) ? `
+    ${(current._isDailyNews || questionGuides.length > 0) ? `
       <div class="ca-daily-banner">
         <div class="ca-daily-banner-top">
           <span class="badge badge-mint">${current._isDailyNews ? `🕒 升中熱門時事帶入練習（${escapeHtml(current._editionLabel || current._publishedDate || '')}）` : '⭐ 已收藏每日時事話題'}</span>
@@ -492,12 +577,10 @@ export function renderFormulaAndTopics() {
           </div>
         ` : ''}
         ${current._interviewAngle ? `<p class="helper-text" style="margin:0;">💡 ${escapeHtml(current._interviewAngle)}</p>` : ''}
-        ${sampleQuestions.length ? `
+        ${questionGuides.length ? `
           <div class="ca-daily-questions-box">
-            <h4>🎯 考官可能提問</h4>
-            <ol class="news-questions-list">
-              ${sampleQuestions.map(q => `<li>${escapeHtml(q)}</li>`).join('')}
-            </ol>
+            <h4>🎯 考官可能提問與中英建議作答方法</h4>
+            ${renderQuestionGuidesHtml(questionGuides, { openByDefault: true })}
           </div>
         ` : ''}
       </div>
@@ -562,7 +645,8 @@ export function renderFormulaAndTopics() {
       _sourceName: current._sourceName || '',
       _sourceUrl: currentSafeUrl,
       _interviewAngle: current._interviewAngle || '',
-      _sampleQuestions: sampleQuestions.slice()
+      _sampleQuestions: sampleQuestions.length ? sampleQuestions.slice() : questionGuides.map(g => g.question),
+      _questionGuides: questionGuides.map(g => ({ ...g }))
     };
     state.prep.customTopics.push(savedCopy);
     selectedDailyTopicForCommentary = null;
