@@ -8,10 +8,341 @@
   ],
   "maxHotEditions": 21,
   "maxArticleAgeDays": 60,
-  "totalRetainedEditions": 27,
-  "updatedAt": "2026-12-18T00:00:39.525Z",
+  "totalRetainedEditions": 28,
+  "updatedAt": "2026-12-18T08:29:07.840Z",
   "generator": "rss+template",
   "editions": [
+    {
+      "id": "2026-12-18-1600",
+      "date": "2026-12-18",
+      "slot": "16:00",
+      "releaseTimeHKT": "16:00",
+      "releaseAtHKT": "2026-12-18T16:00:00+08:00",
+      "generatedAt": "2026-12-18T08:29:07.840Z",
+      "sourceMode": "live",
+      "regions": {
+        "hk": [
+          {
+            "id": "dn-2026-12-18-1600-hk-1",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 1,
+            "title": "觀塘社區客廳開幕",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-17",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261217/20261217_195634_122.html",
+            "summary": "觀塘社區客廳今日開幕，是今年第11間投入服務的社區客廳。政務司司長陳國基表示，觀塘社區客廳實用面積約2,500平方呎，預計可服務270個劏房戶，全年服務約43,000人次。 他指，該社區客廳加上鄰近的裕民坊社區客廳，合共可服務690個劏房戶，全年服務11萬人次，大大加強對觀塘區劏房戶、街坊的支援力度。",
+            "interviewAngle": "「觀塘社區客廳開幕」直接與教育趨勢、學校生活或國際學習視野相關，面試最適合連結自身學習目標與升中期待作答。",
+            "sampleQuestions": [
+              "展望升上中學，若學校配合「觀塘社區客廳開幕」的方向開展新活動，你最想嘗試哪方面？你打算怎樣安排時間？",
+              "How do educational programmes outside textbooks help students discover their strengths?"
+            ],
+            "pros": "推展「觀塘社區客廳開幕」能豐富課程設計與升學出路，鼓勵學生走出死記硬背的框框，透過跨學科體驗及國際交流發掘個人潛能。",
+            "cons": "教育改革在「觀塘社區客廳開幕」落實階段或會增加師生適應成本；若課外活動過多而缺乏妥善時間管理，反而可能添增同學壓力。",
+            "myView": "我認同「觀塘社區客廳開幕」帶來更多元化的成長視野，我覺得最好的學習是把書本知識結合真實體驗與朋輩協作。",
+            "actionReflection": "呼應「觀塘社區客廳開幕」，我正為升中訂立每天閱讀與預習時間表，並計劃積極參加學會與跨科專題研習，主動向老師請教。",
+            "keywords": [
+              "學校",
+              "閱讀",
+              "交流"
+            ]
+          },
+          {
+            "id": "dn-2026-12-18-1600-hk-2",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 2,
+            "title": "洪水橋西線綠色運輸系統招標",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-18",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261218/20261218_142513_880.html",
+            "summary": "政府公布，行政長官會同行政會議已批准洪水橋/厦村新發展區智慧綠色集體運輸系統洪水橋西線項目的財務安排。政府今日就項目公開 招標 ，招標期至明年6月18日中午12時，預計同年批出合約。第一階段共七個車站和第二階段共三個車站分别2031年和2035年完工通車。",
+            "interviewAngle": "「洪水橋西線綠色運輸系統招標」圍繞環境保育與綠色發展，升中面試必看「微觀行動力」——你每天做得到的環保小習慣是什麼？",
+            "sampleQuestions": [
+              "關於「洪水橋西線綠色運輸系統招標」，這項環保或生態發展為地球與社區帶來什麼好處？小學生可以從哪件日常小事呼應？",
+              "How can your school reduce waste and save energy in daily campus life?"
+            ],
+            "pros": "推動「洪水橋西線綠色運輸系統招標」能減少資源浪費與碳排放，守護珍貴動植物棲息地及潔淨空氣水源，令社區邁向更健康的可持續發展。",
+            "cons": "實踐「洪水橋西線綠色運輸系統招標」初期往往面對成本投入、設施配套或改變便利習慣的阻力，需要長期宣傳教育和社區支持才見成效。",
+            "myView": "我非常支持「洪水橋西線綠色運輸系統招標」，雖然環保習慣有時會帶來少許不便，但為了保護大自然與下一代的宜居環境，絕對值得堅持。",
+            "actionReflection": "響應「洪水橋西線綠色運輸系統招標」，我會堅持自備水樽與環保餐具、珍惜食物不廚餘，並在屋苑與學校認真做好乾淨回收分類。",
+            "keywords": [
+              "數碼",
+              "科技",
+              "智慧"
+            ]
+          },
+          {
+            "id": "dn-2026-12-18-1600-hk-3",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 3,
+            "title": "基層醫療署推長者健齡服務 為長者提供認知及泌尿等7大範疇檢查",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-12-18",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882017-20261218.htm",
+            "summary": "基層醫療署本月30日起，在地區康健中心推出長者健齡服務，為65至69歲長者，以及衞生署長者健康中心會員，提供跨專業身心健康篩查及評估。 基層醫療署表示，地區康健中心的跨專業團隊在篩查階段，會按需要為長者提供7大範疇檢查，包括認知、行動、視覺、營養、聽覺、泌尿問題及心理範疇。",
+            "interviewAngle": "藉「基層醫療署推長者健齡服務 為長者提供認知及泌尿等7大範疇檢查」分享個人運動或抗逆經驗：健康不只是沒有生病，更包括情緒管理與與隊友並肩作戰的精神。",
+            "sampleQuestions": [
+              "就「基層醫療署推長者健齡服務 為長者提供認知及泌尿等7大範疇檢查」的理念，你認為「主動健康」與規律運動怎樣幫助面對升中壓力的同學提升專注力？",
+              "How can schools encourage students to spend less time on screens and move more every day?"
+            ],
+            "pros": "將「基層醫療署推長者健齡服務 為長者提供認知及泌尿等7大範疇檢查」的理念融入生活能幫助學生改善睡眠與情緒質素，精力充沛地應對中學階段更充實的課程。",
+            "cons": "若缺乏合適場地配套或只是一時熱潮，「基層醫療署推長者健齡服務 為長者提供認知及泌尿等7大範疇檢查」便難以幫助不愛運動的同學真正養成恆常鍛煉的好習慣。",
+            "myView": "對於「基層醫療署推長者健齡服務 為長者提供認知及泌尿等7大範疇檢查」，我認為體育不一定要爭奪獎牌，最重要是享受揮汗的快樂，以及在挑戰中學會不輕言放棄。",
+            "actionReflection": "受「基層醫療署推長者健齡服務 為長者提供認知及泌尿等7大範疇檢查」鼓勵，遇到測驗緊張時我會用深呼吸與運動減壓，並主動找父母、老師或好朋友傾訴心事，照顧情緒健康。",
+            "keywords": [
+              "健康",
+              "醫療",
+              "心理"
+            ]
+          }
+        ],
+        "china": [
+          {
+            "id": "dn-2026-12-18-1600-china-1",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 1,
+            "title": "【短片】粵港澳大灣區時尚周 灣區時尚聯盟同步成立 助中國文化傳揚世界 AI賦能補強創新能力",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-11-20",
+            "sourceName": "LOOOP MEDIA LIMITED",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiyARBVV95cUxObDB4Nmo4cHZfdFczXzV3NElRTE5oNFNtMVVTenNRU3A4NGlRWlFNZzF6YVVtLU1VSkltZF9XNFI2WmpWV0t5UWpDVks5am56T19IeFZIWElQV2VyZU9xU3VPQ2JDNHp5VjdraThmVHRKVUE5UU5ldXNzcUFmWmhlakZhQklDRnAzRWlPN1B4Z0cydXBxbWp2LV9GQVZYX1JJNlYycEpnUnBibW1INVAtQVVYU215c01vREZDSElhQUV3NnAyQzFaaGd2dDdGV3lleFdRZkJOcHc5dE1maVhWcmNnRUVEeWdmMG1FSVdDNGVzWmM1QXgyQjhybHlpbEVrVDRManNrY2w2dHAwcENIZmVTMHk3QUVSaFdyZnBNM3ZPZlJpUFVjVkZPSUYzS0JSdnR2cDN5cC1QTTBRTUpCVjFjODFGbFVQTmJldmlNTmJaQnk3ZWI0M3NBRkZvSzNvbmJmZWtaTXVhblRGTVVHYjFpOHFiRDJidGV4amNNRjd6QUxxZHA4eW9FNGZkdDdDUDNFRFRtN0U3bzl4NnNWbnY2RFd5UUdNRXpfVENTOFhqa3ZyamNSeFFfWmZROXh1NmptajlYU25aWVRTREFBVkdSWF8xMXU1Ulh4dTV5LUQyaUlWTjYtMTg2Rm5JdWVtNlRWOHVjY2pGel9mV1BLanFoWHdmRTQxdmRyRzdBTHZBbTR4OFRQVVNjZE9NSEZNd3JrU3BoQUVaUlVhSXNkX3Q2cXJ1MGtzbnBad0F2TjJZWmx0SGE5Ng?oc=5",
+            "summary": "綜合LOOOP MEDIA LIMITED報道，中國近期關注「【短片】粵港澳大灣區時尚周 灣區時尚聯盟同步成立 助中國文化傳揚世界 AI賦能補強創新能力」（屬「社會民生與公民視野」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "面對「【短片】粵港澳大灣區時尚周 灣區時尚聯盟同步成立 助中國文化傳揚…」這類社會民生話題，考官會觀察同學能否從持份者（市民、學校、政府）角度分析影響，並連結生活態度。",
+            "sampleQuestions": [
+              "如果請你為「【短片】粵港澳大灣區時尚周 灣區時尚聯盟同步成立 助中國文化傳揚…」相關的社區議題提出一個實際小建議，你會優先照顧誰的需要？",
+              "How can young students show care for neighbours and contribute to a better community?"
+            ],
+            "pros": "推進「【短片】粵港澳大灣區時尚周 灣區時尚聯盟同步成立 助中國文化傳揚…」有助回應社會當下關注，提升公共服務質素與生活便利度，亦能喚起市民對社區公共事務的關心與參與。",
+            "cons": "在落實「【短片】粵港澳大灣區時尚周 灣區時尚聯盟同步成立 助中國文化傳揚…」的過程中，必須平衡不同市民群體的訴求，尤其要照顧長者、兒童與基層家庭的實際適應困難。",
+            "myView": "就「【短片】粵港澳大灣區時尚周 灣區時尚聯盟同步成立 助中國文化傳揚…」來說，我支持能切實改善市民福祉的方向，但覺得政策與社區行動最重要是「多聆聽、肯微調、兼顧弱勢需要」。",
+            "actionReflection": "關注「【短片】粵港澳大灣區時尚周 灣區時尚聯盟同步成立 助中國文化傳揚…」之餘，我會在生活中多觀察鄰里需要、主動禮讓並愛護公共設施，從小事開始實踐負責任的公民精神。",
+            "keywords": [
+              "AI",
+              "文化",
+              "大灣區"
+            ]
+          },
+          {
+            "id": "dn-2026-12-18-1600-china-2",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 2,
+            "title": "中國太空領域「兩個中心」掛牌運行保障航天器安全- 內地",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-18",
+            "sourceName": "大公文匯網",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ya0Ffc2JPWUd5UHk2N3ZnTXFCRUlwZGhJQUFaUlVDbVp2VEpTMGxQTXdOMG5ycWMxdXcwdjlLemFoZTJOenhvVTNJZmU4Z2lzVWtxaXFycDYwRU5Gc0hTUnlGYUV1emtMbXJTdW52Ukw?oc=5",
+            "summary": "綜合大公文匯網報道，中國近期關注「中國太空領域「兩個中心」掛牌運行保障航天器安全- 內地」（屬「科學探索與前沿創科」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "「中國太空領域「兩個中心」掛牌運行保障航天器安全」呈現科學家與工程師勇於突破未知的精神，非常適合用來展示你對科學探索的熱情及不怕失敗的實驗態度。",
+            "sampleQuestions": [
+              "就「中國太空領域「兩個中心」掛牌運行保障航天器安全」這項科研或創科突破，為什麼社會值得投入資源支持需要多年研究的科學探索？",
+              "Why is it worthwhile to invest time and money in long-term scientific discovery and exploration?"
+            ],
+            "pros": "推進「中國太空領域「兩個中心」掛牌運行保障航天器安全」有助人類解答宇宙與自然奧秘，累積的尖端材料與精密技術日後更可轉化應用於通訊、防災與日常生活。",
+            "cons": "尖端科學研究（「中國太空領域「兩個中心」掛牌運行保障航天器安全」）往往投入資金龐大且成果並非立竿見影，需向公眾耐心解釋科研價值並注意研究倫理。",
+            "myView": "我很佩服推動「中國太空領域「兩個中心」掛牌運行保障航天器安全」的科研團隊，科學最迷人的地方就是人類願意為了探索未知而反覆嘗試、永不放棄。",
+            "actionReflection": "受「中國太空領域「兩個中心」掛牌運行保障航天器安全」啟發，我會在自然科學與常識課上多問「為什麼」，做實驗或解難遇到挫折時記錄數據、調整方法再試一次。",
+            "keywords": [
+              "太空",
+              "航天",
+              "科學探索"
+            ]
+          },
+          {
+            "id": "dn-2026-12-18-1600-china-3",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 3,
+            "title": "前11月內地汽車出口首破千萬新能源超五成- 內地",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-10",
+            "sourceName": "大公文匯網",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzdUV6SHM0Um1udUJDZ0hRUHlvdUg0eVU2akxKUVR3NHdqOUVUS2xRYmtpcEVDMnVqenNwQXhxU1JETjUyY2h3UWdGSWwxbXRGTTZNUTRuUHhhdWhSQjdYYlZ1aVJQWVhfZVpXTmtMeGM?oc=5",
+            "summary": "綜合大公文匯網報道，中國近期關注「前11月內地汽車出口首破千萬新能源超五成- 內地」（屬「環保減碳與生態保育」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "「前11月內地汽車出口首破千萬新能源超五成」圍繞環境保育與綠色發展，升中面試必看「微觀行動力」——你每天做得到的環保小習慣是什麼？",
+            "sampleQuestions": [
+              "若你在中學推動配合「前11月內地汽車出口首破千萬新能源超五成」精神的校園環保日，你會設計什麼既有創意又容易持續的活動？",
+              "What small eco-friendly habits can you practise every day to support environmental protection?"
+            ],
+            "pros": "推動「前11月內地汽車出口首破千萬新能源超五成」能減少資源浪費與碳排放，守護珍貴動植物棲息地及潔淨空氣水源，令社區邁向更健康的可持續發展。",
+            "cons": "實踐「前11月內地汽車出口首破千萬新能源超五成」初期往往面對成本投入、設施配套或改變便利習慣的阻力，需要長期宣傳教育和社區支持才見成效。",
+            "myView": "我非常支持「前11月內地汽車出口首破千萬新能源超五成」，雖然環保習慣有時會帶來少許不便，但為了保護大自然與下一代的宜居環境，絕對值得堅持。",
+            "actionReflection": "響應「前11月內地汽車出口首破千萬新能源超五成」，我會堅持自備水樽與環保餐具、珍惜食物不廚餘，並在屋苑與學校認真做好乾淨回收分類。",
+            "keywords": [
+              "新能源",
+              "環保減碳",
+              "生態保育"
+            ]
+          }
+        ],
+        "world": [
+          {
+            "id": "dn-2026-12-18-1600-world-1",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 1,
+            "title": "美國商務部長稱黃樂很快面臨起訴 司法部稱不掌握有關消息",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-18",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881974-20261218.htm",
+            "summary": "美國商務部長盧特尼克到國會參議院金融委員會，就Nvidia人工智能晶片涉嫌走私問題出席聽證會。 在長達超過三小時的聽證會上，盧特尼克多次將晶片監管失當的責任推向政府其他部門，強調自己在國家安全上絕不退縮，並透露Nvidia行政總裁黃仁勳的婚外情對象、新加坡雲端公司Megaspeed前高層黃樂，將會很快面…",
+            "interviewAngle": "以「美國商務部長稱黃樂很快面臨起訴 司法部稱不掌握有關消息」切入科技倫理題：創新速度很快，因此法律規範與安全護欄必須同步跟上。",
+            "sampleQuestions": [
+              "看過「美國商務部長稱黃樂很快面臨起訴 司法部稱不掌握有關消息」後，你認為為什麼全球各地都需要為人工智能設立清晰的監管或安全標準？",
+              "Do safety regulations slow down innovation, or do they help technology grow safely?"
+            ],
+            "pros": "「美國商務部長稱黃樂很快面臨起訴 司法部稱不掌握有關消息」促進政府、業界與學界共同制定負責任的 AI 標準，有助兼顧創科競爭力與公眾利益。",
+            "cons": "技術變化往往比立法快，「美國商務部長稱黃樂很快面臨起訴 司法部稱不掌握有關消息」若只靠條文而忽略公眾與青少年安全教育，執行成效仍會打折扣。",
+            "myView": "我支持像「美國商務部長稱黃樂很快面臨起訴 司法部稱不掌握有關消息」一樣及早討論 AI 治理，因為科技發展最終要以人的安全、誠信與尊嚴為核心。",
+            "actionReflection": "我建議學校多舉辦配合「美國商務部長稱黃樂很快面臨起訴 司法部稱不掌握有關消息」議題的資訊素養工作坊，教導同學辨識假新聞與深偽陷阱，並保護帳號密碼安全。",
+            "keywords": [
+              "人工智能",
+              "晶片",
+              "AI監管"
+            ]
+          },
+          {
+            "id": "dn-2026-12-18-1600-world-2",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 2,
+            "title": "立法會討論深化國際教育樞紐議案 鄧飛：倡容許資助學校收非本地生",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-11-18",
+            "sourceName": "星島頭條",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMitANBVV95cUxNWjNZcHYzbXlmNDByWG9JeHl6eDNCcF9VckJvOXdYUlhWSlQwZ0g2S1lLanZ3UlJUS1loaHRyYlZYbTZvM29pSExxQnRoM0NjZzNZQm9tQ2paeElNM2N5ZWdhelNtOEQza3J2OGFnRG0tb0pYR1FCUk5MLS1PcFVhWkZ2ZjdhbjQtQXk2a1FvNUJPV0pyd1o4cGp4dmlCa241aktVUUJodTJILTN5VWJIam9WTUdjRngyeURpSmgwLVdJeU40UnYtMnhpaExnc1VEVkk1THlRU05kX3hfMnJ0YXRYVVcydGNvdHE3eE9WOVY5eGt3ZnI2WDN3MUlLUEdhQXhGd1BEc2hfVVR0VUlOcmFiRlNyanFZYUZkdkpCU1JTbllTbnZGNUFweVJnblc3bHRPdnZuM0Y4YjRsVkU5cmtSNVdtM1JKOHFLcG1HbWZCck5Ua1dMc3VxYTA0LWEtMU51T21MXzBXN2JjTThCMDV4RDhxam5tdEx2QXFkM3drXzNPcm9qUDk0UmFUSVgyWV9sRFBZcVFIdFVnUU5MTUhqSWdRNGZxLTYxQkFwOUg5amtL?oc=5",
+            "summary": "綜合星島頭條報道，世界近期關注「立法會討論深化國際教育樞紐議案 鄧飛：倡容許資助學校收非本地生」（屬「教育發展與校園成長」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "「立法會討論深化國際教育樞紐議案 鄧飛：倡容許資助學校收非本地生」直接與教育趨勢、學校生活或國際學習視野相關，面試最適合連結自身學習目標與升中期待作答。",
+            "sampleQuestions": [
+              "看到「立法會討論深化國際教育樞紐議案 鄧飛：倡容許資助學校收非本地生」，你認為這項教育發展對中小學生培養長遠學習能力有什麼啟發？",
+              "What new learning opportunity or club are you most excited to join in secondary school?"
+            ],
+            "pros": "推展「立法會討論深化國際教育樞紐議案 鄧飛：倡容許資助學校收非本地生」能豐富課程設計與升學出路，鼓勵學生走出死記硬背的框框，透過跨學科體驗及國際交流發掘個人潛能。",
+            "cons": "教育改革在「立法會討論深化國際教育樞紐議案 鄧飛：倡容許資助學校收非本地生」落實階段或會增加師生適應成本；若課外活動過多而缺乏妥善時間管理，反而可能添增同學壓力。",
+            "myView": "我認同「立法會討論深化國際教育樞紐議案 鄧飛：倡容許資助學校收非本地生」帶來更多元化的成長視野，我覺得最好的學習是把書本知識結合真實體驗與朋輩協作。",
+            "actionReflection": "呼應「立法會討論深化國際教育樞紐議案 鄧飛：倡容許資助學校收非本地生」，我正為升中訂立每天閱讀與預習時間表，並計劃積極參加學會與跨科專題研習，主動向老師請教。",
+            "keywords": [
+              "教育",
+              "學校",
+              "教育規劃"
+            ]
+          },
+          {
+            "id": "dn-2026-12-18-1600-world-3",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 3,
+            "title": "特區政府強烈不滿及反對美國「國會及行政當局中國委員會」報告",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-18",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881999-20261218.htm",
+            "summary": "特區政府就美國「國會及行政當局中國委員會」發表的所謂「二○二六年報告」，針對香港特區各方面情況的失實詆毀和污衊抹黑，表示強烈譴責，並必須嚴厲直斥其非。",
+            "interviewAngle": "借「特區政府強烈不滿及反對美國「國會及行政當局中國委員會」報告」展示宏觀世界視野：無論科技創新、治安防護或全球挑戰，都需要不同國家與專業團隊共同協作。",
+            "sampleQuestions": [
+              "就「特區政府強烈不滿及反對美國「國會及行政當局中國委員會」報告」所見的國際或跨地合作，你認為不同地方加強溝通與經驗交流有什麼正面價值？",
+              "Why is international cooperation so important for solving global or technological challenges today?"
+            ],
+            "pros": "香港及各地代表參與「特區政府強烈不滿及反對美國「國會及行政當局中國委員會」報告」，有助拓展國際網絡並讓本地專業團隊與世界最新標準接軌，增強城市影響力。",
+            "cons": "高層會議與合作協議之後，仍須考驗實際落地執行力與持續溝通，「特區政府強烈不滿及反對美國「國會及行政當局中國委員會」報告」的成效需要長遠追蹤檢視。",
+            "myView": "對於「特區政府強烈不滿及反對美國「國會及行政當局中國委員會」報告」，我認為香港憑藉雙語優勢與開放視野，應該積極參與國際合作，為世界與國家貢獻專業力量。",
+            "actionReflection": "在學校的小組合作與領袖訓練中，我會實踐「特區政府強烈不滿及反對美國「國會及行政當局中國委員會」報告」般的合作精神——分工互信、清晰溝通，讓團隊發揮一加一大於二的力量。",
+            "keywords": [
+              "大灣區",
+              "國際協作",
+              "跨界交流"
+            ]
+          }
+        ],
+        "ai": [
+          {
+            "id": "dn-2026-12-18-1600-ai-1",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 1,
+            "title": "OpenAI 前研究員示警：超級 AI 訓練應暫停數十年，批內部審查淪為作秀",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-18",
+            "sourceName": "TechNews 編輯台",
+            "sourceUrl": "https://technews.tw/2026/12/18/openai-ex-researcher-warns-pause-superintelligence-training-decades-safety-theater/",
+            "summary": "OpenAI 前研究員 Jasmine Wang 近日在一份宣誓聲明中表示，全球應暫停「超級人工智慧」的新一輪……",
+            "interviewAngle": "借「OpenAI 前研究員示警」展示宏觀世界視野：無論科技創新、治安防護或全球挑戰，都需要不同國家與專業團隊共同協作。",
+            "sampleQuestions": [
+              "就「OpenAI 前研究員示警」所見的國際或跨地合作，你認為不同地方加強溝通與經驗交流有什麼正面價值？",
+              "Why do leaders and experts from different countries meet regularly at international summits?"
+            ],
+            "pros": "香港及各地代表參與「OpenAI 前研究員示警」，有助拓展國際網絡並讓本地專業團隊與世界最新標準接軌，增強城市影響力。",
+            "cons": "高層會議與合作協議之後，仍須考驗實際落地執行力與持續溝通，「OpenAI 前研究員示警」的成效需要長遠追蹤檢視。",
+            "myView": "對於「OpenAI 前研究員示警」，我認為香港憑藉雙語優勢與開放視野，應該積極參與國際合作，為世界與國家貢獻專業力量。",
+            "actionReflection": "在學校的小組合作與領袖訓練中，我會實踐「OpenAI 前研究員示警」般的合作精神——分工互信、清晰溝通，讓團隊發揮一加一大於二的力量。",
+            "keywords": [
+              "AI",
+              "人工智慧",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "dn-2026-12-18-1600-ai-2",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 2,
+            "title": "教育研討會探討創新教學 學者倡善用AI助學生主動學習 蔡若蓮籲教師持開放多元態度",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-18",
+            "sourceName": "星島頭條",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQc1I2UXlodExsMTlqTDNIdVM2S2RpdllWTzlOZ3phQkNaLWEtdVFDUW5Qb2F4Nl9JRnhoM1hvX0dEWUlPUVdSRUlqR2NwSHpCUjlwbXNFdjlPeWdGd1NaWTN1VDZ1c2pmMVpZdzNhRV83S2UwQ29OZUIzY1gzY01FRG9mMmUzSWlRLXhSWGxURzRpUXJXdHJPNlp6d3RiODVOTWljajZ4T0ZlTHdaZGFyZzVtZDF4c1B2YXJneVRZU3hBRkwwQUNyMEVOZnRWVmNkd1ZHWTJKalEwQjhHWE4yZFpoVDhMMGo3akVGQnViZURvcU5OTDBhbUZPM0pCRGRsVUlzZ1hmSElnS0E2MFVqanNKLW5TSlZOOGdQWFUzTzRlU0RIVEFDUEx4UFJJLUVvMUdwcmhRRVU3RjhtcUZ4RVltUHZOR3V1eWgtSmVmUFZuM3Z2OTZ3aktQWUJmU0ppZ2dmU2FpVm1HMlpJSzljclllcFNBNHZ1ckFHdDVpSE5ESEJSU0gtUE12dDlla2xmWFlNMUtKa00yU3VZcXRrdEQ2cC16dUpmY3NhLTBMZ1ZwVl84dXZBMGVqZG5QSmptckEyVEM5LXZvc0MyQ0QzMHRLZmVidTVPcVRPVGtpYzZxRlBKeXlaVmpuRF9kTGV6Y3owbEVtQjF1S2tBOElYd2xDUTBOaGk0c0FVSVZXRzNUQQ?oc=5",
+            "summary": "綜合星島頭條報道，人工智能近期關注「教育研討會探討創新教學 學者倡善用AI助學生主動學習 蔡若蓮籲教師持開放多元態度」（屬「AI 與教育學習」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
+            "interviewAngle": "「教育研討會探討創新教學 學者倡善用AI助學生主動學習 蔡若蓮籲教…」貼近同學日常溫習與功課經驗，面試時切忌空談功能，務必要強調「先自己思考、保持學術誠信」。",
+            "sampleQuestions": [
+              "就「教育研討會探討創新教學 學者倡善用AI助學生主動學習 蔡若蓮籲教…」討論的校園人工智能應用，你認為同學應怎樣使用 AI 幫助溫習而又不會變成抄襲？",
+              "Do you think AI can replace classroom teachers? Why or why not?"
+            ],
+            "pros": "實踐「教育研討會探討創新教學 學者倡善用AI助學生主動學習 蔡若蓮籲教…」能讓同學隨時獲得度身訂造的重點提示、練習題與英語對話機會，有助縮小不同學習起點的差距。",
+            "cons": "推展「教育研討會探討創新教學 學者倡善用AI助學生主動學習 蔡若蓮籲教…」時最怕學生過度依賴生成工具直接代做功課，導致大腦懶於思考，同時 AI 亦可能輸出錯誤資料誤導學習。",
+            "myView": "我認同「教育研討會探討創新教學 學者倡善用AI助學生主動學習 蔡若蓮籲教…」提倡人機協作學習的方向，但堅持「AI 只作參考與校對教練」，文章結構與觀點必須由自己原創思考。",
+            "actionReflection": "實踐「教育研討會探討創新教學 學者倡善用AI助學生主動學習 蔡若蓮籲教…」的正確態度，我用 AI 查英文文法或整理重點時會堅持「先動筆、再比較、必查證」，並標明參考工具。",
+            "keywords": [
+              "AI",
+              "教育",
+              "學生"
+            ]
+          },
+          {
+            "id": "dn-2026-12-18-1600-ai-3",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 3,
+            "title": "ChatGPT 登陸 Apple Watch AI 助手 dot 傾完繼續做嘢",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-18",
+            "sourceName": "森炎焱",
+            "sourceUrl": "https://unwire.hk/2026/12/18/chatgpt-apple-watch-dots/ai/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt-apple-watch-dots",
+            "summary": "OpenAI 正逐步推出首個 Apple Watch 版 ChatGPT app，主打會在對話之間繼續工作的個……",
+            "interviewAngle": "圍繞「ChatGPT 登陸 Apple Watch AI 助手 dot…」，面試官期待聽到你對人工智能急速演變的理性觀察：看見便利與機會之餘，亦知道人的獨立判斷才是主角。",
+            "sampleQuestions": [
+              "隨著「ChatGPT 登陸 Apple Watch AI 助手 dot…」這類 AI 技術日益普及，你認為未來年輕人最應裝備哪一項能力？",
+              "How is this new AI development likely to change the way people learn or work in the near future?"
+            ],
+            "pros": "聚焦「ChatGPT 登陸 Apple Watch AI 助手 dot…」，新一輪 AI 創新能加速資料整理與工具結盟，提升跨界研發與個人學習效率，協助人類專注更具創意的工作。",
+            "cons": "然而「ChatGPT 登陸 Apple Watch AI 助手 dot…」亦反映 AI 演進飛快，一般使用者若欠缺辨別真偽的數碼素養或過度依賴，容易削弱思考習慣與警覺性。",
+            "myView": "針對「ChatGPT 登陸 Apple Watch AI 助手 dot…」，我抱持開放而審慎的態度——樂於認識新 AI 工具的強處，同時牢記「思考、查證與創作主導權屬於人類」。",
+            "actionReflection": "看過「ChatGPT 登陸 Apple Watch AI 助手 dot…」後，我在接觸新科技時會堅持「先獨立構思、再善用工具檢視」，同時留意私隱設定與資料來源真確性。",
+            "keywords": [
+              "AI",
+              "ChatGPT",
+              "OpenAI"
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-18-0800",
       "date": "2026-12-18",
@@ -6631,340 +6962,19 @@
           }
         ]
       }
-    },
+    }
+  ],
+  "archiveIndex": [
     {
       "id": "2026-12-11-1600",
       "date": "2026-12-11",
       "slot": "16:00",
       "releaseTimeHKT": "16:00",
       "releaseAtHKT": "2026-12-11T16:00:00+08:00",
-      "generatedAt": "2026-12-11T09:30:25.441Z",
-      "sourceMode": "live",
-      "regions": {
-        "hk": [
-          {
-            "id": "dn-2026-12-11-1600-hk-1",
-            "region": "hk",
-            "regionLabel": "香港",
-            "rank": 1,
-            "title": "陳茂波抵重慶展開訪問",
-            "categoryTag": "社區與文化",
-            "publishedDate": "2026-12-09",
-            "sourceName": "香港政府新聞網",
-            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261209/20261209_183528_007.html",
-            "summary": "財政司司長陳茂波率領代表團今日早上由西安轉抵重慶，展開在當地的訪問行程，參訪生物醫療和創科企業，以及重慶國際物流樞紐園區，並與重慶市領導會面。 陳茂波上午到訪一家專注聚焦超聲治療技術的醫療科技企業，了解其無創治療技術的研發、臨床應用和海外業務發展。該企業是特區政府引進重點企業辦公室的重點企業，…",
-            "interviewAngle": "「陳茂波抵重慶展開訪問」反映香港與各地在國際舞台及區域協作上的連繫，考官喜歡學生能用平和、雙贏與溝通的角度看國際合作。",
-            "sampleQuestions": [
-              "香港常扮演「超級聯繫人」與國際交流平台角色（見「陳茂波抵重慶展開訪問」），中學生應培養哪些能力把握機會？",
-              "Why is international cooperation so important for solving global or technological challenges today?"
-            ],
-            "pros": "透過「陳茂波抵重慶展開訪問」加強跨境交流與高層對話，能共享專業知識、科技創新及執法或治理經驗，推動更穩定共贏的合作關係。",
-            "cons": "跨國及跨界協作在「陳茂波抵重慶展開訪問」推進過程中，難免因各地制度、文化與利益差異而需較長時間協調磨合。",
-            "myView": "看過「陳茂波抵重慶展開訪問」，我覺得無論大至國際合作還是小至校園小組作業，多聆聽不同意見、求同存異才能真正共同進步。",
-            "actionReflection": "受「陳茂波抵重慶展開訪問」啟發，我會更用心學好中文、普通話與英語，平時多閱讀國際時事，培養尊重多元文化與自信表達的能力。",
-            "keywords": [
-              "AI",
-              "創科",
-              "手機"
-            ]
-          },
-          {
-            "id": "dn-2026-12-11-1600-hk-2",
-            "region": "hk",
-            "regionLabel": "香港",
-            "rank": 2,
-            "title": "廟岩共生 鬧市瑰寶",
-            "categoryTag": "環保與氣候",
-            "publishedDate": "2026-11-21",
-            "sourceName": "香港政府新聞網",
-            "sourceUrl": "https://www.news.gov.hk/chi/2026/11/20261120/20261120_153418_657.html",
-            "summary": "灣仔皇后大道東車水馬龍，高樓大廈林立，但鬧市一隅卻靜靜豎立着一座古廟。 洪聖古廟 建於1847年至1852年，至今已有近180年歷史，政府於2026年10月正式刊憲，將之列為法定古蹟。 滄海桑田 見證變遷 古廟主神洪聖是廣受漁民和海上商旅敬拜的南海之神，與海洋淵源深厚，廟宇坐落在內陸未免令人疑…",
-            "interviewAngle": "從「廟岩共生 鬧市瑰寶」切入可持續發展視角：保護自然與應對氣候變化需要政策配合，更離不開每位小市民的堅持。",
-            "sampleQuestions": [
-              "若你在中學推動配合「廟岩共生 鬧市瑰寶」精神的校園環保日，你會設計什麼既有創意又容易持續的活動？",
-              "Why is protecting natural habitats and biodiversity important for our future?"
-            ],
-            "pros": "「廟岩共生 鬧市瑰寶」不單改善生態環境，亦鼓勵青少年關注氣候科學與綠色科技，培養對地球負責任的公民意識。",
-            "cons": "部分綠色項目見效需時數年，「廟岩共生 鬧市瑰寶」更需要市民持之以恆參與，不可只有三分鐘熱度。",
-            "myView": "對於「廟岩共生 鬧市瑰寶」，我相信「聚沙成塔」的道理——每位同學每天節省一度電或少用一件即棄品，加起來便是巨大改變。",
-            "actionReflection": "看過「廟岩共生 鬧市瑰寶」後，我打算邀請爸媽及同學一起減少外賣即棄包裝與多乘搭公共交通，將綠色承諾融入日常生活。",
-            "keywords": [
-              "智慧",
-              "海洋",
-              "教育"
-            ]
-          },
-          {
-            "id": "dn-2026-12-11-1600-hk-3",
-            "region": "hk",
-            "regionLabel": "香港",
-            "rank": 3,
-            "title": "奧委會協會頒獎表揚卓越運動員",
-            "categoryTag": "身心健康",
-            "publishedDate": "2026-12-08",
-            "sourceName": "香港政府新聞網",
-            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261208/20261208_224845_343.html",
-            "summary": "一連四天的第28屆國家及地區奧委會協會（ANOC）全體代表大會---2026年中國香港已展開，今晚於亞洲國際博覽館舉行頒獎典禮，表揚取得卓越成就的運動員和團隊。逾1,000名嘉賓包括來自不同國家及地區奧委會的代表、國際體育界領袖、本地體育總會代表等。 出席頒獎典禮的嘉賓包括行政長官李家超、文化…",
-            "interviewAngle": "藉「奧委會協會頒獎表揚卓越運動員」分享個人運動或抗逆經驗：健康不只是沒有生病，更包括情緒管理與與隊友並肩作戰的精神。",
-            "sampleQuestions": [
-              "就「奧委會協會頒獎表揚卓越運動員」的理念，你認為「主動健康」與規律運動怎樣幫助面對升中壓力的同學提升專注力？",
-              "How can schools encourage students to spend less time on screens and move more every day?"
-            ],
-            "pros": "將「奧委會協會頒獎表揚卓越運動員」的理念融入生活能幫助學生改善睡眠與情緒質素，精力充沛地應對中學階段更充實的課程。",
-            "cons": "若缺乏合適場地配套或只是一時熱潮，「奧委會協會頒獎表揚卓越運動員」便難以幫助不愛運動的同學真正養成恆常鍛煉的好習慣。",
-            "myView": "對於「奧委會協會頒獎表揚卓越運動員」，我認為體育不一定要爭奪獎牌，最重要是享受揮汗的快樂，以及在挑戰中學會不輕言放棄。",
-            "actionReflection": "受「奧委會協會頒獎表揚卓越運動員」鼓勵，遇到測驗緊張時我會用深呼吸與運動減壓，並主動找父母、老師或好朋友傾訴心事，照顧情緒健康。",
-            "keywords": [
-              "運動",
-              "體育",
-              "奧運"
-            ]
-          }
-        ],
-        "china": [
-          {
-            "id": "dn-2026-12-11-1600-china-1",
-            "region": "china",
-            "regionLabel": "中國",
-            "rank": 1,
-            "title": "AI應用｜重塑中國旅遊版圖 從即興出遊到智慧消費的新時代AI從即興出遊到智慧消費的新時代",
-            "categoryTag": "科技與AI",
-            "publishedDate": "2026-12-01",
-            "sourceName": "香港經濟日報HKET",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMitgRBVV95cUxOQjNobTlkUURSNnBYNmczTEZvZnZkdW53cHdTUlpMa0ZGSnFwYlpENl9Ub3BVVVp0MDh5QkRaNk84MUNTanhnTlhjaVpXYUZ3NVZETHY5RG1MZmhrTVJoVFRWaXhFTlJSWWdvSlo2ellNaU9lMzlYZlhzZVpsWjdhaTRsSHBjVWM2R0RWOXRKaFNmem80RGZIanhLZzFFNEpYOVI0Mm9QRndBRnNXcmlXeEQxS1JRQmlvM19uYzQ2YnpPcDMtNkxVRG9DWGlmdGNPZkJIWnQ5NUZaN3l4d1owQUh6RHpWLXRaWVVNZU9ESVZMUzI0SFdMYzdVYlJobXFlSUFjZkdkcXVJclFONC1xMmVfbnJUOEoyMDVZQjJHMmluWV9RLWtiMkhlbDV5ZXlTUHNTT0d5eWlsdzR5Q09iYTJ3a3owUS05cHFDdlhMVm5xSURKVElLTnNtNWVPR052dGh4Y1hRQ0N2QlBPNUdpcFdWQ3Q4N3g1WlpvR1FoR2NmTGllQVdpQ3ZqTGNnazE2ZS1yRkpXYnVXSFVBTDFxeUhrNnM2V0tRc0xyV3VnUVZTVlZha2pSYkVwZmlsNTJQMWdzR0JHRXRaUnl2YXBBUncxb0tOQXhTaDRBU2FNTXVvY2xnN0VfaHBsTngxck5qb1RCN2dwSnFnRGVpSnE4alplcXgxN25JSkFQZVhxNW1aeC1BRWYzaV94d3NzQWdoMWo2WkpuREtwVWJVRVAzY1YwYUtIQQ?oc=5",
-            "summary": "綜合香港經濟日報HKET報道，中國近期關注「AI應用｜重塑中國旅遊版圖 從即興出遊到智慧消費的新時代AI從即興出遊到智慧消費的新時代」（屬「經濟發展與社區脈動」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
-            "interviewAngle": "「AI應用｜重塑中國旅遊版圖 從即興出遊到智慧消費的新時代AI從即…」貼近同學日常溫習與功課經驗，面試時切忌空談功能，務必要強調「先自己思考、保持學術誠信」。",
-            "sampleQuestions": [
-              "如果老師按「AI應用｜重塑中國旅遊版圖 從即興出遊到智慧消費的新時代AI從即…」引入新的 AI 學習方式，你最希望用它輔助哪一科？有什麼守則要遵守？",
-              "Do you think AI can replace classroom teachers? Why or why not?"
-            ],
-            "pros": "實踐「AI應用｜重塑中國旅遊版圖 從即興出遊到智慧消費的新時代AI從即…」能讓同學隨時獲得度身訂造的重點提示、練習題與英語對話機會，有助縮小不同學習起點的差距。",
-            "cons": "推展「AI應用｜重塑中國旅遊版圖 從即興出遊到智慧消費的新時代AI從即…」時最怕學生過度依賴生成工具直接代做功課，導致大腦懶於思考，同時 AI 亦可能輸出錯誤資料誤導學習。",
-            "myView": "我認同「AI應用｜重塑中國旅遊版圖 從即興出遊到智慧消費的新時代AI從即…」提倡人機協作學習的方向，但堅持「AI 只作參考與校對教練」，文章結構與觀點必須由自己原創思考。",
-            "actionReflection": "實踐「AI應用｜重塑中國旅遊版圖 從即興出遊到智慧消費的新時代AI從即…」的正確態度，我用 AI 查英文文法或整理重點時會堅持「先動筆、再比較、必查證」，並標明參考工具。",
-            "keywords": [
-              "AI",
-              "智慧",
-              "旅遊"
-            ]
-          },
-          {
-            "id": "dn-2026-12-11-1600-china-2",
-            "region": "china",
-            "regionLabel": "中國",
-            "rank": 2,
-            "title": "推動大灣區協作吸引國際盛事落戶- 體育",
-            "categoryTag": "教育與成長",
-            "publishedDate": "2026-12-02",
-            "sourceName": "香港文匯報",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WN0J4T1dUd3JZdDZzUVIxV2ltZ3Rkal84NzVYT3UtR3ZZWFhQNEJNdVl4eWtxTkpqLU1OdUY0Y3praUdPeV9DWnVTVG5KNWsyZzM4WFRYdjRoaXBBVHl3VjMtVVZkWXI0Smx5QWFGeHFOYldCb2JR?oc=5",
-            "summary": "綜合香港文匯報報道，中國近期關注「推動大灣區協作吸引國際盛事落戶- 體育」（屬「體育運動與身心健康」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
-            "interviewAngle": "「推動大灣區協作吸引國際盛事落戶」直接與教育趨勢、學校生活或國際學習視野相關，面試最適合連結自身學習目標與升中期待作答。",
-            "sampleQuestions": [
-              "看到「推動大灣區協作吸引國際盛事落戶」，你認為這項教育發展對中小學生培養長遠學習能力有什麼啟發？",
-              "How do educational programmes outside textbooks help students discover their strengths?"
-            ],
-            "pros": "推展「推動大灣區協作吸引國際盛事落戶」能豐富課程設計與升學出路，鼓勵學生走出死記硬背的框框，透過跨學科體驗及國際交流發掘個人潛能。",
-            "cons": "教育改革在「推動大灣區協作吸引國際盛事落戶」落實階段或會增加師生適應成本；若課外活動過多而缺乏妥善時間管理，反而可能添增同學壓力。",
-            "myView": "我認同「推動大灣區協作吸引國際盛事落戶」帶來更多元化的成長視野，我覺得最好的學習是把書本知識結合真實體驗與朋輩協作。",
-            "actionReflection": "呼應「推動大灣區協作吸引國際盛事落戶」，我正為升中訂立每天閱讀與預習時間表，並計劃積極參加學會與跨科專題研習，主動向老師請教。",
-            "keywords": [
-              "體育",
-              "盛事",
-              "大灣區"
-            ]
-          },
-          {
-            "id": "dn-2026-12-11-1600-china-3",
-            "region": "china",
-            "regionLabel": "中國",
-            "rank": 3,
-            "title": "深圳光明全新海洋藝術展！47件水下生態攝影＋巨型海底投影螢幕 揮動雙手召喚座頭鯨",
-            "categoryTag": "社區與文化",
-            "publishedDate": "2026-12-04",
-            "sourceName": "U Travel",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQOHN4ak1PSlVqYU9jOS1vMWVnV2xfVEQySEktU3RjZ3FqdXYzOFpmRi1wN2NHSVJCcTQtQ0NzS3RpLUEzcDI4a2diUmlqZDJ6amotNUsyLTVmTTlOclBsOElhX0dGT1dhQUFRQTBONjlxMWlKQ2VaWEFvbDlSMEtrVFlBVWtRTDBoRTE1SmlYZ2JMM0QyMFNWblhwM2tod3hUOWd4c05Fb0otWUFnemdSQTNjRHlMRlJlSnhoZFBBQnBxNWY5emlLbjM3RjB4V0QxQWpJU1dfNDJYcFQwVW50cmtldm9DN1ZBcEtFc05pNkQ1QzZyMERQWXg1V1pfdlNZck9td1h5akJ3LXA1VVM4aHFtVktPNERMZEJCTDVkWW1UNVpLdmJvODVVMHpjUERsNmJyOTlzNnJLY2dJaFR2R0RZakdtbWtoMWtGdjJzczlReUVXQ2RWa1ppczBTQWU4bUl4cExsOVEtWTRrc0ZxdHpEMEJYUjBUQlNtQm9XTVlqaWFtd0VaUWZMR05ESlpRUElpNE41aWFmQXVNa0hxWVY3ZEd5T1JmNjlSd3N6cWJfUEhueWVGeDFKRVBDQy1idnFXZU94aWV3SmdfT3l0aEVtYmZZVExWcHNuSmdRUll4MW53VG1IenoyelJkRzFZTl9hT3lsMWpTRUJoUXNV?oc=5",
-            "summary": "綜合U Travel報道，中國近期關注「深圳光明全新海洋藝術展！47件水下生態攝影＋巨型海底投影螢幕 揮動雙手召喚座頭鯨」（屬「文化藝術與歷史保育」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
-            "interviewAngle": "透過「深圳光明全新海洋藝術展！47件水下生態攝影＋巨型海底投影螢幕 揮…」展現個人人文氣息：文化並非老舊古板，透過創意展示可以連結年輕一代與世界對話。",
-            "sampleQuestions": [
-              "談到「深圳光明全新海洋藝術展！47件水下生態攝影＋巨型海底投影螢幕 揮…」，你認為讓年輕人認識博物館與傳統文化有什麼意義？怎樣能吸引更多同學參與？",
-              "How can traditional cultural heritage be presented in an exciting way for primary and secondary students?"
-            ],
-            "pros": "透過「深圳光明全新海洋藝術展！47件水下生態攝影＋巨型海底投影螢幕 揮…」等文化盛事，城市能增強文化自信與旅遊吸引力，亦為青少年提供課本以外的美感與歷史薰陶。",
-            "cons": "推廣「深圳光明全新海洋藝術展！47件水下生態攝影＋巨型海底投影螢幕 揮…」這類文化項目時，須在「旅遊商業化」與「維護文物原真性」之間取得平衡，避免文化體驗變得流於表面打卡。",
-            "myView": "我覺得「深圳光明全新海洋藝術展！47件水下生態攝影＋巨型海底投影螢幕 揮…」很有意思，若能結合數碼互動導賞或校園工作坊，傳統文化一定會成為同學眼中最酷的體驗。",
-            "actionReflection": "我期望升中後參加學校的歷史、中文或文化學會，向身邊同學推廣像「深圳光明全新海洋藝術展！47件水下生態攝影＋巨型海底投影螢幕 揮…」這類有意義的文化交流與導賞活動。",
-            "keywords": [
-              "生態",
-              "海洋",
-              "藝術"
-            ]
-          }
-        ],
-        "world": [
-          {
-            "id": "dn-2026-12-11-1600-world-1",
-            "region": "world",
-            "regionLabel": "世界",
-            "rank": 1,
-            "title": "王毅︰中國堅持對話協商解決國際和地區衝突",
-            "categoryTag": "社區與文化",
-            "publishedDate": "2026-12-11",
-            "sourceName": "香港電台",
-            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881093-20261211.htm",
-            "summary": "中共中央政治局委員、外長王毅，在北京分別同法國外長巴羅及慕尼克安全會議主席伊辛格舉行會談。 王毅同伊辛格會談時表示，慕安會近年已發展成為國際政治安全領域的重要論壇，也是全球外交安全政策的風向標。無論國際形勢如何變化，中國作為負責任大國，始終保持自身政策連續性穩定性，堅持維護聯合國憲章，堅持踐行…",
-            "interviewAngle": "「王毅︰中國堅持對話協商解決國際和地區衝突」反映香港與各地在國際舞台及區域協作上的連繫，考官喜歡學生能用平和、雙贏與溝通的角度看國際合作。",
-            "sampleQuestions": [
-              "香港常扮演「超級聯繫人」與國際交流平台角色（見「王毅︰中國堅持對話協商解決國際和地區衝突」），中學生應培養哪些能力把握機會？",
-              "What skills help young students communicate respectfully with people from different cultures?"
-            ],
-            "pros": "透過「王毅︰中國堅持對話協商解決國際和地區衝突」加強跨境交流與高層對話，能共享專業知識、科技創新及執法或治理經驗，推動更穩定共贏的合作關係。",
-            "cons": "跨國及跨界協作在「王毅︰中國堅持對話協商解決國際和地區衝突」推進過程中，難免因各地制度、文化與利益差異而需較長時間協調磨合。",
-            "myView": "看過「王毅︰中國堅持對話協商解決國際和地區衝突」，我覺得無論大至國際合作還是小至校園小組作業，多聆聽不同意見、求同存異才能真正共同進步。",
-            "actionReflection": "受「王毅︰中國堅持對話協商解決國際和地區衝突」啟發，我會更用心學好中文、普通話與英語，平時多閱讀國際時事，培養尊重多元文化與自信表達的能力。",
-            "keywords": [
-              "人工智能",
-              "智慧",
-              "健康"
-            ]
-          },
-          {
-            "id": "dn-2026-12-11-1600-world-2",
-            "region": "world",
-            "regionLabel": "世界",
-            "rank": 2,
-            "title": "特朗普稱與習近平就梁傑財案通電話",
-            "categoryTag": "社區與文化",
-            "publishedDate": "2026-12-11",
-            "sourceName": "香港電台",
-            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881142-20261211.htm",
-            "summary": "美國總統特朗普在聯邦調查局學院發表演說時指出，致力加速簽證審批程序，讓遇害的梁傑財的家屬從中國前往美國，他透露與中國國家主席習近平通電話，促成約14到15名家屬入境，讓他們可以參加梁傑財的葬禮。 特朗普補充，習近平在事情上非常幫忙，但他未有透露兩人具體是交談的時間。 另外，白宮表示，特朗普簽署…",
-            "interviewAngle": "藉「特朗普稱與習近平就梁傑財案通電話」展現公民關心度：留意身邊新聞並不困難，關鍵是思考「為什麼會發生」以及「我們可以怎樣令社區更好」。",
-            "sampleQuestions": [
-              "如果請你為「特朗普稱與習近平就梁傑財案通電話」相關的社區議題提出一個實際小建議，你會優先照顧誰的需要？",
-              "What local issue do you care about most, and what small improvement would you suggest?"
-            ],
-            "pros": "正視「特朗普稱與習近平就梁傑財案通電話」能讓不同持份者展開討論與合作，為社區累積解決實際生活問題的經驗，讓城市發展更有溫度。",
-            "cons": "任何社區措施（如「特朗普稱與習近平就梁傑財案通電話」）皆可能涉及預算分配與執行細節挑戰，推行後亦需收集公眾回饋作持續微調。",
-            "myView": "對於「特朗普稱與習近平就梁傑財案通電話」，我認為良好的城市發展不單講求速度或規模，更看重居民的安心感與彼此守望相助的氛圍。",
-            "actionReflection": "面對「特朗普稱與習近平就梁傑財案通電話」，我期待參加學校義工及社區探訪活動，並練習和父母就時事新聞分享個人看法，鍛煉公民思考與表達力。",
-            "keywords": [
-              "學校",
-              "校園",
-              "社會焦點"
-            ]
-          },
-          {
-            "id": "dn-2026-12-11-1600-world-3",
-            "region": "world",
-            "regionLabel": "世界",
-            "rank": 3,
-            "title": "環境及生態局局長在土耳其出席聯合國氣候變化大會中國角邊會論壇",
-            "categoryTag": "環保與氣候",
-            "publishedDate": "2026-11-12",
-            "sourceName": "風火輪傳媒有限公司",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UZ1VZNXk5bWJqZVFxcFVUc0lKeHA4QjNNSnh2NDdIVXM2bHhVNXNqOUtBRzR2ZW90azA4S3ZEZkl3LU9UQk8zTDBOZGJwZk8wOVM5MWlSLWZxNnRZcm1kWWZ4dmI?oc=5",
-            "summary": "綜合風火輪傳媒有限公司報道，世界近期關注「環境及生態局局長在土耳其出席聯合國氣候變化大會中國角邊會論壇」（屬「環保減碳與生態保育」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
-            "interviewAngle": "「環境及生態局局長在土耳其出席聯合國氣候變化大會中國角邊會論壇」圍繞環境保育與綠色發展，升中面試必看「微觀行動力」——你每天做得到的環保小習慣是什麼？",
-            "sampleQuestions": [
-              "若你在中學推動配合「環境及生態局局長在土耳其出席聯合國氣候變化大會中國角邊會論壇」精神的校園環保日，你會設計什麼既有創意又容易持續的活動？",
-              "How can your school reduce waste and save energy in daily campus life?"
-            ],
-            "pros": "推動「環境及生態局局長在土耳其出席聯合國氣候變化大會中國角邊會論壇」能減少資源浪費與碳排放，守護珍貴動植物棲息地及潔淨空氣水源，令社區邁向更健康的可持續發展。",
-            "cons": "實踐「環境及生態局局長在土耳其出席聯合國氣候變化大會中國角邊會論壇」初期往往面對成本投入、設施配套或改變便利習慣的阻力，需要長期宣傳教育和社區支持才見成效。",
-            "myView": "我非常支持「環境及生態局局長在土耳其出席聯合國氣候變化大會中國角邊會論壇」，雖然環保習慣有時會帶來少許不便，但為了保護大自然與下一代的宜居環境，絕對值得堅持。",
-            "actionReflection": "響應「環境及生態局局長在土耳其出席聯合國氣候變化大會中國角邊會論壇」，我會堅持自備水樽與環保餐具、珍惜食物不廚餘，並在屋苑與學校認真做好乾淨回收分類。",
-            "keywords": [
-              "氣候",
-              "生態",
-              "環保減碳"
-            ]
-          }
-        ],
-        "ai": [
-          {
-            "id": "dn-2026-12-11-1600-ai-1",
-            "region": "ai",
-            "regionLabel": "人工智能",
-            "rank": 1,
-            "title": "中國企業尋求在美國租用輝達晶片算力，繞開出口管制",
-            "categoryTag": "科技與AI",
-            "publishedDate": "2026-12-11",
-            "sourceName": "中央社",
-            "sourceUrl": "https://technews.tw/2026/12/11/chinese-companies-seek-legal-access-to-nvidia-computing-power-in-the-us/",
-            "summary": "據華爾街日報中文網報導，隨著華盛頓方面進一步收緊對輝達（Nvidia）人工智慧（AI）晶片出口的限制，一些中國……",
-            "interviewAngle": "討論「中國企業尋求在美國租用輝達晶片算力，繞開出口管制」時可從產業新聞延伸至日常消費態度：理解電子產品背後的資源成本，學會珍惜設備而非盲目換機。",
-            "sampleQuestions": [
-              "「中國企業尋求在美國租用輝達晶片算力，繞開出口管制」談到 AI 算力與晶片需求的變化，你認為這會怎樣影響一般家庭與學生使用電子產品？",
-              "Why is taking good care of our existing digital devices good for both our families and the planet?"
-            ],
-            "pros": "各地加強關注「中國企業尋求在美國租用輝達晶片算力，繞開出口管制」相關的基礎設施建設，有助企業把握數字經濟轉型機遇並培育本地工程科研人才。",
-            "cons": "半導體與數據基建耗用大量稀有金屬與投資，「中國企業尋求在美國租用輝達晶片算力，繞開出口管制」亦提醒市場需防範盲目擴張與過度換機造成的電子垃圾問題。",
-            "myView": "對於「中國企業尋求在美國租用輝達晶片算力，繞開出口管制」，我認為算力底座是未來科技競爭的關鍵，但同時也應讓教育與普羅大眾受惠，避免加劇數碼鴻溝。",
-            "actionReflection": "考慮到「中國企業尋求在美國租用輝達晶片算力，繞開出口管制」反映的資源代價，我會和家人做好設備定期清潔與保養，延長電子產品壽命，減少不必要更換與電子廢物。",
-            "keywords": [
-              "AI",
-              "人工智慧",
-              "算力"
-            ]
-          },
-          {
-            "id": "dn-2026-12-11-1600-ai-2",
-            "region": "ai",
-            "regionLabel": "人工智能",
-            "rank": 2,
-            "title": "《香港01》邀HKtag張詩翱到蒙養學校 講解校園如何實踐AI智用",
-            "categoryTag": "科技與AI",
-            "publishedDate": "2026-12-02",
-            "sourceName": "香港01",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMijANBVV95cUxQQUE2MklFcGZmSzI1MVRIdlFMVlhIR2lBaXozZVZWUFdhdmJ5VHRrdzZVS3pfZTF1RTBJMHRQdmttTzZ3TE1HNTlXbkRra3B2RWRrcVAtSEpaS0hVZ2VJQ0ZDc3hjREtkc0dMUFpqeVhPUTRiWjBfTU0xSC1mTDhaTE5RVS1ncHR3cms4UXFkeVNwYWs4dnRXT3ZpZnZrRmhuV0dlMGdtaXpRZFdHUmxTSUtLbi1fVGozcnQzYjMtUWcxV01udHpqWnotNkRTVDlzZ3RuWmtSU2NqOHd1Ym5hNUxaSy1odVdyZkVsZVFrbDUtNnBmVE9tZ2YwSFlqQ1BEa3dVcTROM2U5blZoOHJyMXJ3M1c5MXcySFRObGFPRzB1U3doXzk2T0UyWjl4R0Fib1haNUNSVkZKLXdSdndIV1NRNDBZcVdwTUhOZUQ5NmpXbndnMWl1SkppX3dGaExRTXBOUFIxZDBRa0tGRWlEendqN1ZJeFRUT0ZTS1JqcGp3MDZ2VWptc3pxWjE?oc=5",
-            "summary": "綜合香港01報道，人工智能近期關注「《香港01》邀HKtag張詩翱到蒙養學校 講解校園如何實踐AI智用」（屬「AI 與教育學習」範疇），非常適合作為小六升中面試的三步公式練習題，思考成效、挑戰與學生行動。",
-            "interviewAngle": "以「《香港01》邀HKtag張詩翱到蒙養學校 講解校園如何實踐AI智用」回應校方最關心的數碼素養題：如何將 AI 變成隨身問功課導師，而不是偷懶抄答案的工具。",
-            "sampleQuestions": [
-              "如果老師按「《香港01》邀HKtag張詩翱到蒙養學校 講解校園如何實踐AI智用」引入新的 AI 學習方式，你最希望用它輔助哪一科？有什麼守則要遵守？",
-              "What rules should students follow when using generative AI for writing or projects?"
-            ],
-            "pros": "「《香港01》邀HKtag張詩翱到蒙養學校 講解校園如何實踐AI智用」減輕老師部分重複備課負擔，讓師生在課堂上有更多時間進行深度互動討論與創意實驗。",
-            "cons": "若缺乏清晰引導，「《香港01》邀HKtag張詩翱到蒙養學校 講解校園如何實踐AI智用」或引發學術誠信爭議與過長屏幕時間問題，需老師與家長一同建立使用守則。",
-            "myView": "面對「《香港01》邀HKtag張詩翱到蒙養學校 講解校園如何實踐AI智用」，我認為老師的鼓勵與同學之間的真誠交流永遠最重要，AI 只能輔助練習，不能取代真實成長體驗。",
-            "actionReflection": "我建議同學在溫習時多跟父母與師長討論心得，把「《香港01》邀HKtag張詩翱到蒙養學校 講解校園如何實踐AI智用」學到的數碼技巧結合紙本筆記，兼顧效率與獨立思考。",
-            "keywords": [
-              "AI",
-              "學校",
-              "校園"
-            ]
-          },
-          {
-            "id": "dn-2026-12-11-1600-ai-3",
-            "region": "ai",
-            "regionLabel": "人工智能",
-            "rank": 3,
-            "title": "傳 DeepSeek 明年 2 月申請科創板上市",
-            "categoryTag": "科技與AI",
-            "publishedDate": "2026-12-11",
-            "sourceName": "MoneyDJ",
-            "sourceUrl": "https://finance.technews.tw/2026/12/11/deepseek-reportedly-plans-to-apply-for-star-market-listing-in-february-next-year/",
-            "summary": "綜合港媒引述路透報導，知情人士透露，中國人工智慧（AI）新創企業 DeepSeek 尋求在首次公開發行（IPO……",
-            "interviewAngle": "結合「傳 DeepSeek 明年 2 月申請科創板上市」談 AI 應用前景：創新工具必須配合清晰倫理、真實查證與人類創意才能發揮最大價值。",
-            "sampleQuestions": [
-              "就「傳 DeepSeek 明年 2 月申請科創板上市」這則人工智能新動向，你認為它為社會或中學生學習帶來什麼機遇與隱憂？",
-              "What is one rule you set for yourself when using smart technology?"
-            ],
-            "pros": "隨著「傳 DeepSeek 明年 2 月申請科創板上市」不斷進化，更聰明友善的數碼助手讓語言翻譯、無障礙輔助及科學運算變得更普及易用。",
-            "cons": "市場與技術快速更迭（「傳 DeepSeek 明年 2 月申請科創板上市」）亦帶來資訊安全、版權與行業轉型挑戰，極需要透明規範與公眾教育同行。",
-            "myView": "我認為「傳 DeepSeek 明年 2 月申請科創板上市」說明 AI 不再遙遠，重要的是我們要成為懂得駕馭工具的主人，而不是被演算法牽著走的使用者。",
-            "actionReflection": "面對「傳 DeepSeek 明年 2 月申請科創板上市」帶來的新時代，我會努力兼顧中英文表達與數理邏輯基礎，讓自己具備跨學科思考的硬實力。",
-            "keywords": [
-              "AI",
-              "人工智慧",
-              "DeepSeek"
-            ]
-          }
-        ]
-      }
-    }
-  ],
-  "archiveIndex": [
+      "month": "2026-12",
+      "file": "data/news-archive/2026-12.json",
+      "articleCount": 12
+    },
     {
       "id": "2026-12-11-0800",
       "date": "2026-12-11",
