@@ -26,7 +26,7 @@
 | Agent ID | 專責區域 | 專屬可寫檔案 | 唯讀參考範圍 |
 |---|---|---|---|
 | `coordinator` | 核心殼層、整合與路由 | `index.html`、`js/app.js`、`js/core/*`、`css/style.css`、`css/core/*`、`_headers`、`wrangler.jsonc`、`.assetsignore`、`AGENTS.md`、`agents/coordinator.md` | 全部檔案 |
-| `area-01-dashboard` | Tab 1：總覽與日程 | `js/tabs/dashboard.js`、`css/tabs/dashboard.css`、`agents/01-dashboard.md` | `js/core/*`、`index.html` (`#tab-dashboard`) |
+| `area-01-dashboard` | Tab 1：總覽與日程 | `js/tabs/dashboard.js`、`css/tabs/dashboard.css`、`data/daily-teacher-qa.json`、`agents/01-dashboard.md` | `js/core/*`、`index.html` (`#tab-dashboard`) |
 | `area-02-skills` | Tab 2：面試技巧與題庫 | `js/tabs/skills.js`、`css/tabs/skills.css`、`data/questions.json`、`assets/etiquette/*`、`agents/02-skills.md` | `js/core/*`、`index.html` (`#tab-skills`, `#etiquette-modal`) |
 | `area-03-profile` | Tab 3：我的個人檔案與自介 | `js/tabs/profile.js`、`css/tabs/profile.css`、`agents/03-profile.md` | `js/core/*`、`index.html` (`#tab-profile`) |
 | `area-04-schools` | Tab 4：目標中學資訊區 | `js/tabs/schools.js`、`css/tabs/schools.css`、`data/schools.json`、`agents/04-schools.md` | `js/core/*`、`index.html` (`#tab-schools`, `#school-modal`) |
@@ -81,7 +81,7 @@ export const exampleTab = {
 | 頂層鍵值 | 負責方 | 說明 |
 |---|---|---|
 | `version`, `settings` (`pinEnabled`, `pin`, `childName`) | `coordinator` | 全站設定與家長鎖密碼 |
-| `dashboard` (`targetEvent`, `targetDate`, `milestones`, `checklist`) | `area-01-dashboard` | 倒數日程、里程碑與出發清單 |
+| `dashboard` (`targetEvent`, `targetDate`, `milestones`, `checklist`, `dailyQa`) | `area-01-dashboard` | 倒數日程、里程碑、出發清單與每日教師提問練習紀錄 |
 | `practicedQuestionIds` | `area-02-skills` | 題庫已練習題目 ID 清單 |
 | `selfIntro` (`zh1`, `zh2`, `en1`, `en2`, `highlights`) | `area-03-profile` | 中英文 1／2 分鐘講稿與 3 項個人亮點 |
 | `schools` | `area-04-schools` | 目標中學清單與選讀筆記 |

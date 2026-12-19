@@ -1,0 +1,966 @@
+{
+  "version": 1,
+  "rotation": "daily-hkt",
+  "questions": [
+    {
+      "id": "dtq-zh-01",
+      "lang": "zh",
+      "category": "個人成長",
+      "teacherRole": "中一班主任",
+      "question": "請用大約一分鐘介紹自己，並且告訴我你小學六年裡最自豪的一件事。",
+      "intent": "觀察學生的自信表達、組織條理及自我肯定能力。",
+      "suggestedAnswer": "老師早晨，我叫陳一心，今年就讀小六。我的性格開朗而有耐性，平日喜歡閱讀科學故事和打羽毛球。小學六年裡，我最自豪的事是五年級加入學校合唱團後，原本我不敢在台上開口獨唱，但靠著每天放學跟著老師練習發聲和回家錄音檢討，最後成功在學校音樂會完成演出。這件事令我明白，只要肯踏出第一步並持續努力，自己一定可以突破緊張。",
+      "keyPoints": [
+        "簡潔自我介紹：姓名、個性特質與 1 至 2 項真實興趣",
+        "選一件有「成長轉變」的經歷，而非只報獎項名稱",
+        "用一句話總結這件事令你學到什麼價值觀"
+      ],
+      "avoid": "切忌只背誦長長一串比賽獎狀，卻沒有講出自己的感受和努力過程。",
+      "followUp": "在練習期間有沒有試過想放棄？當時是誰鼓勵你堅持下去？"
+    },
+    {
+      "id": "dtq-zh-02",
+      "lang": "zh",
+      "category": "選校動機",
+      "teacherRole": "副校長",
+      "question": "香港有很多優秀的中學，為什麼你會特別想報讀我們學校？",
+      "intent": "確認學生對學校有真實了解，而非由家長代為報讀。",
+      "suggestedAnswer": "老師您好，我之前和爸爸媽媽看過貴校的資訊日影片和網頁，特別欣賞學校重視全人發展和濃厚的英語學習氣氛。我知道貴校設有創科實驗室和英文戲劇學會，這正好配合我喜歡動手探究和表達自己的興趣。而且在開放日裡，我見到貴校師兄師姐很有禮貌地引導來賓，讓我覺得這是一間既認真學習又充滿關愛的中學，所以我非常希望能成為這裡的一份子。",
+      "keyPoints": [
+        "講出 1 至 2 個貴校真實特色（例如課程、學會、校風或價值觀）",
+        "把學校特色連結到自己的興趣、強項或學習目標",
+        "分享參觀開放日或瀏覽網頁時的真實感受"
+      ],
+      "avoid": "切忌只答「因為離家近」、「因為名氣大」或「因為爸媽叫我報」。",
+      "followUp": "如果成功入讀本校，你中一最想加入哪一個學會？為什麼？"
+    },
+    {
+      "id": "dtq-zh-03",
+      "lang": "zh",
+      "category": "學科與閱讀",
+      "teacherRole": "中文科面試老師",
+      "question": "最近你有沒有看過一本令你印象深刻的書？可否分享書中一個打動你的情節？",
+      "intent": "評估閱讀習慣、理解能力及能否從閱讀聯繫生活反思。",
+      "suggestedAnswer": "最近我讀完了一本叫《小王子》的書，最打動我的是小王子馴養狐狸那一段。狐狸告訴他，真正重要的東西用眼睛是看不見的，要用心去感受。這令我想起平日和家人、朋友相處的時候，有時我們只顧著趕功課或者看電子產品，忽略了身邊人的關心。看完這個故事後，我提醒自己每天晚飯後都要放下平板，用心聆聽父母和同學的分享。",
+      "keyPoints": [
+        "清楚說出書名，並用 1 至 2 句介紹故事核心",
+        "聚焦一個具體情節或角色，避免流水帳式複述全書",
+        "把書本啟發連結到自己的日常生活或待人態度"
+      ],
+      "avoid": "切忌選一本自己根本沒看完的書，或只背誦書背簡介。",
+      "followUp": "如果你是書中的主角，在那個關鍵時刻你會作出不同的決定嗎？"
+    },
+    {
+      "id": "dtq-zh-04",
+      "lang": "zh",
+      "category": "處境解難",
+      "teacherRole": "訓輔老師",
+      "question": "如果升上中一後，你的好朋友為了趕功課想借你的習作去抄，你會怎樣處理？",
+      "intent": "考驗誠信原則、同理心及在不傷和氣下解決難題的智慧。",
+      "suggestedAnswer": "我會溫柔但堅定地拒絕借他抄，因為抄功課既不誠實，也會令他誤以為自己懂得做，考試時反而會吃虧。為了照顧他的感受，我會私下向他說明原因，並且主動提出趁小息或放學陪他看筆記、一起把不懂的題目解出來。如果真的趕不及交，我也會鼓勵他誠實向老師解釋並承諾補交，陪他一起面對。",
+      "keyPoints": [
+        "明確守住誠信原則：不借抄答案",
+        "語氣溫柔並顧及朋友感受，私下溝通不令對方尷尬",
+        "提出建設性幫助：一起溫習或鼓勵對方誠實面對老師"
+      ],
+      "avoid": "切忌說「我會即刻去告老師」，也不要答「好朋友應該互相幫忙借一次」。",
+      "followUp": "如果這位朋友因此生氣不理你，你會怎樣修補這段友誼？"
+    },
+    {
+      "id": "dtq-zh-05",
+      "lang": "zh",
+      "category": "校園生活與領袖",
+      "teacherRole": "課外活動主任",
+      "question": "在小學擔任服務生、組長或參與團隊活動時，你遇過最棘手的困難是什麼？",
+      "intent": "檢視合作能力、責任感及面對壓力時的應變表現。",
+      "suggestedAnswer": "在小學擔任圖書館理員時，最棘手的一次是小息有幾個低年級同學在走廊旁追逐，還把兩排書架撞亂了。當時我沒有大聲責罵他們，而是先禮貌地叫他們停下來，蹲下來解釋這樣很容易跌倒受傷，亦會影響同學閱讀。接著我邀請他們一起幫忙把書本放回原位，他們很快便合作收拾好了。那次讓我學到，做服務團隊要既冷靜有原則，也要用尊重的方法引導別人。",
+      "keyPoints": [
+        "先交代你在團隊或崗位中的具體角色",
+        "簡潔說明遇到的難題及你的冷靜處理步驟",
+        "反思事件如何提升你的領導力或溝通能力"
+      ],
+      "avoid": "切忌只抱怨組員不合作，要把焦點放在你怎樣促成問題解決。",
+      "followUp": "你覺得一位好組長應該親自做完大部分工作，還是學會分工？"
+    },
+    {
+      "id": "dtq-zh-06",
+      "lang": "zh",
+      "category": "個人成長",
+      "teacherRole": "校長面談",
+      "question": "如果請你用三個詞語形容自己，你會選哪三個？可否選其中一個舉例說明？",
+      "intent": "觀察學生的自我認知是否立體真誠，能否用具體事件佐證。",
+      "suggestedAnswer": "我會選「有耐性」、「好奇心強」和「有點慢熱」。例如「有耐性」方面，我弟弟今年三年級，做數學應用題時常覺得困難，我每逢週末都會畫圖表慢慢跟他拆解題意，直到他自己懂得計出來。我知道自己「有點慢熱」，在新環境未必最快開口，但我正透過主動參加小組討論和向老師提問來訓練膽量，讓自己變得更主動。",
+      "keyPoints": [
+        "選 2 個優點加 1 個無傷大雅、正在改善的小特質，顯得真實立體",
+        "為其中一個詞語配上一件生活化的小例子",
+        "簡短說明你正如何改善那個較弱的環節"
+      ],
+      "avoid": "切忌三個詞語都過於空泛完美（例如「完美、聰明、第一名」）。",
+      "followUp": "你的好朋友會用同一個詞語來形容你嗎？還是會有不同的看法？"
+    },
+    {
+      "id": "dtq-zh-07",
+      "lang": "zh",
+      "category": "家庭與品格",
+      "teacherRole": "中一班主任",
+      "question": "父母平日工作很忙，有時沒法陪你溫習或去玩，你心裡會有什麼感覺？你會怎樣做？",
+      "intent": "評估學生的同理心、情緒成熟度與獨立自理能力。",
+      "suggestedAnswer": "說實話，有時候我心裡會有一點失落，因為我也很想多些時間和爸爸媽媽聊天。不過我明白他們辛勤工作是為了照顧家庭，所以我不會向他們發脾氣。相反，我會自己整理每日的功課時間表，先專心做好溫習，閒時也會主動幫忙摺衣服或收拾飯桌。我也會提前和他們約好週末抽半小時一起去樓下散步或吃甜品，令大家都感到開心。",
+      "keyPoints": [
+        "誠實表達一點失落，再展現對父母辛勞的體諒",
+        "提出自己能做到的獨立行動，如自律溫習和分擔簡單家務",
+        "給出溫馨可行的親子相處小建議"
+      ],
+      "avoid": "切忌答「我唔會唔開心，我打機自己玩就得」，忽略感恩與自律。",
+      "followUp": "平日在家裡，你最常主動幫忙做哪一項家務？"
+    },
+    {
+      "id": "dtq-zh-08",
+      "lang": "zh",
+      "category": "時事與科技思維",
+      "teacherRole": "STEAM 科老師",
+      "question": "現在很多學生會用人工智能（AI）幫手查資料甚至寫文章，你認為這對學習利大於弊還是弊大於利？",
+      "intent": "測試學生多角度思維、媒體素養及學習誠信意識。",
+      "suggestedAnswer": "我認為 AI 就像一把雙面刃，關鍵在於使用者有沒有自律。它的好處是可以即時解釋艱深概念、提供寫作靈感，亦能陪我們練習英語對話，令學習更有效率。但如果學生直接叫 AI 代做功課，除了違反誠信，也會令思考力退步，而且 AI 有時會提供不準確的資料。因此我的原則是先自己構思，再用 AI 作參考和核對，這樣才會利大於弊。",
+      "keyPoints": [
+        "先講正面好處（即時輔助、啟發靈感、練習語言）",
+        "再點出潛在風險（過度依賴、缺乏獨立思考、資料有錯）",
+        "提出自己的使用原則：輔助工具而非代做工具，保持查證"
+      ],
+      "avoid": "切忌立場一面倒說「AI 完全好」或「AI 一定壞」，缺乏正反分析。",
+      "followUp": "如果你發現 AI 給的資料和課本寫法不同，你會怎樣查證？"
+    },
+    {
+      "id": "dtq-zh-09",
+      "lang": "zh",
+      "category": "學科與閱讀",
+      "teacherRole": "副校長",
+      "question": "升中後科目會比小學多，而且部分科目需要用英文學習，你打算怎樣適應？",
+      "intent": "了解學生的時間管理能力、主動求學態度與抗壓準備。",
+      "suggestedAnswer": "我知道中學的課程會更深入，最初接觸英文科學和地理詞彙時，可能會有少許不習慣。為了提前適應，我這個暑假打算每天多看十五分鐘英文科普故事書，並建立一本個人生字簿，把常見的學科單字記下來。如果開學後真的有不明白的地方，我會鼓起勇氣舉手請教老師或與同學組隊溫習，也會善用手冊把功課分先後次序完成。",
+      "keyPoints": [
+        "坦誠面對新挑戰（科目增加、英文術語較難）",
+        "列出具體可行的預備習慣（生字簿、每天閱讀、時間表）",
+        "展現主動求助的勇氣（請教老師、同儕互助）"
+      ],
+      "avoid": "切忌逞強說「我完全唔擔心，一定好輕鬆」，顯得欠缺規劃。",
+      "followUp": "目前你覺得自己哪一個科目最需要加強？你正用什麼方法練習？"
+    },
+    {
+      "id": "dtq-zh-10",
+      "lang": "zh",
+      "category": "處境解難",
+      "teacherRole": "課外活動主任",
+      "question": "如果分組做專題研習時，有一位組員一直不肯參與討論，另外兩位又意見不合吵起來，你會怎樣做？",
+      "intent": "觀察學生的衝突調解技巧、包容心及團隊推進能力。",
+      "suggestedAnswer": "首先，我會請爭執的兩位同學先深呼吸冷靜一下，提議大家輪流用一分鐘講出想法，並且在紙上寫下每個方案的優點，試著把兩個好主意結合起來。至於一直沉默的組員，我會私下關心他是否對題目感到陌生，再了解他的強項，例如請他負責畫海報、搜集圖片或設計簡報，讓他感到自己也被需要。如果真的仍無法達成共識，我們再禮貌地一起請教老師。",
+      "keyPoints": [
+        "先替緊張氣氛降溫，讓所有人都有被聆聽的機會",
+        "關心沉默組員，按其強項安排適合任務提升參與感",
+        "整理各方案優點尋求共識，最後才禮貌請教老師"
+      ],
+      "avoid": "切忌只說「由得佢唔做，我自己做晒算數」或直接向老師投訴。",
+      "followUp": "如果最後大家仍未接納你的意見，你會願意配合團隊決定嗎？"
+    },
+    {
+      "id": "dtq-zh-11",
+      "lang": "zh",
+      "category": "個人成長",
+      "teacherRole": "訓輔老師",
+      "question": "你有沒有試過一次考試失利或比賽落敗？當時你怎樣調整心情？",
+      "intent": "考核學生的抗逆力（Resilience）及檢討反思的能力。",
+      "suggestedAnswer": "四年級下學期時，我因為粗心大意沒看清題目，數學測驗比平時退步了十多分，回家後忍不住很失望。不過爸爸媽媽沒有責罵我，反而陪我一起重看錯題。我後來發現大部分失分都是因為計算太急，於是開始養成做完卷預留五分鐘覆核的習慣，並開了一本錯題簿。下一次測驗我的分數就穩定回升了，我也明白失利其實是提醒自己改進的機會。",
+      "keyPoints": [
+        "真誠承認曾經失落或沮喪，這是正常情緒",
+        "找出失利的具體原因（例如急躁、時間分配不足）",
+        "說出具體改善習慣以及之後的進步"
+      ],
+      "avoid": "切忌把失敗全推卸給外在原因（例如「老師出卷太難」、「隔離位阻住我」）。",
+      "followUp": "下次面對類似的重要測驗前，你會怎樣提醒自己不要緊張？"
+    },
+    {
+      "id": "dtq-zh-12",
+      "lang": "zh",
+      "category": "時事與科技思維",
+      "teacherRole": "校長面談",
+      "question": "如果我給你十萬元港幣，讓你為中學改善一項設施或舉辦一個活動，你會怎樣運用？",
+      "intent": "觀察創意、預算規劃概念及是否關心身邊同學需要。",
+      "suggestedAnswer": "我會用這十萬元建立一個「靜心閱讀與解壓角」。首先會花約五萬元添置舒適的座椅、書架以及受歡迎的中英文課外書和科普雜誌；另外三萬元添置環保盆栽和簡易的桌遊及拼砌工具，讓同學在小息或午膳時既能放鬆心情，又可以互相交流；餘下兩萬元則用來舉辦「師兄師姐讀書分享日」和好書交換活動，令整個校園更有凝聚力。",
+      "keyPoints": [
+        "提出一個清晰、以人為本的校園改善構思",
+        "大致分配預算（例如設施、物資、活動推廣）顯示有條理",
+        "點出這項計劃如何讓不同年級同學受惠"
+      ],
+      "avoid": "切忌只想到純粹享樂（例如「買好多部遊戲機」或「請全校食雪糕」）。",
+      "followUp": "你覺得這個計劃推行後，可能會有什麼管理上的小困難？"
+    },
+    {
+      "id": "dtq-zh-13",
+      "lang": "zh",
+      "category": "家庭與品格",
+      "teacherRole": "校長面談",
+      "question": "你認為「尊重別人」在日常生活中最重要的一個表現是什麼？",
+      "intent": "檢視學生的品格素養與對待不同意見、不同角色人物的態度。",
+      "suggestedAnswer": "我覺得「尊重別人」最重要的表現是「用心聆聽，不隨便插嘴或取笑他人」。無論對象是老師、工友叔叔、家人還是同班同學，每個人都值得被禮貌對待。例如在討論時，即使我不同意對方的看法，我也會等他講完才用平和的語氣補充自己的想法；平日早上回校時，我亦會主動向校工姨姨和老師講聲早晨，因為他們為學校付出了很多。",
+      "keyPoints": [
+        "用簡單清楚的定義道出「尊重」的核心（聆聽、禮貌、同理心）",
+        "舉出校園與日常生活的小細節（工友、同學、家人）",
+        "延伸到遇到意見不同時的應對方式"
+      ],
+      "avoid": "切忌只喊口號「尊重好重要」，卻拿不出任何生活例子。",
+      "followUp": "如果遇到有人在校園裡取笑同學的口音或外表，你會怎樣做？"
+    },
+    {
+      "id": "dtq-zh-14",
+      "lang": "zh",
+      "category": "校園生活與領袖",
+      "teacherRole": "中一班主任",
+      "question": "升中後如果功課繁重，你最喜歡的課外活動可能會撞期，你會怎樣平衡學業與興趣？",
+      "intent": "評估學生的時間管理、取捨思維及對自我壓力的覺察。",
+      "suggestedAnswer": "我認為學業和課外活動同樣重要，因為興趣能令我放鬆和學到書本以外的技巧。遇到撞期的時候，我會先做一個簡單的每週時間表，把測驗日期和活動時間標記出來，避免臨急抱佛腳。如果當天功課真的太多，我會善用小息或放學後的零碎時間先完成較簡單的部分；若考試週需要專心溫習，我也會提前有禮貌地向負責老師溝通安排。",
+      "keyPoints": [
+        "說明學業與興趣互補，不會輕易放棄任何一方",
+        "提出具體規劃工具（每週時間表、拆細任務、善用零碎時間）",
+        "強調遇難題時會主動和老師溝通協調"
+      ],
+      "avoid": "切忌答「我唔玩活動，淨係讀書」，或「唔做功課去玩活動」。",
+      "followUp": "平日放學回家後，你通常是先做功課還是先休息一會兒？"
+    },
+    {
+      "id": "dtq-zh-15",
+      "lang": "zh",
+      "category": "時事與科技思維",
+      "teacherRole": "訓輔老師",
+      "question": "你每天會用多少時間看手機或平板？你覺得青少年應如何避免沉迷電子產品？",
+      "intent": "檢視學生的自律習慣、健康生活意識及反思能力。",
+      "suggestedAnswer": "平日完成功課後，我大概會用三十分鐘看平板，主要看科普影片或和家人玩益智遊戲，週末會多一點，但會控制在一個小時內。我覺得青少年要避免沉迷，最重要是替自己設下鬧鐘限時，並且把手機放在睡房以外的地方充電，避免影響睡眠。此外，多安排一些真實又有趣的活動，例如行山、做運動或約朋友打波，就不會整天只想著螢幕。",
+      "keyPoints": [
+        "坦誠交代自己目前的電子產品使用習慣",
+        "提出 2 個具體的自律方法（計時器、睡前遠離床頭）",
+        "提供正向替代活動（運動、閱讀、親子互動）"
+      ],
+      "avoid": "切忌誇大說「我從來唔睇手機」，顯得不夠真誠。",
+      "followUp": "如果家人晚飯時也在滑手機，你會怎樣提醒他們？"
+    },
+    {
+      "id": "dtq-zh-16",
+      "lang": "zh",
+      "category": "學科與閱讀",
+      "teacherRole": "STEAM 科老師",
+      "question": "你認為學好中文、英文和數學之中，哪一科對你未來的夢想最有幫助？為什麼？",
+      "intent": "觀察學生的邏輯推論能力及能否將學科知識聯繫未來發展。",
+      "suggestedAnswer": "我覺得這三科其實缺一不可，但如果以我目前想做一位兒科醫生或科研人員的夢想來說，英文和數學特別重要。學好英文可以讓我讀懂世界各地最新的醫學和科學研究，與外國專家交流；數學則能訓練我的邏輯思考和數據分析能力。當然，中文也非常關鍵，因為它能幫助我用溫暖清晰的語言安慰病人和家人。所以我會努力打好三科的基礎。",
+      "keyPoints": [
+        "連結一個個人興趣或未來小夢想，不必太遙遠宏大",
+        "先選出重點科目並解釋具體實用原因",
+        "順帶指出其餘科目同樣重要，顯示思維全面"
+      ],
+      "avoid": "切忌貶低某一科說「某科好悶無用，淨係背書」。",
+      "followUp": "你平日會用什麼輕鬆的方法讓自己更喜歡學習那一科？"
+    },
+    {
+      "id": "dtq-zh-17",
+      "lang": "zh",
+      "category": "家庭與品格",
+      "teacherRole": "副校長",
+      "question": "如果有一件你想做的事，但父母並不支持，你會怎樣和他們溝通？",
+      "intent": "考核學生的溝通技巧、情緒控制與獨立思考能力。",
+      "suggestedAnswer": "如果爸媽一開始不支持，我會先冷靜下來，不會立刻頂嘴或者發脾氣，因為我知道他們通常是擔心我的安全或影響學業。接著我會先問清楚他們最擔心的是什麼，例如時間不夠還是費用太高。等我準備好一個具體計劃，比如證明自己可以兼顧功課時間表，再找一個大家心情都輕鬆的時候，有禮貌地再向他們分享我的想法，一起找個折衷方案。",
+      "keyPoints": [
+        "先穩定情緒並嘗試理解父母背後的擔心",
+        "學會聆聽對方的顧慮，而不是急著反駁",
+        "用具體計劃理性溝通，尋求雙贏折衷辦法"
+      ],
+      "avoid": "切忌答「我會偷偷去做」或者「發脾氣喊到佢哋肯為止」。",
+      "followUp": "可以舉一個你曾經和父母意見不同、但最後成功達成共識的小例子嗎？"
+    },
+    {
+      "id": "dtq-zh-18",
+      "lang": "zh",
+      "category": "處境解難",
+      "teacherRole": "中一班主任",
+      "question": "如果上課時老師不小心在黑板上寫錯了一個公式或錯別字，你會怎樣處理？",
+      "intent": "檢視學生是否有禮貌、細心專注及懂得顧及他人尊嚴。",
+      "suggestedAnswer": "我會先再核對一次課本和自己的筆記，確定不是我自己看錯。如果確認老師真的寫錯了，我會先舉手，用很有禮貌又謙虛的語氣問：「老師不好意思，請問黑板那一步是不是應該寫成……，我想再確認一下免得抄錯。」我覺得老師平日教書很辛苦，偶爾筆誤很正常，所以提問時態度一定要尊重，這樣既能幫到全班同學，也不會令老師尷尬。",
+      "keyPoints": [
+        "先自我核對課本與筆記，培養謹慎習慣",
+        "用謙虛提問的句式而非指責語氣（「請問是不是……」 ）",
+        "表現對老師辛勞的尊重與體諒"
+      ],
+      "avoid": "切忌大叫「老師你寫錯咗！」或因為怕尷尬明知錯了也不說。",
+      "followUp": "如果在同學面前你答錯了問題而被笑，你會怎樣安慰自己？"
+    },
+    {
+      "id": "dtq-zh-19",
+      "lang": "zh",
+      "category": "時事與科技思維",
+      "teacherRole": "中文科面試老師",
+      "question": "香港近年積極推行環保和減廢措施，作為一名準中學生，你可以在日常生活做到什麼？",
+      "intent": "了解學生的公民責任感及能否提出貼地可行的行動方案。",
+      "suggestedAnswer": "我覺得環保不需要很複雜，由每天的小習慣開始已經很有力量。首先我會堅持自備水樽和環保袋，盡量減少買樽裝飲品和拿即棄餐具；其次在家裡和學校會認真做好分類回收，並提醒自己離開房間時關燈關冷氣。升上中學後，我希望可以和同學在班房裡推行「單面紙再用箱」，也可以參加環保學會，把綠色生活推廣給更多同學。",
+      "keyPoints": [
+        "提出 2 至 3 個自己真正做到的日常習慣（減塑、節電、回收）",
+        "延伸至校園層面，展現公民意識",
+        "表達微小行動累積起來也能改變社區"
+      ],
+      "avoid": "切忌只講遙遠的政府政策口號，忽略個人可以執行的行動。",
+      "followUp": "在實施環保習慣時，你覺得香港人目前面對最大的困難是什麼？"
+    },
+    {
+      "id": "dtq-zh-20",
+      "lang": "zh",
+      "category": "個人成長",
+      "teacherRole": "副校長",
+      "question": "你覺得「成功」是什麼意思？拿高分和贏比賽就等於成功嗎？",
+      "intent": "評估學生的價值觀是否成熟、是否懂得欣賞過程與內在成長。",
+      "suggestedAnswer": "我覺得拿高分和贏比賽當然是值得開心的成就，但那並不是成功的全部。對我而言，真正的成功是「今天的自己比昨天進步了一點」。例如如果我原本很怕英文口語，但我鼓起勇氣舉手完整答了一題，即使未必拿滿分，對我來說已經是很大的成功。因為分數和獎項有時會受運氣影響，但過程裡累積的勇氣、努力和好品格，會陪著我走很遠。",
+      "keyPoints": [
+        "肯定高分與獎項的價值，但不把它當成唯一標準",
+        "提出自己的健康定義（自我進步、突破舒適圈、盡力而為）",
+        "配一個真實生活小例子加強說服力"
+      ],
+      "avoid": "切忌答「成功就係次次考第一」或「賺好多錢」。",
+      "followUp": "在你眼中，身邊誰是最成功的人？原因是什么？"
+    },
+    {
+      "id": "dtq-zh-21",
+      "lang": "zh",
+      "category": "校園生活與領袖",
+      "teacherRole": "訓輔老師",
+      "question": "如果在升中第一週，你在小息見到一位新同學獨自坐在角落好像很緊張，你會怎樣做？",
+      "intent": "觀察學生的友善度、主動性與同理關愛精神。",
+      "suggestedAnswer": "我會面帶微笑主動走過去打招呼，先簡單介紹自己叫什麼名字、來自哪間小學。然後我會友善地問他覺得新環境怎樣，有沒有找到洗手間和小賣部，並邀請他一起行一圈認識校園或者去圖書館坐坐。如果我身邊還有其他新認識的朋友，我也會把他介紹給大家認識，令他知道自己並不孤單，更快融入中一生活。",
+      "keyPoints": [
+        "主動釋出善意：微笑、自我介紹破冰",
+        "開啟輕鬆共同話題（原校、校園設施）減低對方緊張",
+        "邀請對方融入小圈子或一起認識校園"
+      ],
+      "avoid": "切忌答「我唔識佢，怕醜唔會主動過去」或只叫他自己去問老師。",
+      "followUp": "如果這位同學非常內向，只點頭很少說話，你會怎樣繼續照顧他？"
+    },
+    {
+      "id": "dtq-zh-22",
+      "lang": "zh",
+      "category": "家庭與品格",
+      "teacherRole": "中文科面試老師",
+      "question": "除了爸爸媽媽之外，你最敬佩哪一位身邊的人？他或她哪一個優點最值得你學習？",
+      "intent": "檢視學生的觀察力及能否從他人身上汲取正向榜樣。",
+      "suggestedAnswer": "我最敬佩的是我們學校的音樂科陳老師。平日排練合唱團時，即使我們有時拍子唱不齊，她從不會發脾氣，反而總是很耐心地一遍遍示範，並且留意到每個人的閃光點去鼓勵我們。記得有一次比賽前我緊張到失聲，她還特意送我潤喉糖，笑著說享受舞台比名次更重要。我希望將來自己也能像她一樣，既專業認真又帶給身邊人溫暖。",
+      "keyPoints": [
+        "選一位真實認識的人（老師、長輩、教練或朋友），故事最動人",
+        "描述 1 個具體感動人的細節或對話",
+        "說明自己想怎樣向對方學習"
+      ],
+      "avoid": "切忌硬背遙遠名人的維基百科資料，卻缺乏真實情感連結。",
+      "followUp": "你最近有沒有試過用他的方法來鼓勵或幫助其他人？"
+    },
+    {
+      "id": "dtq-zh-23",
+      "lang": "zh",
+      "category": "處境解難",
+      "teacherRole": "副校長",
+      "question": "如果老師誤會你在課堂上說話，在全班面前提醒了你，但其實你並沒有講話，你會怎樣處理？",
+      "intent": "測試學生的情緒管理、溝通禮貌與處理委屈的能力。",
+      "suggestedAnswer": "當下我心裡一定會覺得有點委屈，但我會先深呼吸忍住，不會在全班面前激動地跟老師頂嘴，以免打斷大家上課。等下課之後，我會禮貌地走到老師身邊，平和地解釋剛才其實是旁邊同學在問我借橡皮擦，我並沒有打算聊天，同時也會表示下次會更專注上課。我相信只要態度冷靜誠懇，老師一定會明白的。",
+      "keyPoints": [
+        "克制當下衝動，尊重課堂秩序不當眾爭辯",
+        "下課後私下冷靜、有禮貌地澄清事實",
+        "既說明真相又表達自己尊重課堂的態度"
+      ],
+      "avoid": "切忌當場大聲反駁「唔係我！」，也不要一直心懷不滿甚至不專心上課。",
+      "followUp": "如果說錯話的其實是你最好的朋友，你會直接指出是他嗎？"
+    },
+    {
+      "id": "dtq-zh-24",
+      "lang": "zh",
+      "category": "選校動機",
+      "teacherRole": "校長面談",
+      "question": "如果我們學校取錄了你，你覺得自己可以為這個校園帶來什麼貢獻？",
+      "intent": "評估學生的自信心、歸屬意識及願意付出而非只求索取的心態。",
+      "suggestedAnswer": "如果我有幸入讀貴校，我希望從兩方面作出貢獻。第一是品格和氣氛方面，我是一個樂觀又喜歡幫人的人，希望可以在班房裡當大家的開心果和小幫手，主動照顧有需要的同學；第二是活動參與方面，我小學學了四年鋼琴和參加過環保小組，希望升中後能積極參與音樂團隊或社區服務，用行動為學校爭光和服務身邊的人。",
+      "keyPoints": [
+        "從「性格態度」（樂觀、關愛、樂於助人）切入",
+        "結合自己的「專長或經驗」（音樂、運動、創科、服務）",
+        "展現願意積極參與並融入校風的熱情"
+      ],
+      "avoid": "切忌謙虛過頭說「我無咩特別貢獻」，也不要過度自誇。",
+      "followUp": "你希望六年之後中學畢業時，老師和同學會怎樣記住你？"
+    },
+    {
+      "id": "dtq-zh-25",
+      "lang": "zh",
+      "category": "時事與科技思維",
+      "teacherRole": "STEAM 科老師",
+      "question": "如果有權為香港的小學生或中學生發明一件實用的物品，你會發明什麼？",
+      "intent": "激發學生的同理觀察、創意思維與解決生活痛點的能力。",
+      "suggestedAnswer": "我想發明一個「智能護脊提醒書包」。很多香港學生每天都要帶很多課本，書包很重，長期下去容易寒背。我設計的書包會感應重量，如果太重便會透過螢幕提醒哪些書明天用不上可以拿出來；它亦能感應背帶是否平衡，輕微震動提醒我們挺直腰背。雖然未必能馬上做到，但我覺得好的發明應該先關心身邊同學的健康需要。",
+      "keyPoints": [
+        "從真實生活痛點出發（護脊、時間管理、學習減壓、環保）",
+        "用簡單語言交代 2 個清晰功能",
+        "點出這件發明最希望改善誰的生活"
+      ],
+      "avoid": "切忌天馬行空說「幫我做晒所有功課嘅機械人」或「令人飛天隱形」。",
+      "followUp": "在發明這件東西的過程中，你覺得最先要克服的困難是什麼？"
+    },
+    {
+      "id": "dtq-zh-26",
+      "lang": "zh",
+      "category": "學科與閱讀",
+      "teacherRole": "中文科面試老師",
+      "question": "在電子書和傳統紙本書之間，你比較喜歡哪一種？原因是什麼？",
+      "intent": "考核學生的比較分析能力及個人生活品味。",
+      "suggestedAnswer": "我個人比較喜歡傳統紙本書。第一，翻動紙頁和聞到書本淡淡的氣味讓我覺得特別放鬆，也更容易專心投入故事；第二，用平板看電子書有時會忍不住彈通知，令眼睛容易疲勞。不過我也認同電子書有它的好處，例如出門旅遊時攜帶方便，還可以隨時查字典。所以在家閱讀我會選紙本書，查資料或外遊時則會善用電子書。",
+      "keyPoints": [
+        "清晰講出自己的選擇及 2 個具體理由",
+        "簡短肯定另一方的優點，展現客觀思考",
+        "總結自己會怎樣按不同情境搭配使用"
+      ],
+      "avoid": "切忌完全否定另一種閱讀方式，忽略不同工具的場景優點。",
+      "followUp": "平時你多數會去圖書館借書，還是自己買書？"
+    },
+    {
+      "id": "dtq-zh-27",
+      "lang": "zh",
+      "category": "家庭與品格",
+      "teacherRole": "訓輔老師",
+      "question": "如果你有一筆屬於自己的五百元零用錢，你會怎樣分配運用？",
+      "intent": "觀察學生的理財觀念、節制能力及關愛他人的心態。",
+      "suggestedAnswer": "我會把五百元分成三份。其中兩百五十元會存進儲蓄箱，養成先儲蓄的習慣，以備將來買重要的學習工具或課外書；一百五十元會用來買一份小禮物或請爸爸媽媽喝下午茶，多謝他們一直辛苦照顧我；餘下的一百元我會用來捐給保護動物的慈善機構，或者買一件自己喜歡已久的文具獎勵自己。這樣既能顧及需要，也能學會分享。",
+      "keyPoints": [
+        "展現有條理的分配概念（例如：儲蓄、感恩／分享、個人合理需要）",
+        "金額相加邏輯清晰（檢查總數等於五百元）",
+        "背後流露懂得感恩與節制的好品格"
+      ],
+      "avoid": "切忌全數拿去課金打機、買盲盒或說「即刻買晒零食」。",
+      "followUp": "平日你買東西前，會先問自己那是「需要」還是「想要」嗎？"
+    },
+    {
+      "id": "dtq-zh-28",
+      "lang": "zh",
+      "category": "個人成長",
+      "teacherRole": "中一班主任",
+      "question": "小學六年裡，有沒有哪一件你曾經很怕做的事，但最後勇敢克服了？",
+      "intent": "評估學生的勇氣、自我鼓勵方法及成長心態。",
+      "suggestedAnswer": "我以前很怕在水深的地方游泳，小時候甚至不敢把頭浸落水。四年級開始我決定報名學游泳，最初每次落水都會心跳加速。後來教練教我先把目標分得很細，第一次只學閉氣五秒，第二次試著扶板打腳，加上爸爸在池邊一直幫我拍手打氣，我慢慢就不再害怕了，今年更順利考到銅章。這讓我學會了，害怕的時候就把大困難拆成一步步小挑戰。",
+      "keyPoints": [
+        "坦誠說出一個曾經害怕的經歷（上台、游泳、說英文、結交新朋友）",
+        "具體描述怎樣把大目標拆細去克服",
+        "連結到面對未來升中挑戰的信心"
+      ],
+      "avoid": "切忌答「我好大膽，咩都唔驚」，反而錯失展現成長的機會。",
+      "followUp": "升上中一後，你最期待又有一點緊張的新體驗是什麼？"
+    },
+    {
+      "id": "dtq-zh-29",
+      "lang": "zh",
+      "category": "校園生活與領袖",
+      "teacherRole": "課外活動主任",
+      "question": "你認為在團隊合作裡，「會講說話表達意見」還是「懂得安靜聆聽」比較重要？",
+      "intent": "檢視學生的溝通平衡思維與團隊合作成熟度。",
+      "suggestedAnswer": "我覺得這兩樣都非常重要，但如果一定要先選一樣，我會認為「懂得安靜聆聽」更重要。因為如果每個人都只顧著表達自己，卻不肯聽別人講話，團隊就很容易吵起來，也容易錯過其他同學的好點子。相反，先用心聆聽才能明白大家真正的需要，之後再有條理地表達自己的建議，這樣合作就會更順暢，氣氛也會更好。",
+      "keyPoints": [
+        "肯定兩者都重要，再清楚表達自己傾向先重視哪一項",
+        "分析如果缺少其中一方會出現什麼團隊問題",
+        "說明自己平日在分組討論時怎樣兼顧兩者"
+      ],
+      "avoid": "切忌答「一定係識講嘢贏晒，唔講嘢無用」。",
+      "followUp": "如果組裡有一位同學一直滔滔不絕不讓別人說，你會怎樣禮貌打斷？"
+    },
+    {
+      "id": "dtq-zh-30",
+      "lang": "zh",
+      "category": "選校動機",
+      "teacherRole": "校長面談",
+      "question": "面試快完結了，你有沒有什麼問題想問我們老師或學校的嗎？",
+      "intent": "觀察學生是否真心關注校園生活、思考深入及具備禮貌。",
+      "suggestedAnswer": "謝謝老師給我機會提問！我想請教一下，如果中一新生剛開學想適應英文授課的科學或人文學科，學校有沒有一些特別的支援活動或師兄師姐伴讀計劃可以參加呢？聽完老師的分享，我就知道可以怎樣更早做好準備了。多謝老師！",
+      "keyPoints": [
+        "問一個展現「積極想融入、提前準備」的好問題",
+        "可圍繞中一銜接支援、學會特色、閱讀計劃或校園文化",
+        "問完與聽畢回答後都微笑說「多謝老師」"
+      ],
+      "avoid": "切忌問「我會唔會被取錄？」、「幾時出結果？」或直接冷漠說「無問題」。",
+      "followUp": "（提示）即使真的緊張忘了問題，也可以微笑說「老師剛才介紹得很清楚，我暫時沒有問題，多謝老師！」"
+    },
+    {
+      "id": "dtq-en-01",
+      "lang": "en",
+      "category": "個人成長",
+      "teacherRole": "English Panel Teacher",
+      "question": "Could you tell me about a hobby you truly enjoy and what you have learned from it?",
+      "intent": "評估英語口語流暢度，以及能否將興趣連結至個人品格成長。",
+      "suggestedAnswer": "My favourite hobby is playing the piano. I started learning four years ago, and I practise for about twenty minutes every day after school. At first, fast pieces with both hands felt really tricky and I made lots of mistakes. However, breaking each song into small sections taught me patience and discipline. Playing music also helps me relax whenever I feel stressed before exams.",
+      "keyPoints": [
+        "清楚說出 1 項真實熱愛的興趣與練習習慣",
+        "分享一個學習過程中曾遇到的難關",
+        "連結至正向特質（耐性、自律、抗壓或減壓）"
+      ],
+      "avoid": "切忌只背誦興趣清單，沒有任何細節或學習體會。",
+      "followUp": "If you could try a brand new hobby in Form 1, what would you choose?"
+    },
+    {
+      "id": "dtq-en-02",
+      "lang": "en",
+      "category": "選校動機",
+      "teacherRole": "Vice Principal",
+      "question": "Why would you like to study in an English Medium of Instruction secondary school?",
+      "intent": "了解學生對英中學習環境的動機，以及面對全英語授課的準備態度。",
+      "suggestedAnswer": "I would love to study in an EMI school because learning different subjects in English will build my confidence and open doors to the wider world. I know it may be challenging to learn new words in Science or Geography at first. To get ready, I am reading English storybooks every evening and keeping a vocabulary notebook. I believe an encouraging English environment will help me grow step by step.",
+      "keyPoints": [
+        "道出正面動機：提升英語自信、擴闊國際視野",
+        "坦誠面對新科目生字的挑戰，展現真實思考",
+        "提出具體準備方法：每晚閱讀與建立生字簿"
+      ],
+      "avoid": "切忌只答 'Because my parents told me' 或逞強說 'English is super easy for me'。",
+      "followUp": "Which subject do you think will be the most challenging to learn in English?"
+    },
+    {
+      "id": "dtq-en-03",
+      "lang": "en",
+      "category": "學科與閱讀",
+      "teacherRole": "NET (Native English Teacher)",
+      "question": "What is your favourite English storybook, and who is the character you like most?",
+      "intent": "測試英語閱讀興趣、基本敘事能力與個人觀點表達。",
+      "suggestedAnswer": "My favourite English book is Charlie and the Chocolate Factory. The character I like most is Charlie Bucket. Even though his family is very poor, he stays kind, humble, and grateful for the small things he has. Unlike the other children who are greedy, Charlie genuinely cares about his grandparents. His story reminds me to stay positive and kind no matter what happens.",
+      "keyPoints": [
+        "清晰說出書名及一位喜歡的角色",
+        "用簡單自然的形容詞說明角色特質",
+        "以一句話總結這個故事帶給你的啟發"
+      ],
+      "avoid": "切忌試圖背出自己不熟悉的難字書名，導致追問時答不出來。",
+      "followUp": "If you could invite that character to Hong Kong, where would you take them?"
+    },
+    {
+      "id": "dtq-en-04",
+      "lang": "en",
+      "category": "處境解難",
+      "teacherRole": "Form 1 Class Teacher",
+      "question": "Suppose a new classmate looks shy and sits alone during recess in Form 1. What would you do?",
+      "intent": "觀察學生的英語溝通意願、同理心與主動關愛態度。",
+      "suggestedAnswer": "I would walk over with a friendly smile and introduce myself first. I might ask where their primary school was and how they are feeling about secondary school so far. Then, I would invite them to walk around the campus or visit the library together. I would also introduce them to a couple of friendly classmates so they feel warmly welcomed and not alone.",
+      "keyPoints": [
+        "主動微笑並自我介紹破冰",
+        "用簡單友善問題開啟對話",
+        "邀請對方一起認識校園並融入同學群體"
+      ],
+      "avoid": "切忌說 'I will ignore him' 或過度簡短只答 'I will talk to him'。",
+      "followUp": "What if that classmate feels too nervous to speak much at first?"
+    },
+    {
+      "id": "dtq-en-05",
+      "lang": "en",
+      "category": "個人成長",
+      "teacherRole": "English Panel Teacher",
+      "question": "Describe one strength you are proud of and one area you are working hard to improve.",
+      "intent": "檢視自我反思能力、坦誠度及英語句型組織能力。",
+      "suggestedAnswer": "One strength I am proud of is that I am a patient listener. When my friends or younger schoolmates feel upset, I listen carefully and try my best to cheer them up. One area I want to improve is my time management because I sometimes spend too long making my notes look perfect. Now, I use a simple checklist and a timer to finish my homework more smoothly.",
+      "keyPoints": [
+        "用具體場景支撐一個正向優點",
+        "誠實提出一個正在改進的小習慣",
+        "分享具體行動工具（清單、計時器、練習計劃）"
+      ],
+      "avoid": "切忌只說 'I am clever and kind' 或列出嚴重的行為缺點。",
+      "followUp": "How long have you been using that method, and has it helped you?"
+    },
+    {
+      "id": "dtq-en-06",
+      "lang": "en",
+      "category": "家庭與品格",
+      "teacherRole": "Principal Interview",
+      "question": "Who in your family do you admire the most, and why?",
+      "intent": "觀察學生是否懂得感恩並能以真摯英語分享生活小故事。",
+      "suggestedAnswer": "The person I admire most in my family is my mother. She works very hard during the day, yet she still wakes up early to make breakfast for me and checks how my school day went every evening. Whenever I feel worried before a test, she sits beside me and encourages me to just do my best. Her kindness and responsibility inspire me to work hard too.",
+      "keyPoints": [
+        "點出一位家庭成員並用 1 至 2 個詞形容",
+        "分享一個溫暖真實的日常小舉動",
+        "說明對方如何啟發自己成為更好的人"
+      ],
+      "avoid": "切忌只寫 'Because she loves me and buys me toys'。",
+      "followUp": "What is one small thing you like to do to thank him or her?"
+    },
+    {
+      "id": "dtq-en-07",
+      "lang": "en",
+      "category": "時事與科技思維",
+      "teacherRole": "Science / STEAM Teacher",
+      "question": "Many students spend hours on smartphones every day. How should teenagers keep a healthy balance?",
+      "intent": "評估學生的生活自律能力及英語論述條理。",
+      "suggestedAnswer": "Smartphones are helpful for checking homework and relaxing, but spending too many hours on screens harms our eyes and sleep. I think teenagers should set a daily timer and put their phones away outside the bedroom before bed. It also helps to replace screen time with fun offline activities like playing badminton, reading, or chatting with family over dinner.",
+      "keyPoints": [
+        "客觀承認手機好處與過度使用的問題",
+        "提出 2 個具體自律習慣（限時、睡前遠離床邊）",
+        "建議健康的實體替代活動"
+      ],
+      "avoid": "切忌只說 'Don't use phones at all'，較不切實際。",
+      "followUp": "How much screen time do you usually allow yourself on weekdays?"
+    },
+    {
+      "id": "dtq-en-08",
+      "lang": "en",
+      "category": "校園生活與領袖",
+      "teacherRole": "English Panel Teacher",
+      "question": "Which school club or team would you love to join in secondary school, and why?",
+      "intent": "了解學生的課外興趣、熱情以及對中學生活的期待。",
+      "suggestedAnswer": "I would love to join the English Drama Club or the Debate Club. In primary school, I really enjoyed storytelling competitions, even though I felt nervous before stepping onto the stage. Joining drama or debate would help me speak English more naturally, build teamwork with new friends, and express my ideas clearly in front of an audience.",
+      "keyPoints": [
+        "具體講出 1 至 2 個想加入的學會或校隊",
+        "連結自己在小學的相關興趣或經驗",
+        "說明希望從學會裡學到什麼能力"
+      ],
+      "avoid": "切忌說 'I haven't thought about it' 或只說 'because my friend joins it'。",
+      "followUp": "If your club prepares a big show during exam week, how will you manage?"
+    },
+    {
+      "id": "dtq-en-09",
+      "lang": "en",
+      "category": "學科與閱讀",
+      "teacherRole": "NET (Native English Teacher)",
+      "question": "How do you usually practise and improve your English outside the classroom?",
+      "intent": "確認學生是否具備自主英語學習習慣，而非僅靠補習操練。",
+      "suggestedAnswer": "Outside class, I like listening to short English podcasts and reading adventure stories before bed. Whenever I meet a new word, I try to guess its meaning first and then write it in my notebook with a short example sentence. Sometimes my parents and I also play a quick English word game on the way home, which makes learning fun and natural.",
+      "keyPoints": [
+        "分享 2 個輕鬆日常的課外英語習慣（閱讀、聽力、遊戲）",
+        "提及怎樣消化和運用生字",
+        "展現享受學英語的正向態度"
+      ],
+      "avoid": "切忌只答 'I go to a tutorial centre every Saturday'。",
+      "followUp": "Do you prefer listening, speaking, reading, or writing in English? Why?"
+    },
+    {
+      "id": "dtq-en-10",
+      "lang": "en",
+      "category": "選校動機",
+      "teacherRole": "Principal Interview",
+      "question": "Why did you apply to our school, and what makes you a good fit for us?",
+      "intent": "測試學生是否理解學校理念，並自信表達個人與學校的契合度。",
+      "suggestedAnswer": "I applied to your school because I admire its warm community and strong focus on both academics and character building. After reading your school website, I noticed you encourage students to serve others and try new experiences. I am a curious, polite student who enjoys helping younger schoolmates and working in teams, so I believe I can contribute happily to your campus.",
+      "keyPoints": [
+        "提及學校 1 至 2 項核心特色（關愛校風、全人發展、服務學習）",
+        "對應自己的性格或小學經歷說明為何合適",
+        "流露真誠期待融入校園的熱情"
+      ],
+      "avoid": "切忌背誦千篇一律的稱讚語卻與自己毫無連結。",
+      "followUp": "Which school value matters the most to you personally?"
+    },
+    {
+      "id": "dtq-en-11",
+      "lang": "en",
+      "category": "個人成長",
+      "teacherRole": "Form 1 Class Teacher",
+      "question": "What do you want to be when you grow up, and why does that job interest you?",
+      "intent": "觀察學生的想像力、同理心以及能否將興趣與助人精神結合。",
+      "suggestedAnswer": "When I grow up, I would like to become a veterinarian because I love animals and enjoy science. Last year, my neighbour's puppy got sick, and I watched how gently the vet cared for it until it recovered. I know becoming a vet takes a lot of hard work and strong English and science skills, so I am happy to start building those habits now.",
+      "keyPoints": [
+        "清楚說出一個理想職業（可隨時保持開放探索）",
+        "配一個溫馨的小觀察或經歷解釋原因",
+        "連結到現在需要努力學習的科目或品格"
+      ],
+      "avoid": "切忌只答 'I want to be rich' 或 'I don't know' 就停下來。",
+      "followUp": "What personal qualities do you think are most important for that job?"
+    },
+    {
+      "id": "dtq-en-12",
+      "lang": "en",
+      "category": "處境解難",
+      "teacherRole": "Guidance Teacher",
+      "question": "When you have difficulties with your homework and nobody is at home to help, what do you do?",
+      "intent": "檢視學生的解難獨立性與善用資源的能力。",
+      "suggestedAnswer": "First, I stay calm and read the question slowly one more time. I look back at my textbook and class notes to check similar examples. If I am still stuck, I circle the tricky question and move on to the other tasks first so I do not waste time. Later, I ask my parents when they return or politely ask my teacher the next morning.",
+      "keyPoints": [
+        "先冷靜重讀題目並翻查課本筆記",
+        "懂得跳過難題先完成其他部分，有效管理時間",
+        "最後主動向父母、同學或老師請教"
+      ],
+      "avoid": "切忌說 'I just leave it blank' 或 'I copy my friend's answer'。",
+      "followUp": "How do you avoid getting frustrated when a problem takes a long time?"
+    },
+    {
+      "id": "dtq-en-13",
+      "lang": "en",
+      "category": "家庭與品格",
+      "teacherRole": "NET (Native English Teacher)",
+      "question": "What do you usually enjoy doing with your family on weekends?",
+      "intent": "評估學生的生活敘事自然度及家庭相處的溫暖感。",
+      "suggestedAnswer": "On weekends, my family loves going hiking along easy trails in Hong Kong, like in Sai Kung or near the Peak. Everyone is busy on weekdays, so hiking gives us a chance to put down our phones, enjoy fresh air, and chat about fun moments from school. Sometimes we finish with a simple dim sum lunch together, which is always the highlight of my week.",
+      "keyPoints": [
+        "描述一個真實自然的週末親子日常",
+        "加入 1 至 2 個具體細節（地點、對話、食物）",
+        "表達這段陪伴時間為何珍貴"
+      ],
+      "avoid": "切忌只列舉 'I go to tutorial class and sleep'。",
+      "followUp": "If you could plan a special weekend trip for your family, what would you plan?"
+    },
+    {
+      "id": "dtq-en-14",
+      "lang": "en",
+      "category": "校園生活與領袖",
+      "teacherRole": "Vice Principal",
+      "question": "Tell me about a time you helped someone at school. How did it make you feel?",
+      "intent": "檢視學生的服務精神、同理心及具體細節表達力。",
+      "suggestedAnswer": "Earlier this year, I helped a Primary One boy who dropped his lunch box and books in the corridor. He looked scared and close to crying, so I knelt down, helped him gather his things, and walked him to the classroom safely. Seeing his big smile when he said thank you made me feel proud and reminded me that small acts of kindness really matter.",
+      "keyPoints": [
+        "簡短交代對方遇到什麼小困難",
+        "描述你具體的協助動作與溫柔態度",
+        "分享自己的感受與對助人的體會"
+      ],
+      "avoid": "切忌講不出具體例子，只泛泛地說 'I always help my friends'。",
+      "followUp": "What makes it easier to notice when someone around you needs help?"
+    },
+    {
+      "id": "dtq-en-15",
+      "lang": "en",
+      "category": "時事與科技思維",
+      "teacherRole": "Science / STEAM Teacher",
+      "question": "If you could invent one helpful gadget for students, what would it be and how would it work?",
+      "intent": "觀察學生的創意英語表達與解決校園日常問題的思維。",
+      "suggestedAnswer": "I would invent a smart reminder pencil case for busy students. It would quietly flash a green light before leaving home if any essential item, like a ruler or correction tape, is missing. It could also store a mini timer to remind us to stretch and rest our eyes every thirty minutes while studying. It would make school days much less stressful!",
+      "keyPoints": [
+        "發明一個貼近學生日常的實用小物",
+        "用簡單句子解釋 2 個明確功能",
+        "總結它如何減輕壓力或改善學習"
+      ],
+      "avoid": "切忌設計 'a machine that writes all my homework'，違反誠信精神。",
+      "followUp": "Who else besides students might find your invention useful?"
+    },
+    {
+      "id": "dtq-en-16",
+      "lang": "en",
+      "category": "個人成長",
+      "teacherRole": "English Panel Teacher",
+      "question": "Which country or city would you most love to visit, and what would you like to learn there?",
+      "intent": "測試學生的世界視野、好奇心與英語描述能力。",
+      "suggestedAnswer": "I would love to visit Japan, especially Kyoto. I am fascinated by how the city blends traditional wooden temples with modern technology and clean streets. While there, I would like to learn more about Japanese manners, try making traditional wagashi sweets, and see how they sort recycling so carefully. Travelling helps us respect different cultures.",
+      "keyPoints": [
+        "說出一個你想探訪的地方",
+        "分享 2 個文化、環保、歷史或自然方面的學習亮點",
+        "展現對多元文化的尊重與好奇"
+      ],
+      "avoid": "切忌只答 'Because I want to shop and eat snacks'。",
+      "followUp": "Which part of Hong Kong culture would you love to introduce to visitors?"
+    },
+    {
+      "id": "dtq-en-17",
+      "lang": "en",
+      "category": "學科與閱讀",
+      "teacherRole": "Vice Principal",
+      "question": "Which school subject do you enjoy most, and how does it help you in daily life?",
+      "intent": "評估學生的學習熱情及能否將課堂知識連結現實生活。",
+      "suggestedAnswer": "My favourite subject is Science because I love asking why things happen around us. In class, I enjoy doing hands-on experiments and testing my predictions step by step. Science helps me in daily life by teaching me how to read food labels, understand weather changes, and save electricity at home. In secondary school, I am excited to explore a real laboratory!",
+      "keyPoints": [
+        "明確點出最喜歡的科目與吸引原因",
+        "舉出 1 至 2 個日常生活實例",
+        "表達升中後想進一步探索的期待"
+      ],
+      "avoid": "切忌只說 'Because it is easy and I get high marks'。",
+      "followUp": "Is there a science topic or project you remember most from primary school?"
+    },
+    {
+      "id": "dtq-en-18",
+      "lang": "en",
+      "category": "處境解難",
+      "teacherRole": "Form 1 Class Teacher",
+      "question": "Imagine your group project teammates disagree on an idea. How can you help them reach a decision?",
+      "intent": "測試學生的團隊協作、溝通表達及理性決策能力。",
+      "suggestedAnswer": "First, I would ask everyone to calm down and take turns sharing their ideas without interrupting. Then, I would write down the strengths of each idea on a piece of paper so everyone feels heard. If possible, we could combine the best parts of both ideas. If we still cannot agree, taking a friendly group vote or asking our teacher for advice works well.",
+      "keyPoints": [
+        "先營造公平聆聽的討論氣氛",
+        "把各方案優點寫下比較，嘗試融合",
+        "必要時透過公平投票或請教老師決定"
+      ],
+      "avoid": "切忌答 'I will force them to use my idea because mine is better'。",
+      "followUp": "How would you react if the group votes against your favourite idea?"
+    },
+    {
+      "id": "dtq-en-19",
+      "lang": "en",
+      "category": "家庭與品格",
+      "teacherRole": "Guidance Teacher",
+      "question": "What do you think makes a truly good friend?",
+      "intent": "觀察學生的交友價值觀與情感成熟度。",
+      "suggestedAnswer": "I think a truly good friend is someone who is honest, supportive, and a good listener. A good friend celebrates with you when you do well, and gently encourages you when you feel down. They are also brave enough to remind you nicely if you make a mistake, instead of encouraging bad habits. Real friendship is built on trust and kindness.",
+      "keyPoints": [
+        "選出 2 至 3 個核心品格詞（誠實、支持、聆聽、信任）",
+        "說明好朋友在順境與逆境時如何相處",
+        "點出真正的友誼會互相提醒向善"
+      ],
+      "avoid": "切忌答 'Someone who always lends me money or lets me copy homework'。",
+      "followUp": "Can you share one happy memory you have with your best friend?"
+    },
+    {
+      "id": "dtq-en-20",
+      "lang": "en",
+      "category": "個人成長",
+      "teacherRole": "NET (Native English Teacher)",
+      "question": "What is your favourite festival of the year, and how do you celebrate it?",
+      "intent": "檢視英語文化表達能力及觀察生活中的喜悅細節。",
+      "suggestedAnswer": "My favourite festival is the Mid-Autumn Festival. Every year, my family eats dinner together early and then visits the park carrying bright lanterns. We love sharing mooncakes and looking up at the full moon while telling funny stories. What I treasure most is the peaceful, warm feeling of seeing families and neighbours smiling together under the night sky.",
+      "keyPoints": [
+        "清楚說出喜歡的節日",
+        "描述 2 至 3 個家庭慶祝習俗或小細節",
+        "說出這個節日最珍貴的意義（團聚、感恩、分享）"
+      ],
+      "avoid": "切忌只答 'Because there is no school and I get red packets'。",
+      "followUp": "Do you prefer traditional festivals or modern holidays like Christmas?"
+    },
+    {
+      "id": "dtq-en-21",
+      "lang": "en",
+      "category": "時事與科技思維",
+      "teacherRole": "Principal Interview",
+      "question": "What is one simple habit young people can build to help protect the environment in Hong Kong?",
+      "intent": "評估學生的環保意識、公民責任及簡潔英文表達。",
+      "suggestedAnswer": "One very simple habit is carrying a reusable water bottle and shopping bag every day. In a busy city like Hong Kong, so many plastic bottles and bags are thrown away after just one use. By bringing our own items, turning off unused lights, and recycling properly at school, even young students can make a real difference together.",
+      "keyPoints": [
+        "聚焦一個每天真正做到的簡單習慣",
+        "解釋香港面對的相關小問題（如即棄塑膠）",
+        "鼓勵集體微行動累積大改變"
+      ],
+      "avoid": "切忌講過於空泛的句子如 'We should save the Earth' 卻沒有具體行動。",
+      "followUp": "Does your family do any recycling at home?"
+    },
+    {
+      "id": "dtq-en-22",
+      "lang": "en",
+      "category": "校園生活與領袖",
+      "teacherRole": "English Panel Teacher",
+      "question": "What makes a teacher unforgettable or inspiring in your eyes?",
+      "intent": "了解學生看重的師生關係特質及感恩觀察力。",
+      "suggestedAnswer": "An inspiring teacher is someone who is both patient and encouraging. For example, my primary school English teacher always greeted us warmly at the door and turned tricky grammar into fun games. Even when I made speaking mistakes, she smiled and reminded me that mistakes help us learn. That gave me the courage to speak up with confidence.",
+      "keyPoints": [
+        "提出 2 個令人敬佩的老師特質（耐性、鼓勵、幽默、公平）",
+        "配一個真實的小片段或對話",
+        "說明對方如何帶給你信心或啟發"
+      ],
+      "avoid": "切忌答 'A teacher who gives no homework and lets us watch cartoons'。",
+      "followUp": "How can students show appreciation to their teachers every day?"
+    },
+    {
+      "id": "dtq-en-23",
+      "lang": "en",
+      "category": "學科與閱讀",
+      "teacherRole": "NET (Native English Teacher)",
+      "question": "Do you think watching English videos or cartoons can help students learn English well? Why?",
+      "intent": "測試學生對多元學習方法的分析力與自律平衡觀點。",
+      "suggestedAnswer": "Yes, I think watching English videos can be very helpful if we choose wisely. It helps us hear natural pronunciation, rhythm, and everyday phrases that we might not see in textbooks. However, we should keep our eyes healthy and avoid watching passively for hours. Repeating a few useful sentences aloud makes watching much more meaningful.",
+      "keyPoints": [
+        "點出好處：學習自然發音、語調及生活用語",
+        "加入提醒：挑選合適內容、控制時間",
+        "分享主動學習小技巧（跟讀、抄下好句）"
+      ],
+      "avoid": "切忌只說 'Yes, because cartoons are funny'。",
+      "followUp": "Do you prefer watching with English subtitles or no subtitles?"
+    },
+    {
+      "id": "dtq-en-24",
+      "lang": "en",
+      "category": "處境解難",
+      "teacherRole": "Guidance Teacher",
+      "question": "What would you do if you lost your wallet or Octopus card on the way to school?",
+      "intent": "評估學生的危機應變、冷靜程度及自我保護意識。",
+      "suggestedAnswer": "First, I would stay calm and retrace my steps carefully in my mind, checking my bag and pockets again. If I still could not find it, I would politely ask an adult in uniform, like an MTR staff member, for help to call my parents or check lost and found. Once at school, I would also report it to my teacher right away.",
+      "keyPoints": [
+        "先冷靜檢查隨身物品並回想路線",
+        "懂得向穿著制服的可靠人士求助（港鐵職員、老師）",
+        "及時聯絡父母與學校報失"
+      ],
+      "avoid": "切忌說 'I will cry on the street' 或隨便跟陌生路人離開。",
+      "followUp": "How can you prevent losing important items like your Octopus card?"
+    },
+    {
+      "id": "dtq-en-25",
+      "lang": "en",
+      "category": "個人成長",
+      "teacherRole": "Form 1 Class Teacher",
+      "question": "How do you usually cheer yourself up when you feel nervous before an interview or exam?",
+      "intent": "觀察學生的情緒調節技巧與積極心理素質。",
+      "suggestedAnswer": "When I feel nervous, I take three slow, deep breaths to relax my shoulders and calm my heartbeat. I also remind myself that I have practised well and just need to share my true self. Sometimes smiling gently helps too, because it tricks my brain into feeling more confident. Chatting warmly with my parents before entering always helps me feel safe.",
+      "keyPoints": [
+        "具體分享 1 至 2 個生理放鬆法（深呼吸、放鬆肩膀、微笑）",
+        "加入正向自我對話（相信自己平時的準備）",
+        "提到與家人簡短鼓勵來穩定心情"
+      ],
+      "avoid": "切忌答 'I never feel nervous'，顯得不太真實。",
+      "followUp": "How are you feeling right now during our conversation?"
+    },
+    {
+      "id": "dtq-en-26",
+      "lang": "en",
+      "category": "家庭與品格",
+      "teacherRole": "Vice Principal",
+      "question": "What does being responsible mean to a Primary 6 student?",
+      "intent": "了解學生對自律與責任感的認識是否落實於日常。",
+      "suggestedAnswer": "To me, being responsible means keeping promises and finishing our own duties without waiting to be scolded. At school, that means handing in homework on time and looking after classroom items. At home, it means packing my own school bag, tidying my desk, and managing my sleep schedule. Taking small responsibilities now prepares me well for secondary school.",
+      "keyPoints": [
+        "用簡單英文定義責任感（信守承諾、完成本分）",
+        "舉出學校與家庭兩方面的日常小例子",
+        "連結到準備好迎接獨立的中學生活"
+      ],
+      "avoid": "切忌把責任感只解讀成 'obeying adults without thinking'。",
+      "followUp": "Which daily responsibility do you handle best on your own?"
+    },
+    {
+      "id": "dtq-en-27",
+      "lang": "en",
+      "category": "時事與科技思維",
+      "teacherRole": "Science / STEAM Teacher",
+      "question": "Do you think students should use AI tools to help with homework? Why or why not?",
+      "intent": "評估英語批判思考力與學術誠信意識。",
+      "suggestedAnswer": "I think AI tools can be useful study assistants, as long as we use them honestly. They can explain difficult words, suggest practice questions, and check our grammar after we write a draft. However, copying answers straight from AI stops us from thinking for ourselves, and AI can sometimes make mistakes. So I believe we should always think first and double-check facts.",
+      "keyPoints": [
+        "先講正面用途：解難、練習、修改語法草稿",
+        "再說風險：停止獨立思考、資料未必正確",
+        "總結誠信原則：先自己思考，再查證核對"
+      ],
+      "avoid": "切忌說 'Yes, AI finishes homework quickly so I can play'。",
+      "followUp": "What is one thing a real teacher can do that AI cannot replace?"
+    },
+    {
+      "id": "dtq-en-28",
+      "lang": "en",
+      "category": "校園生活與領袖",
+      "teacherRole": "Principal Interview",
+      "question": "What do you look forward to most about secondary school life?",
+      "intent": "確認學生的升中期待與正向適應心態。",
+      "suggestedAnswer": "I am most looking forward to meeting new friends, exploring exciting subjects like Science in a real lab, and joining clubs I have never tried before. I know secondary school will be busier and require more independence, which feels a little exciting and challenging at the same time. I cannot wait to learn from my teachers and discover new interests here.",
+      "keyPoints": [
+        "列舉 2 至 3 項期待的新體驗（新朋友、實驗室、新學會）",
+        "承認會更忙碌但抱持積極探索態度",
+        "表現願意獨立成長的熱情"
+      ],
+      "avoid": "切忌只答 'Longer lunch time' 或 'No idea'。",
+      "followUp": "Is there anything about secondary school that makes you a little worried?"
+    },
+    {
+      "id": "dtq-en-29",
+      "lang": "en",
+      "category": "學科與閱讀",
+      "teacherRole": "English Panel Teacher",
+      "question": "If you could have lunch with a famous person from history or fiction, who would you choose?",
+      "intent": "檢視學生的知識面、好奇心與創意英語問答能力。",
+      "suggestedAnswer": "I would love to have lunch with Thomas Edison. I admire him because he failed so many times before inventing a practical light bulb, yet he never gave up. Over lunch, I would ask him how he stayed hopeful when experiments went wrong, and what he thinks of today's green energy and smartphones. His curiosity and perseverance truly inspire me.",
+      "keyPoints": [
+        "選一位自己真實欣賞並了解的人物（科學家、作家或小說角色）",
+        "說明選擇原因並連結正向價值觀（毅力、好奇、關愛）",
+        "準備 1 至 2 個你想問對方的有趣問題"
+      ],
+      "avoid": "切忌選一個自己答不出理由的人物。",
+      "followUp": "What single quality from that person would you like to borrow?"
+    },
+    {
+      "id": "dtq-en-30",
+      "lang": "en",
+      "category": "選校動機",
+      "teacherRole": "Vice Principal",
+      "question": "Before we finish, do you have any questions for me about our school?",
+      "intent": "觀察學生的英語禮貌、提問深度及對入讀本校的誠意。",
+      "suggestedAnswer": "Thank you very much for giving me the chance to ask! I was wondering how the school supports Form 1 students in adapting to English-medium classes during the first term, such as through reading groups or buddy programmes. I would love to prepare well ahead of time. Thank you for your time today!",
+      "keyPoints": [
+        "用有禮貌的句式開場並提出一個切合中一適應的問題",
+        "可詢問英文銜接支援、學會活動或跨學科學習",
+        "結尾微笑致謝（Thank you for your time!）"
+      ],
+      "avoid": "切忌問 'Did I pass?' 或冷淡回答 'No questions'。",
+      "followUp": "（提示）若真的沒問題，可微笑說 'Thank you, teachers. I learned a lot from your sharing today, and I hope to see you in September!'"
+    }
+  ]
+}
