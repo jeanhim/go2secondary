@@ -9,68 +9,76 @@ import { emit } from '../core/events.js';
 
 const FALLBACK_DAILY_TEACHER_QA = [
   {
-    id: 'dtq-zh-01',
-    lang: 'zh',
+    id: 'dtq-fb-01',
+    type: 'general',
     category: '個人成長',
-    teacherRole: '中一班主任',
-    question: '請用大約一分鐘介紹自己，並且告訴我你小學六年裡最自豪的一件事。',
-    intent: '觀察學生的自信表達、組織條理及自我肯定能力。',
-    suggestedAnswer: '老師早晨，我叫陳一心，今年就讀小六。我的性格開朗而有耐性，平日喜歡閱讀科學故事和打羽毛球。小學六年裡，我最自豪的事是五年級加入學校合唱團後，從原本不敢上台到靠每天練習完成音樂會演出。這件事令我明白，只要肯踏出第一步並持續努力，自己一定可以突破緊張。',
-    keyPoints: [
-      '簡潔自我介紹：姓名、個性特質與 1 至 2 項真實興趣',
-      '選一件有「成長轉變」的經歷，而非只報獎項名稱',
-      '用一句話總結這件事令你學到什麼價值觀'
-    ],
-    avoid: '切忌只背誦長長一串比賽獎狀，卻沒有講出自己的感受和努力過程。',
-    followUp: '在練習期間有沒有試過想放棄？當時是誰鼓勵你堅持下去？'
+    teacherRole: { zh: '中一班主任', en: 'Form 1 Class Teacher' },
+    intent: {
+      zh: '觀察學生能否有條理地介紹自己，並展現自信。',
+      en: 'To see whether the student can introduce himself or herself clearly and confidently.'
+    },
+    zh: {
+      question: '請用大約一分鐘介紹一下你自己。',
+      suggestedAnswer: '老師早晨，我叫陳一心，今年小六。我性格開朗而有耐性，喜歡閱讀科學書和打羽毛球。五年級時我加入合唱團，起初很怕上台，但我每天練習，最後順利完成音樂會演出。這件事令我明白，只要肯踏出第一步並堅持努力，就可以克服困難。我希望升上中學後繼續挑戰自己。',
+      keyPoints: ['姓名、性格特質與 1 至 2 項真實興趣', '分享一件有成長轉變的經歷', '用一句話總結學到的價值觀及期望'],
+      avoid: '切忌只背誦一長串獎項，卻沒有講出感受和努力過程。',
+      followUp: '練習期間你有沒有想過放棄？誰鼓勵你堅持下去？'
+    },
+    en: {
+      question: 'Could you introduce yourself in about one minute?',
+      suggestedAnswer: 'Good morning. My name is Chan Yat Sum and I am in Primary Six. I am cheerful and patient, and I love reading science books and playing badminton. In Primary Five, I joined the school choir. At first I was scared of performing on stage, but I practised every day and finally sang in our concert. This taught me that if I take the first step and keep trying, I can overcome difficulties. I hope to keep challenging myself in secondary school.',
+      keyPoints: ['Your name, personality and one or two real interests', 'Share one experience that helped you grow', 'Sum up the lesson you learnt and your hopes in one sentence'],
+      avoid: 'Do not just list your awards without talking about your feelings and efforts.',
+      followUp: 'Did you ever want to give up during practice? Who encouraged you to keep going?'
+    }
   },
   {
-    id: 'dtq-zh-02',
-    lang: 'zh',
+    id: 'dtq-fb-02',
+    type: 'current-affairs',
+    category: '時事與科技',
+    teacherRole: { zh: '通識科老師', en: 'General Studies Teacher' },
+    intent: {
+      zh: '了解學生對科技時事的認識，以及能否提出平衡的看法。',
+      en: 'To find out how much the student knows about technology news and whether he or she can give a balanced view.'
+    },
+    zh: {
+      question: '現在很多同學會用人工智能（AI）幫忙做功課，你怎樣看？',
+      suggestedAnswer: '我認為 AI 是一個很有用的學習工具，但不可以代替自己思考。例如我做專題研習時，會用 AI 幫我找資料方向，然後再查書本和可靠網站核對內容。如果直接抄 AI 的答案，我們便學不到知識，資料也可能出錯。所以我會把 AI 當作「小助手」，自己負責思考和完成功課。',
+      keyPoints: ['先表明立場：AI 有用但要善用', '舉一個自己使用 AI 的具體例子', '指出風險並說明自己會怎樣負責任地使用'],
+      avoid: '切忌只說「AI 很好，可以幫我做晒功課」或一味全盤否定。',
+      followUp: '如果你發現同學用 AI 直接抄答案交功課，你會怎樣做？'
+    },
+    en: {
+      question: 'Nowadays many students use artificial intelligence (AI) to help with their homework. What do you think about this?',
+      suggestedAnswer: 'I think AI is a very useful learning tool, but it cannot replace our own thinking. For example, when I do a project, I use AI to find ideas for my research, and then I check the information in books and reliable websites. If we just copy answers from AI, we will not learn anything, and the information may also be wrong. So I treat AI as a "little helper", and I do the thinking and finish my homework myself.',
+      keyPoints: ['State your view first: AI is useful but must be used wisely', 'Give a real example of how you use AI', 'Point out the risks and explain how you use it responsibly'],
+      avoid: 'Do not just say "AI is great because it can do all my homework", and do not reject it completely.',
+      followUp: 'What would you do if you found a classmate copying answers from AI for homework?'
+    }
+  },
+  {
+    id: 'dtq-fb-03',
+    type: 'general',
     category: '選校動機',
-    teacherRole: '副校長',
-    question: '香港有很多優秀的中學，為什麼你會特別想報讀我們學校？',
-    intent: '確認學生對學校有真實了解，而非由家長代為報讀。',
-    suggestedAnswer: '老師您好，我之前和爸爸媽媽看過貴校的資訊日影片和網頁，特別欣賞學校重視全人發展和濃厚的英語學習氣氛。我知道貴校設有創科實驗室和英文戲劇學會，配合我喜歡動手探究和表達自己的興趣，所以我非常希望能成為貴校的一份子。',
-    keyPoints: [
-      '講出 1 至 2 個貴校真實特色（課程、學會、校風或價值觀）',
-      '把學校特色連結到自己的興趣、強項或學習目標',
-      '分享參觀開放日或瀏覽網頁時的真實感受'
-    ],
-    avoid: '切忌只答「因為離家近」、「因為名氣大」或「因為爸媽叫我報」。',
-    followUp: '如果成功入讀本校，你中一最想加入哪一個學會？為什麼？'
-  },
-  {
-    id: 'dtq-en-01',
-    lang: 'en',
-    category: '個人成長',
-    teacherRole: 'English Panel Teacher',
-    question: 'Could you tell me about a hobby you truly enjoy and what you have learned from it?',
-    intent: '評估英語口語流暢度，以及能否將興趣連結至個人品格成長。',
-    suggestedAnswer: 'My favourite hobby is playing the piano. I started learning four years ago, and I practise for about twenty minutes every day. At first, fast pieces felt really tricky, but breaking each song into small sections taught me patience and discipline. Playing music also helps me relax before exams.',
-    keyPoints: [
-      '清楚說出 1 項真實熱愛的興趣與練習習慣',
-      '分享一個學習過程中曾遇到的難關',
-      '連結至正向特質（耐性、自律、抗壓或減壓）'
-    ],
-    avoid: '切忌只背誦興趣清單，沒有任何細節或學習體會。',
-    followUp: 'If you could try a brand new hobby in Form 1, what would you choose?'
-  },
-  {
-    id: 'dtq-en-02',
-    lang: 'en',
-    category: '選校動機',
-    teacherRole: 'Vice Principal',
-    question: 'Why would you like to study in an English Medium of Instruction secondary school?',
-    intent: '了解學生對英中學習環境的動機，以及面對全英語授課的準備態度。',
-    suggestedAnswer: 'I would love to study in an EMI school because learning different subjects in English will build my confidence and open doors to the wider world. I know new words in Science or Geography may be challenging at first, so I am reading English storybooks every evening and keeping a vocabulary notebook.',
-    keyPoints: [
-      '道出正面動機：提升英語自信、擴闊國際視野',
-      '坦誠面對新科目生字的挑戰，展現真實思考',
-      '提出具體準備方法：每晚閱讀與建立生字簿'
-    ],
-    avoid: "切忌只答 'Because my parents told me' 或逞強說 'English is super easy for me'。",
-    followUp: 'Which subject do you think will be the most challenging to learn in English?'
+    teacherRole: { zh: '副校長', en: 'Vice Principal' },
+    intent: {
+      zh: '確認學生對學校有真實了解，而不是只由家長決定。',
+      en: 'To check that the student really knows about the school and did not apply only because of the parents.'
+    },
+    zh: {
+      question: '香港有很多好學校，為什麼你想報讀我們學校？',
+      suggestedAnswer: '我和爸爸媽媽參觀過貴校的開放日，我很欣賞學校重視全人發展，也有很濃厚的英語學習氣氛。我特別喜歡貴校的科學學會和英文話劇組，因為我喜歡動手做實驗，也想提升英語表達能力。我相信在貴校讀書，可以讓我學得更多，成長得更好。',
+      keyPoints: ['講出 1 至 2 個學校的真實特色', '把學校特色連結到自己的興趣和目標', '加入參觀開放日或瀏覽網頁的真實感受'],
+      avoid: '切忌只答「因為近屋企」、「因為出名」或「因為爸媽叫我報」。',
+      followUp: '如果你成功入讀，中一最想參加哪一個學會？為什麼？'
+    },
+    en: {
+      question: 'There are many good schools in Hong Kong. Why do you want to study at our school?',
+      suggestedAnswer: 'My parents and I visited your Open Day, and I really admire how your school values whole-person development and has a strong English learning environment. I especially like your Science Club and English Drama Club, because I enjoy doing experiments and I want to improve my English speaking skills. I believe studying at your school will help me learn more and grow better.',
+      keyPoints: ['Mention one or two real features of the school', 'Link these features to your own interests and goals', 'Add your real feelings from the Open Day or the school website'],
+      avoid: 'Do not just say "because it is near my home", "because it is famous" or "because my parents told me to".',
+      followUp: 'If you are admitted, which club would you like to join in Form 1, and why?'
+    }
   }
 ];
 
@@ -219,31 +227,59 @@ function computeDailyQaStreak(completedByDate, todayHK) {
   return streak;
 }
 
-function getActiveDailyPair(todayHK) {
-  const zhList = dailyQaItems.filter(q => q.lang === 'zh');
-  const enList = dailyQaItems.filter(q => q.lang === 'en');
-  const dayIndex = getDayIndexFromISO(todayHK);
-  const pair = [];
+const DAILY_QA_LANGS = ['zh', 'en'];
 
-  if (zhList.length > 0) {
-    const idx = (((dayIndex + dailyQaOffset) % zhList.length) + zhList.length) % zhList.length;
-    pair.push(zhList[idx]);
+function pickText(value, lang) {
+  if (value && typeof value === 'object') {
+    return String(value[lang] || value.zh || value.en || '').trim();
   }
-  if (enList.length > 0) {
-    const idx = (((dayIndex + dailyQaOffset) % enList.length) + enList.length) % enList.length;
-    pair.push(enList[idx]);
-  }
-  return pair;
+  return String(value || '').trim();
+}
+
+function normalizeLangBlock(block) {
+  if (!block || typeof block !== 'object') return null;
+  const question = String(block.question || '').trim();
+  const suggestedAnswer = String(block.suggestedAnswer || '').trim();
+  if (!question || !suggestedAnswer) return null;
+  return {
+    question,
+    suggestedAnswer,
+    keyPoints: Array.isArray(block.keyPoints) ? block.keyPoints.map(pt => String(pt || '').trim()).filter(Boolean) : [],
+    avoid: String(block.avoid || '').trim(),
+    followUp: String(block.followUp || '').trim()
+  };
+}
+
+function normalizeBilingualItem(raw) {
+  if (!raw || typeof raw !== 'object' || !raw.id) return null;
+  const zh = normalizeLangBlock(raw.zh);
+  const en = normalizeLangBlock(raw.en);
+  if (!zh || !en) return null;
+  return {
+    id: String(raw.id),
+    type: raw.type === 'current-affairs' ? 'current-affairs' : 'general',
+    category: String(raw.category || '').trim() || (raw.type === 'current-affairs' ? '時事與社會' : '入學高頻題'),
+    teacherRole: { zh: pickText(raw.teacherRole, 'zh') || '面試老師', en: pickText(raw.teacherRole, 'en') || 'Interviewer' },
+    intent: { zh: pickText(raw.intent, 'zh'), en: pickText(raw.intent, 'en') },
+    zh,
+    en
+  };
+}
+
+function getActiveDailyItem(todayHK) {
+  if (!dailyQaItems.length) return null;
+  const dayIndex = getDayIndexFromISO(todayHK);
+  const len = dailyQaItems.length;
+  const idx = (((dayIndex + dailyQaOffset) % len) + len) % len;
+  return dailyQaItems[idx];
 }
 
 export async function loadDailyTeacherQA() {
   try {
     const data = await fetchJsonSafe('./data/daily-teacher-qa.json');
     if (data && Array.isArray(data.questions) && data.questions.length > 0) {
-      const valid = data.questions.filter(
-        q => q && q.id && (q.lang === 'zh' || q.lang === 'en') && q.question && q.suggestedAnswer
-      );
-      if (valid.some(q => q.lang === 'zh') && valid.some(q => q.lang === 'en')) {
+      const valid = data.questions.map(normalizeBilingualItem).filter(Boolean);
+      if (valid.length > 0) {
         dailyQaItems = valid;
         return;
       }
@@ -253,6 +289,60 @@ export async function loadDailyTeacherQA() {
     console.info('Could not load daily-teacher-qa.json, using built-in fallback.', err);
     dailyQaItems = FALLBACK_DAILY_TEACHER_QA;
   }
+}
+
+function buildSpeakButton(key, label, ariaLabel, variant = 'btn-outline') {
+  return `
+    <button
+      type="button"
+      class="btn ${variant} btn-sm btn-daily-speak"
+      data-speak-key="${escapeHtml(key)}"
+      data-default-label="${escapeHtml(label)}"
+      aria-pressed="false"
+      aria-label="${escapeHtml(ariaLabel)}"
+      title="${escapeHtml(ariaLabel)}"
+    >${escapeHtml(label)}</button>`;
+}
+
+function buildQuestionColumn(q, lang) {
+  const block = q[lang];
+  const isEn = lang === 'en';
+  return `
+    <div class="daily-qa-lang-col daily-qa-lang-col--${lang}" lang="${isEn ? 'en-GB' : 'zh-HK'}">
+      <div class="daily-qa-lang-label">${isEn ? '🇬🇧 English' : '🇭🇰 中文／廣東話'}</div>
+      <div class="daily-qa-question-row">
+        <p class="daily-qa-question">${escapeHtml(block.question)}</p>
+        ${buildSpeakButton(`${q.id}:${lang}:q`, isEn ? '🔊 Listen' : '🔊 朗讀', isEn ? 'Read the question aloud in English' : '以廣東話朗讀中文提問')}
+      </div>
+      ${q.intent[lang] ? `
+      <div class="daily-qa-intent">
+        <span class="daily-qa-intent-label">${isEn ? '🎯 What the teacher looks for: ' : '🎯 考官考核重點：'}</span>
+        <span>${escapeHtml(q.intent[lang])}</span>
+      </div>` : ''}
+    </div>`;
+}
+
+function buildAnswerColumn(q, lang) {
+  const block = q[lang];
+  const isEn = lang === 'en';
+  const keyPointsHtml = block.keyPoints.map(pt => `<li>${escapeHtml(pt)}</li>`).join('');
+  return `
+    <div class="daily-qa-lang-col daily-qa-lang-col--${lang}" lang="${isEn ? 'en-GB' : 'zh-HK'}">
+      <div class="daily-qa-suggested">
+        <div class="daily-qa-suggested-head">
+          <span class="daily-qa-suggested-title">${isEn ? '⭐ Suggested answer' : '⭐ 建議應對回答'}</span>
+          ${buildSpeakButton(`${q.id}:${lang}:a`, isEn ? '🔊 Listen' : '🔊 朗讀', isEn ? 'Read the suggested answer aloud in English' : '以廣東話朗讀中文建議回答', 'btn-soft')}
+        </div>
+        <p class="daily-qa-suggested-text">${escapeHtml(block.suggestedAnswer)}</p>
+      </div>
+      ${keyPointsHtml ? `
+      <div class="daily-qa-framework">
+        <div class="daily-qa-subhead">${isEn ? '📋 3-step answer plan' : '📋 3 步答題思路'}</div>
+        <ul class="daily-qa-points">${keyPointsHtml}</ul>
+      </div>` : ''}
+      ${block.avoid ? `<p class="daily-qa-avoid">${isEn ? '⚠️ Avoid: ' : '⚠️ 切忌回答：'}${escapeHtml(block.avoid)}</p>` : ''}
+      ${block.followUp ? `<p class="daily-qa-followup">${isEn ? '🔁 Possible follow-up: ' : '🔁 老師常見追問：'}${escapeHtml(block.followUp)}</p>` : ''}
+    </div>`;
 }
 
 export function renderDailyTeacherQA() {
@@ -265,7 +355,7 @@ export function renderDailyTeacherQA() {
   const completedToday = Array.isArray(dailyQa.completedByDate[todayHK]) ? dailyQa.completedByDate[todayHK] : [];
   const todayDoneCount = completedToday.length;
   const streak = computeDailyQaStreak(dailyQa.completedByDate, todayHK);
-  const pair = getActiveDailyPair(todayHK);
+  const q = getActiveDailyItem(todayHK);
   const hasLoggedToday = dailyQa.loggedAchievementDates.includes(todayHK);
 
   const dateBadge = document.getElementById('daily-qa-date-badge');
@@ -277,18 +367,14 @@ export function renderDailyTeacherQA() {
 
   if (dateBadge) {
     dateBadge.textContent = dailyQaOffset === 0
-      ? `📅 ${todayHK} 今日精選`
-      : `🔀 額外練習組 #${dailyQaOffset}`;
+      ? `📅 ${todayHK} 每日一提`
+      : `🔀 額外練習題 #${dailyQaOffset}`;
   }
 
   if (progressBadge) {
-    if (todayDoneCount >= 2) {
-      progressBadge.textContent = todayDoneCount > 2
-        ? `✓ 今日已完成 ${todayDoneCount} 題`
-        : '✓ 今日雙語已完成';
-    } else {
-      progressBadge.textContent = `今日進度 ${todayDoneCount} / 2`;
-    }
+    progressBadge.textContent = todayDoneCount >= 1
+      ? (todayDoneCount > 1 ? `✓ 今日已完成 ${todayDoneCount} 題` : '✓ 今日一提已完成')
+      : '今日進度 0 / 1';
   }
 
   if (streakBadge) {
@@ -300,8 +386,7 @@ export function renderDailyTeacherQA() {
   }
 
   if (logWinBtn) {
-    const showLogBtn = todayDoneCount >= 2;
-    logWinBtn.classList.toggle('hidden', !showLogBtn);
+    logWinBtn.classList.toggle('hidden', todayDoneCount < 1);
     logWinBtn.disabled = hasLoggedToday;
     logWinBtn.textContent = hasLoggedToday
       ? '✓ 今日已記錄至成就牆'
@@ -309,175 +394,141 @@ export function renderDailyTeacherQA() {
   }
 
   if (footerNote) {
-    if (todayDoneCount >= 2 && hasLoggedToday) {
-      footerNote.textContent = '太棒了！今日雙語教師提問已完成並貼上成就牆，明天 00:00 自動換上新題目！';
-    } else if (todayDoneCount >= 2) {
-      footerNote.textContent = '做得好好！今日中英文雙語練習已完成，按右邊按鈕記錄到成就牆吧！';
+    if (todayDoneCount >= 1 && hasLoggedToday) {
+      footerNote.textContent = '太棒了！今日一提已完成並貼上成就牆，明天香港時間 00:00 自動換上新題目！';
+    } else if (todayDoneCount >= 1) {
+      footerNote.textContent = '做得好！今日中英雙語一提已完成，按右邊按鈕記錄到成就牆吧！';
     } else {
-      footerNote.textContent = '建議親子每日花 5 分鐘模擬問答，完成雙語 2 題即可記錄成就！';
+      footerNote.textContent = '建議親子每日花 5 分鐘：先聽題自己試答，再用中英文各講一次建議回答，完成即可記錄成就！';
     }
   }
 
   grid.innerHTML = '';
+  if (!q) {
+    syncDailySpeakButtonsUI();
+    return;
+  }
 
-  pair.forEach(q => {
-    const isDone = completedToday.includes(q.id);
-    const isExpanded = expandedDailyQaIds.has(q.id);
-    const qSpeakKey = `${q.id}:q`;
-    const aSpeakKey = `${q.id}:a`;
-    const langLabel = q.lang === 'en' ? 'English' : '中文／廣東話';
-    const keyPointsHtml = (Array.isArray(q.keyPoints) ? q.keyPoints : [])
-      .map(pt => `<li>${escapeHtml(pt)}</li>`)
-      .join('');
+  const isDone = completedToday.includes(q.id);
+  const isExpanded = expandedDailyQaIds.has(q.id);
+  const isNews = q.type === 'current-affairs';
 
-    const article = document.createElement('article');
-    article.className = `daily-qa-item${isDone ? ' is-done' : ''}`;
-    article.dataset.dailyQaId = q.id;
-    article.innerHTML = `
-      <div class="daily-qa-item-top">
-        <div class="daily-qa-badges">
-          <span class="badge badge-forest">${langLabel}</span>
-          <span class="badge badge-amber">${escapeHtml(q.category)}</span>
-          <span class="daily-qa-role-chip">👩‍🏫 ${escapeHtml(q.teacherRole)}</span>
-        </div>
-        <button
-          type="button"
-          class="btn btn-sm ${isDone ? 'btn-soft' : 'btn-outline'} btn-daily-qa-done"
-          aria-pressed="${isDone ? 'true' : 'false'}"
-        >${isDone ? '✓ 今日已練習' : '○ 標記今日已練習'}</button>
+  const article = document.createElement('article');
+  article.className = `daily-qa-item daily-qa-item--bilingual${isDone ? ' is-done' : ''}`;
+  article.dataset.dailyQaId = q.id;
+  article.dataset.dailyQaType = q.type;
+  article.innerHTML = `
+    <div class="daily-qa-item-top">
+      <div class="daily-qa-badges">
+        <span class="daily-qa-type-badge ${isNews ? 'daily-qa-type-badge--news' : 'daily-qa-type-badge--general'}">${isNews ? '📰 時事題 Current Affairs' : '🎯 入學高頻題 Classic Question'}</span>
+        <span class="badge badge-amber">${escapeHtml(q.category)}</span>
+        <span class="daily-qa-role-chip">👩‍🏫 ${escapeHtml(q.teacherRole.zh)} · ${escapeHtml(q.teacherRole.en)}</span>
       </div>
+      <button
+        type="button"
+        class="btn btn-sm ${isDone ? 'btn-soft' : 'btn-outline'} btn-daily-qa-done"
+        aria-pressed="${isDone ? 'true' : 'false'}"
+      >${isDone ? '✓ 今日已練習' : '○ 標記今日已練習'}</button>
+    </div>
 
-      <div class="daily-qa-question-row">
-        <p class="daily-qa-question">${escapeHtml(q.question)}</p>
-        <button
-          type="button"
-          class="btn btn-outline btn-sm btn-daily-speak"
-          data-speak-key="${escapeHtml(qSpeakKey)}"
-          data-default-label="🔊 老師發問"
-          aria-pressed="false"
-          aria-label="朗讀教師提問"
-          title="以選定語速朗讀教師提問"
-        >🔊 老師發問</button>
-      </div>
+    <div class="daily-qa-bilingual daily-qa-bilingual--questions">
+      ${DAILY_QA_LANGS.map(lang => buildQuestionColumn(q, lang)).join('')}
+    </div>
 
-      <div class="daily-qa-intent">
-        <span class="daily-qa-intent-label">🎯 考官考核重點：</span>
-        <span>${escapeHtml(q.intent)}</span>
-      </div>
+    <div class="daily-qa-actions">
+      <button
+        type="button"
+        class="btn btn-soft btn-sm btn-daily-qa-toggle"
+        aria-expanded="${isExpanded ? 'true' : 'false'}"
+      >${isExpanded ? '🙈 收合中英建議回答' : '💡 查看中英對照建議回答與攻略'}</button>
+      <button type="button" class="btn btn-outline btn-sm btn-daily-qa-practice" data-practice-lang="zh">🎙️ 用中文計時試答</button>
+      <button type="button" class="btn btn-outline btn-sm btn-daily-qa-practice" data-practice-lang="en">🎙️ Practise in English</button>
+    </div>
 
-      <div class="daily-qa-actions">
-        <button
-          type="button"
-          class="btn btn-soft btn-sm btn-daily-qa-toggle"
-          aria-expanded="${isExpanded ? 'true' : 'false'}"
-        >${isExpanded ? '🙈 收合建議應對回答' : '💡 查看建議應對回答與攻略'}</button>
-        <button
-          type="button"
-          class="btn btn-outline btn-sm btn-daily-qa-practice"
-        >🎙️ 帶此題去計時試答</button>
-      </div>
+    <div class="daily-qa-answer-panel daily-qa-bilingual daily-qa-bilingual--answers${isExpanded ? '' : ' hidden'}">
+      ${DAILY_QA_LANGS.map(lang => buildAnswerColumn(q, lang)).join('')}
+    </div>
+  `;
 
-      <div class="daily-qa-answer-panel${isExpanded ? '' : ' hidden'}">
-        <div class="daily-qa-suggested">
-          <div class="daily-qa-suggested-head">
-            <span class="daily-qa-suggested-title">⭐ 建議應對回答</span>
-            <button
-              type="button"
-              class="btn btn-soft btn-sm btn-daily-speak"
-              data-speak-key="${escapeHtml(aSpeakKey)}"
-              data-default-label="🔊 朗讀建議回答"
-              aria-pressed="false"
-              aria-label="朗讀建議應對回答"
-              title="以選定語速朗讀建議回答"
-            >🔊 朗讀建議回答</button>
-          </div>
-          <p class="daily-qa-suggested-text">${escapeHtml(q.suggestedAnswer)}</p>
-        </div>
-
-        <div class="daily-qa-framework">
-          <div class="daily-qa-subhead">📋 3 步答題思路</div>
-          <ul class="daily-qa-points">${keyPointsHtml}</ul>
-        </div>
-
-        <p class="daily-qa-avoid">⚠️ 切忌回答：${escapeHtml(q.avoid)}</p>
-        <p class="daily-qa-followup">🔁 老師常見追問：${escapeHtml(q.followUp)}</p>
-      </div>
-    `;
-
-    article.querySelector(`[data-speak-key="${qSpeakKey}"]`)?.addEventListener('click', () => {
-      toggleDailyQaSpeech(qSpeakKey, q.question, q.lang);
+  article.querySelectorAll('.btn-daily-speak').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const [, lang, part] = String(btn.dataset.speakKey).split(':');
+      const block = q[lang === 'en' ? 'en' : 'zh'];
+      toggleDailyQaSpeech(btn.dataset.speakKey, part === 'a' ? block.suggestedAnswer : block.question, lang);
     });
+  });
 
-    article.querySelector(`[data-speak-key="${aSpeakKey}"]`)?.addEventListener('click', () => {
-      toggleDailyQaSpeech(aSpeakKey, q.suggestedAnswer, q.lang);
-    });
+  const toggleBtn = article.querySelector('.btn-daily-qa-toggle');
+  const answerPanel = article.querySelector('.daily-qa-answer-panel');
+  toggleBtn?.addEventListener('click', () => {
+    const nowHidden = answerPanel.classList.toggle('hidden');
+    if (nowHidden) {
+      expandedDailyQaIds.delete(q.id);
+      if (activeDailySpeakKey && activeDailySpeakKey.endsWith(':a')) stopDailyQaSpeech();
+    } else {
+      expandedDailyQaIds.add(q.id);
+    }
+    toggleBtn.setAttribute('aria-expanded', nowHidden ? 'false' : 'true');
+    toggleBtn.textContent = nowHidden ? '💡 查看中英對照建議回答與攻略' : '🙈 收合中英建議回答';
+  });
 
-    const toggleBtn = article.querySelector('.btn-daily-qa-toggle');
-    const answerPanel = article.querySelector('.daily-qa-answer-panel');
-    toggleBtn?.addEventListener('click', () => {
-      const nowHidden = answerPanel.classList.toggle('hidden');
-      if (nowHidden) {
-        expandedDailyQaIds.delete(q.id);
-        if (activeDailySpeakKey === aSpeakKey) stopDailyQaSpeech();
-      } else {
-        expandedDailyQaIds.add(q.id);
-      }
-      toggleBtn.setAttribute('aria-expanded', nowHidden ? 'false' : 'true');
-      toggleBtn.textContent = nowHidden ? '💡 查看建議應對回答與攻略' : '🙈 收合建議應對回答';
-    });
+  article.querySelector('.btn-daily-qa-done')?.addEventListener('click', () => {
+    const curState = getState();
+    const curDailyQa = ensureDailyQaState(curState);
+    const curToday = getHKDateISO();
+    const list = Array.isArray(curDailyQa.completedByDate[curToday])
+      ? [...curDailyQa.completedByDate[curToday]]
+      : [];
+    const existingIdx = list.indexOf(q.id);
+    let justCompletedFirst = false;
 
-    article.querySelector('.btn-daily-qa-done')?.addEventListener('click', () => {
-      const curState = getState();
-      const curDailyQa = ensureDailyQaState(curState);
-      const curToday = getHKDateISO();
-      const list = Array.isArray(curDailyQa.completedByDate[curToday])
-        ? [...curDailyQa.completedByDate[curToday]]
-        : [];
-      const existingIdx = list.indexOf(q.id);
-      let justCompletedPair = false;
+    if (existingIdx >= 0) {
+      list.splice(existingIdx, 1);
+    } else {
+      list.push(q.id);
+      justCompletedFirst = list.length === 1;
+    }
 
-      if (existingIdx >= 0) {
-        list.splice(existingIdx, 1);
-      } else {
-        list.push(q.id);
-        justCompletedPair = list.length === 2;
-      }
+    if (list.length > 0) {
+      curDailyQa.completedByDate[curToday] = list;
+    } else {
+      delete curDailyQa.completedByDate[curToday];
+    }
+    pruneDailyQaRecords(curDailyQa, curToday);
+    saveState();
+    renderDailyTeacherQA();
 
-      if (list.length > 0) {
-        curDailyQa.completedByDate[curToday] = list;
-      } else {
-        delete curDailyQa.completedByDate[curToday];
-      }
-      pruneDailyQaRecords(curDailyQa, curToday);
-      saveState();
-      renderDailyTeacherQA();
+    if (justCompletedFirst) {
+      showToast('🎉 今日一提已完成，可以把成果貼上成就牆啦！');
+    } else if (existingIdx < 0) {
+      showToast('✓ 已標記這題練習完成！');
+    }
+  });
 
-      if (justCompletedPair) {
-        showToast('🎉 今日雙語教師提問已完成，可以把成果貼上成就牆啦！');
-      } else if (existingIdx < 0) {
-        showToast('✓ 已標記今日練習完成！');
-      }
-    });
-
-    article.querySelector('.btn-daily-qa-practice')?.addEventListener('click', () => {
+  article.querySelectorAll('.btn-daily-qa-practice').forEach(btn => {
+    btn.addEventListener('click', () => {
       stopDailyQaSpeech();
-      const tipText = q.avoid ? `${q.intent}｜避雷：${q.avoid}` : q.intent;
+      const lang = btn.dataset.practiceLang === 'en' ? 'en' : 'zh';
+      const block = q[lang];
+      const intent = q.intent[lang];
+      const tipText = block.avoid
+        ? `${intent}${lang === 'en' ? ' | Avoid: ' : '｜避雷：'}${block.avoid}`
+        : intent;
       switchTab('practice', {
         timerSeconds: 60,
         focusQuestion: {
-          id: q.id,
-          lang: q.lang,
+          id: `${q.id}-${lang}`,
+          lang,
           category: q.category,
-          question: q.question,
-          framework: Array.isArray(q.keyPoints) ? q.keyPoints : [],
+          question: block.question,
+          framework: block.keyPoints,
           tip: tipText
         }
       });
     });
-
-    grid.appendChild(article);
   });
 
+  grid.appendChild(article);
   syncDailySpeakButtonsUI();
 }
 
@@ -634,7 +685,7 @@ export function setupDashboard() {
     expandedDailyQaIds.clear();
     dailyQaOffset += 1;
     renderDailyTeacherQA();
-    showToast('🔀 已為你換上新一組雙語教師提問！');
+    showToast('🔀 已為你換上另一題中英對照練習題！');
   });
 
   document.getElementById('btn-daily-qa-reset-today')?.addEventListener('click', () => {
@@ -642,7 +693,7 @@ export function setupDashboard() {
     expandedDailyQaIds.clear();
     dailyQaOffset = 0;
     renderDailyTeacherQA();
-    showToast('📅 已回到今日精選教師提問！');
+    showToast('📅 已回到今日一提！');
   });
 
   document.getElementById('btn-daily-qa-log-win')?.addEventListener('click', () => {
@@ -650,12 +701,12 @@ export function setupDashboard() {
     const dailyQa = ensureDailyQaState(state);
     const todayHK = getHKDateISO();
     const doneToday = Array.isArray(dailyQa.completedByDate[todayHK]) ? dailyQa.completedByDate[todayHK] : [];
-    if (doneToday.length < 2) {
-      showToast('先完成今日雙語 2 題練習再記錄成就吧！');
+    if (doneToday.length < 1) {
+      showToast('先完成今日一提練習再記錄成就吧！');
       return;
     }
     if (dailyQa.loggedAchievementDates.includes(todayHK)) {
-      showToast('今日雙語練習已經記錄至成就牆啦！');
+      showToast('今日一提練習已經記錄至成就牆啦！');
       return;
     }
 
@@ -664,14 +715,14 @@ export function setupDashboard() {
       date: todayHK,
       tag: '克服緊張完成練習',
       stars: '⭐⭐⭐',
-      note: `完成首頁「每日中學教師提問」中英文雙語練習（${todayHK}）！`
+      note: `完成首頁「每日一提」中英對照面試練習（${todayHK}）！`
     });
     dailyQa.loggedAchievementDates.push(todayHK);
     pruneDailyQaRecords(dailyQa, todayHK);
     saveState();
     emit('achievements:changed');
     renderDailyTeacherQA();
-    showToast('🌟 已把今日雙語練習貼到「成就牆」啦！');
+    showToast('🌟 已把今日一提練習貼到「成就牆」啦！');
   });
 
   const editForm = document.getElementById('countdown-edit-form');

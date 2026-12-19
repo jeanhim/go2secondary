@@ -81,7 +81,7 @@ export const exampleTab = {
 | 頂層鍵值 | 負責方 | 說明 |
 |---|---|---|
 | `version`, `settings` (`pinEnabled`, `pin`, `childName`) | `coordinator` | 全站設定與家長鎖密碼 |
-| `dashboard` (`targetEvent`, `targetDate`, `milestones`, `checklist`, `dailyQa`) | `area-01-dashboard` | 倒數日程、里程碑、出發清單與每日教師提問練習紀錄 |
+| `dashboard` (`targetEvent`, `targetDate`, `milestones`, `checklist`, `dailyQa`) | `area-01-dashboard` | 倒數日程、里程碑、出發清單與「每日一提」中英對照教師提問練習紀錄 |
 | `practicedQuestionIds` | `area-02-skills` | 題庫已練習題目 ID 清單 |
 | `selfIntro` (`zh1`, `zh2`, `en1`, `en2`, `highlights`) | `area-03-profile` | 中英文 1／2 分鐘講稿與 3 項個人亮點 |
 | `schools` | `area-04-schools` | 目標中學清單與選讀筆記 |
