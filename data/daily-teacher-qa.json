@@ -1,0 +1,2106 @@
+{
+  "version": 2,
+  "rotation": "daily-hkt-bilingual",
+  "questions": [
+    {
+      "id": "dtq-001",
+      "type": "general",
+      "category": "個人成長",
+      "teacherRole": {
+        "zh": "校長",
+        "en": "Principal"
+      },
+      "intent": {
+        "zh": "考核學生能否在一分鐘內清晰、有條理地介紹自己。",
+        "en": "To assess whether the student can introduce himself or herself clearly and in an organised way within one minute."
+      },
+      "zh": {
+        "question": "請你用一分鐘介紹一下自己。",
+        "suggestedAnswer": "校長好！我叫陳小明，今年十二歲，就讀和平小學六年級。我是一個開朗和有責任感的人。我喜歡閱讀和打籃球，每天睡前都會看半小時書。在學校，我擔任班長，每天幫老師派發功課和提醒同學守秩序。去年我參加校際朗誦比賽，獲得優良獎，令我更有自信。我希望升上中學後，可以繼續發展興趣，並學會更多新知識。謝謝！",
+        "keyPoints": [
+          "先講姓名、年齡和就讀學校",
+          "用一至兩個具體例子說明性格和興趣",
+          "以對中學生活的期望作結"
+        ],
+        "avoid": "避免只是背誦一連串獎項而沒有個人例子。",
+        "followUp": "你剛才提到擔任班長，你遇過最困難的事情是甚麼？"
+      },
+      "en": {
+        "question": "Please introduce yourself in one minute.",
+        "suggestedAnswer": "Good morning, Principal! My name is Chan Siu-ming. I am twelve years old and I study in Primary Six at Peace Primary School. I am a cheerful and responsible person. I like reading and playing basketball, and I read for half an hour every night before bed. At school, I am the class monitor. Every day I help my teacher hand out homework and remind my classmates to keep order. Last year I joined the inter-school speech festival and won a Merit award, which made me more confident. I hope that in secondary school I can keep developing my interests and learn more new things. Thank you!",
+        "keyPoints": [
+          "Start with your name, age and school",
+          "Use one or two specific examples to show your personality and interests",
+          "End with your hopes for secondary school life"
+        ],
+        "avoid": "Avoid just reciting a long list of awards without any personal examples.",
+        "followUp": "You mentioned being the class monitor. What is the most difficult thing you have faced?"
+      }
+    },
+    {
+      "id": "dtq-002",
+      "type": "current-affairs",
+      "category": "時事與科技",
+      "teacherRole": {
+        "zh": "通識科老師",
+        "en": "Liberal Studies Teacher"
+      },
+      "intent": {
+        "zh": "考核學生對新科技的理解、學術誠信及獨立思考能力。",
+        "en": "To assess the student's understanding of new technology, academic honesty and independent thinking."
+      },
+      "zh": {
+        "question": "現在很多同學會用人工智能工具（例如聊天機械人）幫忙做功課，你怎樣看？",
+        "suggestedAnswer": "我認為人工智能工具是很好的學習幫手，但不可以代替自己思考。第一，它可以快速解釋難明的概念，例如我做常識專題時，曾請它用簡單的話解釋「溫室效應」。第二，如果直接抄它的答案，我們就學不到東西，而且它有時也會出錯。所以我會先自己完成功課，遇到不明白的地方才問它，再用課本或可靠的網站核對。我相信懂得善用科技，才是聰明的學生。",
+        "keyPoints": [
+          "肯定人工智能是學習輔助工具",
+          "指出抄襲及資料出錯的風險",
+          "說明自己先思考、後查證的做法"
+        ],
+        "avoid": "避免只說「人工智能很方便」而沒有提及誠信和查證。",
+        "followUp": "如果你發現同學用人工智能直接抄功課，你會怎樣做？"
+      },
+      "en": {
+        "question": "Nowadays, many students use AI tools, such as chatbots, to help with their homework. What do you think about this?",
+        "suggestedAnswer": "I think AI tools are great learning helpers, but they cannot replace our own thinking. First, they can explain difficult ideas quickly. For example, when I did a General Studies project, I asked one to explain the \"greenhouse effect\" in simple words. Second, if we just copy their answers, we will not learn anything, and they sometimes make mistakes too. So I finish my homework by myself first and only ask AI when I don't understand something. Then I check with my textbook or reliable websites. I believe a smart student knows how to use technology wisely.",
+        "keyPoints": [
+          "Recognise AI as a learning aid",
+          "Point out the risks of copying and wrong information",
+          "Explain your habit of thinking first and checking afterwards"
+        ],
+        "avoid": "Avoid only saying \"AI is convenient\" without mentioning honesty and fact-checking.",
+        "followUp": "What would you do if you found a classmate copying homework directly from AI?"
+      }
+    },
+    {
+      "id": "dtq-003",
+      "type": "general",
+      "category": "校園生活與領袖",
+      "teacherRole": {
+        "zh": "校長",
+        "en": "Principal"
+      },
+      "intent": {
+        "zh": "考官想了解學生是否具備帶領同學、承擔責任的能力。",
+        "en": "The interviewer wants to know whether the student can lead classmates and take responsibility."
+      },
+      "zh": {
+        "question": "你可以分享一次擔任領袖的經驗嗎？",
+        "suggestedAnswer": "我在五年級時擔任班長。有一次班際壁報比賽，同學們意見很多，進度很慢。我先請每位同學說出自己擅長的事，然後把工作分成畫圖、寫字和設計三組。每天小息我都會檢查進度，幫忙落後的組別。最後我們準時完成，還得到了二等獎。這次經驗讓我明白，好的領袖要懂得聆聽，也要公平分工。",
+        "keyPoints": [
+          "說明擔任的職位和具體事件",
+          "描述自己如何分工和解決問題",
+          "總結從中學到的領袖特質"
+        ],
+        "avoid": "不要只說自己做了班長，卻沒有具體例子。",
+        "followUp": "如果有同學不服從你的安排，你會怎樣做？"
+      },
+      "en": {
+        "question": "Can you share an experience of being a leader?",
+        "suggestedAnswer": "I was the class monitor in Primary 5. Once, we had an inter-class noticeboard competition, but classmates had many different ideas and progress was slow. First, I asked each classmate what they were good at. Then I divided the work into three groups: drawing, writing and design. Every day at recess, I checked our progress and helped the groups that were behind. In the end, we finished on time and even won second prize. This experience taught me that a good leader must listen and share work fairly.",
+        "keyPoints": [
+          "State your role and the specific event",
+          "Describe how you divided work and solved problems",
+          "Sum up the leadership qualities you learned"
+        ],
+        "avoid": "Do not just say you were a class monitor without giving a specific example.",
+        "followUp": "What would you do if a classmate refused to follow your arrangement?"
+      }
+    },
+    {
+      "id": "dtq-004",
+      "type": "general",
+      "category": "選校動機",
+      "teacherRole": {
+        "zh": "校長",
+        "en": "Principal"
+      },
+      "intent": {
+        "zh": "考核學生是否了解學校特色，以及選校理由是否真誠具體。",
+        "en": "To assess whether the student understands the school's features and whether the reasons for choosing it are sincere and specific."
+      },
+      "zh": {
+        "question": "你為甚麼選擇我們學校？",
+        "suggestedAnswer": "我選擇貴校有三個原因。第一，貴校重視全人發展，除了學業，還有很多課外活動，例如辯論隊和科學學會，我很想參加。第二，貴校有良好的英語環境，很多科目用英文教授，可以幫助我提升英語能力。第三，我在開放日參觀時，看見師兄師姐很有禮貌，老師也很親切，令我覺得這裏像一個大家庭。所以我很希望成為貴校的一分子。",
+        "keyPoints": [
+          "說出兩至三個具體的學校特色",
+          "把學校特色連繫到自己的興趣和目標",
+          "加入開放日或親身觀察的例子"
+        ],
+        "avoid": "避免只說「因為學校近我家」或「因為成績好」。",
+        "followUp": "如果你入讀我們學校，你最想參加哪一個學會？為甚麼？"
+      },
+      "en": {
+        "question": "Why did you choose our school?",
+        "suggestedAnswer": "I chose your school for three reasons. First, your school values whole-person development. Besides studies, there are many extra-curricular activities, such as the debate team and the Science Society, which I really want to join. Second, your school has a good English environment. Many subjects are taught in English, which can help me improve my English. Third, when I visited on Open Day, I saw that the senior students were very polite and the teachers were very friendly, which made me feel that this place is like a big family. So I really hope to become a member of your school.",
+        "keyPoints": [
+          "Name two or three specific features of the school",
+          "Link the school's features to your own interests and goals",
+          "Add an example from Open Day or your own observation"
+        ],
+        "avoid": "Avoid only saying 'because the school is near my home' or 'because it has good results'.",
+        "followUp": "If you study at our school, which society would you most like to join? Why?"
+      }
+    },
+    {
+      "id": "dtq-005",
+      "type": "current-affairs",
+      "category": "時事與科技",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "Form One Class Teacher"
+      },
+      "intent": {
+        "zh": "考核學生的自律能力及對使用電子產品的健康意識。",
+        "en": "To assess the student's self-discipline and awareness of healthy use of electronic devices."
+      },
+      "zh": {
+        "question": "很多小學生都有自己的智能手機，你認為小朋友應該怎樣使用手機？",
+        "suggestedAnswer": "我認為小朋友可以使用手機，但要懂得自律。手機能幫助我們和家人聯絡，也可以查資料和學習。不過，如果長時間看短片或玩遊戲，就會影響視力、睡眠和學業。我和爸爸媽媽訂了規則：平日完成功課後才可以用手機半小時，睡前一小時就把手機放在客廳充電。現在我多了時間看書和打羽毛球，精神也好了很多。我覺得應該是我們控制手機，而不是讓手機控制我們。",
+        "keyPoints": [
+          "平衡說出手機的好處與壞處",
+          "分享與家人訂立的使用規則",
+          "說明改變後的正面效果"
+        ],
+        "avoid": "避免說自己完全不用手機或沉迷手機，答案要真實而平衡。",
+        "followUp": "如果你的好朋友每晚都玩手機玩到很晚，你會怎樣勸他？"
+      },
+      "en": {
+        "question": "Many primary school students have their own smartphones. How do you think children should use them?",
+        "suggestedAnswer": "I think children can use smartphones, but they need self-discipline. Phones help us contact our families, and we can use them to look up information and learn. However, if we watch videos or play games for too long, it will affect our eyesight, sleep and schoolwork. My parents and I made some rules: on weekdays, I can only use my phone for half an hour after finishing my homework, and I leave it charging in the living room one hour before bed. Now I have more time to read and play badminton, and I feel much more energetic. I think we should control our phones, not let our phones control us.",
+        "keyPoints": [
+          "Give a balanced view of the pros and cons of phones",
+          "Share the rules you made with your family",
+          "Describe the positive results of the change"
+        ],
+        "avoid": "Avoid saying you never use a phone or that you are addicted to it; keep your answer honest and balanced.",
+        "followUp": "If your best friend played on his phone until very late every night, how would you persuade him to stop?"
+      }
+    },
+    {
+      "id": "dtq-006",
+      "type": "general",
+      "category": "校園生活與領袖",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "Form 1 Class Teacher"
+      },
+      "intent": {
+        "zh": "考官想觀察學生在合作中如何處理分歧和尊重他人。",
+        "en": "The interviewer wants to see how the student handles disagreements and respects others in teamwork."
+      },
+      "zh": {
+        "question": "請分享一次小組合作時與組員意見不合的經驗。",
+        "suggestedAnswer": "六年級常識科專題研習時，我想做關於塑膠污染的題目，但組員阿明想研究空氣污染。我們爭論了一會兒，後來我建議大家先冷靜，各自說出理由。我們發現兩個題目都和環保有關，於是決定研究「減少塑膠如何改善空氣質素」。結果大家都很投入，報告也得到老師稱讚。我學會了意見不同時，要先聆聽，再找出共同點。",
+        "keyPoints": [
+          "簡述分歧的原因",
+          "說明你如何冷靜溝通和妥協",
+          "帶出合作後的成果和反思"
+        ],
+        "avoid": "不要把責任全部推到組員身上。",
+        "followUp": "如果最後大家仍然無法達成共識，你會怎樣處理？"
+      },
+      "en": {
+        "question": "Please share an experience of disagreeing with a groupmate during teamwork.",
+        "suggestedAnswer": "During a General Studies project in Primary 6, I wanted to study plastic pollution, but my groupmate Ming wanted to study air pollution. We argued for a while. Then I suggested that we calm down and each explain our reasons. We found that both topics were about protecting the environment, so we decided to study how using less plastic can improve air quality. In the end, everyone worked hard, and our teacher praised our report. I learned that when we disagree, we should listen first and then find common ground.",
+        "keyPoints": [
+          "Briefly explain the cause of the disagreement",
+          "Explain how you communicated calmly and compromised",
+          "Show the result of teamwork and your reflection"
+        ],
+        "avoid": "Do not put all the blame on your groupmates.",
+        "followUp": "If everyone still could not agree in the end, how would you handle it?"
+      }
+    },
+    {
+      "id": "dtq-007",
+      "type": "general",
+      "category": "個人成長",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "S1 Class Teacher"
+      },
+      "intent": {
+        "zh": "考核學生能否認識自己的優點並用事例證明。",
+        "en": "To assess whether the student knows his or her strengths and can prove them with examples."
+      },
+      "zh": {
+        "question": "你覺得自己有甚麼優點？",
+        "suggestedAnswer": "我覺得我最大的優點是有耐性。我的表弟今年讀一年級，他做數學功課時常常不明白，我會一步一步慢慢教他，用糖果幫他學加減數。雖然有時要解釋很多次，但我不會發脾氣。後來他測驗取得九十分，還開心地多謝我。另外，我也很有責任感，答應別人的事一定會做到。我相信這些優點可以幫助我在中學與同學好好合作。",
+        "keyPoints": [
+          "選一至兩個優點，不要太多",
+          "每個優點配一個具體事例",
+          "說明優點對中學生活有甚麼幫助"
+        ],
+        "avoid": "避免說「我甚麼都好」，顯得驕傲而不真實。",
+        "followUp": "你的同學會怎樣形容你？"
+      },
+      "en": {
+        "question": "What do you think your strengths are?",
+        "suggestedAnswer": "I think my biggest strength is that I am patient. My younger cousin is in Primary One this year. He often doesn't understand his maths homework, so I teach him slowly, step by step, and use sweets to help him learn addition and subtraction. Although sometimes I have to explain many times, I don't lose my temper. Later he got ninety marks in a test and happily thanked me. Also, I am very responsible. I always do what I promise others. I believe these strengths can help me work well with my classmates in secondary school.",
+        "keyPoints": [
+          "Choose one or two strengths, not too many",
+          "Give a specific example for each strength",
+          "Explain how the strengths will help in secondary school life"
+        ],
+        "avoid": "Avoid saying 'I am good at everything', which sounds proud and unrealistic.",
+        "followUp": "How would your classmates describe you?"
+      }
+    },
+    {
+      "id": "dtq-008",
+      "type": "current-affairs",
+      "category": "時事與環保",
+      "teacherRole": {
+        "zh": "副校長",
+        "en": "Vice Principal"
+      },
+      "intent": {
+        "zh": "考核學生對減廢政策的認識及實踐環保的行動力。",
+        "en": "To assess the student's knowledge of waste reduction policies and how they act in an environmentally friendly way."
+      },
+      "zh": {
+        "question": "香港一直討論都市固體廢物收費，鼓勵市民減少垃圾。你認為怎樣才能做好減廢和回收？",
+        "suggestedAnswer": "我認為減廢最重要是由源頭做起，收費只是提醒大家的一種方法，真正的改變要靠每個人的習慣。在家裏，我負責把紙張、膠樽和鋁罐洗乾淨，再分類放進回收箱。我們出門也會帶環保袋和水樽，減少即棄物品。在學校，我參加了環保大使，提醒同學把午餐盒清洗後才回收。如果每個家庭都養成分類回收的習慣，堆填區的壓力就會減輕，香港也會更清潔。",
+        "keyPoints": [
+          "強調源頭減廢比收費更重要",
+          "舉出家中分類回收的例子",
+          "分享在學校推動環保的經驗"
+        ],
+        "avoid": "避免只批評政策，而沒有說出自己可以做甚麼。",
+        "followUp": "你認為怎樣才能鼓勵不愛回收的人一起參與？"
+      },
+      "en": {
+        "question": "Hong Kong has been discussing municipal solid waste charging to encourage people to produce less rubbish. How do you think we can do a good job in reducing waste and recycling?",
+        "suggestedAnswer": "I think the most important thing is to reduce waste at the source. Charging is just one way to remind everyone, and real change depends on everyone's habits. At home, I am responsible for washing paper, plastic bottles and aluminium cans, and putting them into the right recycling bins. We also bring reusable bags and water bottles when we go out, so we use fewer disposable items. At school, I joined the Green Ambassadors, and I remind my classmates to clean their lunch boxes before recycling them. If every family gets into the habit of sorting their recycling, there will be less pressure on our landfills, and Hong Kong will be cleaner.",
+        "keyPoints": [
+          "Stress that reducing waste at the source matters more than charging",
+          "Give examples of sorting recycling at home",
+          "Share your experience of promoting green habits at school"
+        ],
+        "avoid": "Avoid only criticising the policy without saying what you can do yourself.",
+        "followUp": "How do you think we can encourage people who don't like recycling to take part?"
+      }
+    },
+    {
+      "id": "dtq-009",
+      "type": "general",
+      "category": "校園生活與領袖",
+      "teacherRole": {
+        "zh": "課外活動主任",
+        "en": "Extra-curricular Activities Master"
+      },
+      "intent": {
+        "zh": "考官想了解學生對學校的認識及參與校園生活的積極性。",
+        "en": "The interviewer wants to know how much the student knows about the school and how eager they are to join school life."
+      },
+      "zh": {
+        "question": "升上中一後，你會參加哪一個學會？為甚麼？",
+        "suggestedAnswer": "我會參加貴校的科學學會。我在學校網頁看到，科學學會每年都會參加機械人比賽，我覺得很有挑戰性。我在小學時參加過編程班，學會了用簡單的程式控制小車，所以很想進一步學習。另外，加入學會可以認識興趣相同的師兄師姐和同學，大家可以一起研究、互相學習。我希望將來也能代表學校參加比賽。",
+        "keyPoints": [
+          "說出貴校實際有的學會名稱",
+          "連結自己過去的興趣或經驗",
+          "說明希望學到甚麼和貢獻甚麼"
+        ],
+        "avoid": "不要說出學校沒有的學會，顯示你沒有做資料搜集。",
+        "followUp": "如果這個學會名額已滿，你會選擇哪一個？"
+      },
+      "en": {
+        "question": "Which club will you join in Form 1? Why?",
+        "suggestedAnswer": "I will join your school's Science Club. I saw on the school website that the Science Club joins a robotics competition every year, and I think it is very challenging. In primary school, I took a coding class and learnt to control a small car with simple programs, so I really want to learn more. Also, by joining the club, I can meet senior students and classmates with the same interests, and we can do research and learn from each other. I hope I can represent the school in competitions one day.",
+        "keyPoints": [
+          "Name a club that the school really has",
+          "Link it to your past interests or experience",
+          "Explain what you hope to learn and contribute"
+        ],
+        "avoid": "Do not name a club the school does not have, as it shows you have not done your research.",
+        "followUp": "If this club is full, which one would you choose instead?"
+      }
+    },
+    {
+      "id": "dtq-010",
+      "type": "general",
+      "category": "個人成長",
+      "teacherRole": {
+        "zh": "學生輔導老師",
+        "en": "Student Guidance Teacher"
+      },
+      "intent": {
+        "zh": "考核學生能否誠實面對缺點並主動改善。",
+        "en": "To assess whether the student can honestly face his or her weakness and take action to improve."
+      },
+      "zh": {
+        "question": "你有甚麼缺點？你怎樣改善？",
+        "suggestedAnswer": "我的缺點是做事有時太急，容易粗心大意。例如以前做數學測驗，我常常因為看錯題目而失分。後來我想了一個方法，就是做完每一題都用鉛筆圈出重要字眼，交卷前再檢查一次。媽媽也提醒我每天做功課時慢下來。經過一個學期的練習，我的粗心錯誤少了很多，成績也進步了。我明白改善缺點需要時間，我會繼續努力。",
+        "keyPoints": [
+          "誠實說出一個真實但不嚴重的缺點",
+          "說明具體的改善方法",
+          "講出改善後的成果和決心"
+        ],
+        "avoid": "避免說「我沒有缺點」或把優點包裝成缺點。",
+        "followUp": "除了粗心，你還想改善哪一方面？"
+      },
+      "en": {
+        "question": "What is your weakness? How do you improve it?",
+        "suggestedAnswer": "My weakness is that I sometimes do things too quickly, so I can be careless. For example, in maths tests I used to lose marks because I misread the questions. Later I thought of a method: after finishing each question, I circle the important words with a pencil and check again before handing in my paper. My mum also reminds me to slow down when I do my homework every day. After a term of practice, I make far fewer careless mistakes and my results have improved. I understand that improving a weakness takes time, and I will keep working hard.",
+        "keyPoints": [
+          "Honestly name a real but not serious weakness",
+          "Explain your specific method for improving",
+          "Talk about the results and your determination"
+        ],
+        "avoid": "Avoid saying 'I have no weaknesses' or disguising a strength as a weakness.",
+        "followUp": "Apart from carelessness, what else would you like to improve?"
+      }
+    },
+    {
+      "id": "dtq-011",
+      "type": "current-affairs",
+      "category": "時事與環保",
+      "teacherRole": {
+        "zh": "通識科老師",
+        "en": "Liberal Studies Teacher"
+      },
+      "intent": {
+        "zh": "考核學生對氣候變化的基本認識及能否把知識轉化為行動。",
+        "en": "To assess the student's basic understanding of climate change and whether they can turn knowledge into action."
+      },
+      "zh": {
+        "question": "近年香港經常出現暴雨、酷熱天氣和強颱風。你認為極端天氣和氣候變化有甚麼關係？我們可以做甚麼？",
+        "suggestedAnswer": "我從新聞和常識課知道，全球暖化令天氣變得更極端，例如暴雨來得更突然，夏天也更炎熱。這不但影響我們上學和出行，也令長者和戶外工作的人更容易中暑。作為學生，我可以從生活小事減少碳排放，例如離開房間時關燈，把冷氣調到攝氏二十五度，多乘搭公共交通工具。我也會留意天文台的警告，提醒家人做好準備。我相信只要人人出一分力，就可以減慢氣候變化。",
+        "keyPoints": [
+          "說明全球暖化與極端天氣的關係",
+          "指出對弱勢社群的影響",
+          "列舉減少碳排放的個人行動"
+        ],
+        "avoid": "避免引用不確定的數字或說得過於悲觀。",
+        "followUp": "你認為學校可以怎樣幫助同學應對酷熱天氣？"
+      },
+      "en": {
+        "question": "In recent years, Hong Kong has often had rainstorms, very hot weather and strong typhoons. What do you think is the link between extreme weather and climate change? What can we do?",
+        "suggestedAnswer": "From the news and my General Studies lessons, I know that global warming is making the weather more extreme. For example, rainstorms come more suddenly and summers are hotter. This not only affects how we go to school and travel, but also makes the elderly and outdoor workers more likely to get heatstroke. As a student, I can reduce carbon emissions through small things in daily life. For example, I switch off the lights when I leave a room, set the air conditioner to 25 degrees Celsius and take public transport more often. I also pay attention to the Observatory's warnings and remind my family to get ready. I believe that if everyone does their part, we can slow down climate change.",
+        "keyPoints": [
+          "Explain the link between global warming and extreme weather",
+          "Point out the impact on vulnerable groups",
+          "List personal actions to reduce carbon emissions"
+        ],
+        "avoid": "Avoid quoting uncertain numbers or sounding too pessimistic.",
+        "followUp": "How do you think schools can help students cope with very hot weather?"
+      }
+    },
+    {
+      "id": "dtq-012",
+      "type": "general",
+      "category": "校園生活與領袖",
+      "teacherRole": {
+        "zh": "課外活動主任",
+        "en": "Extra-curricular Activities Master"
+      },
+      "intent": {
+        "zh": "考官想了解學生的興趣、毅力及從活動中得到的成長。",
+        "en": "The interviewer wants to understand the student's interests, perseverance and growth from activities."
+      },
+      "zh": {
+        "question": "你平時有參加甚麼課外活動？",
+        "suggestedAnswer": "我參加了學校的游泳隊，已經練習了三年。每星期我要練習兩次，有時天氣很冷，我也會堅持出席。剛開始時我游得很慢，在比賽中常常排最後。後來我請教教練，每次練習都專心改善踢腿動作。去年我在校際比賽中進入了決賽。游泳讓我學會堅持，也讓我明白進步需要時間和努力。",
+        "keyPoints": [
+          "說明活動名稱及參與時間",
+          "分享一個遇到困難和克服的例子",
+          "指出活動帶給你的成長"
+        ],
+        "avoid": "不要只列出一大堆活動而沒有深入介紹任何一項。",
+        "followUp": "你怎樣平衡課外活動和學業？"
+      },
+      "en": {
+        "question": "What extra-curricular activities do you usually do?",
+        "suggestedAnswer": "I am in the school swimming team, and I have been training for three years. I have to practise twice a week. Sometimes the weather is very cold, but I still keep going. At first, I swam very slowly and often came last in races. Later, I asked my coach for advice and focused on improving my kicking in every practice. Last year, I reached the final in the inter-school competition. Swimming has taught me to persevere, and it has shown me that improvement takes time and effort.",
+        "keyPoints": [
+          "State the activity and how long you have done it",
+          "Share an example of a difficulty and how you overcame it",
+          "Point out how the activity helped you grow"
+        ],
+        "avoid": "Do not just list many activities without explaining any of them in depth.",
+        "followUp": "How do you balance extra-curricular activities and schoolwork?"
+      }
+    },
+    {
+      "id": "dtq-013",
+      "type": "general",
+      "category": "個人成長",
+      "teacherRole": {
+        "zh": "副校長",
+        "en": "Vice-Principal"
+      },
+      "intent": {
+        "zh": "考核學生能否描述努力過程，而非只講結果。",
+        "en": "To assess whether the student can describe the effort involved, not just the result."
+      },
+      "zh": {
+        "question": "你最引以為傲的成就是甚麼？",
+        "suggestedAnswer": "我最引以為傲的成就是在學校的游泳比賽中完成五十米自由泳。三年級時我很怕水，連頭也不敢放進水裏。後來我參加游泳班，每星期練習兩次，就算冬天很冷也沒有放棄。教練教我慢慢呼吸，我一點一點進步。去年水運會，我雖然只得第四名，但能夠游完全程，我覺得非常驕傲。這件事讓我明白只要堅持，就可以克服恐懼。",
+        "keyPoints": [
+          "選一件有個人意義的事，不一定是冠軍",
+          "詳細描述過程中的困難和努力",
+          "總結從中學到的道理"
+        ],
+        "avoid": "避免只說獎項名稱，沒有交代過程和感受。",
+        "followUp": "在練習期間，誰給你最大的支持？"
+      },
+      "en": {
+        "question": "What is the achievement you are most proud of?",
+        "suggestedAnswer": "The achievement I am most proud of is finishing the 50-metre freestyle in my school swimming gala. In Primary Three I was very afraid of water. I didn't even dare to put my head in it. Later I joined a swimming class and practised twice a week. Even when it was very cold in winter, I didn't give up. My coach taught me to breathe slowly, and I improved little by little. At last year's swimming gala, although I only came fourth, I was very proud that I could swim the whole distance. This taught me that if I keep going, I can overcome my fears.",
+        "keyPoints": [
+          "Choose something meaningful to you; it doesn't have to be first place",
+          "Describe the difficulties and effort in detail",
+          "Sum up the lesson you learnt"
+        ],
+        "avoid": "Avoid only naming the award without explaining the process and your feelings.",
+        "followUp": "Who gave you the most support during your practice?"
+      }
+    },
+    {
+      "id": "dtq-014",
+      "type": "current-affairs",
+      "category": "時事與社會",
+      "teacherRole": {
+        "zh": "校長",
+        "en": "Principal"
+      },
+      "intent": {
+        "zh": "考核學生的同理心、家庭觀念及對社會人口變化的認識。",
+        "en": "To assess the student's empathy, family values and awareness of population changes in society."
+      },
+      "zh": {
+        "question": "香港人口正在老化，長者越來越多。你認為年輕人可以怎樣關心長者？",
+        "suggestedAnswer": "我認為關心長者不一定要做大事，從身邊的家人開始就可以了。我的婆婆獨居，所以我每星期都會打電話給她，週末也會陪她飲茶和散步。我還教她用手機視像通話，讓她隨時見到我們。在學校，我參加過探訪長者中心的活動，和公公婆婆一起做手工、唱歌。他們很開心，我也學會了耐心和聆聽。長者為社會付出了很多，我們應該尊重和陪伴他們。",
+        "keyPoints": [
+          "從家人開始關心長者",
+          "分享教長者使用科技的經驗",
+          "提及探訪活動的得着"
+        ],
+        "avoid": "避免把長者形容為社會的負擔。",
+        "followUp": "你認為社會可以為長者提供甚麼設施或服務？"
+      },
+      "en": {
+        "question": "Hong Kong's population is ageing, and there are more and more elderly people. How do you think young people can care for the elderly?",
+        "suggestedAnswer": "I think caring for the elderly does not have to be something big. We can start with our own family. My grandma lives alone, so I call her every week, and at weekends I go to yum cha and take walks with her. I also taught her how to make video calls on her phone, so she can see us at any time. At school, I joined a visit to an elderly centre, where we did handicrafts and sang songs with the grandpas and grandmas. They were very happy, and I learnt to be patient and to listen. The elderly have given a lot to society, so we should respect them and spend time with them.",
+        "keyPoints": [
+          "Start by caring for elderly family members",
+          "Share your experience of teaching the elderly to use technology",
+          "Mention what you gained from visiting activities"
+        ],
+        "avoid": "Avoid describing the elderly as a burden on society.",
+        "followUp": "What facilities or services do you think society can provide for the elderly?"
+      }
+    },
+    {
+      "id": "dtq-015",
+      "type": "general",
+      "category": "志向與學習",
+      "teacherRole": {
+        "zh": "英文科老師",
+        "en": "English Teacher"
+      },
+      "intent": {
+        "zh": "考官想評估學生面對英語授課的準備和學習方法。",
+        "en": "The interviewer wants to assess the student's readiness and learning methods for English-medium teaching."
+      },
+      "zh": {
+        "question": "貴校部分科目以英語授課，你會怎樣適應？",
+        "suggestedAnswer": "我知道中一的數學和科學會用英語教授，我已經開始做準備。首先，我每天會閱讀英文圖書十五分鐘，並把新生字寫在生字簿裏。其次，我會在暑假預習一些常見的科學詞彙，例如 experiment 和 temperature。上課時如果聽不明白，我會主動問老師或同學。我相信只要多接觸、多練習，很快便能適應。",
+        "keyPoints": [
+          "表示了解並接受英語授課",
+          "提出具體的準備方法",
+          "展示積極求助的態度"
+        ],
+        "avoid": "不要說自己英文不好、很擔心，而沒有提出解決方法。",
+        "followUp": "你可以用英文說出一個你知道的科學詞彙並解釋它嗎？"
+      },
+      "en": {
+        "question": "Some subjects in our school are taught in English. How will you adapt?",
+        "suggestedAnswer": "I know that Mathematics and Science in Form 1 are taught in English, and I have already started preparing. First, I read English books for fifteen minutes every day and write new words in my vocabulary book. Second, I will preview some common science words during the summer holidays, such as 'experiment' and 'temperature'. If I do not understand something in class, I will ask my teacher or classmates. I believe that with more exposure and practice, I can adapt quickly.",
+        "keyPoints": [
+          "Show you understand and accept English-medium teaching",
+          "Give specific preparation methods",
+          "Show a positive attitude towards asking for help"
+        ],
+        "avoid": "Do not say your English is poor and you are worried without suggesting solutions.",
+        "followUp": "Can you say one science word you know in English and explain it?"
+      }
+    },
+    {
+      "id": "dtq-016",
+      "type": "general",
+      "category": "個人成長",
+      "teacherRole": {
+        "zh": "學生輔導老師",
+        "en": "Student Guidance Teacher"
+      },
+      "intent": {
+        "zh": "考核學生面對挫折的態度和反思能力。",
+        "en": "To assess the student's attitude towards setbacks and ability to reflect."
+      },
+      "zh": {
+        "question": "講一次你失敗的經驗，你從中學到甚麼？",
+        "suggestedAnswer": "五年級時，我參加學校的中文說故事比賽，但在初賽就被淘汰了。當時我很失落，因為我以為自己準備得很好。後來老師告訴我，我說得太快，也沒有眼神接觸。於是我每天對着鏡子練習，又請爸爸媽媽做觀眾給我意見。六年級時我再參加，終於進入決賽。我學會了失敗並不可怕，最重要是找出問題，然後勇敢再試。",
+        "keyPoints": [
+          "坦白描述失敗的經過和感受",
+          "說出失敗的原因及改善行動",
+          "強調學到的道理和成長"
+        ],
+        "avoid": "避免把失敗全部歸咎於別人或運氣。",
+        "followUp": "如果將來再遇到失敗，你會怎樣鼓勵自己？"
+      },
+      "en": {
+        "question": "Tell me about a time you failed. What did you learn from it?",
+        "suggestedAnswer": "In Primary Five, I joined my school's Chinese storytelling competition, but I was knocked out in the first round. I felt very disappointed because I thought I had prepared well. Later my teacher told me that I spoke too fast and didn't make eye contact. So I practised in front of a mirror every day and asked my parents to be my audience and give me advice. In Primary Six I joined again and finally reached the final. I learnt that failure is not scary. The most important thing is to find out the problem and then bravely try again.",
+        "keyPoints": [
+          "Honestly describe what happened and how you felt",
+          "Explain the reasons for failing and what you did to improve",
+          "Highlight the lesson and how you grew"
+        ],
+        "avoid": "Avoid blaming other people or bad luck for the failure.",
+        "followUp": "If you fail again in the future, how will you encourage yourself?"
+      }
+    },
+    {
+      "id": "dtq-017",
+      "type": "current-affairs",
+      "category": "時事與社會",
+      "teacherRole": {
+        "zh": "副校長",
+        "en": "Vice Principal"
+      },
+      "intent": {
+        "zh": "考核學生對國家及區域發展的認識和擴闊視野的意願。",
+        "en": "To assess the student's knowledge of national and regional development and their willingness to broaden their horizons."
+      },
+      "zh": {
+        "question": "你對粵港澳大灣區有甚麼認識？你認為它為香港年輕人帶來甚麼機會？",
+        "suggestedAnswer": "我知道大灣區包括香港、澳門和廣東省九個城市，交通越來越方便，例如有高鐵和港珠澳大橋。我認為它為年輕人帶來很多機會，例如可以到不同城市交流和升學，將來也有更多工作選擇。去年暑假，我和家人乘高鐵去深圳參觀科學館，看到很多新科技，令我大開眼界。我希望升中後可以多參加交流團，學好普通話，認識不同城市的文化，擴闊自己的視野。",
+        "keyPoints": [
+          "說出大灣區的基本組成",
+          "指出交流、升學及就業的機會",
+          "分享親身經歷及未來計劃"
+        ],
+        "avoid": "避免背誦大量數據或空泛口號，應加入個人經歷。",
+        "followUp": "如果參加大灣區交流團，你最想參觀甚麼地方？為甚麼？"
+      },
+      "en": {
+        "question": "What do you know about the Guangdong-Hong Kong-Macao Greater Bay Area? What opportunities do you think it brings to young people in Hong Kong?",
+        "suggestedAnswer": "I know that the Greater Bay Area includes Hong Kong, Macao and nine cities in Guangdong Province. Transport is getting more and more convenient, for example, there are the high-speed rail and the Hong Kong-Zhuhai-Macao Bridge. I think it brings many opportunities to young people. For example, we can join exchanges and study in different cities, and we may have more job choices in the future. Last summer, my family and I took the high-speed train to Shenzhen to visit a science museum. I saw lots of new technology, and it really opened my eyes. In secondary school, I hope to join more exchange tours, improve my Putonghua and learn about the cultures of different cities to broaden my horizons.",
+        "keyPoints": [
+          "State what the Greater Bay Area is made up of",
+          "Point out opportunities for exchanges, study and work",
+          "Share your own experience and future plans"
+        ],
+        "avoid": "Avoid reciting lots of figures or empty slogans; include your own experience.",
+        "followUp": "If you joined a Greater Bay Area exchange tour, where would you most like to visit and why?"
+      }
+    },
+    {
+      "id": "dtq-018",
+      "type": "general",
+      "category": "志向與學習",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "Form 1 Class Teacher"
+      },
+      "intent": {
+        "zh": "考官想了解學生的情緒管理能力和抗逆力。",
+        "en": "The interviewer wants to understand the student's emotional management and resilience."
+      },
+      "zh": {
+        "question": "考試前你感到壓力時，會怎樣處理？",
+        "suggestedAnswer": "考試前我有時會很緊張，甚至睡不好。我的方法是先制定溫習時間表，把每科分成小部分，每完成一部分就打一個剔，這樣我會覺得安心。溫習累了，我會到樓下跑步或彈一會兒琴，讓自己放鬆。如果仍然很擔心，我會和媽媽傾訴。我發現有計劃地溫習和適當休息，可以大大減輕壓力。",
+        "keyPoints": [
+          "坦白承認會有壓力",
+          "說出具體的減壓方法",
+          "表達懂得尋求支持"
+        ],
+        "avoid": "不要說自己從來沒有壓力，這樣顯得不真誠。",
+        "followUp": "中學功課更多，你打算怎樣安排時間？"
+      },
+      "en": {
+        "question": "How do you handle stress before exams?",
+        "suggestedAnswer": "Before exams, I sometimes feel very nervous and cannot even sleep well. My method is to make a revision timetable first. I divide each subject into small parts and tick each part when I finish it, which makes me feel calm. When I am tired of revising, I go jogging downstairs or play the piano for a while to relax. If I am still worried, I talk to my mum. I have found that planned revision and proper rest can greatly reduce stress.",
+        "keyPoints": [
+          "Honestly admit that you feel stress",
+          "Give specific ways to relieve stress",
+          "Show that you know how to seek support"
+        ],
+        "avoid": "Do not say you never feel stressed, as this sounds insincere.",
+        "followUp": "Secondary school has more homework. How do you plan to manage your time?"
+      }
+    },
+    {
+      "id": "dtq-019",
+      "type": "general",
+      "category": "學科與閱讀",
+      "teacherRole": {
+        "zh": "中文科老師",
+        "en": "Chinese Language Teacher"
+      },
+      "intent": {
+        "zh": "考核學生的閱讀習慣，以及能否表達書本對自己的啟發。",
+        "en": "To assess the student's reading habits and whether he or she can explain what a book has taught him or her."
+      },
+      "zh": {
+        "question": "你最喜歡的書是哪一本？為甚麼？",
+        "suggestedAnswer": "我最喜歡的書是《夏洛的網》。故事講述一隻小豬韋伯快要被宰殺，他的好朋友蜘蛛夏洛在網上織字，令大家覺得韋伯很特別，最後救了他。我喜歡這本書，因為它讓我明白真正的友誼是無私地幫助朋友。夏洛最後離開了，我讀到那裏時忍不住哭了。看完這本書後，我更懂得珍惜身邊的朋友，也會主動幫助有需要的同學。",
+        "keyPoints": [
+          "簡單介紹書名和故事內容",
+          "說出最深刻的情節或人物",
+          "講出書本對自己的啟發和改變"
+        ],
+        "avoid": "避免只複述故事，而沒有個人感受。",
+        "followUp": "如果你是夏洛，你會怎樣幫助韋伯？"
+      },
+      "en": {
+        "question": "What is your favourite book? Why?",
+        "suggestedAnswer": "My favourite book is Charlotte's Web. The story is about a little pig called Wilbur who is going to be killed. His good friend, a spider called Charlotte, writes words in her web, which makes everyone think Wilbur is special, and in the end she saves him. I like this book because it taught me that true friendship means helping friends selflessly. Charlotte dies at the end, and I couldn't help crying when I read that part. After reading this book, I treasure the friends around me more, and I also help classmates in need on my own initiative.",
+        "keyPoints": [
+          "Briefly introduce the title and the story",
+          "Mention the most memorable part or character",
+          "Explain what the book taught you and how it changed you"
+        ],
+        "avoid": "Avoid only retelling the story without your own feelings.",
+        "followUp": "If you were Charlotte, how would you help Wilbur?"
+      }
+    },
+    {
+      "id": "dtq-020",
+      "type": "current-affairs",
+      "category": "時事與社會",
+      "teacherRole": {
+        "zh": "中國歷史科老師",
+        "en": "Chinese History Teacher"
+      },
+      "intent": {
+        "zh": "考核學生對文化藝術的興趣及對保育意義的理解。",
+        "en": "To assess the student's interest in culture and art and their understanding of why conservation matters."
+      },
+      "zh": {
+        "question": "香港近年有香港故宮文化博物館和M+等新博物館。你認為保育文化和參觀博物館有甚麼意義？",
+        "suggestedAnswer": "我認為博物館就像一本立體的歷史書，讓我們認識過去，也欣賞不同的藝術。我曾經和家人參觀香港故宮文化博物館，看到古代的瓷器和書畫，覺得中國文化真的很精美。導賞員講解每件文物背後的故事，比只看課本更有趣。保育文化可以讓下一代知道自己的根，也令香港成為更有特色的城市。以後我會多參觀博物館，並把有趣的展品介紹給同學。",
+        "keyPoints": [
+          "用比喻說明博物館的價值",
+          "分享參觀博物館的具體經歷",
+          "說明保育文化對下一代和城市的意義"
+        ],
+        "avoid": "避免說博物館很悶，或說出自己從未去過的展覽細節。",
+        "followUp": "如果讓你為學校設計一個小型展覽，你會選擇甚麼主題？"
+      },
+      "en": {
+        "question": "In recent years, Hong Kong has opened new museums such as the Hong Kong Palace Museum and M+. What do you think is the meaning of conserving culture and visiting museums?",
+        "suggestedAnswer": "I think a museum is like a three-dimensional history book. It helps us learn about the past and appreciate different kinds of art. I once visited the Hong Kong Palace Museum with my family and saw ancient porcelain, calligraphy and paintings. I felt that Chinese culture is truly beautiful. The guide explained the story behind each item, which was more interesting than just reading textbooks. Conserving culture lets the next generation know their roots, and it also makes Hong Kong a more special city. In the future, I will visit more museums and introduce interesting exhibits to my classmates.",
+        "keyPoints": [
+          "Use a comparison to explain the value of museums",
+          "Share a specific museum visit",
+          "Explain why conserving culture matters to the next generation and the city"
+        ],
+        "avoid": "Avoid saying museums are boring or describing exhibitions you have never been to.",
+        "followUp": "If you could design a small exhibition for our school, what theme would you choose?"
+      }
+    },
+    {
+      "id": "dtq-021",
+      "type": "general",
+      "category": "處境解難",
+      "teacherRole": {
+        "zh": "訓導主任",
+        "en": "Discipline Master"
+      },
+      "intent": {
+        "zh": "考官想考核學生的正義感、同理心及處理事情的分寸。",
+        "en": "The interviewer wants to test the student's sense of justice, empathy and good judgement."
+      },
+      "zh": {
+        "question": "如果你看見有同學被欺凌，你會怎樣做？",
+        "suggestedAnswer": "如果我看見同學被欺凌，我不會視而不見。首先，我會確保自己安全，不會衝動地和欺凌者打架。我會立即告訴老師或訓導主任，讓他們處理。之後，我會主動關心被欺凌的同學，陪他聊天，讓他知道他並不孤單。我認為每個人都應該被尊重，袖手旁觀其實也是一種傷害。",
+        "keyPoints": [
+          "表明不會袖手旁觀",
+          "先確保安全並通知老師",
+          "事後關心受害同學"
+        ],
+        "avoid": "不要說會用暴力對付欺凌者。",
+        "followUp": "如果欺凌你的同學威脅你不准告訴老師，你會怎樣做？"
+      },
+      "en": {
+        "question": "What would you do if you saw a classmate being bullied?",
+        "suggestedAnswer": "If I saw a classmate being bullied, I would not ignore it. First, I would make sure I was safe and would not fight the bully on impulse. I would tell a teacher or the Discipline Master immediately so that they could deal with it. After that, I would care for the classmate who was bullied and chat with him, so he would know he was not alone. I believe everyone deserves respect, and standing by and doing nothing is also a kind of harm.",
+        "keyPoints": [
+          "Make it clear you would not stand by",
+          "Stay safe first and tell a teacher",
+          "Care for the victim afterwards"
+        ],
+        "avoid": "Do not say you would use violence against the bully.",
+        "followUp": "If the bully threatened you not to tell a teacher, what would you do?"
+      }
+    },
+    {
+      "id": "dtq-022",
+      "type": "general",
+      "category": "學科與閱讀",
+      "teacherRole": {
+        "zh": "副校長",
+        "en": "Vice-Principal"
+      },
+      "intent": {
+        "zh": "考核學生的學習興趣，以及能否說出喜歡的具體原因。",
+        "en": "To assess the student's learning interests and whether he or she can give specific reasons for them."
+      },
+      "zh": {
+        "question": "你最喜歡哪一科？為甚麼？",
+        "suggestedAnswer": "我最喜歡常識科，因為它可以讓我認識身邊的世界。上學期我們學習有關環境保護的課題，老師帶我們到郊外考察，我第一次看見紅樹林和招潮蟹，覺得非常有趣。回家後，我還上網查資料，做了一份有關濕地的簡報。常識科令我明白要愛護地球，現在我在家也會做好垃圾分類。升上中學後，我希望可以學習更深入的科學知識。",
+        "keyPoints": [
+          "說出喜歡的科目和具體原因",
+          "舉一個難忘的學習經歷",
+          "連繫到將來在中學的學習目標"
+        ],
+        "avoid": "避免只說「因為容易」或「因為老師好人」。",
+        "followUp": "你覺得中學的科學科和小學常識有甚麼不同？"
+      },
+      "en": {
+        "question": "Which subject do you like best? Why?",
+        "suggestedAnswer": "I like General Studies best because it lets me learn about the world around me. Last term we studied a topic about environmental protection. Our teacher took us on a field trip to the countryside. It was the first time I saw mangroves and fiddler crabs, and I found it really interesting. When I got home, I also searched for information online and made a presentation about wetlands. General Studies has taught me to care for the Earth, and now I sort my rubbish properly at home. In secondary school, I hope to learn more in-depth science.",
+        "keyPoints": [
+          "Name your favourite subject and give specific reasons",
+          "Give an example of a memorable learning experience",
+          "Link it to your learning goals in secondary school"
+        ],
+        "avoid": "Avoid only saying 'because it is easy' or 'because the teacher is nice'.",
+        "followUp": "How do you think secondary school Science is different from primary General Studies?"
+      }
+    },
+    {
+      "id": "dtq-023",
+      "type": "current-affairs",
+      "category": "時事與社會",
+      "teacherRole": {
+        "zh": "體育科老師",
+        "en": "PE Teacher"
+      },
+      "intent": {
+        "zh": "考核學生對本地體育發展的關注及個人健康生活習慣。",
+        "en": "To assess the student's interest in local sports development and their own healthy lifestyle habits."
+      },
+      "zh": {
+        "question": "啟德體育園啟用後，香港舉辦了更多大型體育活動。你認為這對市民有甚麼影響？你自己有甚麼運動習慣？",
+        "suggestedAnswer": "我認為啟德體育園可以吸引更多國際比賽和活動來香港，令市民更關注體育，也鼓勵大家多做運動。當我們看到運動員在場上努力拼搏，就會明白堅持的重要。我自己很喜歡游泳，每星期練習兩次，還參加了學校泳隊。運動令我身體強壯，也幫助我減壓。我希望將來可以和家人到體育園觀看比賽，也希望更多同學一起養成健康的生活習慣。",
+        "keyPoints": [
+          "說明大型體育設施對社會的正面影響",
+          "提及運動員的拼搏精神",
+          "分享自己的運動習慣和得着"
+        ],
+        "avoid": "避免只談看比賽，而沒有提到自己實際做運動。",
+        "followUp": "如果有同學不喜歡運動，你會怎樣鼓勵他？"
+      },
+      "en": {
+        "question": "Since Kai Tak Sports Park opened, Hong Kong has held more big sports events. How do you think this affects the public? What exercise habits do you have?",
+        "suggestedAnswer": "I think Kai Tak Sports Park can attract more international competitions and events to Hong Kong. This makes people pay more attention to sports and encourages everyone to exercise more. When we see athletes trying their best on the field, we understand the importance of perseverance. I really like swimming. I practise twice a week, and I have joined the school swimming team. Exercise makes my body strong and helps me relieve stress. I hope to watch a game at the sports park with my family in the future, and I hope more classmates will build a healthy lifestyle together.",
+        "keyPoints": [
+          "Explain the positive impact of big sports facilities on society",
+          "Mention the fighting spirit of athletes",
+          "Share your exercise habits and what you gain from them"
+        ],
+        "avoid": "Avoid only talking about watching games without mentioning the exercise you actually do.",
+        "followUp": "If a classmate didn't like sports, how would you encourage him?"
+      }
+    },
+    {
+      "id": "dtq-024",
+      "type": "general",
+      "category": "處境解難",
+      "teacherRole": {
+        "zh": "副校長",
+        "en": "Vice Principal"
+      },
+      "intent": {
+        "zh": "考官想考核學生的誠實品格和公民意識。",
+        "en": "The interviewer wants to test the student's honesty and civic awareness."
+      },
+      "zh": {
+        "question": "如果你在街上拾到一個銀包，你會怎樣做？",
+        "suggestedAnswer": "如果我拾到銀包，我會先看看附近有沒有人在找東西，或許失主就在附近。如果找不到，我會把銀包交給警察，或者請爸爸媽媽陪我一起去警署。我不會打開銀包拿走任何東西，因為那不屬於我。我想像如果自己遺失了重要物品，一定會很焦急，所以我希望失主能盡快取回銀包。",
+        "keyPoints": [
+          "表現誠實，不據為己有",
+          "說出交給警方等正確做法",
+          "從失主角度表達同理心"
+        ],
+        "avoid": "不要說會自己打開銀包查看或使用裏面的錢。",
+        "followUp": "如果銀包裏有很多錢而且沒有人看見，你會改變做法嗎？"
+      },
+      "en": {
+        "question": "What would you do if you found a wallet on the street?",
+        "suggestedAnswer": "If I found a wallet, I would first look around to see if anyone was searching for something, as the owner might be nearby. If I could not find the owner, I would hand the wallet to the police, or ask my parents to go to the police station with me. I would not open the wallet and take anything, because it does not belong to me. I imagine that if I lost something important, I would be very worried, so I would want the owner to get the wallet back as soon as possible.",
+        "keyPoints": [
+          "Show honesty and do not keep it",
+          "Mention the correct action, such as handing it to the police",
+          "Show empathy from the owner's point of view"
+        ],
+        "avoid": "Do not say you would open the wallet to look inside or use the money.",
+        "followUp": "If the wallet had a lot of money and nobody saw you, would you act differently?"
+      }
+    },
+    {
+      "id": "dtq-025",
+      "type": "general",
+      "category": "學科與閱讀",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "S1 Class Teacher"
+      },
+      "intent": {
+        "zh": "考核學生面對弱項時的態度和解決方法。",
+        "en": "To assess the student's attitude and solutions when facing a weak subject."
+      },
+      "zh": {
+        "question": "你最不喜歡哪一科？你會怎樣面對？",
+        "suggestedAnswer": "我最不喜歡的科目是視覺藝術，因為我覺得自己畫畫不太好，常常畫得不像。不過，我知道不可以因為不擅長就放棄。所以我開始每星期畫一幅小畫，又在網上看簡單的繪畫教學影片。老師也鼓勵我，畫畫最重要是表達自己的想法。上次我畫了一幅關於家人的畫，得到老師稱讚。現在我雖然仍未很喜歡這科，但已經沒有那麼害怕了。",
+        "keyPoints": [
+          "誠實說出不喜歡的科目和原因",
+          "強調不放棄並主動改善",
+          "說出態度上的轉變"
+        ],
+        "avoid": "避免批評老師或說「這科沒有用」。",
+        "followUp": "你覺得學習自己不喜歡的科目有甚麼意義？"
+      },
+      "en": {
+        "question": "Which subject do you like least? How do you deal with it?",
+        "suggestedAnswer": "The subject I like least is Visual Arts, because I don't think I am good at drawing. My drawings often don't look right. However, I know I shouldn't give up just because I am not good at it. So I started drawing a small picture every week, and I also watch simple drawing tutorial videos online. My teacher encourages me too. She says the most important thing in art is expressing my own ideas. Last time I drew a picture about my family and my teacher praised me. Although I still don't love this subject, I am not so afraid of it now.",
+        "keyPoints": [
+          "Honestly name the subject you like least and why",
+          "Stress that you don't give up and take action to improve",
+          "Describe how your attitude has changed"
+        ],
+        "avoid": "Avoid criticising the teacher or saying 'this subject is useless'.",
+        "followUp": "What do you think is the point of studying a subject you don't like?"
+      }
+    },
+    {
+      "id": "dtq-026",
+      "type": "current-affairs",
+      "category": "時事與科技",
+      "teacherRole": {
+        "zh": "訓導主任",
+        "en": "Discipline Master"
+      },
+      "intent": {
+        "zh": "考核學生的網絡公民意識、是非判斷及處理問題的能力。",
+        "en": "To assess the student's digital citizenship, sense of right and wrong, and problem-solving ability."
+      },
+      "zh": {
+        "question": "網絡欺凌的新聞越來越多。如果你發現有同學在網上被人取笑或攻擊，你會怎樣做？",
+        "suggestedAnswer": "我認為網絡欺凌和面對面欺凌一樣傷人，甚至更嚴重，因為訊息會很快傳開，而且很難刪除。如果我發現有同學被取笑，首先我不會轉發或按讚，以免令情況更差。然後我會私下安慰那位同學，讓他知道他並不孤單。我也會把截圖保存下來，告訴老師或家長，請大人幫忙處理。平時我在網上留言前都會先想一想：如果別人這樣對我，我會開心嗎？",
+        "keyPoints": [
+          "指出網絡欺凌的嚴重性",
+          "說明不參與、安慰受害者、保存證據的步驟",
+          "主動尋求老師或家長協助"
+        ],
+        "avoid": "避免說會以牙還牙或自己在網上反擊欺凌者。",
+        "followUp": "你認為學校可以怎樣預防網絡欺凌？"
+      },
+      "en": {
+        "question": "There is more and more news about cyberbullying. If you found that a classmate was being laughed at or attacked online, what would you do?",
+        "suggestedAnswer": "I think cyberbullying hurts people just as much as face-to-face bullying, or even more, because messages spread very quickly and are hard to delete. If I found that a classmate was being laughed at, first I would not share or like the posts, so that things would not get worse. Then I would comfort that classmate privately and let him know he is not alone. I would also save screenshots and tell a teacher or my parents, so that adults could help deal with it. Before I leave a comment online, I always think: Would I be happy if someone did this to me?",
+        "keyPoints": [
+          "Point out how serious cyberbullying is",
+          "Explain the steps: don't join in, comfort the victim, keep evidence",
+          "Ask teachers or parents for help"
+        ],
+        "avoid": "Avoid saying you would fight back or attack the bully online yourself.",
+        "followUp": "How do you think schools can prevent cyberbullying?"
+      }
+    },
+    {
+      "id": "dtq-027",
+      "type": "general",
+      "category": "處境解難",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "Form 1 Class Teacher"
+      },
+      "intent": {
+        "zh": "考官想了解學生處理團隊問題的溝通能力和責任感。",
+        "en": "The interviewer wants to understand the student's communication skills and sense of responsibility in team problems."
+      },
+      "zh": {
+        "question": "如果你的組員沒有完成他負責的部分，你會怎樣處理？",
+        "suggestedAnswer": "我會先私下問那位組員發生了甚麼事，因為他可能遇到困難，例如生病或不明白題目。如果他需要幫忙，我會和其他組員一起教他，或者重新分配工作。如果他只是偷懶，我會提醒他小組的成績會受影響，並和他一起訂下完成的時間。如果問題仍然未解決，我才會請老師幫忙。我認為先了解原因，比責怪別人更重要。",
+        "keyPoints": [
+          "先了解原因而非責怪",
+          "提出幫助或重新分工的方法",
+          "必要時才尋求老師協助"
+        ],
+        "avoid": "不要說會直接向老師告狀或自己默默做完全部工作。",
+        "followUp": "如果同一位組員多次這樣做，你會怎樣？"
+      },
+      "en": {
+        "question": "What would you do if your groupmate did not finish his part?",
+        "suggestedAnswer": "I would first ask that groupmate privately what had happened, because he might have had difficulties, such as being ill or not understanding the task. If he needed help, I would teach him together with the other groupmates or share out the work again. If he was just being lazy, I would remind him that the group's marks would be affected and set a deadline with him. If the problem was still not solved, only then would I ask the teacher for help. I think understanding the reason is more important than blaming others.",
+        "keyPoints": [
+          "Find out the reason first instead of blaming",
+          "Suggest helping or sharing out the work again",
+          "Ask the teacher for help only when necessary"
+        ],
+        "avoid": "Do not say you would report him to the teacher straight away or quietly do all the work yourself.",
+        "followUp": "What would you do if the same groupmate did this many times?"
+      }
+    },
+    {
+      "id": "dtq-028",
+      "type": "general",
+      "category": "個人成長",
+      "teacherRole": {
+        "zh": "英文科老師",
+        "en": "English Teacher"
+      },
+      "intent": {
+        "zh": "考核學生能否生動地介紹興趣，並說明興趣帶來的得着。",
+        "en": "To assess whether the student can describe a hobby vividly and explain what he or she gains from it."
+      },
+      "zh": {
+        "question": "你有甚麼興趣？",
+        "suggestedAnswer": "我的興趣是彈鋼琴。我從六歲開始學琴，每天都會練習三十分鐘。剛開始時我覺得練習很沉悶，但當我能夠彈出一首完整的樂曲時，我感到很有滿足感。去年我考到鋼琴五級，還在學校的聖誕聯歡會表演。彈琴令我學會專注和堅持，當我感到有壓力時，彈一首喜歡的歌也可以令我放鬆。升上中學後，我希望可以加入學校的樂團。",
+        "keyPoints": [
+          "說出興趣和開始的時間",
+          "描述投入興趣的具體情況",
+          "說明興趣帶來的得着和未來計劃"
+        ],
+        "avoid": "避免說「打機」或「看電視」而沒有任何深入說明。",
+        "followUp": "你最喜歡彈哪一首樂曲？為甚麼？"
+      },
+      "en": {
+        "question": "What are your hobbies?",
+        "suggestedAnswer": "My hobby is playing the piano. I started learning when I was six, and I practise for thirty minutes every day. At first I found practising boring, but when I could play a whole piece of music, I felt very satisfied. Last year I passed my Grade Five piano exam, and I also performed at my school's Christmas party. Playing the piano has taught me to focus and to keep going. When I feel stressed, playing a song I like also helps me relax. In secondary school, I hope to join the school orchestra.",
+        "keyPoints": [
+          "Say what your hobby is and when you started",
+          "Describe how you spend time on it in detail",
+          "Explain what you gain from it and your future plans"
+        ],
+        "avoid": "Avoid saying 'playing video games' or 'watching TV' without any further explanation.",
+        "followUp": "Which piece of music do you like playing most? Why?"
+      }
+    },
+    {
+      "id": "dtq-029",
+      "type": "current-affairs",
+      "category": "時事與科技",
+      "teacherRole": {
+        "zh": "圖書館主任",
+        "en": "Teacher-librarian"
+      },
+      "intent": {
+        "zh": "考核學生的媒體素養及批判思考能力。",
+        "en": "To assess the student's media literacy and critical thinking skills."
+      },
+      "zh": {
+        "question": "網上有很多假新聞和失實資訊。你會怎樣分辨資訊的真假？",
+        "suggestedAnswer": "我認為在資訊爆炸的年代，學會分辨真假非常重要。我看到驚人的消息時，不會立即相信或轉發，而是先做三件事：第一，看看消息來源是否可靠，例如是不是政府或有信譽的新聞機構；第二，比較幾個不同的來源；第三，留意日期，看看是不是舊新聞。有一次，親戚在家族群組傳來「喝熱水可以預防所有疾病」的訊息，我查證後發現是假的，便提醒大家不要再轉發。",
+        "keyPoints": [
+          "不立即相信或轉發",
+          "查來源、比較來源、看日期三個步驟",
+          "分享查證假訊息的實例"
+        ],
+        "avoid": "避免說「網上的東西全部都不可信」，態度要客觀。",
+        "followUp": "如果長輩堅持相信一則假新聞，你會怎樣有禮貌地跟他解釋？"
+      },
+      "en": {
+        "question": "There is a lot of fake news and false information online. How do you tell whether information is true or false?",
+        "suggestedAnswer": "I think it is very important to learn to tell true from false in this age of information overload. When I see shocking news, I don't believe it or share it straight away. Instead, I do three things first. First, I check if the source is reliable, such as the government or a trusted news organisation. Second, I compare several different sources. Third, I look at the date to see if it is old news. Once, a relative sent a message to our family group saying \"drinking hot water can prevent all diseases\". After checking, I found out it was fake, so I reminded everyone not to share it again.",
+        "keyPoints": [
+          "Don't believe or share straight away",
+          "Three steps: check the source, compare sources, look at the date",
+          "Share a real example of checking false information"
+        ],
+        "avoid": "Avoid saying \"nothing online can be trusted\"; keep an objective attitude.",
+        "followUp": "If an elderly relative insisted on believing a piece of fake news, how would you politely explain it to them?"
+      }
+    },
+    {
+      "id": "dtq-030",
+      "type": "general",
+      "category": "志向與學習",
+      "teacherRole": {
+        "zh": "校長",
+        "en": "Principal"
+      },
+      "intent": {
+        "zh": "考官想了解學生的志向、動機及對未來的規劃。",
+        "en": "The interviewer wants to understand the student's ambitions, motivation and plans for the future."
+      },
+      "zh": {
+        "question": "你的理想職業是甚麼？為甚麼？",
+        "suggestedAnswer": "我的理想是成為一名醫生。三年級時，婆婆因為跌倒入院，醫生和護士很細心地照顧她，還耐心地向我們解釋病情。那時我覺得醫生可以幫助很多有需要的人，非常有意義。我知道要成為醫生需要努力讀書，特別是科學和英文，所以我現在每天都會溫習。我也會多做運動，保持身體健康。",
+        "keyPoints": [
+          "清楚說出理想職業",
+          "用真實經歷說明原因",
+          "說出現在為理想所做的努力"
+        ],
+        "avoid": "不要只說「因為賺錢多」作為理由。",
+        "followUp": "如果將來發現自己不適合做醫生，你會怎樣？"
+      },
+      "en": {
+        "question": "What is your dream job? Why?",
+        "suggestedAnswer": "My dream is to become a doctor. When I was in Primary 3, my grandma was taken to hospital after a fall. The doctors and nurses took care of her very carefully and patiently explained her condition to us. At that time, I felt that doctors can help many people in need, which is very meaningful. I know that becoming a doctor requires hard work, especially in Science and English, so I revise every day now. I also exercise more to keep healthy.",
+        "keyPoints": [
+          "Clearly state your dream job",
+          "Use a real experience to explain why",
+          "Say what you are doing now for your dream"
+        ],
+        "avoid": "Do not give 'because it pays a lot' as your only reason.",
+        "followUp": "What would you do if you found out in the future that you were not suited to being a doctor?"
+      }
+    },
+    {
+      "id": "dtq-031",
+      "type": "general",
+      "category": "家庭與品格",
+      "teacherRole": {
+        "zh": "校長",
+        "en": "Principal"
+      },
+      "intent": {
+        "zh": "考核學生的價值觀，以及能否說明榜樣的品格。",
+        "en": "To assess the student's values and whether he or she can explain the qualities of a role model."
+      },
+      "zh": {
+        "question": "你的偶像或榜樣是誰？為甚麼？",
+        "suggestedAnswer": "我的榜樣是我的嫲嫲。她年輕時家裏很窮，只讀到小學三年級，但她每天努力工作，養大了五個孩子。現在她已經七十歲，仍然每星期到社區中心做義工，教小朋友做手工。嫲嫲常常說：「幫到人就是最開心的事。」她令我明白，成功不一定是賺很多錢，而是成為一個善良和勤力的人。我希望將來也能像嫲嫲一樣幫助別人。",
+        "keyPoints": [
+          "說出榜樣是誰及其背景",
+          "用具體事例描述榜樣的品格",
+          "說明自己想學習榜樣的哪些地方"
+        ],
+        "avoid": "避免只說明星外表或名氣，而沒有提到品格。",
+        "followUp": "你有甚麼地方已經開始學習你的榜樣？"
+      },
+      "en": {
+        "question": "Who is your idol or role model? Why?",
+        "suggestedAnswer": "My role model is my grandma. Her family was very poor when she was young, and she only studied until Primary Three. But she worked hard every day and raised five children. Now she is seventy years old, and she still volunteers at a community centre every week, teaching children to do handicrafts. Grandma often says, 'Helping people is the happiest thing.' She has taught me that success doesn't always mean earning lots of money. It means being a kind and hard-working person. I hope I can help others like my grandma in the future.",
+        "keyPoints": [
+          "Say who your role model is and their background",
+          "Use specific examples to describe their qualities",
+          "Explain what you want to learn from them"
+        ],
+        "avoid": "Avoid only talking about a celebrity's looks or fame without mentioning their character.",
+        "followUp": "In what ways have you already started to learn from your role model?"
+      }
+    },
+    {
+      "id": "dtq-032",
+      "type": "current-affairs",
+      "category": "時事與科技",
+      "teacherRole": {
+        "zh": "數學科老師",
+        "en": "Mathematics Teacher"
+      },
+      "intent": {
+        "zh": "考核學生分析利弊的能力及理財觀念。",
+        "en": "To assess the student's ability to weigh pros and cons and their money management skills."
+      },
+      "zh": {
+        "question": "現在很多人用八達通和電子錢包付款，香港漸漸走向無現金社會。你認為這有甚麼好處和壞處？",
+        "suggestedAnswer": "我認為電子支付有好處也有壞處。好處是方便快捷，不用帶很多零錢，也減少接觸紙幣，比較衞生。壞處是付款時感覺不到錢真的花掉了，容易亂花錢；而且有些長者不懂得使用，可能會感到不便。我有一張八達通，爸爸媽媽每月幫我增值零用錢，我會用記帳簿記下每一筆支出，學習理財。我覺得社會在推動無現金的同時，也要照顧不懂用科技的人。",
+        "keyPoints": [
+          "平衡分析好處和壞處",
+          "分享記帳理財的個人習慣",
+          "提出要照顧不熟悉科技的人"
+        ],
+        "avoid": "避免只講方便而忽略理財和長者的需要。",
+        "followUp": "如果你每月只有固定零用錢，你會怎樣分配？"
+      },
+      "en": {
+        "question": "Nowadays, many people pay with Octopus cards and e-wallets, and Hong Kong is slowly becoming a cashless society. What do you think are the advantages and disadvantages of this?",
+        "suggestedAnswer": "I think electronic payment has both advantages and disadvantages. The advantages are that it is quick and convenient. We don't need to carry lots of coins, and it is more hygienic because we touch fewer banknotes. The disadvantage is that we can't feel the money is really being spent, so it is easy to overspend. Also, some elderly people don't know how to use it, so they may find it inconvenient. I have an Octopus card, and my parents top up my pocket money every month. I write down every expense in a notebook to learn how to manage money. I think while society goes cashless, it should also take care of people who are not good with technology.",
+        "keyPoints": [
+          "Give a balanced analysis of advantages and disadvantages",
+          "Share your habit of recording expenses",
+          "Suggest taking care of people unfamiliar with technology"
+        ],
+        "avoid": "Avoid only talking about convenience and ignoring money management and the needs of the elderly.",
+        "followUp": "If you only had a fixed amount of pocket money each month, how would you divide it up?"
+      }
+    },
+    {
+      "id": "dtq-033",
+      "type": "general",
+      "category": "志向與學習",
+      "teacherRole": {
+        "zh": "副校長",
+        "en": "Vice Principal"
+      },
+      "intent": {
+        "zh": "考官想了解學生是否有清晰目標及全面發展的意識。",
+        "en": "The interviewer wants to know whether the student has clear goals and an awareness of all-round development."
+      },
+      "zh": {
+        "question": "你希望在中學階段達成甚麼目標？",
+        "suggestedAnswer": "我在中學有三個目標。第一，在學業上，我希望提升英文水平，能夠用英文流利地做簡報。第二，在課外活動方面，我希望加入辯論隊，訓練自己的思考和表達能力。第三，我希望參加義工服務，幫助社區中有需要的人。我相信只要訂好計劃，一步一步努力，就能在六年中學生活中不斷成長。",
+        "keyPoints": [
+          "列出學業、活動、品德等不同方面的目標",
+          "目標要具體可行",
+          "表達會如何實踐"
+        ],
+        "avoid": "不要只說「考好成績」這麼籠統的目標。",
+        "followUp": "你會怎樣檢查自己是否正在達成這些目標？"
+      },
+      "en": {
+        "question": "What do you want to achieve in secondary school?",
+        "suggestedAnswer": "I have three goals for secondary school. First, in my studies, I hope to improve my English so that I can give presentations fluently in English. Second, in extra-curricular activities, I hope to join the debate team to train my thinking and speaking skills. Third, I hope to do volunteer work to help people in need in the community. I believe that if I make a good plan and work hard step by step, I can keep growing during my six years of secondary school.",
+        "keyPoints": [
+          "List goals in different areas, such as studies, activities and character",
+          "Make the goals specific and realistic",
+          "Explain how you will put them into practice"
+        ],
+        "avoid": "Do not give a vague goal like just 'getting good results'.",
+        "followUp": "How will you check whether you are achieving these goals?"
+      }
+    },
+    {
+      "id": "dtq-034",
+      "type": "general",
+      "category": "家庭與品格",
+      "teacherRole": {
+        "zh": "學生輔導老師",
+        "en": "Student Guidance Teacher"
+      },
+      "intent": {
+        "zh": "考核學生能否反思家庭教育對自己品格的影響。",
+        "en": "To assess whether the student can reflect on how family upbringing has shaped his or her character."
+      },
+      "zh": {
+        "question": "你的家人對你有甚麼影響？",
+        "suggestedAnswer": "我的爸爸媽媽對我影響很大。爸爸是一位巴士司機，無論多早上班都從不遲到，他教我要守時和有責任感。媽媽則很喜歡閱讀，每晚都會陪我看書和討論故事，令我養成閱讀的習慣。有一次我考試成績不好，他們沒有罵我，而是和我一起找出問題。因為他們，我學會了做事認真，也明白遇到困難時要積極面對。我很感謝我的家人。",
+        "keyPoints": [
+          "分別說出不同家人的影響",
+          "用生活例子說明他們教曉自己甚麼",
+          "表達感恩之情"
+        ],
+        "avoid": "避免只說「他們對我很好」而沒有具體例子。",
+        "followUp": "你最想為家人做一件甚麼事？"
+      },
+      "en": {
+        "question": "How has your family influenced you?",
+        "suggestedAnswer": "My parents have had a big influence on me. My dad is a bus driver. No matter how early he starts work, he is never late. He has taught me to be punctual and responsible. My mum loves reading. Every night she reads with me and talks about the stories, which has helped me build a reading habit. Once I did badly in an exam. They didn't scold me. Instead, they worked out the problem with me. Because of them, I have learnt to take things seriously, and I understand that I should face difficulties positively. I am very grateful to my family.",
+        "keyPoints": [
+          "Describe the influence of different family members",
+          "Use daily-life examples to show what they taught you",
+          "Show your gratitude"
+        ],
+        "avoid": "Avoid only saying 'they are very good to me' without specific examples.",
+        "followUp": "What is one thing you would most like to do for your family?"
+      }
+    },
+    {
+      "id": "dtq-035",
+      "type": "current-affairs",
+      "category": "時事與科技",
+      "teacherRole": {
+        "zh": "科學科老師",
+        "en": "Science Teacher"
+      },
+      "intent": {
+        "zh": "考核學生對國家科技發展的認識、科學興趣及個人志向。",
+        "en": "To assess the student's knowledge of the country's scientific development, interest in science and personal ambitions."
+      },
+      "zh": {
+        "question": "國家在太空探索方面發展迅速，例如嫦娥探月工程和天宮太空站。你對太空探索有甚麼看法？",
+        "suggestedAnswer": "我對太空探索非常感興趣。我在新聞看到嫦娥探測器從月球帶回樣本，又看到太空人在天宮太空站給學生上課，覺得十分自豪和神奇。太空探索不但讓人類更了解宇宙，研究成果也可以應用在日常生活，例如天氣預報和衞星導航。我知道成為太空人需要強健的身體和豐富的科學知識，所以我會努力學好數學和科學，也會多做運動。希望將來我也能為科學發展出一分力。",
+        "keyPoints": [
+          "說出國家太空探索的例子",
+          "指出太空科技對日常生活的應用",
+          "連結到自己的學習目標"
+        ],
+        "avoid": "避免說出不確定的任務日期或數字。",
+        "followUp": "如果你有機會到太空站，你最想做甚麼實驗？"
+      },
+      "en": {
+        "question": "Our country is developing quickly in space exploration, for example, with the Chang'e lunar exploration programme and the Tiangong space station. What do you think about space exploration?",
+        "suggestedAnswer": "I am very interested in space exploration. I saw on the news that the Chang'e probe brought back samples from the Moon, and I also saw astronauts giving lessons to students from the Tiangong space station. I felt very proud and amazed. Space exploration not only helps humans understand the universe better, but its research can also be used in daily life, such as weather forecasts and satellite navigation. I know that becoming an astronaut needs a strong body and a lot of scientific knowledge, so I will work hard at maths and science and exercise more. I hope I can also contribute to science in the future.",
+        "keyPoints": [
+          "Give examples of the country's space exploration",
+          "Point out how space technology is used in daily life",
+          "Link it to your own learning goals"
+        ],
+        "avoid": "Avoid mentioning mission dates or numbers you are not sure about.",
+        "followUp": "If you had the chance to go to the space station, what experiment would you most like to do?"
+      }
+    },
+    {
+      "id": "dtq-036",
+      "type": "general",
+      "category": "校園生活與領袖",
+      "teacherRole": {
+        "zh": "校長",
+        "en": "Principal"
+      },
+      "intent": {
+        "zh": "考官想知道學生能為學校帶來甚麼獨特價值。",
+        "en": "The interviewer wants to know what unique value the student can bring to the school."
+      },
+      "zh": {
+        "question": "你可以為我們學校作出甚麼貢獻？",
+        "suggestedAnswer": "我可以在三方面為貴校作出貢獻。首先，我擅長彈鋼琴，考獲了五級，希望能加入學校樂團，在典禮上表演。其次，我在小學擔任過圖書館管理員，懂得整理圖書，可以協助推廣閱讀風氣。最後，我樂於助人，會主動幫助有需要的同學。我希望在貴校學習的同時，也能為學校出一分力。",
+        "keyPoints": [
+          "結合自己的專長和經驗",
+          "配合學校的活動或特色",
+          "表達願意服務和付出"
+        ],
+        "avoid": "不要只說「我會努力讀書」，因為這是每位學生都應該做的。",
+        "followUp": "你覺得自己最大的弱點是甚麼？"
+      },
+      "en": {
+        "question": "What can you contribute to our school?",
+        "suggestedAnswer": "I can contribute to your school in three ways. First, I am good at playing the piano and have passed Grade 5, so I hope to join the school orchestra and perform at ceremonies. Second, I was a library monitor in primary school and know how to organise books, so I can help promote reading. Finally, I enjoy helping others and will take the initiative to help classmates in need. While I study at your school, I hope I can also do my part for the school.",
+        "keyPoints": [
+          "Combine your talents and experience",
+          "Match them with the school's activities or features",
+          "Show you are willing to serve and give"
+        ],
+        "avoid": "Do not just say 'I will study hard', because every student should do that.",
+        "followUp": "What do you think is your biggest weakness?"
+      }
+    },
+    {
+      "id": "dtq-037",
+      "type": "general",
+      "category": "家庭與品格",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "S1 Class Teacher"
+      },
+      "intent": {
+        "zh": "考核學生的自理能力和對家庭的責任感。",
+        "en": "To assess the student's independence and sense of responsibility towards the family."
+      },
+      "zh": {
+        "question": "你在家裏會幫忙做甚麼家務？",
+        "suggestedAnswer": "我在家裏負責幾項家務。每天晚飯後，我會幫忙洗碗和抹枱。星期六，我會吸塵和整理自己的房間。因為爸爸媽媽都要上班，我有時也會幫忙照顧妹妹，陪她溫習默書。最初我覺得做家務很麻煩，但後來我發現，當我幫忙後，媽媽可以早一點休息，她很開心。做家務令我學會照顧自己，也明白家是需要每一個成員一起付出的。",
+        "keyPoints": [
+          "列舉恆常負責的具體家務",
+          "說明做家務的原因和感受",
+          "帶出責任感和自理能力"
+        ],
+        "avoid": "避免說「家務全部由工人姐姐做」而沒有自己的參與。",
+        "followUp": "你覺得做家務對中學生活有甚麼幫助？"
+      },
+      "en": {
+        "question": "What housework do you help with at home?",
+        "suggestedAnswer": "I am responsible for several chores at home. Every day after dinner, I help wash the dishes and wipe the table. On Saturdays, I vacuum and tidy my own room. Because both my parents work, I sometimes help look after my younger sister and help her revise for dictation. At first I thought housework was troublesome, but later I found that after I helped, my mum could rest earlier, and she was very happy. Doing housework has taught me to take care of myself, and I understand that every family member needs to contribute to the home.",
+        "keyPoints": [
+          "List the specific chores you do regularly",
+          "Explain why you do them and how you feel",
+          "Show your sense of responsibility and independence"
+        ],
+        "avoid": "Avoid saying 'the domestic helper does all the housework' without showing your own part.",
+        "followUp": "How do you think doing housework will help you in secondary school?"
+      }
+    },
+    {
+      "id": "dtq-038",
+      "type": "current-affairs",
+      "category": "時事與環保",
+      "teacherRole": {
+        "zh": "英文科老師",
+        "en": "English Teacher"
+      },
+      "intent": {
+        "zh": "考核學生的環保意識及能否以具體例子支持立場。",
+        "en": "To assess the student's environmental awareness and ability to support their view with concrete examples."
+      },
+      "zh": {
+        "question": "香港已開始規管即棄膠餐具，例如膠飲管。你支持減少使用即棄塑膠嗎？為甚麼？",
+        "suggestedAnswer": "我十分支持減少即棄塑膠。膠飲管和膠餐具只用幾分鐘，卻要幾百年才能分解，很多更流入大海，傷害海龜和魚類。我曾在新聞看到一隻海龜的鼻孔被膠飲管卡住，覺得很難過。現在我會帶自己的餐具盒和水樽上學，買飲品時會說「唔要飲管」。雖然開始時有點不習慣，但很快就成為習慣了。我希望更多店舖提供環保選擇，讓大家一起保護海洋。",
+        "keyPoints": [
+          "清楚表明支持的立場",
+          "說明塑膠對海洋生物的傷害",
+          "分享自備餐具的行動"
+        ],
+        "avoid": "避免只說「因為環保」而沒有具體理由。",
+        "followUp": "除了膠飲管，你認為生活中還有甚麼即棄物品可以減少使用？"
+      },
+      "en": {
+        "question": "Hong Kong has started to regulate disposable plastic tableware, such as plastic straws. Do you support reducing single-use plastic? Why?",
+        "suggestedAnswer": "I strongly support reducing single-use plastic. Plastic straws and cutlery are only used for a few minutes, but they take hundreds of years to break down. Many of them also end up in the sea and harm turtles and fish. I once saw a turtle with a plastic straw stuck in its nose on the news, and I felt very sad. Now I bring my own cutlery box and water bottle to school, and when I buy a drink, I say \"no straw, please\". It felt a little strange at first, but it soon became a habit. I hope more shops will offer eco-friendly choices so that we can all protect the ocean together.",
+        "keyPoints": [
+          "Clearly state that you support it",
+          "Explain how plastic harms sea creatures",
+          "Share how you bring your own cutlery"
+        ],
+        "avoid": "Avoid only saying \"because it is good for the environment\" without specific reasons.",
+        "followUp": "Apart from plastic straws, what other disposable items in daily life do you think we can use less?"
+      }
+    },
+    {
+      "id": "dtq-039",
+      "type": "general",
+      "category": "處境解難",
+      "teacherRole": {
+        "zh": "校長",
+        "en": "Principal"
+      },
+      "intent": {
+        "zh": "考官想考核學生的創意、觀察力及為他人著想的能力。",
+        "en": "The interviewer wants to test the student's creativity, observation and consideration for others."
+      },
+      "zh": {
+        "question": "如果你可以做一天校長，你會做甚麼？",
+        "suggestedAnswer": "如果我做一天校長，我會舉辦一個「關愛日」。早上，我會請同學寫心意卡給學校的清潔姨姨和保安叔叔，感謝他們每天辛勞工作。下午，我會安排高年級同學教低年級同學做手工，增進大家的感情。我還會邀請同學提出改善校園的建議，例如增加圖書角。我希望讓每個人都感到學校像一個溫暖的家。",
+        "keyPoints": [
+          "提出有創意又可行的計劃",
+          "考慮到不同持份者的需要",
+          "說明背後的意義"
+        ],
+        "avoid": "不要說會取消所有功課和考試，顯得不成熟。",
+        "followUp": "你覺得做校長最困難的地方是甚麼？"
+      },
+      "en": {
+        "question": "If you could be the principal for a day, what would you do?",
+        "suggestedAnswer": "If I were the principal for a day, I would hold a 'Caring Day'. In the morning, I would ask students to write cards to the school cleaners and security guards to thank them for their hard work every day. In the afternoon, I would arrange for senior students to teach junior students handicrafts to build friendships. I would also invite students to suggest ways to improve the school, such as adding a reading corner. I hope everyone would feel that the school is like a warm home.",
+        "keyPoints": [
+          "Suggest a creative and practical plan",
+          "Consider the needs of different people in the school",
+          "Explain the meaning behind it"
+        ],
+        "avoid": "Do not say you would cancel all homework and exams, as this sounds immature.",
+        "followUp": "What do you think is the hardest part of being a principal?"
+      }
+    },
+    {
+      "id": "dtq-040",
+      "type": "general",
+      "category": "家庭與品格",
+      "teacherRole": {
+        "zh": "英文科老師",
+        "en": "English Teacher"
+      },
+      "intent": {
+        "zh": "考核學生的人際關係和描述能力。",
+        "en": "To assess the student's relationships with others and descriptive skills."
+      },
+      "zh": {
+        "question": "請你形容一下你最好的朋友。",
+        "suggestedAnswer": "我最好的朋友叫子晴，我們由一年級開始已經是同班同學。她戴着眼鏡，笑起來很可愛。子晴很聰明，數學特別好，每當我有不明白的地方，她都會耐心地教我。有一次我參加比賽失敗，很不開心，她寫了一張心意卡鼓勵我，令我很感動。我們都喜歡看書，常常交換圖書。雖然我們可能會升讀不同的中學，但我希望我們可以一直保持聯絡。",
+        "keyPoints": [
+          "簡單介紹朋友的外表和認識經過",
+          "用事例說明朋友的性格",
+          "表達對這段友誼的珍惜"
+        ],
+        "avoid": "避免只描述外表，沒有提到性格和相處的事例。",
+        "followUp": "如果你和好朋友吵架，你會怎樣處理？"
+      },
+      "en": {
+        "question": "Please describe your best friend.",
+        "suggestedAnswer": "My best friend is called Tsz-ching. We have been classmates since Primary One. She wears glasses and looks very sweet when she smiles. Tsz-ching is very clever and especially good at maths. Whenever I don't understand something, she patiently teaches me. Once I lost a competition and was very unhappy. She wrote me a card to encourage me, and I was very touched. We both like reading, so we often swap books. Although we may go to different secondary schools, I hope we can always keep in touch.",
+        "keyPoints": [
+          "Briefly describe your friend's appearance and how you met",
+          "Use examples to show your friend's personality",
+          "Show how much you value the friendship"
+        ],
+        "avoid": "Avoid only describing appearance without mentioning personality or shared experiences.",
+        "followUp": "If you argue with your best friend, how will you deal with it?"
+      }
+    },
+    {
+      "id": "dtq-041",
+      "type": "current-affairs",
+      "category": "時事與環保",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "Form One Class Teacher"
+      },
+      "intent": {
+        "zh": "考核學生珍惜資源的價值觀及日常生活的實踐。",
+        "en": "To assess the student's value of treasuring resources and how they practise it in daily life."
+      },
+      "zh": {
+        "question": "香港每日有大量廚餘被送到堆填區。你認為我們可以怎樣減少浪費食物？",
+        "suggestedAnswer": "我認為減少廚餘要從「買得適量、煮得適量、吃得乾淨」做起。在家裏，媽媽買餸前會先看看雪櫃還有甚麼，我也會幫忙寫購物清單。吃飯時我只盛自己吃得完的份量，不夠再添。外出吃自助餐時，我會少量多次拿食物。學校午膳時，我也會提醒同學不要浪費。我覺得珍惜食物不但可以保護環境，也是尊重農夫和煮飯的人的辛勞。",
+        "keyPoints": [
+          "提出「買、煮、吃」適量的原則",
+          "分享家中及外出用膳的例子",
+          "連結到尊重他人勞動的價值觀"
+        ],
+        "avoid": "避免只說「不要浪費」這類口號而沒有具體方法。",
+        "followUp": "如果學校午膳經常有剩餘食物，你有甚麼改善建議？"
+      },
+      "en": {
+        "question": "A large amount of food waste is sent to landfills in Hong Kong every day. How do you think we can reduce food waste?",
+        "suggestedAnswer": "I think we can reduce food waste by \"buying the right amount, cooking the right amount and finishing our food\". At home, my mum checks what is left in the fridge before buying groceries, and I help write the shopping list. At meals, I only take as much as I can finish and get more if I am still hungry. When we go to a buffet, I take small amounts of food each time. During school lunch, I also remind my classmates not to waste food. I think treasuring food not only protects the environment, but also shows respect for the hard work of farmers and the people who cook.",
+        "keyPoints": [
+          "Suggest the principle of buying, cooking and eating the right amount",
+          "Share examples at home and when eating out",
+          "Link it to respecting other people's hard work"
+        ],
+        "avoid": "Avoid only using slogans like \"don't waste\" without practical methods.",
+        "followUp": "If there was often leftover food at school lunch, what would you suggest to improve it?"
+      }
+    },
+    {
+      "id": "dtq-042",
+      "type": "general",
+      "category": "校園生活與領袖",
+      "teacherRole": {
+        "zh": "副校長",
+        "en": "Vice Principal"
+      },
+      "intent": {
+        "zh": "考官想了解學生是否關心社會、樂於助人。",
+        "en": "The interviewer wants to know whether the student cares about society and enjoys helping others."
+      },
+      "zh": {
+        "question": "請分享一次你幫助別人或做義工的經驗。",
+        "suggestedAnswer": "去年聖誕節，我和學校的服務團一起探訪老人院。出發前，我們準備了小禮物，還練習了幾首歌。到了老人院，我陪一位婆婆聊天，她跟我分享年輕時的故事。起初我有點害羞，但看到婆婆開心的笑容，我便放鬆下來。離開時她握着我的手說謝謝。我明白到一點點關心，就能為別人帶來溫暖。",
+        "keyPoints": [
+          "說明時間、地點和活動內容",
+          "描述自己的感受變化",
+          "總結對服務的體會"
+        ],
+        "avoid": "不要只是敘述活動流程，而沒有分享個人感受。",
+        "followUp": "你將來還想參加哪類義工服務？"
+      },
+      "en": {
+        "question": "Please share an experience of helping others or volunteering.",
+        "suggestedAnswer": "Last Christmas, I visited an elderly home with my school's service team. Before we went, we prepared small gifts and practised a few songs. At the elderly home, I chatted with a grandma, and she shared stories from when she was young. At first I was a bit shy, but when I saw her happy smile, I relaxed. When I left, she held my hand and said thank you. I realised that a little care can bring warmth to others.",
+        "keyPoints": [
+          "State the time, place and what you did",
+          "Describe how your feelings changed",
+          "Sum up what you learned from serving"
+        ],
+        "avoid": "Do not just describe the steps of the activity without sharing your own feelings.",
+        "followUp": "What other kinds of volunteer work would you like to do in the future?"
+      }
+    },
+    {
+      "id": "dtq-043",
+      "type": "general",
+      "category": "個人成長",
+      "teacherRole": {
+        "zh": "副校長",
+        "en": "Vice-Principal"
+      },
+      "intent": {
+        "zh": "考核學生能否善用餘暇，生活是否均衡。",
+        "en": "To assess whether the student makes good use of free time and has a balanced life."
+      },
+      "zh": {
+        "question": "你平日空閒或週末會做甚麼？",
+        "suggestedAnswer": "週末時，我會先完成功課，然後安排一些活動。星期六早上，我會和爸爸到公園跑步，呼吸新鮮空氣。下午我會去圖書館借書，或者和朋友打羽毛球。星期日通常是家庭日，我們會一起去飲茶，然後探望公公婆婆。如果平日有空閒時間，我會看新聞或者砌模型。我覺得週末可以讓我放鬆，同時培養不同興趣，令我更有精神迎接新一星期。",
+        "keyPoints": [
+          "說明先完成功課再安排活動",
+          "展示運動、閱讀和家庭活動的平衡",
+          "說出善用餘暇的好處"
+        ],
+        "avoid": "避免說整個週末都在打機或看手機。",
+        "followUp": "你每天會用多少時間玩電子產品？你怎樣控制？"
+      },
+      "en": {
+        "question": "What do you do in your free time or at weekends?",
+        "suggestedAnswer": "At weekends, I finish my homework first, and then I plan some activities. On Saturday mornings, I go running in the park with my dad and breathe some fresh air. In the afternoon, I go to the library to borrow books, or play badminton with my friends. Sunday is usually family day. We go for dim sum together and then visit my grandparents. If I have free time on weekdays, I watch the news or build models. I think weekends let me relax and develop different interests at the same time, so I have more energy for the new week.",
+        "keyPoints": [
+          "Show that you finish homework before other activities",
+          "Show a balance of sport, reading and family time",
+          "Explain the benefits of using free time well"
+        ],
+        "avoid": "Avoid saying you spend the whole weekend playing games or using your phone.",
+        "followUp": "How much time do you spend on electronic devices every day? How do you control it?"
+      }
+    },
+    {
+      "id": "dtq-044",
+      "type": "current-affairs",
+      "category": "時事與科技",
+      "teacherRole": {
+        "zh": "資訊科技科老師",
+        "en": "ICT Teacher"
+      },
+      "intent": {
+        "zh": "考核學生比較分析的能力及對自己學習模式的反思。",
+        "en": "To assess the student's ability to compare and analyse, and to reflect on their own way of learning."
+      },
+      "zh": {
+        "question": "你經歷過網上學習和在課室上課。你認為兩者各有甚麼優點？你較喜歡哪一種？",
+        "suggestedAnswer": "我認為兩者各有優點。網上學習可以隨時重看影片，遇到天氣惡劣也不用停課，還能培養自學能力。不過，在課室上課可以和老師、同學面對面討論，又可以做實驗和小組活動，學習氣氛更好。我記得網上上課時，網絡有時不穩定，我也很難專心。所以我較喜歡在課室上課，但我也會善用網上資源溫習。我覺得最理想是兩者結合，互相補足。",
+        "keyPoints": [
+          "分別說出網上學習和課室學習的優點",
+          "以親身經驗說明自己的選擇",
+          "提出兩者結合的看法"
+        ],
+        "avoid": "避免完全否定其中一種學習模式。",
+        "followUp": "你平時會用哪些網上資源幫助自己溫習？"
+      },
+      "en": {
+        "question": "You have experienced both online learning and classroom lessons. What do you think are the advantages of each? Which do you prefer?",
+        "suggestedAnswer": "I think both have their advantages. With online learning, we can watch videos again at any time, classes don't need to stop in bad weather, and it helps us become independent learners. However, in the classroom we can have face-to-face discussions with teachers and classmates, and we can do experiments and group activities, so the learning atmosphere is better. I remember that during online lessons, the internet connection was sometimes unstable, and it was hard for me to concentrate. So I prefer classroom learning, but I also make good use of online resources for revision. I think the best way is to combine the two so they support each other.",
+        "keyPoints": [
+          "State the advantages of both online and classroom learning",
+          "Use your own experience to explain your choice",
+          "Suggest combining the two"
+        ],
+        "avoid": "Avoid completely rejecting either way of learning.",
+        "followUp": "Which online resources do you usually use to help you revise?"
+      }
+    },
+    {
+      "id": "dtq-045",
+      "type": "general",
+      "category": "志向與學習",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "Form 1 Class Teacher"
+      },
+      "intent": {
+        "zh": "考官想了解學生的準備態度和對學校的誠意。",
+        "en": "The interviewer wants to understand the student's attitude to preparation and sincerity towards the school."
+      },
+      "zh": {
+        "question": "你是怎樣準備今天的面試的？",
+        "suggestedAnswer": "為了今天的面試，我做了幾項準備。首先，我瀏覽了貴校的網頁，了解學校的校訓和特色活動，還參加了貴校的開放日。其次，我和爸爸媽媽進行模擬面試，練習用中英文回答問題。我也每天閱讀新聞，留意時事。雖然我仍然有點緊張，但我相信充足的準備能讓我表現出最好的自己。",
+        "keyPoints": [
+          "提及認識學校的方法",
+          "說出練習表達的具體方式",
+          "展現誠意和自信"
+        ],
+        "avoid": "不要說「沒有特別準備」，會讓人覺得你不重視這次面試。",
+        "followUp": "你在開放日印象最深刻的是甚麼？"
+      },
+      "en": {
+        "question": "How did you prepare for today's interview?",
+        "suggestedAnswer": "I made several preparations for today's interview. First, I visited your school's website to learn about the school motto and special activities, and I also attended your school's Open Day. Second, I had mock interviews with my parents to practise answering questions in Chinese and English. I also read the news every day to follow current affairs. Although I am still a bit nervous, I believe good preparation can help me show my best self.",
+        "keyPoints": [
+          "Mention how you learned about the school",
+          "Give specific ways you practised speaking",
+          "Show sincerity and confidence"
+        ],
+        "avoid": "Do not say 'I did not prepare anything special', as it suggests you do not value this interview.",
+        "followUp": "What impressed you most at our Open Day?"
+      }
+    },
+    {
+      "id": "dtq-046",
+      "type": "general",
+      "category": "個人成長",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "S1 Class Teacher"
+      },
+      "intent": {
+        "zh": "考核學生的自律能力和時間管理技巧。",
+        "en": "To assess the student's self-discipline and time-management skills."
+      },
+      "zh": {
+        "question": "請講講你的日常作息，你怎樣管理時間？",
+        "suggestedAnswer": "我每天早上六點半起床，梳洗和吃早餐後便上學。放學回家後，我會先休息十五分鐘，然後做功課。我會用一本手冊寫下當天的功課和測驗日期，先做最難的科目。晚飯後，我會溫習半小時和練琴，九點半前上床睡覺。以前我常常一邊做功課一邊看電視，結果很遲才做完。現在我學會訂立時間表，做事有效率得多，也有更多時間做自己喜歡的事。",
+        "keyPoints": [
+          "簡單說明一天的作息時間",
+          "介紹具體的時間管理方法，例如手冊或時間表",
+          "說出改善前後的分別"
+        ],
+        "avoid": "避免說作息沒有規律或經常夜睡。",
+        "followUp": "中學功課會更多，你打算怎樣調整你的時間表？"
+      },
+      "en": {
+        "question": "Tell me about your daily routine. How do you manage your time?",
+        "suggestedAnswer": "I get up at half past six every morning. After washing and having breakfast, I go to school. When I get home after school, I rest for fifteen minutes and then do my homework. I write down the day's homework and test dates in a handbook, and I do the hardest subject first. After dinner, I revise for half an hour and practise the piano, and I go to bed before half past nine. I used to do homework while watching TV, so I finished very late. Now I have learnt to make a timetable. I work much more efficiently and have more time for things I enjoy.",
+        "keyPoints": [
+          "Briefly describe your daily schedule",
+          "Explain a specific time-management method, such as a handbook or timetable",
+          "Describe the difference before and after you improved"
+        ],
+        "avoid": "Avoid saying you have no regular routine or often stay up late.",
+        "followUp": "Secondary school will have more homework. How will you adjust your timetable?"
+      }
+    },
+    {
+      "id": "dtq-047",
+      "type": "current-affairs",
+      "category": "時事與環保",
+      "teacherRole": {
+        "zh": "校長",
+        "en": "Principal"
+      },
+      "intent": {
+        "zh": "考核學生對綠色科技的認識及把環保理念連結生活的能力。",
+        "en": "To assess the student's knowledge of green technology and ability to connect environmental ideas with daily life."
+      },
+      "zh": {
+        "question": "香港街上的電動車越來越多，政府也推動使用清潔能源。你認為這對香港有甚麼好處？",
+        "suggestedAnswer": "我認為發展電動車和清潔能源對香港有很大好處。電動車行駛時不會排放廢氣，可以改善路邊的空氣質素，讓市民呼吸更清新的空氣，也減少噪音。使用太陽能、風能等清潔能源，更可以減少碳排放，對抗全球暖化。我在學校天台看過太陽能板，老師說它們能為課室提供部分電力。雖然我還未能駕車，但我會節約用電，並鼓勵家人日後換車時考慮電動車。",
+        "keyPoints": [
+          "說明電動車改善空氣和減少噪音",
+          "指出清潔能源有助減少碳排放",
+          "結合學校例子及個人行動"
+        ],
+        "avoid": "避免說得電動車完全沒有缺點，可承認仍需更多充電設施。",
+        "followUp": "你認為推廣電動車會遇到甚麼困難？"
+      },
+      "en": {
+        "question": "There are more and more electric vehicles on Hong Kong's streets, and the government is promoting clean energy. What benefits do you think this brings to Hong Kong?",
+        "suggestedAnswer": "I think developing electric vehicles and clean energy brings great benefits to Hong Kong. Electric vehicles don't give out exhaust fumes while running, so they can improve the air quality by the roadside, help people breathe fresher air and also reduce noise. Using clean energy such as solar and wind power can also cut carbon emissions and fight global warming. I have seen solar panels on our school rooftop, and my teacher said they provide some of the electricity for our classrooms. Although I can't drive yet, I will save electricity and encourage my family to consider an electric car when they change cars in the future.",
+        "keyPoints": [
+          "Explain how electric vehicles improve air quality and reduce noise",
+          "Point out that clean energy helps cut carbon emissions",
+          "Include a school example and your own actions"
+        ],
+        "avoid": "Avoid saying electric vehicles have no drawbacks at all; you can admit more charging facilities are still needed.",
+        "followUp": "What difficulties do you think there are in promoting electric vehicles?"
+      }
+    },
+    {
+      "id": "dtq-048",
+      "type": "general",
+      "category": "處境解難",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "Form 1 Class Teacher"
+      },
+      "intent": {
+        "zh": "考官想了解學生能否反省自己並修補人際關係。",
+        "en": "The interviewer wants to know whether the student can reflect on themselves and repair relationships."
+      },
+      "zh": {
+        "question": "你曾經和朋友之間犯過甚麼錯？你從中學到甚麼？",
+        "suggestedAnswer": "五年級時，我的好朋友小晴告訴我一個秘密，但我不小心告訴了其他同學。小晴知道後很傷心，好幾天都不理我。我感到非常內疚，於是寫了一封道歉信給她，並當面向她說對不起。她最後原諒了我。從這件事中，我學會了要尊重朋友的信任，說話之前要三思，做錯事要勇於承認。",
+        "keyPoints": [
+          "坦誠說出自己的錯誤",
+          "說明如何補救",
+          "帶出具體的反思和改變"
+        ],
+        "avoid": "不要選擇一個把錯推給別人的例子。",
+        "followUp": "如果朋友不肯原諒你，你會怎樣做？"
+      },
+      "en": {
+        "question": "What mistake have you made with a friend, and what did you learn from it?",
+        "suggestedAnswer": "In Primary 5, my good friend Ching told me a secret, but I accidentally told other classmates. When Ching found out, she was very sad and ignored me for several days. I felt very guilty, so I wrote her an apology letter and said sorry to her face. In the end, she forgave me. From this, I learned to respect my friends' trust, to think twice before I speak, and to be brave enough to admit my mistakes.",
+        "keyPoints": [
+          "Honestly describe your mistake",
+          "Explain how you made up for it",
+          "Show specific reflection and change"
+        ],
+        "avoid": "Do not choose an example where you blame someone else.",
+        "followUp": "What would you do if your friend refused to forgive you?"
+      }
+    },
+    {
+      "id": "dtq-049",
+      "type": "general",
+      "category": "家庭與品格",
+      "teacherRole": {
+        "zh": "學生輔導老師",
+        "en": "Student Guidance Teacher"
+      },
+      "intent": {
+        "zh": "考核學生的情緒認知和正面價值觀。",
+        "en": "To assess the student's emotional awareness and positive values."
+      },
+      "zh": {
+        "question": "甚麼事情會令你感到快樂？",
+        "suggestedAnswer": "令我最快樂的事情是幫助別人。有一次，我在街上看見一位老婆婆拿着很重的購物袋，我便幫她拿回家。她不停多謝我，還說我是一個好孩子，我感到心裏暖暖的。另外，和家人一起吃晚飯、分享學校發生的事，也令我很開心。我發現快樂不一定要買很貴的東西，簡單的事情，例如一個微笑或一句多謝，已經可以令人快樂。",
+        "keyPoints": [
+          "說出一至兩件令自己快樂的事",
+          "用具體經歷描述當時的感受",
+          "帶出正面的價值觀"
+        ],
+        "avoid": "避免只說「買新玩具」或「放假」等物質或逃避性的答案。",
+        "followUp": "當你不開心時，你會怎樣令自己重新快樂起來？"
+      },
+      "en": {
+        "question": "What makes you happy?",
+        "suggestedAnswer": "The thing that makes me happiest is helping others. Once, I saw an old lady carrying heavy shopping bags in the street, so I helped her carry them home. She kept thanking me and said I was a good child. I felt warm inside. Also, having dinner with my family and sharing what happened at school makes me very happy. I have found that happiness doesn't have to come from buying expensive things. Simple things, like a smile or a 'thank you', can already make people happy.",
+        "keyPoints": [
+          "Name one or two things that make you happy",
+          "Use a specific experience to describe how you felt",
+          "Show positive values"
+        ],
+        "avoid": "Avoid only giving materialistic or escapist answers like 'buying new toys' or 'holidays'.",
+        "followUp": "When you are unhappy, how do you make yourself happy again?"
+      }
+    },
+    {
+      "id": "dtq-050",
+      "type": "current-affairs",
+      "category": "時事與社會",
+      "teacherRole": {
+        "zh": "學生輔導老師",
+        "en": "Student Guidance Teacher"
+      },
+      "intent": {
+        "zh": "考核學生的情緒管理能力、抗逆力及對同儕的關懷。",
+        "en": "To assess the student's ability to manage emotions, resilience and care for peers."
+      },
+      "zh": {
+        "question": "最近社會很關注學生的精神健康。你平時有壓力嗎？你會怎樣處理？",
+        "suggestedAnswer": "我有時也會有壓力，例如考試前或準備升中面試的時候。我認為感到壓力是正常的，最重要是懂得處理。我會先把要做的事情寫下來，按先後次序逐樣完成，這樣就不會手忙腳亂。當我覺得很緊張時，我會去跑步、聽音樂或畫畫，讓自己放鬆。我也會和爸爸媽媽或好朋友傾訴，他們的鼓勵令我好過很多。我覺得同學之間也要互相關心，發現別人不開心時要主動問候。",
+        "keyPoints": [
+          "坦白承認壓力是正常的",
+          "說出時間管理和放鬆的具體方法",
+          "提及向家人朋友傾訴及關心同學"
+        ],
+        "avoid": "避免說自己從來沒有壓力，這樣顯得不真誠。",
+        "followUp": "如果你發現好朋友最近悶悶不樂，你會怎樣幫助他？"
+      },
+      "en": {
+        "question": "Society has recently been paying a lot of attention to students' mental health. Do you usually feel stressed? How do you deal with it?",
+        "suggestedAnswer": "I sometimes feel stressed too, for example, before exams or when preparing for secondary school interviews. I think feeling stressed is normal. The most important thing is knowing how to deal with it. First, I write down what I need to do and finish the tasks one by one in order, so I won't be in a rush. When I feel very nervous, I go running, listen to music or draw to relax. I also talk to my parents or good friends, and their encouragement makes me feel much better. I think classmates should also care for each other and ask how someone is when they seem unhappy.",
+        "keyPoints": [
+          "Honestly admit that stress is normal",
+          "Give specific ways to manage time and relax",
+          "Mention talking to family and friends and caring for classmates"
+        ],
+        "avoid": "Avoid saying you never feel stressed, as it sounds insincere.",
+        "followUp": "If you noticed that your good friend had been unhappy recently, how would you help him?"
+      }
+    },
+    {
+      "id": "dtq-051",
+      "type": "general",
+      "category": "處境解難",
+      "teacherRole": {
+        "zh": "訓導主任",
+        "en": "Discipline Master"
+      },
+      "intent": {
+        "zh": "考官想了解學生的資訊素養和自律能力。",
+        "en": "The interviewer wants to understand the student's information literacy and self-discipline."
+      },
+      "zh": {
+        "question": "你會怎樣負責任地使用互聯網？",
+        "suggestedAnswer": "我會從三方面負責任地使用互聯網。第一，我和父母約定每天只用平板電腦一小時，做完功課才可以玩。第二，我不會在網上公開自己的地址和電話等個人資料，也不會隨便點擊陌生連結。第三，看到網上的消息時，我會先查證來源，不會隨便轉發。我認為互聯網是很好的學習工具，但必須懂得自律。",
+        "keyPoints": [
+          "提到控制使用時間",
+          "注意私隱和網絡安全",
+          "懂得分辨假消息"
+        ],
+        "avoid": "不要說自己完全不用互聯網，這樣不真實。",
+        "followUp": "如果有網友約你出來見面，你會怎樣做？"
+      },
+      "en": {
+        "question": "How do you use the internet responsibly?",
+        "suggestedAnswer": "I use the internet responsibly in three ways. First, I have agreed with my parents to use my tablet for only one hour a day, and only after finishing my homework. Second, I do not share personal information such as my address or phone number online, and I do not click on unknown links. Third, when I see news online, I check the source first and do not forward it carelessly. I think the internet is a great learning tool, but we must have self-discipline.",
+        "keyPoints": [
+          "Mention controlling your screen time",
+          "Pay attention to privacy and online safety",
+          "Know how to spot fake news"
+        ],
+        "avoid": "Do not say you never use the internet, as this is not realistic.",
+        "followUp": "What would you do if an online friend asked to meet you in person?"
+      }
+    },
+    {
+      "id": "dtq-052",
+      "type": "general",
+      "category": "選校動機",
+      "teacherRole": {
+        "zh": "副校長",
+        "en": "Vice-Principal"
+      },
+      "intent": {
+        "zh": "考核學生對母校的歸屬感和描述能力。",
+        "en": "To assess the student's sense of belonging to his or her primary school and descriptive skills."
+      },
+      "zh": {
+        "question": "請你介紹一下你的小學。",
+        "suggestedAnswer": "我就讀的小學位於九龍城，是一所有五十多年歷史的學校。學校雖然不大，但有一個漂亮的天台花園，同學可以在那裏種植蔬菜。我的學校很重視閱讀，每天早上都有十五分鐘的早讀時間。老師們都很關心我們，例如我生病時，班主任會打電話問候我。學校亦有很多活動，我最喜歡每年的運動會。我很喜歡我的小學，它讓我快樂地成長。",
+        "keyPoints": [
+          "介紹學校的基本資料和環境",
+          "說出學校的特色和自己參與的活動",
+          "表達對母校的感情"
+        ],
+        "avoid": "避免批評母校或與面試學校作比較。",
+        "followUp": "你在小學最難忘的一次活動是甚麼？"
+      },
+      "en": {
+        "question": "Please tell me about your primary school.",
+        "suggestedAnswer": "My primary school is in Kowloon City, and it has a history of more than fifty years. Although the school isn't big, it has a beautiful rooftop garden where students can grow vegetables. My school values reading very much. There are fifteen minutes of morning reading every day. The teachers care about us a lot. For example, when I was ill, my class teacher phoned to ask how I was. The school also has many activities, and my favourite is the sports day every year. I really like my primary school. It has helped me grow up happily.",
+        "keyPoints": [
+          "Introduce the school's basic information and environment",
+          "Talk about the school's features and activities you took part in",
+          "Show your feelings for your school"
+        ],
+        "avoid": "Avoid criticising your primary school or comparing it with the interviewing school.",
+        "followUp": "What is the most memorable activity you have had in primary school?"
+      }
+    },
+    {
+      "id": "dtq-053",
+      "type": "current-affairs",
+      "category": "時事與社會",
+      "teacherRole": {
+        "zh": "課外活動主任",
+        "en": "Extra-curricular Activities Coordinator"
+      },
+      "intent": {
+        "zh": "考核學生的服務精神、社會責任感及從經歷中反思的能力。",
+        "en": "To assess the student's spirit of service, sense of social responsibility and ability to reflect on experiences."
+      },
+      "zh": {
+        "question": "你有沒有參加過義工活動？你認為做義工對社會和自己有甚麼意義？",
+        "suggestedAnswer": "我參加過賣旗籌款，也試過到社區派發福袋給基層家庭。記得派福袋時，一位婆婆緊緊握着我的手說多謝，令我感到很溫暖。我認為做義工可以幫助有需要的人，令社會更有人情味。對自己來說，我學會了與陌生人溝通，也更珍惜自己擁有的東西。升中後，我希望繼續參加義工服務，例如替小學生補習或探訪長者，把愛心傳出去。",
+        "keyPoints": [
+          "具體描述參加過的義工活動",
+          "分享令人感動的片段",
+          "說出對社會和自己的意義及未來計劃"
+        ],
+        "avoid": "避免把做義工只說成為了加分或填寫履歷。",
+        "followUp": "如果讓你為班上設計一個義工活動，你會怎樣安排？"
+      },
+      "en": {
+        "question": "Have you ever taken part in volunteer work? What do you think volunteering means to society and to yourself?",
+        "suggestedAnswer": "I have taken part in flag-selling for charity, and I have also given out gift packs to low-income families in the community. I remember when I was giving out gift packs, a grandma held my hand tightly and said thank you, which made me feel very warm. I think volunteering helps people in need and makes society more caring. For myself, I learnt how to talk to strangers, and I treasure what I have even more. In secondary school, I hope to keep volunteering, such as tutoring primary students or visiting the elderly, to pass on love to others.",
+        "keyPoints": [
+          "Describe specific volunteer activities you joined",
+          "Share a touching moment",
+          "Explain what it means to society and to you, and your future plans"
+        ],
+        "avoid": "Avoid saying you volunteer only to earn points or fill in your portfolio.",
+        "followUp": "If you could design a volunteer activity for your class, how would you organise it?"
+      }
+    },
+    {
+      "id": "dtq-054",
+      "type": "general",
+      "category": "處境解難",
+      "teacherRole": {
+        "zh": "英文科老師",
+        "en": "English Teacher"
+      },
+      "intent": {
+        "zh": "考官想考核學生的應變能力、創意和解釋理由的能力。",
+        "en": "The interviewer wants to test the student's quick thinking, creativity and ability to give reasons."
+      },
+      "zh": {
+        "question": "如果你要到一個荒島生活，你會帶哪三樣東西？為甚麼？",
+        "suggestedAnswer": "我會帶一把多用途刀、一個淨水樽和一本求生手冊。多用途刀可以用來砍樹枝、搭建住所和準備食物，非常實用。淨水樽可以把海水或雨水變成乾淨的飲用水，因為人沒有水很快便會有危險。求生手冊可以教我怎樣生火和分辨可以吃的植物。我選擇這三樣東西，是因為它們能幫助我生存，直到有人來救我。",
+        "keyPoints": [
+          "清楚說出三樣物品",
+          "每樣物品都配合理由",
+          "顯示有條理和實際的思考"
+        ],
+        "avoid": "不要只說帶手機或遊戲機而沒有合理解釋。",
+        "followUp": "如果只能帶一樣，你會選哪一樣？"
+      },
+      "en": {
+        "question": "If you had to live on a desert island, which three things would you bring? Why?",
+        "suggestedAnswer": "I would bring a multi-purpose knife, a water-filter bottle and a survival handbook. The knife can be used to cut branches, build a shelter and prepare food, so it is very useful. The water-filter bottle can turn sea water or rain water into clean drinking water, because people are soon in danger without water. The survival handbook can teach me how to make a fire and recognise plants that are safe to eat. I chose these three things because they can help me survive until someone comes to rescue me.",
+        "keyPoints": [
+          "Clearly name the three items",
+          "Give a reason for each item",
+          "Show organised and practical thinking"
+        ],
+        "avoid": "Do not just say you would bring a phone or game console without a sensible reason.",
+        "followUp": "If you could only bring one thing, which would you choose?"
+      }
+    },
+    {
+      "id": "dtq-055",
+      "type": "general",
+      "category": "選校動機",
+      "teacherRole": {
+        "zh": "中一班主任",
+        "en": "S1 Class Teacher"
+      },
+      "intent": {
+        "zh": "考核學生是否懂得感恩，並對升中有正面準備。",
+        "en": "To assess whether the student is grateful and positively prepared for secondary school."
+      },
+      "zh": {
+        "question": "升上中學後，你會懷念小學的甚麼？",
+        "suggestedAnswer": "升上中學後，我最懷念的是小學的老師和同學。我的班主任陳老師教了我三年，她不但教我知識，還教我做人的道理。每次我遇到困難，她都會鼓勵我。我也會懷念和同學在小息時一起玩的時光，以及我們一起準備班際比賽的日子。雖然我會很掛念他們，但我明白成長就是要迎接新的開始。我會帶着他們的鼓勵，努力適應中學生活。",
+        "keyPoints": [
+          "說出懷念的人或事並舉例",
+          "表達對老師和同學的感恩",
+          "以積極迎接中學生活作結"
+        ],
+        "avoid": "避免表現得過分傷感或抗拒升中。",
+        "followUp": "你會怎樣準備自己適應中學生活？"
+      },
+      "en": {
+        "question": "What will you miss about primary school when you go to secondary school?",
+        "suggestedAnswer": "When I go to secondary school, I will miss my primary school teachers and classmates the most. My class teacher, Miss Chan, has taught me for three years. She has not only taught me knowledge but also how to be a good person. Every time I faced difficulties, she encouraged me. I will also miss playing with my classmates at recess and the days when we prepared for inter-class competitions together. Although I will miss them very much, I understand that growing up means welcoming new beginnings. I will take their encouragement with me and work hard to adapt to secondary school life.",
+        "keyPoints": [
+          "Name the people or things you will miss and give examples",
+          "Show gratitude to your teachers and classmates",
+          "End by showing you are ready to welcome secondary school life"
+        ],
+        "avoid": "Avoid sounding too sad or unwilling to go to secondary school.",
+        "followUp": "How will you prepare yourself to adapt to secondary school life?"
+      }
+    },
+    {
+      "id": "dtq-056",
+      "type": "current-affairs",
+      "category": "時事與社會",
+      "teacherRole": {
+        "zh": "中文科老師",
+        "en": "Chinese Language Teacher"
+      },
+      "intent": {
+        "zh": "考核學生對本地文化的認同與欣賞，以及兩文三語的學習態度。",
+        "en": "To assess the student's appreciation of local culture and attitude towards learning two written languages and three spoken languages."
+      },
+      "zh": {
+        "question": "有人擔心年輕一代對粵語和本地傳統文化越來越陌生。你認為我們應該怎樣傳承本地文化？",
+        "suggestedAnswer": "我認為粵語和本地文化是我們成長的一部分，值得好好珍惜和傳承。粵語保留了不少古漢語的讀音，還有很多生動的俗語，例如「食得鹹魚抵得渴」。我很喜歡跟婆婆學講俗語，也喜歡在節日參加傳統活動，例如中秋節玩燈籠和看長洲太平清醮。我認為學校可以舉辦粵劇欣賞或傳統手工藝工作坊，讓更多同學認識本地文化。同時，我也會努力學好普通話和英文，做一個兩文三語的學生。",
+        "keyPoints": [
+          "說明粵語和本地文化的價值",
+          "舉出俗語及傳統節日的例子",
+          "提出學校推廣建議並兼顧兩文三語"
+        ],
+        "avoid": "避免貶低其他語言或文化，態度要包容。",
+        "followUp": "你最喜歡哪一句廣東俗語？可以解釋它的意思嗎？"
+      },
+      "en": {
+        "question": "Some people worry that the younger generation is becoming less familiar with Cantonese and local traditional culture. How do you think we should pass on local culture?",
+        "suggestedAnswer": "I think Cantonese and local culture are part of our growing up, and they are worth treasuring and passing on. Cantonese keeps quite a lot of the sounds of ancient Chinese, and it also has many vivid sayings, such as \"if you eat salted fish, you must put up with thirst\". I love learning sayings from my grandma, and I enjoy joining traditional activities during festivals, like playing with lanterns at the Mid-Autumn Festival and watching the Cheung Chau Bun Festival. I think schools can hold Cantonese opera appreciation sessions or traditional handicraft workshops so that more students can learn about local culture. At the same time, I will work hard at Putonghua and English to become a biliterate and trilingual student.",
+        "keyPoints": [
+          "Explain the value of Cantonese and local culture",
+          "Give examples of sayings and traditional festivals",
+          "Suggest ideas for schools while valuing biliteracy and trilingualism"
+        ],
+        "avoid": "Avoid looking down on other languages or cultures; be inclusive.",
+        "followUp": "Which Cantonese saying do you like best? Can you explain what it means?"
+      }
+    },
+    {
+      "id": "dtq-057",
+      "type": "general",
+      "category": "志向與學習",
+      "teacherRole": {
+        "zh": "英文科老師",
+        "en": "English Teacher"
+      },
+      "intent": {
+        "zh": "考官想了解學生的想像力和價值觀。",
+        "en": "The interviewer wants to understand the student's imagination and values."
+      },
+      "zh": {
+        "question": "如果你擁有一種超能力，你希望是甚麼？為甚麼？",
+        "suggestedAnswer": "我希望擁有瞬間轉移的超能力。這樣我可以在一秒內到達世界任何地方，去認識不同國家的文化和美食。更重要的是，當有地方發生地震或水災時，我可以立即把食物和藥物送到災民手上，幫助他們渡過難關。我覺得超能力最有意義的用途，不是為了自己方便，而是用來幫助更多有需要的人。",
+        "keyPoints": [
+          "說出想要的超能力",
+          "解釋對自己和他人的好處",
+          "帶出正面的價值觀"
+        ],
+        "avoid": "不要選擇用來作弄別人或不勞而獲的超能力。",
+        "followUp": "如果這種超能力有一個缺點，你覺得會是甚麼？"
+      },
+      "en": {
+        "question": "If you had a superpower, what would it be? Why?",
+        "suggestedAnswer": "I would like to have the power of teleportation. Then I could get to anywhere in the world in one second and learn about the cultures and food of different countries. More importantly, when an earthquake or flood happens somewhere, I could send food and medicine to the victims straight away and help them through hard times. I think the most meaningful use of a superpower is not to make life easier for myself, but to help more people in need.",
+        "keyPoints": [
+          "Name the superpower you want",
+          "Explain how it helps you and others",
+          "Show positive values"
+        ],
+        "avoid": "Do not choose a superpower for tricking people or getting things without effort.",
+        "followUp": "If this superpower had one drawback, what do you think it would be?"
+      }
+    },
+    {
+      "id": "dtq-058",
+      "type": "general",
+      "category": "個人成長",
+      "teacherRole": {
+        "zh": "英文科老師",
+        "en": "English Teacher"
+      },
+      "intent": {
+        "zh": "考核學生的自我認識，以及能否簡潔地以事例支持。",
+        "en": "To assess the student's self-awareness and whether he or she can support each point concisely with examples."
+      },
+      "zh": {
+        "question": "請用三個詞語形容你自己。",
+        "suggestedAnswer": "我會用「好奇」、「堅毅」和「友善」來形容自己。第一，我很好奇，看到不明白的事物便會問「為甚麼」，例如我曾經自己做實驗，研究植物為甚麼會向着陽光生長。第二，我很堅毅，學踏單車時跌倒了很多次，但我仍然堅持，最後學會了。第三，我很友善，班上有新同學轉校來時，我會主動和她做朋友，帶她認識校園。",
+        "keyPoints": [
+          "選三個正面而不重複的詞語",
+          "每個詞語配一個簡短例子",
+          "答案要清晰有條理，用「第一、第二、第三」"
+        ],
+        "avoid": "避免只說三個詞語而沒有任何解釋。",
+        "followUp": "如果請你的媽媽用一個詞語形容你，她會說甚麼？"
+      },
+      "en": {
+        "question": "Please use three words to describe yourself.",
+        "suggestedAnswer": "I would use 'curious', 'determined' and 'friendly' to describe myself. First, I am curious. When I see something I don't understand, I ask 'why'. For example, I once did an experiment by myself to find out why plants grow towards the sunlight. Second, I am determined. When I was learning to ride a bike, I fell many times, but I kept trying and finally learnt. Third, I am friendly. When a new classmate transferred to our class, I made friends with her on my own initiative and showed her around the school.",
+        "keyPoints": [
+          "Choose three positive words that don't overlap",
+          "Give a short example for each word",
+          "Keep the answer clear and organised with 'first, second, third'"
+        ],
+        "avoid": "Avoid just saying three words without any explanation.",
+        "followUp": "If we asked your mum to describe you in one word, what would she say?"
+      }
+    },
+    {
+      "id": "dtq-059",
+      "type": "current-affairs",
+      "category": "時事與社會",
+      "teacherRole": {
+        "zh": "地理科老師",
+        "en": "Geography Teacher"
+      },
+      "intent": {
+        "zh": "考核學生的公民意識、待人禮貌及對香港的歸屬感。",
+        "en": "To assess the student's civic awareness, politeness towards others and sense of belonging to Hong Kong."
+      },
+      "zh": {
+        "question": "香港希望吸引更多旅客。你認為香港人可以怎樣做一個好客的主人？",
+        "suggestedAnswer": "我認為每個香港人都是城市的大使。好客的第一步是有禮貌，例如旅客問路時，我們可以耐心地指示方向，甚至用英文或普通話幫忙。有一次，我在港鐵站看見一對外國夫婦拿着地圖，樣子很迷惘，我就主動上前，告訴他們怎樣去山頂，他們很感謝我。此外，保持街道清潔、排隊守秩序，也會令旅客留下好印象。如果有機會，我想向旅客介紹香港的美食和郊野公園，讓他們看到香港不同的一面。",
+        "keyPoints": [
+          "提出「人人都是城市大使」的觀點",
+          "分享主動幫助旅客的經歷",
+          "說明保持清潔守秩序及推介香港特色"
+        ],
+        "avoid": "避免批評旅客或某些群體，保持正面友善。",
+        "followUp": "如果有外國朋友來香港玩一天，你會怎樣安排行程？"
+      },
+      "en": {
+        "question": "Hong Kong hopes to attract more tourists. How do you think Hong Kong people can be good hosts?",
+        "suggestedAnswer": "I think every Hong Kong person is an ambassador for the city. The first step to being a good host is being polite. For example, when tourists ask for directions, we can patiently show them the way and even help them in English or Putonghua. Once, at an MTR station, I saw a foreign couple holding a map and looking confused. I went up to them and told them how to get to the Peak, and they thanked me a lot. Besides, keeping the streets clean and queuing in an orderly way will also leave a good impression on tourists. If I have the chance, I would like to introduce Hong Kong's food and country parks to tourists, so they can see a different side of Hong Kong.",
+        "keyPoints": [
+          "Share the idea that everyone is an ambassador for the city",
+          "Describe a time you helped tourists",
+          "Mention keeping clean, queuing and showing off Hong Kong's highlights"
+        ],
+        "avoid": "Avoid criticising tourists or any groups of people; stay positive and friendly.",
+        "followUp": "If a foreign friend came to Hong Kong for one day, how would you plan the day?"
+      }
+    },
+    {
+      "id": "dtq-060",
+      "type": "general",
+      "category": "志向與學習",
+      "teacherRole": {
+        "zh": "校長",
+        "en": "Principal"
+      },
+      "intent": {
+        "zh": "考官想看學生對學校的好奇心和主動學習的態度。",
+        "en": "The interviewer wants to see the student's curiosity about the school and their initiative in learning."
+      },
+      "zh": {
+        "question": "你有甚麼問題想問我們嗎？",
+        "suggestedAnswer": "有的，謝謝老師給我這個機會。我在開放日看到貴校的同學在做機械人展示，覺得很有趣。我想請問中一學生有沒有機會參加 STEM 相關的活動或比賽呢？另外，我也很想知道，貴校有沒有為剛升中一的同學提供英語銜接課程，幫助我們適應英語授課？我很期待能成為貴校的一分子。",
+        "keyPoints": [
+          "禮貌地感謝考官",
+          "提出與學習或活動相關的具體問題",
+          "表達對學校的期待"
+        ],
+        "avoid": "不要說「沒有問題」，也不要問假期多不多或功課多不多。",
+        "followUp": "你為甚麼對這方面特別有興趣？"
+      },
+      "en": {
+        "question": "Do you have any questions you would like to ask us?",
+        "suggestedAnswer": "Yes, thank you for giving me this chance. At your Open Day, I saw students giving a robot demonstration, and I found it very interesting. May I ask whether Form 1 students have chances to join STEM activities or competitions? Also, I would really like to know whether your school offers an English bridging programme for new Form 1 students to help us adapt to English-medium teaching. I am looking forward to becoming part of your school.",
+        "keyPoints": [
+          "Politely thank the interviewer",
+          "Ask specific questions about learning or activities",
+          "Show that you are looking forward to joining the school"
+        ],
+        "avoid": "Do not say 'I have no questions', and do not ask how long the holidays are or how much homework there is.",
+        "followUp": "Why are you especially interested in this area?"
+      }
+    }
+  ]
+}

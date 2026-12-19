@@ -20,6 +20,20 @@ export function shiftDateISO(dateStr, daysDelta) {
   return `${yy}-${mm}-${dd}`;
 }
 
+export function getHKDateISO(now = new Date()) {
+  const formatter = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Hong_Kong',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  });
+  const parts = {};
+  formatter.formatToParts(now).forEach(p => {
+    if (p.type !== 'literal') parts[p.type] = p.value;
+  });
+  return `${parts.year}-${parts.month}-${parts.day}`;
+}
+
 export function safeHttpUrl(url) {
   if (typeof url !== 'string') return '';
   const trimmed = url.trim();

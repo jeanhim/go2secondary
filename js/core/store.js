@@ -37,7 +37,11 @@ export function createDefaultState(loadedSeed) {
       targetEvent: '下一場模擬 / 正式升中面試',
       targetDate: getDateOffsetISO(30),
       milestones: structuredClone(DEFAULT_MILESTONES),
-      checklist: structuredClone(DEFAULT_CHECKLIST)
+      checklist: structuredClone(DEFAULT_CHECKLIST),
+      dailyQa: {
+        completedByDate: {},
+        loggedAchievementDates: []
+      }
     },
     practicedQuestionIds: [],
     selfIntro: {
@@ -93,6 +97,30 @@ export function mergeWithDefaults(parsed, defaults) {
     }
     if (Array.isArray(parsed.dashboard.checklist)) {
       merged.dashboard.checklist = parsed.dashboard.checklist;
+    }
+    if (parsed.dashboard.dailyQa && typeof parsed.dashboard.dailyQa === 'object') {
+      const rawByDate = parsed.dashboard.dailyQa.completedByDate;
+      if (rawByDate && typeof rawByDate === 'object' && !Array.isArray(rawByDate)) {
+        const cleanByDate = {};
+        Object.entries(rawByDate).forEach(([dateKey, ids]) => {
+          if (/^\d{4}-\d{2}-\d{2}$/.test(dateKey) && Array.isArray(ids)) {
+            const uniqueIds = [...new Set(ids.filter(id => typeof id === 'string' && id.trim()))];
+            if (uniqueIds.length > 0) {
+              cleanByDate[dateKey] = uniqueIds;
+            }
+          }
+        });
+        merged.dashboard.dailyQa.completedByDate = cleanByDate;
+      }
+      if (Array.isArray(parsed.dashboard.dailyQa.loggedAchievementDates)) {
+        merged.dashboard.dailyQa.loggedAchievementDates = [
+          ...new Set(
+            parsed.dashboard.dailyQa.loggedAchievementDates.filter(
+              d => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d)
+            )
+          )
+        ];
+      }
     }
   }
 

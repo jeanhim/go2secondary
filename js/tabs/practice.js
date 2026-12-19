@@ -33,6 +33,31 @@ function pickRandomFromList(list, lastId) {
   return pool[Math.floor(Math.random() * pool.length)];
 }
 
+function applyQuestionToFlipCard(lang, q) {
+  if (!q || !q.question) return;
+  const isEn = lang === 'en';
+  const card = document.getElementById(isEn ? 'flip-card-en' : 'flip-card-zh');
+  const catEl = document.getElementById(isEn ? 'random-en-cat' : 'random-zh-cat');
+  const qEl = document.getElementById(isEn ? 'random-en-q' : 'random-zh-q');
+  const fwEl = document.getElementById(isEn ? 'random-en-framework' : 'random-zh-framework');
+  const tipEl = document.getElementById(isEn ? 'random-en-tip' : 'random-zh-tip');
+
+  if (q.id) {
+    if (isEn) lastRandomEnId = q.id;
+    else lastRandomZhId = q.id;
+  }
+
+  card?.classList.remove('is-flipped');
+  if (catEl) catEl.textContent = q.category || (isEn ? 'General' : '綜合');
+  if (qEl) qEl.textContent = q.question;
+  if (fwEl) {
+    fwEl.innerHTML = (Array.isArray(q.framework) ? q.framework : [])
+      .map(f => `<li>${escapeHtml(f)}</li>`)
+      .join('');
+  }
+  if (tipEl) tipEl.textContent = q.tip ? `🌟 ${q.tip}` : '';
+}
+
 export function drawRandomQuestions() {
   const seedData = getSeedData();
   const all = seedData.questions.questions || [];
@@ -41,8 +66,6 @@ export function drawRandomQuestions() {
 
   const zh = pickRandomFromList(zhList, lastRandomZhId);
   const en = pickRandomFromList(enList, lastRandomEnId);
-  if (zh) lastRandomZhId = zh.id;
-  if (en) lastRandomEnId = en.id;
 
   const zhCard = document.getElementById('flip-card-zh');
   const enCard = document.getElementById('flip-card-en');
@@ -52,18 +75,8 @@ export function drawRandomQuestions() {
   enCard?.classList.remove('is-flipped');
 
   const applyContent = () => {
-    if (zh) {
-      document.getElementById('random-zh-cat').textContent = zh.category;
-      document.getElementById('random-zh-q').textContent = zh.question;
-      document.getElementById('random-zh-framework').innerHTML = (zh.framework || []).map(f => `<li>${escapeHtml(f)}</li>`).join('');
-      document.getElementById('random-zh-tip').textContent = zh.tip ? `🌟 ${zh.tip}` : '';
-    }
-    if (en) {
-      document.getElementById('random-en-cat').textContent = en.category;
-      document.getElementById('random-en-q').textContent = en.question;
-      document.getElementById('random-en-framework').innerHTML = (en.framework || []).map(f => `<li>${escapeHtml(f)}</li>`).join('');
-      document.getElementById('random-en-tip').textContent = en.tip ? `🌟 ${en.tip}` : '';
-    }
+    if (zh) applyQuestionToFlipCard('zh', zh);
+    if (en) applyQuestionToFlipCard('en', en);
   };
 
   if (wasFlipped) {
@@ -365,6 +378,14 @@ export const practiceTab = {
   onActivate(params) {
     if (params && typeof params.timerSeconds === 'number') {
       setTimerDuration(params.timerSeconds);
+    }
+    if (params && params.focusQuestion && params.focusQuestion.question) {
+      const fq = params.focusQuestion;
+      const lang = fq.lang === 'en' ? 'en' : 'zh';
+      applyQuestionToFlipCard(lang, fq);
+      showToast(lang === 'en'
+        ? '🎯 已載入今日英文教師提問與 1 分鐘計時，開始練習吧！'
+        : '🎯 已載入今日中文教師提問與 1 分鐘計時，開始練習吧！');
     }
   }
 };
