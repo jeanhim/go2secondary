@@ -6,7 +6,8 @@
     "朋友與社交",
     "寵物與動物",
     "處境解難",
-    "時事創意"
+    "時事創意",
+    "小組討論"
   ],
   "questions": [
     {
@@ -831,6 +832,328 @@
         "Give a brief example of how they supported you during a tough or memorable moment"
       ],
       "tip": "講義 Friends #5！用「What makes ... so special is ...」開頭非常道地自然，能展現小六生的英語句式掌握力！"
+    },
+    {
+      "id": "q60",
+      "lang": "zh",
+      "category": "個人成長",
+      "subtopic": "自我介紹",
+      "question": "請用一分鐘介紹你自己（包括性格特點、興趣、在小學曾擔任的職務或難忘經歷）。",
+      "suggestedAnswer": "校長、各位老師早晨！我叫陳一心，今年就讀小六。我性格開朗而且有耐性，平日最喜歡閱讀科普書和打羽毛球。在學校裡，我曾擔任圖書館管理員，協助低年級同學借還圖書，這令我學會了責任感與耐心溝通。雖然我在面對新挑戰時偶爾會緊張，但我會透過充足準備和深呼吸來克服。我希望升上中學後能繼續培養多方面興趣，為校園作出貢獻，多謝老師！",
+      "framework": [
+        "甲・基本資料：禮貌問候＋姓名與就讀小學",
+        "乙・學習與課外：喜愛科目或興趣＋小學服務職務／難忘經歷",
+        "丙與丁・特質與抱負：性格優點與改善方法＋升中期待"
+      ],
+      "tip": "目標約 180–200 字，切忌像背書般生硬背誦，自然微笑望向考官即可。"
+    },
+    {
+      "id": "q61",
+      "lang": "zh",
+      "category": "家庭生活",
+      "subtopic": "社區認識",
+      "question": "你住在哪一區？該區有甚麼社區設施？交通是否方便？",
+      "suggestedAnswer": "我住在觀塘區（可按自己實際地區作答）。這一區社區設施很齊全，附近有圖書館、游泳池和海濱長廊，週末我經常跟家人到海濱散步和去圖書館借書。交通方面也非常方便，有港鐵站和多條巴士路線直達港九各區，而且社區充滿生活氣息，讓我感到很親切。",
+      "framework": [
+        "清楚說出自己居住的地區名稱",
+        "舉出 2 至 3 項常見社區設施及自己的使用經驗（圖書館、公園、體育館等）",
+        "簡述交通便利程度，並加上一句對自己社區的正面感受"
+      ],
+      "tip": "考官亦可能順帶問你從家中搭車到這間中學需時多久，建議事前查好路線！"
+    },
+    {
+      "id": "q62",
+      "lang": "zh",
+      "category": "個人成長",
+      "subtopic": "興趣體藝",
+      "question": "你有沒有學習任何樂器或運動？在練習過程中遇過甚麼困難？",
+      "suggestedAnswer": "我學習鋼琴已經四年了。練習過程中最困難的是有些樂曲需要雙手同時彈奏不同節奏，起初我常常彈錯而感到氣餒。後來老師教我把樂曲拆分成一小節一小節，先分開練熟左右手再慢速合起來。我每天堅持練習二十分鐘，最後終於順利完成演出。這令我明白遇到困難時不要放棄，拆解步驟慢慢練一定能進步。",
+      "framework": [
+        "說出所學樂器或運動及學習年期",
+        "具體描述一個練習難關與當時感受",
+        "分享克服方法及這項興趣培養的個人特質（耐性、自律、抗逆力）"
+      ],
+      "tip": "即使不是參加高級比賽，只要真誠分享你如何堅持克服瓶頸就非常加分。"
+    },
+    {
+      "id": "q63",
+      "lang": "zh",
+      "category": "校園點滴",
+      "subtopic": "小學介紹",
+      "question": "請向我們介紹你就讀的小學，你最喜歡學校的哪一項活動或設施？",
+      "suggestedAnswer": "我的小學是一間充滿關愛與學習氣氛的學校，老師們非常耐心照顧每一位學生。在眾多活動和設施之中，我最喜歡學校的圖書館和 STEAM 探究日。圖書館藏書豐富，而且環境舒適，是我小息最愛流連的地方；而 STEAM 活動讓我們動手設計小發明，不但學到科學知識，更培養了我們與同學合作的團隊精神。",
+      "framework": [
+        "用 1 至 2 句概括小學的特色、校風或師生關係",
+        "重點介紹一項最喜愛的活動或設施（如圖書館、陸運會、STEAM 活動、制服團隊）",
+        "說明你在其中的收穫與對小學的感恩之情"
+      ],
+      "tip": "介紹母校時流露自豪與感恩之心，會給考官留下品格優良的好印象。"
+    },
+    {
+      "id": "q64",
+      "lang": "zh",
+      "category": "校園點滴",
+      "subtopic": "閱讀分享",
+      "question": "推介一本你最近閱讀的中文或英文圖書，並分享當中的啟發。",
+      "suggestedAnswer": "我最近閱讀了《小王子》這本經典好書。書中小王子遊歷不同星球，最後在地球遇見狐狸，狐狸告訴他「真正重要的東西，只有用心才能看得清楚」。這句話深深啟發了我：在忙碌的學業與分數之外，我們更應珍惜家人和朋友之間真誠的陪伴，並對身邊的人和事負起責任。這本書文字簡單卻很有深度，我非常推薦給大家。",
+      "framework": [
+        "講出書名及作者（可補充出版社或書籍類型）",
+        "用 2 至 3 句簡述內容概述或最深刻情節",
+        "重點分享讀後感想與帶給你的啟發領悟"
+      ],
+      "tip": "可配合「預備區：我的好書分享卡」準備中、英文各一本，隨時應付兩種語言提問！"
+    },
+    {
+      "id": "q65",
+      "lang": "zh",
+      "category": "校園點滴",
+      "subtopic": "報讀動機",
+      "question": "為甚麼你想報讀本校？你對本校的課程或課外活動有甚麼認識？",
+      "suggestedAnswer": "我和家人曾瀏覽貴校網頁及《中學概覽》，並留意到學校重視全人發展及英語學習語境。我特別欣賞貴校的科學學會和多元化課外活動，因為我喜歡動手做實驗，也希望在中學鍛鍊表達與團隊合作能力。我相信在貴校的關愛氛圍和優良師資帶領下，我可以發掘自己的潛能，並積極參與校園生活，作出貢獻。",
+      "framework": [
+        "點出蒐集途徑（開放日、網頁、《中學概覽》）展示誠意",
+        "具體列舉 1 至 2 項該校辦學理念、特色課程或課外活動",
+        "將學校特色連結到自己的興趣與升中目標"
+      ],
+      "tip": "切忌只答「近屋企」、「出名」或「爸媽叫我報」，可先在「目標中學資訊區」填妥 8 項深度資料蒐集表！"
+    },
+    {
+      "id": "q66",
+      "lang": "zh",
+      "category": "時事創意",
+      "subtopic": "新聞時事",
+      "question": "你平日有留意新聞的習慣嗎？近期哪一則新聞令你印象最深刻？為甚麼？",
+      "suggestedAnswer": "我平日每晚晚飯後都會和爸爸媽媽一起看幾分鐘新聞，也會留意適合青少年的創科與環保資訊。近期令我印象最深刻的是有關香港推行「走塑」減廢措施的新聞。雖然起初市民買外賣時改用紙餐具需要時間適應，但我覺得這有助減少海洋塑膠污染，保護地球生態。作為小學生，我每天回校都自備水樽和手帕，希望由小事做起支持環保。",
+      "framework": [
+        "先講自己留意新聞的習慣（如和家人看新聞、瀏覽本台「每日時事」）",
+        "用「新聞摘要 (What)」簡潔交代一則近期本港／國際／創科新聞",
+        "加上「正反分析與看法 (Why)」及「小學生行動 (Action)」"
+      ],
+      "tip": "回答時多用本網站「預備區」的 3 步萬用公式，條理立刻清晰升級！"
+    },
+    {
+      "id": "q67",
+      "lang": "zh",
+      "category": "校園點滴",
+      "subtopic": "學科挑戰",
+      "question": "你覺得中文、英文、數學、科學／人文科之中，哪一科最具挑戰性？你如何克服學習難點？",
+      "suggestedAnswer": "我覺得小學新分拆的科學科對我來說最具挑戰性，特別是把課本概念應用到實驗探究和解釋原理時，有時容易漏掉重點步驟。為了克服這個難點，我現在每次做完實驗後都會畫一張簡易流程圖整理因果關係，遇到不明白的地方就主動請教老師，也會跟同學一起討論。最近我在專題報告中明顯更懂得有條理地解釋科學現象了。",
+      "framework": [
+        "坦誠說出一科具挑戰性的科目及具體難點",
+        "分享 2 個實際改善方法（整理筆記、畫思維圖、每日溫習、請教老師）",
+        "說明堅持後看到的小進步，展現積極學習態度"
+      ],
+      "tip": "小學分拆「科學科」及「人文科」是近年升中面試新熱點，可事先準備相關學習經歷！"
+    },
+    {
+      "id": "q68",
+      "lang": "zh",
+      "category": "校園點滴",
+      "subtopic": "英語教學",
+      "question": "如果中學使用英語教授數學和科學，你認為自己能適應嗎？你會怎樣準備？",
+      "suggestedAnswer": "我認為剛開始一定會有挑戰，特別是需要記住很多英語數學和科學專有名詞，但我有信心可以慢慢適應。我現在已經開始做準備，例如閱讀簡單的英文科普故事、把常見的學科詞彙寫在小卡上記憶，也會利用網上英文教學短片熟習聽力。升上中學後，如果遇到不明白的詞彙，我會主動查字典並勇敢舉手問老師。",
+      "framework": [
+        "正面承認初期挑戰，同時表達自信與積極心態",
+        "舉出升中前正在做或計劃做的具體準備（詞彙卡、科普閱讀、聽力練習）",
+        "承諾遇到困難時會主動提問與溫習"
+      ],
+      "tip": "EMI 中學非常看重學生是否具備自主適應英語課堂的毅力，切勿只答「我唔擔心」或「好驚」。"
+    },
+    {
+      "id": "q69",
+      "lang": "zh",
+      "category": "時事創意",
+      "subtopic": "校園手機",
+      "question": "你認為學校應否禁止學生帶智能手機回校？為甚麼？",
+      "suggestedAnswer": "我認為學校可以規管學生在校內使用手機，但不一定要完全禁止攜帶。一方面，如果學生在課室玩手機，容易分散注意力，甚至影響同學面對面交流及帶來私隱問題；另一方面，部分學生放學後需要用手機聯絡家長報平安。因此，較平衡的做法是規定學生返校後把手機關機或交給學校暫存，放學後才取回，這樣既能專心上課，也能兼顧安全需要。",
+      "framework": [
+        "清楚表明平衡立場（如：支持「規管使用」而非一刀切禁用）",
+        "分析禁止的優點（專注學習、減少欺凌與沈迷）與實際需要（聯絡家長）",
+        "提出具體可行方案（如上課前關機保管、放學領回）"
+      ],
+      "tip": "表現出能兼顧不同持份者（學生、老師、家長）需要，思維顯得更成熟。"
+    },
+    {
+      "id": "q70",
+      "lang": "zh",
+      "category": "個人成長",
+      "subtopic": "情緒調節",
+      "question": "當你在學業或比賽中遇到挫折、感到壓力時，你會用甚麼方法調節情緒？",
+      "suggestedAnswer": "當我感到壓力大或失落時，首先我會用深呼吸讓自己冷靜下來，例如試試吸氣、閉氣、慢慢呼氣，讓心跳平穩。接著我會做自己喜歡的運動或聽輕音樂放鬆一下，並且把不開心的感受告訴爸爸媽媽或好朋友。等心情平靜後，我會檢討可以改進的地方，把大目標拆分成小步驟繼續努力。",
+      "framework": [
+        "即時冷靜方法（例如：4-7-8 深呼吸、喝水、轉換環境）",
+        "健康紓壓習慣與傾訴對象（運動、音樂、跟父母師長傾訴）",
+        "正面重整心態：從錯誤中吸取經驗，重新出發"
+      ],
+      "tip": "切勿答「我會打機發洩」或「一直唔理佢」，健康的情緒管理能力是中學十分重視的素質。"
+    },
+    {
+      "id": "q71",
+      "lang": "en",
+      "category": "個人成長",
+      "subtopic": "Reading",
+      "question": "Please introduce your favorite book and explain what you learned from it.",
+      "suggestedAnswer": "My favourite book is Wonder by R.J. Palacio. It tells the story of Auggie, a boy born with a facial difference, who joins a mainstream school for the first time. Although some classmates are unkind at first, Auggie stays brave and wins real friends through kindness. From this book, I learned the famous lesson: 'When given the choice between being right or being kind, choose kind.' It reminds me to treat everyone with empathy and respect.",
+      "framework": [
+        "Name the book title, author, and briefly introduce the main story",
+        "Describe one character or scene that touched you most",
+        "Explain clearly what value or lesson you learned from reading it"
+      ],
+      "tip": "準備英文書推介時，記住一句核心金句（quote）或啟發會令回答更突出！"
+    },
+    {
+      "id": "q72",
+      "lang": "en",
+      "category": "校園點滴",
+      "subtopic": "School Activity",
+      "question": "If you could design a new extracurricular activity for your school, what would it be and why?",
+      "suggestedAnswer": "If I could design a new extracurricular activity for my school, I would create a 'Green Tech Makers Club'. In this club, students could work in small teams to recycle plastic bottles, old cardboard, and simple sensors into useful items for the school, like self-watering plant pots. I think this activity would be meaningful because it combines environmental protection, creativity, and teamwork, while helping students learn science in a fun, hands-on way.",
+      "framework": [
+        "Give your new club or activity a catchy, clear name",
+        "Briefly explain what students would actually do in the club",
+        "State 2 benefits for students and the school community"
+      ],
+      "tip": "Combine two positive themes (e.g., green living + STEAM, or music + community service) to make your idea shine!"
+    },
+    {
+      "id": "q73",
+      "lang": "zh",
+      "category": "處境解難",
+      "subtopic": "解難思維",
+      "question": "如果你很想完成一件事，但手上沒有足夠金錢，你會如何解決？",
+      "suggestedAnswer": "如果我很想完成一件事但金錢不足，首先我會檢視這件事的每個部分，看看有沒有更低成本或免費的替代方法，例如借用圖書館資源或利用環保物料製作。其次，我會訂立儲蓄計劃，減少不必要的零食或玩具開支，透過耐心儲錢逐步達成目標。此外，如果這是一項有意義的活動，我也可以找志同道合的朋友分工合作，甚至一起向學校或家長提出清晰計劃尋求支援。",
+      "framework": [
+        "開源節流：檢視可否用低成本／免費資源替代",
+        "自我規劃：儲蓄零用錢、分辨「需要」與「想要」",
+        "協作與求助：邀請朋友合作或擬備合理計劃尋求支援"
+      ],
+      "tip": "避免只答「叫爸爸媽媽俾錢」；展現節儉理財及靈活找資源的解難力！"
+    },
+    {
+      "id": "q74",
+      "lang": "zh",
+      "category": "時事創意",
+      "subtopic": "創意思維",
+      "question": "假如一天有 26 小時，你會如何分配多出來的兩小時？",
+      "suggestedAnswer": "如果一天多出兩小時，我會把它平均分成兩部分。第一小時用作「家庭與放鬆時間」，例如每天都能放下功課，和爸爸媽媽一起散步或煮一道簡單菜式，同時補充睡眠令精神更好。第二小時用作「自由探索時間」，學習一項課本以外的新技能，例如編程、畫漫畫或閱讀課外書。這樣分配既能照顧身心健康，也能讓我保持好奇心不斷成長。",
+      "framework": [
+        "清晰交代你如何拆分配這 2 小時（展現時間管理思維）",
+        "結合「身心健康／家人陪伴」與「自我增值／探索興趣」兩個層面",
+        "簡短總結這份安排如何令生活更平衡快樂"
+      ],
+      "tip": "假設性創意題沒有標準答案，關鍵是要言之成理、生活健康且有個人特色！"
+    },
+    {
+      "id": "q75",
+      "lang": "zh",
+      "category": "時事創意",
+      "subtopic": "創意思維",
+      "question": "請說出「萬字夾」或「膠水樽」的五種創意用途。",
+      "suggestedAnswer": "以「萬字夾」為例，除了夾紙之外，我想到五種創意用途：第一，拉直成簡易小勾，用來清理細小縫隙或掛輕便飾物；第二，扣在一起做成 DIY 書籤，夾在書頁頂端；第三，幫手機或平板電腦的充電線分類及固定位置；第四，在美勞課中串聯成小手工飾品或模型骨架；第五，暫時充當拉鏈頭的替身，解決拉鏈扣斷裂的小麻煩。生活中多觀察物品的形狀和物料特性，就能想到很多環保又實用的新用法！",
+      "framework": [
+        "先選出其中一樣物件（萬字夾／膠水樽），按順序數出 5 個用途",
+        "運用「第一、第二……第五」清晰列舉，方便老師跟聽",
+        "結合日常實用、環保升級再造（upcycling）或創意手工角度"
+      ],
+      "tip": "平時可和家人玩 60 秒聯想遊戲，訓練多角度思考與即時組織力！"
+    },
+    {
+      "id": "q76",
+      "lang": "zh",
+      "category": "時事創意",
+      "subtopic": "假設創意",
+      "question": "如果你擁有隱形或瞬間轉移的能力，你最想做甚麼？為甚麼？",
+      "suggestedAnswer": "如果我擁有瞬間轉移的能力，我最想用來節省交通時間和幫助有需要的人。首先，平日不用花大量時間坐車，我可以多睡一會兒，也能有更多時間陪伴家人和閱讀。其次，當全球有地方發生天災或緊急需要物資時，我可以立即把食水和藥品送到當地幫手。同時我也可以去世界各地看不同的歷史博物館，增廣見聞。",
+      "framework": [
+        "選定一種能力，清楚講出 2 個具體想做的事情",
+        "除了個人便利／興趣，加入「關懷家人或幫助社會」的正面價值觀",
+        "用一句簡單道理總結這份能力的意義"
+      ],
+      "tip": "如果選「隱形」，切忌答偷看答案或惡作劇！正向善良的動機最容易贏得考官欣賞。"
+    },
+    {
+      "id": "q77",
+      "lang": "zh",
+      "category": "時事創意",
+      "subtopic": "口頭數理",
+      "question": "【口頭數理題】超市推出「買四送一」與「全單八折」兩種優惠，如果每件貨品原價 $20，買 5 件的話哪種優惠較划算？請說出計算方法。",
+      "suggestedAnswer": "如果買 5 件原價 $20 的貨品，其實兩種優惠一樣划算，總價都是 $80！計算方法如下：第一，「買四送一」代表買 5 件只需付 4 件的價錢，即 4 乘以 $20 等於 $80。第二，「全單八折」代表原價 5 件合共 5 乘以 $20 等於 $100，再乘以八折（0.8），結果同樣是 $80。不過補充一點，如果只買 4 件或 6 件，「全單八折」就會比「買四送一」更划算呢！",
+      "framework": [
+        "先講出「兩種優惠總價」結論：一樣划算，都是 $80",
+        "清晰口頭逐步列出「買四送一」的算式：4 × $20 = $80",
+        "清晰口頭逐步列出「全單八折」的算式：5 × $20 × 0.8 = $80（可延伸比較買其他數量）"
+      ],
+      "tip": "口頭數理題不能用筆算，考官著重你的推演步驟清晰有條理！講完結論後記得順手解釋計算方法。"
+    },
+    {
+      "id": "q78",
+      "lang": "zh",
+      "category": "小組討論",
+      "subtopic": "廣東話討論",
+      "question": "現時不少學校推行電子學習，你認為電子教科書能否完全取代傳統紙本書籍？請討論其利弊。",
+      "suggestedAnswer": "我認為電子教科書可以輔助學習，但暫時不宜完全取代傳統紙本書籍。電子書的優點是輕便易攜，減輕書包重量，而且內建影片、動畫和互動練習，能提高學習興趣；然而，長時間閱讀屏幕容易導致眼睛疲勞，也較易被通知訊息分散注意力。相反，紙本書籍方便做筆記和劃重點，閱讀體驗更專注。總括而言，兩者互補配合才是最理想的方向。",
+      "framework": [
+        "審題與表態：先釐清「完全取代」是討論重點，表達平衡立場",
+        "舉證利弊：比較輕便互動 vs 護眼專注度與做筆記習慣",
+        "互動與總結：和應組員觀點，歸納「紙電並行、善用各自優點」共識"
+      ],
+      "tip": "此題屬探討兼分析利弊題，善用「一方面……另一方面……／總括而言……」令表達更具說服力。"
+    },
+    {
+      "id": "q79",
+      "lang": "en",
+      "category": "小組討論",
+      "subtopic": "English Discussion",
+      "question": "Should social media platforms impose a minimum age limit of 16 for all users? Discuss the pros and cons.",
+      "suggestedAnswer": "I agree that having a minimum age limit of 16 is worth considering, though parents' guidance is equally important. On the one hand, younger students may face cyberbullying, false information, and sleep loss if they spend too much time on social media. On the other hand, some teenagers use online platforms to learn new skills, join study groups, and stay connected with family. In my view, instead of only banning young users, schools and parents should also teach digital safety and healthy time management.",
+      "framework": [
+        "State your position politely ('I agree that...' / 'I think both sides have valid points')",
+        "Give one pro (safety, mental health, focus) and one con (learning, communication)",
+        "Respond to teammates ('I agree with what my classmate said, and I would like to add...') and conclude"
+      ],
+      "tip": "In English group discussions, simple polite connectors like 'However', 'In addition', and 'To sum up' make you stand out!"
+    },
+    {
+      "id": "q80",
+      "lang": "zh",
+      "category": "小組討論",
+      "subtopic": "廣東話討論",
+      "question": "為了培養學生的自主學習能力，學校應否取消定期測驗？試談談你的看法。",
+      "suggestedAnswer": "我認為學校不宜完全取消定期測驗，但可以調整測驗的次數與形式。反對取消的原因是，適度的測驗能幫助學生和老師了解學習進度，及早發現不懂的知識並加以鞏固，也能培養溫習紀律。不過，如果測驗太多，確實會造成過度壓力，令學生只為分數而死記硬背。因此，較好的做法是減少機械式筆試，加入更多專題研習、口頭匯報和自我評估，讓學生既減輕壓力又學會自主規劃。",
+      "framework": [
+        "先表態：清晰說明贊成、反對或折衷保留但改良形式",
+        "分析正反：測驗能檢視進度與建立自律 vs 過度壓力影響學習興趣",
+        "提出具體折衷方案：多元評估（專題研習、口頭匯報、自我反思）"
+      ],
+      "tip": "此題屬「應否」爭辯性討論，即使持不同立場，也可以禮貌回應「我明白同學擔心壓力大，不過從另一角度看……」。"
+    },
+    {
+      "id": "q81",
+      "lang": "zh",
+      "category": "小組討論",
+      "subtopic": "雙語討論",
+      "question": "有意見認為學校應規定學生每年必須完成一定時數的社區義工服務，你同意這個做法嗎？（可嘗試用廣東話或英語討論）",
+      "suggestedAnswer": "整體而言，我同意學校鼓勵並訂立合理的社區義工目標，但同時要重視學生的自願精神與多元選擇。正面來說，參與義工服務能讓學生走出課室，培養同理心、責任感與溝通技巧，亦能更了解社區需要。然而，如果只為了「湊夠時數」而強制參加，部分同學可能會敷衍應付。因此，學校可以提供不同興趣的服務選項（如環保、長者探訪、低年級伴讀），讓同學真正體會助人的快樂。",
+      "framework": [
+        "表態並點出「規定時數」背後的利弊平衡",
+        "正面論據（培養同理心與公民意識）＋顧慮（流於形式或學業繁忙）",
+        "建議方案：提供多元義工類別＋重視服務後反思分享"
+      ],
+      "tip": "進階練習：先用廣東話講一次，再用簡單英文總結「Yes, I agree because volunteering teaches empathy and teamwork.」"
+    },
+    {
+      "id": "q82",
+      "lang": "zh",
+      "category": "小組討論",
+      "subtopic": "廣東話討論",
+      "question": "面對書包過重及學生運動量不足的問題，你認為學校可以如何改善？",
+      "suggestedAnswer": "我覺得這個問題可以從「減負」和「多動」兩方面改善。首先，在減輕書包重量方面，學校可以增加校園儲物櫃讓學生存放不用每天帶回家的課本，亦可善用電子課本或安排按星期分冊使用，同時教導同學每天執拾書包的習慣。其次，在增加運動量方面，學校可以延長小息的康體活動時間、開放操場並增設趣味午間運動會，讓同學即使不上體育課也能多舒展筋骨。總括而言，學校、老師和學生三方合作就能一起改善健康。",
+      "framework": [
+        "審題：留意題目有「兩個問題」（書包過重＋運動量不足），要逐一回應",
+        "提出具體方法：儲物櫃／分冊／執書包＋趣味小息運動／開放操場",
+        "總結歸納：邀請其他組員補充家庭或學生自身可配合的行動"
+      ],
+      "tip": "此題屬「探討性討論」，切忌只講其中一個問題！在討論尾聲可幫忙歸納出「減重＋多動」兩大方向。"
     }
   ]
 }

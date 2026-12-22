@@ -31,7 +31,7 @@ export const DEFAULT_HIGHLIGHTS = [
 ];
 
 export const DEFAULT_MILESTONES = [
-  { id: 'ms-1', title: '直資中學申請與第一輪面試', date: '每年10月 – 翌年1月', desc: '留意匯基（東九龍）、聖道迦南、培基書院等直資學校的簡介會及截止日期。', done: false },
+  { id: 'ms-1', title: '直資中學申請與第一輪面試', date: '每年10月 – 翌年1月', desc: '留意匯基（東九龍）、聖道迦南、培基書院等直資學校的開放日、升中講座或資訊日及截止日期。', done: false },
   { id: 'ms-2', title: '中一自行分配學位交表', date: '每年1月上旬', desc: '可報讀最多兩間參加派位的中學（例如銘賢書院、丘佐榮中學），準備成績表及文件。', done: false },
   { id: 'ms-3', title: '資助中學自行分配學位面試高峰期', date: '每年2月 – 3月', desc: '大部分官津中學集中於週末面試，保持充足睡眠與良好狀態！', done: false },
   { id: 'ms-4', title: '自行分配學位「正取生」及直資取錄通知', date: '每年3月下旬 – 4月', desc: '如獲正取通知，學校會以書面及電話通知家長；取錄直資需按期確認學位。', done: false },
@@ -42,18 +42,19 @@ export const DEFAULT_MILESTONES = [
 export const DEFAULT_CHECKLIST = [
   { id: 'chk-1', text: '香港身份證／出世紙正本及副本', checked: false },
   { id: 'chk-2', text: '面試通知書（列印本或電子確認信）', checked: false },
-  { id: 'chk-3', text: '小五及小六成績表副本／推薦信／簡歷（如學校要求）', checked: false },
+  { id: 'chk-3', text: '按中學指引整理成績表、證書及課外活動紀錄（留意部分中學不收取厚重個人檔案）', checked: false },
   { id: 'chk-4', text: '文具（原子筆、鉛筆、橡皮擦，作筆試或記筆記用）', checked: false },
   { id: 'chk-5', text: '暖水樽及紙巾／手帕（潤喉及抹手）', checked: false },
-  { id: 'chk-6', text: '儀容檢查（校服整潔平整、頭髮整齊、剪好指甲）', checked: false },
-  { id: 'chk-7', text: '提早 15–20 分鐘到達校門（預留交通緩衝與去洗手間）', checked: false }
+  { id: 'chk-6', text: '儀容檢查（冬季小學校服整潔合身、男生短髮／女生束起長髮、不配戴手鍊戒指或誇張耳環）', checked: false },
+  { id: 'chk-7', text: '提早 15–20 分鐘到達校門（預留交通緩衝與去洗手間）', checked: false },
+  { id: 'chk-8', text: '面試前一晚早點休息，保持充足睡眠令精神煥發', checked: false }
 ];
 
 // Minimal fallback dataset ONLY if fetch('./data/*.json') fails
 // Note: Daily News fallback lives inside js/tabs/prep-news-fallback.js (owned by Agent 05)
 export const FALLBACK_DATA = {
   questions: {
-    categories: ['個人成長', '家庭生活', '校園點滴', '朋友與社交', '寵物與動物', '處境解難', '時事創意'],
+    categories: ['個人成長', '家庭生活', '校園點滴', '朋友與社交', '寵物與動物', '處境解難', '時事創意', '小組討論'],
     questions: [
       {
         id: 'q01',
@@ -90,6 +91,12 @@ export const FALLBACK_DATA = {
         features: '基督教全人教育、濃厚英語語境、聯課活動與體驗學習、家校合作緊密。',
         interviewFormat: ['個人面試', '小組討論', '家長面談'],
         interviewNotes: '重視學生中英文表達、團隊合作及真誠態度。',
+        researchSources: '《中學概覽》、學校網頁、開放日及升中資訊會',
+        mottoVision: '基督教全人教育（德、智、體、群、美、靈均衡發展）',
+        extracurriculars: '多元化聯課活動、合唱團、英語辯論、體育校隊及特色體驗營會',
+        facilities: '校園教學設施完備，設有支援體驗學習及聯課發展的多用途場地',
+        teacherStudentRelation: '重視關愛文化與緊密家校合作',
+        ethosReligion: '基督教直資男女校，校風積極關愛、重視品格培育',
         whyThisSchool: '欣賞匯基書院（東九龍）的基督教全人教育和英語環境，期待參與多元課外活動。'
       },
       {
@@ -103,6 +110,12 @@ export const FALLBACK_DATA = {
         features: '以「3R」核心價值及基督教愛的教育為本，推動分組小班教學與國際視野。',
         interviewFormat: ['個人面試', '小組活動', '家長面談'],
         interviewNotes: '着重英語溝通自信、小組協作表現及操行。',
+        researchSources: '《中學概覽》、學校網頁、升中講座及開放日',
+        mottoVision: '以「3R」核心價值及基督教愛的教育為本，培養國際視野',
+        extracurriculars: '英語交流計劃、多元學會及海外學習團',
+        facilities: '支援初中分組小班教學及英語學習語境之校園設施',
+        teacherStudentRelation: '初中推行分組小班教學，老師能更細心照顧每位學生需要',
+        ethosReligion: '基督教直資男女校，校園充滿關懷與互信文化',
         whyThisSchool: '喜歡學校的分組小班照顧與英語交流機會，希望在關愛校園成長。'
       },
       {
@@ -116,6 +129,12 @@ export const FALLBACK_DATA = {
         features: '「學習無疆界」（LEWOWA）體驗式學習、HKDSE 及 IAL 雙軌課程、重視電子學習。',
         interviewFormat: ['個人面試', '小組面試'],
         interviewNotes: '考驗中英文閱讀理解、個人自信及小組合作能力。',
+        researchSources: '《中學概覽》、學校網頁、資訊日及校友分享',
+        mottoVision: '鼓勵自主探究與多元發展，推行「培基人未來學院」全人栽培',
+        extracurriculars: '「學習無疆界」（LEWOWA）體驗式學習、各類體藝及學術學會',
+        facilities: '重視電子學習與探究實踐的現代化教學環境',
+        teacherStudentRelation: '強調啟發自主思考，鼓勵師生於實踐中探索',
+        ethosReligion: '基督教直資男女校，氣氛開放活潑、重視創意與主動學習',
         whyThisSchool: '嚮往「學習無疆界」的探索機會與多元課程發展。'
       },
       {
@@ -129,6 +148,12 @@ export const FALLBACK_DATA = {
         features: '全人教育、校風純樸嚴謹、設有 AI 創新實驗室與享譽盛名的音樂合唱團隊。',
         interviewFormat: ['個人面試'],
         interviewNotes: '所有自行分配學位申請者皆獲安排面試，著重語文表達及閱讀思考。',
+        researchSources: '《中學概覽》、學校網頁、開放日及升中簡介會',
+        mottoVision: '秉承基督教全人教育理念，培育德智體群美靈均衡發展',
+        extracurriculars: '享譽盛名的合唱團與音樂團隊、校園電視台、創科及學術學會',
+        facilities: '設有 AI 創新實驗室及校園電視台等豐富學習設施',
+        teacherStudentRelation: '師生重視踏實求學與關愛互助',
+        ethosReligion: '基督教資助男女校（Band 1 英中），校風純樸嚴謹',
         whyThisSchool: '欣賞銘賢書院踏實純樸的校風與創科音樂並重的發展。'
       },
       {
@@ -142,6 +167,12 @@ export const FALLBACK_DATA = {
         features: '校訓「思明俊德」，方針「嚴中有愛」，英語辯論、戲劇及資優教育表現突出。',
         interviewFormat: ['個人面試', '小組面試'],
         interviewNotes: '著重英語溝通、思維清晰及品格禮貌。',
+        researchSources: '《中學概覽》、學校網頁、開放日及校友分享',
+        mottoVision: '校訓「思明俊德」，秉持「嚴中有愛」的辦學方針',
+        extracurriculars: '英語辯論、英語戲劇、資優教育及全方位學習活動',
+        facilities: '支援兩文三語、資優教育及生涯規劃之校園學習空間',
+        teacherStudentRelation: '既對學業有要求，亦關心同學品德和全方位成長（「嚴中有愛」）',
+        ethosReligion: '基督教資助男女校，校風嚴謹關愛、英語氣氛濃厚',
         whyThisSchool: '認同「嚴中有愛」方針，期待參與英語辯論或戲劇活動鍛鍊自己。'
       }
     ]

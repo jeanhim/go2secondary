@@ -3,7 +3,7 @@
    ========================================================================== */
 
 import { getState, saveState, updateGreetingHeader } from './store.js';
-import { openModal, closeModal, showToast } from './ui.js';
+import { openModal, closeModal, showToast, renderAllViews } from './ui.js';
 
 let pinInputBuffer = '';
 
@@ -92,6 +92,8 @@ export function setupPinAndSettings() {
   document.getElementById('btn-open-settings')?.addEventListener('click', () => {
     const state = getState();
     document.getElementById('setting-child-name').value = state.settings.childName || '';
+    const schoolInput = document.getElementById('setting-primary-school');
+    if (schoolInput) schoolInput.value = state.settings.primarySchool || '';
     document.getElementById('setting-pin-enabled').checked = state.settings.pinEnabled;
     document.getElementById('setting-new-pin').value = '';
     document.getElementById('setting-current-pin-hint').textContent = state.settings.pin === '2026' ? '2026（預設）' : '已自訂 4 位密碼';
@@ -107,6 +109,7 @@ export function setupPinAndSettings() {
     e.preventDefault();
     const state = getState();
     const childName = document.getElementById('setting-child-name').value.trim();
+    const primarySchool = document.getElementById('setting-primary-school')?.value.trim() || '';
     const pinEnabled = document.getElementById('setting-pin-enabled').checked;
     const newPin = document.getElementById('setting-new-pin').value.trim();
 
@@ -116,12 +119,14 @@ export function setupPinAndSettings() {
     }
 
     state.settings.childName = childName;
+    state.settings.primarySchool = primarySchool;
     state.settings.pinEnabled = pinEnabled;
     if (newPin) {
       state.settings.pin = newPin;
     }
     saveState();
     updateGreetingHeader();
+    renderAllViews();
     closeModal('settings-modal');
     showToast('⚙️ 設定已儲存！');
   });

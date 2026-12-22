@@ -31,7 +31,8 @@ export function createDefaultState(loadedSeed) {
     settings: {
       pinEnabled: false, // Unlocked by default on first open per confirmed user plan
       pin: '2026',
-      childName: ''
+      childName: '',
+      primarySchool: ''
     },
     dashboard: {
       targetEvent: '下一場模擬 / 正式升中面試',
@@ -49,14 +50,19 @@ export function createDefaultState(loadedSeed) {
       zh2: DEFAULT_INTRO_TEMPLATES.zh2,
       en1: DEFAULT_INTRO_TEMPLATES.en1,
       en2: DEFAULT_INTRO_TEMPLATES.en2,
-      highlights: structuredClone(DEFAULT_HIGHLIGHTS)
+      highlights: structuredClone(DEFAULT_HIGHLIGHTS),
+      checkedModules: []
     },
     schools: structuredClone(loadedSeed.schools.schools || []),
     prep: {
       readNewsIds: [],
       topicNotes: {},
       customTopics: [],
-      books: structuredClone(loadedSeed.prep.books || [])
+      books: structuredClone(loadedSeed.prep.books || []),
+      readingProfile: {
+        favoriteTypes: '',
+        readingHabits: ''
+      }
     },
     customQuotes: [],
     achievements: [
@@ -82,6 +88,9 @@ export function mergeWithDefaults(parsed, defaults) {
     }
     if (typeof parsed.settings.childName === 'string') {
       merged.settings.childName = parsed.settings.childName;
+    }
+    if (typeof parsed.settings.primarySchool === 'string') {
+      merged.settings.primarySchool = parsed.settings.primarySchool;
     }
   }
 
@@ -137,6 +146,12 @@ export function mergeWithDefaults(parsed, defaults) {
     if (Array.isArray(parsed.selfIntro.highlights) && parsed.selfIntro.highlights.length > 0) {
       merged.selfIntro.highlights = parsed.selfIntro.highlights;
     }
+    if (Array.isArray(parsed.selfIntro.checkedModules)) {
+      const validKeys = new Set(['basic', 'learning', 'traits', 'goals']);
+      merged.selfIntro.checkedModules = [...new Set(
+        parsed.selfIntro.checkedModules.filter(k => typeof k === 'string' && validKeys.has(k))
+      )];
+    }
   }
 
   if (Array.isArray(parsed.schools)) {
@@ -155,6 +170,14 @@ export function mergeWithDefaults(parsed, defaults) {
     }
     if (Array.isArray(parsed.prep.books)) {
       merged.prep.books = parsed.prep.books;
+    }
+    if (parsed.prep.readingProfile && typeof parsed.prep.readingProfile === 'object') {
+      if (typeof parsed.prep.readingProfile.favoriteTypes === 'string') {
+        merged.prep.readingProfile.favoriteTypes = parsed.prep.readingProfile.favoriteTypes;
+      }
+      if (typeof parsed.prep.readingProfile.readingHabits === 'string') {
+        merged.prep.readingProfile.readingHabits = parsed.prep.readingProfile.readingHabits;
+      }
     }
   }
 
@@ -196,9 +219,13 @@ export function updateGreetingHeader() {
   if (!state) return;
   const el = document.getElementById('greeting-subtitle');
   if (!el) return;
-  const name = state.settings.childName.trim();
+  const name = (state.settings.childName || '').trim();
+  const school = (state.settings.primarySchool || '').trim();
+  const schoolSuffix = school ? `（${school}）` : '';
   if (name) {
-    el.textContent = `${name}加油！陪伴你走過小六每一步，自信迎接中學新旅程`;
+    el.textContent = `${name}${schoolSuffix}加油！陪伴你走過小六每一步，自信迎接中學新旅程`;
+  } else if (school) {
+    el.textContent = `陪伴${school}小六每一步成長，用微笑與自信迎接中學新旅程`;
   } else {
     el.textContent = '陪伴小六每一步成長，用微笑與自信迎接中學新旅程';
   }

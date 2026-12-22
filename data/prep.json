@@ -64,6 +64,28 @@
       "myView": "問題不在電子產品本身，而在於我們是否懂得「自律管理時間」，做到學習與休息平衡。",
       "actionReflection": "我會與爸媽約定每日娛樂屏幕上限，並把手機放在睡房外；每天預留時間做運動或看實體書。",
       "sampleNote": "強調自己現在準備升中，正練習每溫習 40 分鐘就遠望休息，這個習慣在英文口試也可以用到！"
+    },
+    {
+      "id": "ca-phone-free",
+      "title": "校園手機規管與「無手機校園」討論",
+      "tag": "科技與校園",
+      "summary": "愈來愈多學校及家長關注學生帶智能手機回校會否影響課堂專注度與校園社交，社會熱議是否應推行「無手機校園」。",
+      "pros": "減少課堂分心及偷拍私隱問題，鼓勵學生在小息面對面交流與多做運動，降低網絡欺凌風險。",
+      "cons": "部分學生放學後需要聯絡家長報平安或查閱交通路線，若完全禁帶可能造成安全與溝通不便。",
+      "myView": "我支持「規管校內使用」而非一刀切完全禁止攜帶，在專注學習與家長聯繫之間取得平衡。",
+      "actionReflection": "學校可設入校後關機保管、放學取回機制；作為學生，我會遵守校規，上課與小息專注投入校園生活。",
+      "sampleNote": "可配合小組討論題「你贊成在學校推行『無手機校園』嗎？」一起練習正反立論！"
+    },
+    {
+      "id": "ca-ebook",
+      "title": "電子教科書能否完全取代傳統紙本書籍？",
+      "tag": "教育與學習",
+      "summary": "隨著電子學習普及，不少中小學引入平板電腦及電子課本，社會討論電子教科書日後會否完全取代紙本課本。",
+      "pros": "減輕書包重量，內建影片、動畫與互動練習，更新資料快捷又有助節省紙張。",
+      "cons": "長時間觀看屏幕容易眼倦近視，亦易受訊息干擾；紙本書籍較方便翻閱、劃重點與專注閱讀。",
+      "myView": "我認為電子教科書可以輔助教學，但短期內不宜完全取代傳統紙本書籍，「紙電並行」最理想。",
+      "actionReflection": "建議主科保留精簡紙本課本或分冊，配合電子補充資源；我閱讀課外書時亦會限制屏幕時間，保護眼睛。",
+      "sampleNote": "這題亦是 PDF 內的經典中學小組討論題，建議用「一方面……另一方面……／總括而言……」練習。"
     }
   ],
   "books": [
@@ -71,17 +93,21 @@
       "id": "book-1",
       "title": "小王子",
       "author": "安東尼·聖修伯里 (Antoine de Saint-Exupéry)",
+      "publisher": "（可填寫自己所讀版本之出版社）",
       "lang": "中文",
       "memorablePlot": "小王子在地球上遇見狐狸，狐狸告訴他：「真正重要的東西，用眼睛是看不見的，只有用心才能看得清楚。」並讓他明白他之所以愛那朵玫瑰，是因為他為玫瑰花費了時間和心血。",
-      "recommendReason": "這本書文字溫柔但充滿哲理，提醒我們在追求學業分數之外，更要珍惜家人、朋友之間真誠的陪伴和責任感，讓我學會用心對待身邊每一個人和每一件事。"
+      "recommendReason": "這本書文字溫柔但充滿哲理，提醒我們在追求學業分數之外，更要珍惜家人、朋友之間真誠的陪伴和責任感，讓我學會用心對待身邊每一個人和每一件事。",
+      "keyTakeaway": "愛與友誼需要時間與責任去建立；平日我要多主動關心家人和同學的感受。"
     },
     {
       "id": "book-2",
       "title": "Wonder",
       "author": "R.J. Palacio",
+      "publisher": "Knopf Books for Young Readers",
       "lang": "English",
       "memorablePlot": "Auggie, a boy born with a facial difference, enters mainstream school for the first time in fifth grade. Despite facing unkind stares, he stays brave and gradually wins true friendship through kindness and humour.",
-      "recommendReason": "I would recommend Wonder because its famous quote 'When given the choice between being right or being kind, choose kind' teaches us empathy and inclusion—especially important as we enter a new secondary school community."
+      "recommendReason": "I would recommend Wonder because its famous quote 'When given the choice between being right or being kind, choose kind' teaches us empathy and inclusion—especially important as we enter a new secondary school community.",
+      "keyTakeaway": "True courage comes from staying kind and welcoming classmates who may feel different or shy."
     }
   ]
 }
