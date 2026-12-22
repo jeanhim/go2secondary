@@ -2,8 +2,507 @@
   "version": 2,
   "month": "2026-12",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-21T16:24:54.646Z",
+  "updatedAt": "2026-12-22T00:09:07.458Z",
   "editions": [
+    {
+      "id": "2026-12-15-0800",
+      "date": "2026-12-15",
+      "slot": "08:00",
+      "releaseTimeHKT": "08:00",
+      "releaseAtHKT": "2026-12-15T08:00:00+08:00",
+      "generatedAt": "2026-12-15T00:49:35.353Z",
+      "sourceMode": "live",
+      "regions": {
+        "hk": [
+          {
+            "id": "dn-2026-12-15-0800-hk-1",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 1,
+            "title": "洪水橋產業園公司聘首任行政總裁",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-11-27",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/11/20261127/20261127_150849_490.html",
+            "summary": "洪水橋產業園有限公司公布，經公開招聘及獲行政長官批准，聘任 姚慶良 為首任行政總裁，下月1日履新，任期為三年。姚慶良在科技及工業界擁有30多年經驗，曾在香港科技園公司擔任多個重要領導職位，包括首席企業發展總監、創新製造總監等，負責領導工業邨重新定位為創新園，以及領導科技及工業集群、培育計劃等，相關動向引起各界廣泛關注。這則來自香港的民生訊息反映，任何城市措施或服務改變都與大家日常息息相關；學會站在不同年齡與背景市民角度平衡思考，正是小六升中學生培養成熟公民視野的重要一步。",
+            "interviewAngle": "藉「洪水橋產業園公司聘首任行政總裁」展示公民關心度：留意身邊社區並不需要多高深的理論，最重要的是懂得思考「如何令身邊鄰里生活更安心方便」。",
+            "sampleQuestions": [
+              "談到「洪水橋產業園公司聘首任行政總裁」所反映的社區與民生事務，你認為評估一項新措施是否成功時，應該重點聽取哪些不同群體市民的聲音？",
+              "Beyond big headlines like recent community developments and civic initiatives improving daily life, how can young students help build a kinder neighbourhood every day?"
+            ],
+            "pros": "「洪水橋產業園公司聘首任行政總裁」類民生報道讓青少年貼近真實社會脈動，了解社區服務背後的運作考量，從中學會欣賞前線人員辛勞並建立珍惜資源的態度。",
+            "cons": "許多社區措施（「洪水橋產業園公司聘首任行政總裁」）在試行期間難免遇上執行細節瑕疵，必須保持開放態度持續收集民意修正，否則好心亦未必能取得理想成效。",
+            "myView": "對於「洪水橋產業園公司聘首任行政總裁」，我相信真正有質素的城市不只是看高樓規模，更看重每個居民日常能否安居樂業、鄰里之間有沒有守望相助的溫度。",
+            "actionReflection": "升上中學後，我期望積極報名社區義工及探訪服務，把「洪水橋產業園公司聘首任行政總裁」引發的公民思考化為一雙願意實地幫人的手。",
+            "keywords": [
+              "社會焦點",
+              "公民意識",
+              "社區關懷"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "談到「洪水橋產業園公司聘首任行政總裁」所反映的社區與民生事務，你認為評估一項新措施是否成功時，應該重點聽取哪些不同群體市民的聲音？",
+                "strategy": "作答步驟：1. 舉出長者、在職父母與中小學生至少三類不同需要；2. 說明多聆聽前線反饋有助找出最初沒想到的實際難處；3. 舉出一個貼近生活的體貼建議。",
+                "sampleAnswer": "思考「洪水橋產業園公司聘首任行政總裁」這類民生議題時，我認為最重要的是走入社區聆聽不同市民的真實體驗，特別要問問長者、雙職家長以及像我們一樣的小學生使用起來是否方便。因為大家年齡與工作作息不同，遇到困難的地方也不一樣——譬如文字字體夠不夠清晰、開放時間配合到下班或放學嗎？只有在實踐中不斷聽取建議再微調，政策才能真正幫到最需要的人。"
+              },
+              {
+                "lang": "en",
+                "question": "Beyond big headlines like recent community developments and civic initiatives improving daily life, how can young students help build a kinder neighbourhood every day?",
+                "strategy": "Approach: 1. Show everyday politeness (greeting neighbours and staff, holding doors, caring for parks); 2. Participate in volunteering or charity walks; 3. Explain small acts inspire others.",
+                "sampleAnswer": "Beside reading news like recent community developments and civic initiatives improving daily life, young students help shape a caring community through daily manners and kindness. Holding the lift for neighbours with heavy bags, thanking security staff, and keeping parks clean take only seconds yet brighten people's day. Joining weekend charity walks or school service activities also lets us learn empathy and give back to the community we share."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-15-0800-hk-2",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 2,
+            "title": "愛國教育小組率團考察孫中山故鄉",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-10",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261210/20261210_175555_185.html",
+            "summary": "為紀念偉大的民族英雄、偉大的愛國主義者、中國民主革命的偉大先驅孫中山先生誕辰160周年，憲法和基本法推廣督導委員會轄下愛國主義教育工作小組今日組織傳媒考察團前往廣東省中山市，實地走訪孫中山先生的故鄉和革命足跡。考察團由工作小組組長陳清霞率領，小組委員、政府新聞處處長謝振中，以及多名香港新聞界，相關動向引起各界廣泛關注。在香港積極推動多元學習與全人教育的環境下，政府與學校透過優化教學材料及拓展實踐舞台，幫助同學發揮學術以外的創意及手作專長，自信迎向未來人生階段。",
+            "interviewAngle": "藉「愛國教育小組率團考察孫中山故鄉」自然聯繫自己的升中目標：期待在中學嘗試什麼跨科活動或學會，遇困難時又會如何主動請教與進步？",
+            "sampleQuestions": [
+              "如果要配合「愛國教育小組率團考察孫中山故鄉」的精神減輕同學不必要的學業壓力並提升學習趣味，你有什麼小建議？你自己平日又如何平衡功課與休息？",
+              "How do you personally balance busy homework with hobbies and rest while welcoming improvements like broadening educational opportunities beyond textbooks to support student growth?"
+            ],
+            "pros": "「愛國教育小組率團考察孫中山故鄉」所倡議的教學優化與課外視野結合，讓學生在真實閱讀、實踐及朋輩交流中鍛煉獨立思考，長遠更勝過死背答案。",
+            "cons": "推動電子與多元教育政策（「愛國教育小組率團考察孫中山故鄉」）時須同時照顧基層家庭資源與學生語文閱讀深度的保持，避免過度追求花巧形式而忽略基礎鞏固。",
+            "myView": "對於「愛國教育小組率團考察孫中山故鄉」，我認為好學生的秘訣在於「有計劃、重閱讀、肯發問」，懂得平衡努力溫習與健康作息才能行穩致遠。",
+            "actionReflection": "展望升中生活，我期待參加校隊、服務隊或創科小組，與新同學一起實踐「愛國教育小組率團考察孫中山故鄉」般既有深度又快樂的多元成長體驗。",
+            "keywords": [
+              "全人教育",
+              "自主學習",
+              "課本外體驗"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "如果要配合「愛國教育小組率團考察孫中山故鄉」的精神減輕同學不必要的學業壓力並提升學習趣味，你有什麼小建議？你自己平日又如何平衡功課與休息？",
+                "strategy": "作答步驟：1. 提出具體校園建議（減少機械抄寫、多跨科實作／遊戲閱讀分享）；2. 分享自己有效率管理時間的做法（先難後易＋用計時器遠望休息）；3. 強調健康休息能令學習更專注。",
+                "sampleAnswer": "我建議老師可以減少重複機械抄寫功課，加入更多分組小討論、圖書館好書推介或戶外考察，讓大家更有動力主動發問。至於我自己平日平衡功課與休息的秘訣，是放學回家休息十分鐘吃點水果後，先做最花腦力的數學和作文，並遵守「專注四十分鐘、遠望舒展十分鐘」的節奏，完成清單後便開心地閱讀課外書或運動。"
+              },
+              {
+                "lang": "en",
+                "question": "How do you personally balance busy homework with hobbies and rest while welcoming improvements like broadening educational opportunities beyond textbooks to support student growth?",
+                "strategy": "Approach: 1. Explain creating a realistic after-school timetable; 2. Mention taking short eye/stretch breaks and turning off distractions; 3. State how exercise keeps your mind fresh.",
+                "sampleAnswer": "While schools work on improvements like broadening educational opportunities beyond textbooks to support student growth, students also learn how to manage their time wisely. After school, I take a short rest and finish harder homework first with my phone put away. Every forty minutes, I look out the window to rest my eyes. Once my tasks are done, enjoying music, reading, or running keeps me cheerful and ready for the next school day."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-15-0800-hk-3",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 3,
+            "title": "運輸署嚴格核實免試簽發駕照申請",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-11-28",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/11/20261128/20261128_140212_299.html",
+            "summary": "運輸署今日呼籲市民，切勿誤信社交媒體以無須證明文件作招徠，訛稱可協助申請免試簽發香港正式駕駛執照的虛假信息。署方會將事件轉交執法部門跟進。任何利用虛假文件取得的香港駕照均會被註銷。運輸署嚴正指出，與所謂中介沒有任何關係，並一直嚴格核實每宗免試簽發申請。申請人不論親身或授權代理人遞交申請，均須，相關動向引起各界廣泛關注。這則來自香港的民生訊息反映，任何城市措施或服務改變都與大家日常息息相關；學會站在不同年齡與背景市民角度平衡思考，正是小六升中學生培養成熟公民視野的重要一步。",
+            "interviewAngle": "面對「運輸署嚴格核實免試簽發駕照申請」這類社會民生話題，考官會觀察同學能否多角度顧及長者、學生及基層家庭的不同處境，並提出有溫度、接地氣的小建議。",
+            "sampleQuestions": [
+              "受「運輸署嚴格核實免試簽發駕照申請」引發的社會討論啟發，你作為在社區生活的小學生，平時可以從哪幾件力所能及的小事開始培養公民意識？",
+              "Why is listening to different residents—such as elderly people and families—essential when reviewing recent community developments and civic initiatives improving daily life?"
+            ],
+            "pros": "正視並跟進「運輸署嚴格核實免試簽發駕照申請」有助社會把目光聚焦於市民真實生活痛點，凝聚不同持份者展開建設性討論，推動公共資源分配變得更體貼有效率。",
+            "cons": "落實「運輸署嚴格核實免試簽發駕照申請」涉及多方訴求協調與公共開支考量，若推行前溝通不足或缺乏過渡支援，長者與基層市民一時之間未必容易適應轉變。",
+            "myView": "就「運輸署嚴格核實免試簽發駕照申請」而言，我支持從市民福祉與長遠共融出發的務實方案，只要決策團隊多聆聽少預設立場，把弱勢與家庭需要放在心上，便能贏得信任。",
+            "actionReflection": "關注「運輸署嚴格核實免試簽發駕照申請」之餘，我會在生活中多留心身邊長者與小朋友需要、主動禮讓及愛護屋苑公共設施，並多與家人就時事分享各自看法。",
+            "keywords": [
+              "社會焦點",
+              "公民意識",
+              "社區關懷"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "受「運輸署嚴格核實免試簽發駕照申請」引發的社會討論啟發，你作為在社區生活的小學生，平時可以從哪幾件力所能及的小事開始培養公民意識？",
+                "strategy": "作答步驟：1. 分享關愛鄰里與公共設施的日常態度（如保持整潔、有禮讓路）；2. 談及關注身邊新聞並跟爸媽分享意見；3. 提到積極參與校園義工或賣旗等社區服務。",
+                "sampleAnswer": "培養公民意識其實就藏在我們每日生活中。首先，我在公園、電梯和大廈走廊會愛護公物、隨手保持整潔，遇到屋苑清潔工友和保安叔叔一定面帶微笑說聲早安或辛苦了；其次，每晚吃飯時我也會和爸爸媽媽討論一兩則時事新聞，練習從別人角度看問題；假日若學校或社區招募義工賣旗、探訪長者，我亦很樂意踴躍幫忙。"
+              },
+              {
+                "lang": "en",
+                "question": "Why is listening to different residents—such as elderly people and families—essential when reviewing recent community developments and civic initiatives improving daily life?",
+                "strategy": "Approach: 1. Notice different age groups face different daily challenges; 2. Explain listening carefully reveals practical details officials might miss; 3. Emphasise empathy and flexibility.",
+                "sampleAnswer": "When evaluating recent community developments and civic initiatives improving daily life, listening closely to citizens from all walks of life is essential. Elderly residents, working parents, and students all experience the city differently, so a plan that looks tidy on paper may still cause unexpected problems in real life. When planners invite honest feedback from neighbourhoods and make practical adjustments, public projects become much more helpful and welcoming for everyone."
+              }
+            ]
+          }
+        ],
+        "china": [
+          {
+            "id": "dn-2026-12-15-0800-china-1",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 1,
+            "title": "觀察：外籍航天員首訪中國“天宮” 開啟太空合作新範式",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-11-25",
+            "sourceName": "www.hkcna.hk",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00aExvYVBMUEpaWDJ6VEI3RVc5bDNQa1BZRlVZcDN1WGc3QUhQSFVSVTA0dHpxVFhrcXEweFNFMDc5QVZuRVI5OWdVNk83Um1wYjdwRXkzTEppNmM0MnZIWmUweE1PTDBpRWZpelBEMA?oc=5",
+            "summary": "綜合www.hkcna.hk報道，中國近期焦點「觀察：外籍航天員首訪中國『天宮』開啟太空合作新範式」引發國際對航天自主研發、長遠科研投資與太空合作的關注。發展載人航天與機械人探測需面對極高安全要求及漫長研發周期，但也帶動精密材料、通訊衛星及 AI 導航等跨學科突破，激勵青少年投身科研。這項動向亦引發家長與教育界深入探討「航天科技與太空探索」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "「觀察：外籍航天員首訪中國『天宮』 開啟太空合作新範式」聚焦頂尖航天工程與探索未知的勇氣，考官常藉此觀察同學對科學研究耐性、跨國合作或「人類太空人與探測機械人如何配合」的見解。",
+            "sampleQuestions": [
+              "在「觀察：外籍航天員首訪中國『天宮』 開啟太空合作新範式」談到的太空探索任務中，你認為載人航天與無人機械人探測各自有什麼獨特價值？若你是一位小太空設計師，最想改良什麼裝備？",
+              "Why do space agencies invest heavily for many years in developing independent human spaceflight and deep-space exploration technology?"
+            ],
+            "pros": "推動「觀察：外籍航天員首訪中國『天宮』 開啟太空合作新範式」能突破尖端航天工程與自主科技實力，累積的高精度傳感器、耐極端環境材料及衛星系統日後亦可惠及地球醫療、通訊及防災。",
+            "cons": "推進「觀察：外籍航天員首訪中國『天宮』 開啟太空合作新範式」面臨極高的資金開支、技術可靠性驗證壓力與發射安全風險，如何在重大科研投入與民生急需之間保持平衡是一大考驗。",
+            "myView": "我很佩服推動「觀察：外籍航天員首訪中國『天宮』 開啟太空合作新範式」的工程師與科學家，即使明知前路困難重重仍願意從零築夢，同時亦期待各國未來能在太空科學上和平協作。",
+            "actionReflection": "受「觀察：外籍航天員首訪中國『天宮』 開啟太空合作新範式」啟發，我會多閱讀航天及科普讀物、參觀太空館展覽，並把做實驗遇到失敗時「記錄原因、再試一次」的精神放進日常數理學習中。",
+            "keywords": [
+              "航天科技",
+              "太空探索",
+              "科學精神"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "在「觀察：外籍航天員首訪中國『天宮』 開啟太空合作新範式」談到的太空探索任務中，你認為載人航天與無人機械人探測各自有什麼獨特價值？若你是一位小太空設計師，最想改良什麼裝備？",
+                "strategy": "作答步驟：1. 先區分探測器適合危險長期考察，太空人則具備臨場應變與科學洞察；2. 分享一件具體實用的太空安全或環保設計想法；3. 扣連對數理與英文學習的目標。",
+                "sampleAnswer": "探測機械人能替人類先抵達極寒極熱的未知星球收集數據，大大保障生命安全；而人類太空人在現場則能隨機應變處理突發狀況，進行更細緻的實驗觀察，兩者相輔相成。若我設計太空裝備，最想改善太空衣的輕巧隔熱與省電維生循環系統，所以我現在會更努力學好科學常識與英語。"
+              },
+              {
+                "lang": "en",
+                "question": "Why do space agencies invest heavily for many years in developing independent human spaceflight and deep-space exploration technology?",
+                "strategy": "Approach: 1. Acknowledge the high cost and long timeline; 2. Explain two benefits (daily spin-off inventions like weather satellites & inspiring curiosity); 3. Mention international teamwork.",
+                "sampleAnswer": "Even though developing independent human spaceflight and deep-space exploration technology takes many years and huge budgets, it drives breakthroughs that also help everyday life on Earth, such as better weather forecasts, cleaner solar power, and global communications. Space exploration also inspires young students to stay curious and dream big. At the same time, engineers must test every rocket carefully to keep astronauts safe."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-15-0800-china-2",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 2,
+            "title": "文學的力量（文化中國行·人文觀察） --新聞報道-中國共產黨新聞網",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-13",
+            "sourceName": "中国共产党新闻网",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16cjJ4eEVHMkNUNms2X05GSmlWTk8xQ1VEdlVYVlc4SjRDMEJ3X1luXzhoQXpGWVltZkdzcG5ySGpRZGJxN2dEYXNIdEFLcHNSUlB1Mi1tN1VnOGRUT09aS2pJYk1xSzBEUjJTam8wdmU?oc=5",
+            "summary": "綜合中国共产党新闻网報道，中國近期焦點「文學的力量（文化中國行·人文觀察） --新聞報道」推動地區歷史文物整理、博物館策展交流與跨區域文化遺產路線連結，讓市民及旅客深入探索千年絲綢之路與中華非遺匠心智慧。透過展覽活化與文化地標合作，香港正進一步發揮中外文化藝術交流中心的角色，吸引年輕世代走進博物館親身體驗傳統文化魅力。這項動向亦引發家長與教育界深入探討「文化遺產與博物館交流」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "從「文學的力量（文化中國行·人文觀察） --新聞報道」切入文化承傳與國際視野：傳統文物並非只鎖在玻璃櫃，透過創意遊徑與生動導賞能令年輕世代和外國訪客樂在其中。",
+            "sampleQuestions": [
+              "面對「文學的力量（文化中國行·人文觀察） --新聞報道」所推動的博物館及文化遺產保育，學校與主辦方可以用什麼新穎方法吸引繁忙的中小學生主動走近傳統文化？",
+              "How can museums and schools encourage more teenagers to take part in preserving cultural heritage and promoting cross-border museum exhibitions?"
+            ],
+            "pros": "透過「文學的力量（文化中國行·人文觀察） --新聞報道」等高品質文化合作，城市在繁榮商業以外更添濃厚人文氣息與歷史厚度，亦帶動有素養的文化旅遊，令傳統技藝後繼有人。",
+            "cons": "在推廣文化旅遊與遊徑（「文學的力量（文化中國行·人文觀察） --新聞報道」）的同時，亦須妥善管理人流負荷並防止過度商業化包裝，避免珍貴古蹟及靜謐鑑賞氛圍受破壞。",
+            "myView": "對於「文學的力量（文化中國行·人文觀察） --新聞報道」，我認為文化保育絕不能只有長輩關注，只有讓年輕一代透過親身參與、數碼體驗愛上傳統，寶貴遺產才會真正活起來。",
+            "actionReflection": "升中後，我期待報名學校的中文、歷史或文化大使學會，嘗試學習如何用生動的中英文向同學和來賓導賞紹介中華文化與香港社區故事。",
+            "keywords": [
+              "文化傳承",
+              "博物館",
+              "非遺與絲路"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "面對「文學的力量（文化中國行·人文觀察） --新聞報道」所推動的博物館及文化遺產保育，學校與主辦方可以用什麼新穎方法吸引繁忙的中小學生主動走近傳統文化？",
+                "strategy": "作答步驟：1. 分析學生覺得歷史展覽較悶的原因（文字多、缺乏互動）；2. 提出 2 個有創意的體驗點子（如 AR 數碼尋寶任務、親子或師生動手工作坊）；3. 談談自己的參與期待。",
+                "sampleAnswer": "許多同學平日較少去博物館，是因為覺得古物離現代生活很遠。我建議策展團隊多加入互動問答遊戲、AR 還原古代情景或手機導賞任務卡，讓同學像玩偵探遊戲般探索文物背後的秘密；學校亦可把文化遊徑變成跨學科考察日，大家邊走邊畫寫筆記。我自己最喜歡參觀後和父母交流最有共鳴的展品細節。"
+              },
+              {
+                "lang": "en",
+                "question": "How can museums and schools encourage more teenagers to take part in preserving cultural heritage and promoting cross-border museum exhibitions?",
+                "strategy": "Approach: 1. Suggest interactive tools (digital treasure hunts, short audio guides, hands-on workshops); 2. Mention organizing school field trips with fun group projects; 3. Show personal curiosity.",
+                "sampleAnswer": "To make teenagers more excited about preserving cultural heritage and promoting cross-border museum exhibitions, museums can design interactive treasure hunts, fun smartphone guides, and creative craft workshops where students make their own artwork. Schools can also organize weekend cultural walks so classmates explore together and share photos. When culture feels hands-on and lively, students naturally want to learn more."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-15-0800-china-3",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 3,
+            "title": "內地殘疾兒童義務教育入學率達97%",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-03",
+            "sourceName": "香港文匯報",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43czh2YzNRNnYwSzRGdzE2eHdYMWVSVmJrS1FlalhyYlpuUXQ1TXc0cHI5TWlKTVVkRXRoRk53ZV9hTlZjcEZzT3p6c2M2UUNRVHhaWGJ0WTh0N1h3MDlCaURVUV9TMHg5MTIzT3l2RElvOHp4YnZr?oc=5",
+            "summary": "綜合香港文匯報報道，中國近期焦點「內地殘疾兒童義務教育入學率達97%」關注教育制度優化與學生全人培養方向，涵蓋課程減負、閱讀習慣推廣、多元升學及職業技能與創科培養等關鍵環節。教育界指出，優質學習不應只局限於背誦課本分數，更應培養同學主動探索、時間規劃及把所學結合社區生活的跨學科能力。這項動向亦引發家長與教育界深入探討「全人教育與校園多元發展」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "藉「內地殘疾兒童義務教育入學率達97%」自然聯繫自己的升中目標：期待在中學嘗試什麼跨科活動或學會，遇困難時又會如何主動請教與進步？",
+            "sampleQuestions": [
+              "看過「內地殘疾兒童義務教育入學率達97%」探討的教育發展，除了讀好課本取得好成績外，你認為中學教育最應培養學生什麼重要能力或品格？",
+              "Inspired by broadening educational opportunities beyond textbooks to support student growth, what important skills or habits should students develop outside regular textbooks?"
+            ],
+            "pros": "「內地殘疾兒童義務教育入學率達97%」所倡議的教學優化與課外視野結合，讓學生在真實閱讀、實踐及朋輩交流中鍛煉獨立思考，長遠更勝過死背答案。",
+            "cons": "推動電子與多元教育政策（「內地殘疾兒童義務教育入學率達97%」）時須同時照顧基層家庭資源與學生語文閱讀深度的保持，避免過度追求花巧形式而忽略基礎鞏固。",
+            "myView": "對於「內地殘疾兒童義務教育入學率達97%」，我認為好學生的秘訣在於「有計劃、重閱讀、肯發問」，懂得平衡努力溫習與健康作息才能行穩致遠。",
+            "actionReflection": "展望升中生活，我期待參加校隊、服務隊或創科小組，與新同學一起實踐「內地殘疾兒童義務教育入學率達97%」般既有深度又快樂的多元成長體驗。",
+            "keywords": [
+              "全人教育",
+              "自主學習",
+              "課本外體驗"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "看過「內地殘疾兒童義務教育入學率達97%」探討的教育發展，除了讀好課本取得好成績外，你認為中學教育最應培養學生什麼重要能力或品格？",
+                "strategy": "作答步驟：1. 肯定課本打底重要，再提出兩項關鍵延伸能力（自主閱讀思考＋團隊抗逆力）；2. 結合自己小學高年級一次課外專題或閱讀經驗說明收穫；3. 展望中學新生活目標。",
+                "sampleAnswer": "讀過「內地殘疾兒童義務教育入學率達97%」，我認為好學校除了幫學生打好中英數知識基礎，更要培養我們自主探究的好奇心、堅毅抗逆力與誠懇待人的品格。例如小五小六時我參與小組專題研習，第一次搜集資料時頻頻碰壁，但跟組員分工查書、改進簡報後居然大受老師讚賞，讓我體會到合作與不放棄的快樂。升上中學後，我期待一邊規劃好溫習時間表，一邊參加閱讀和科學學會發展多元潛能。"
+              },
+              {
+                "lang": "en",
+                "question": "Inspired by broadening educational opportunities beyond textbooks to support student growth, what important skills or habits should students develop outside regular textbooks?",
+                "strategy": "Approach: 1. Mention curiosity, independent reading, and teamwork beyond exam marks; 2. Share one personal example from a project, club, or book; 3. Connect to your secondary school goal.",
+                "sampleAnswer": "Reading about broadening educational opportunities beyond textbooks to support student growth reminds me that education is about more than textbook grades. Outside regular exams, students need strong reading habits, teamwork, and confidence to try new things. Last year, working with friends on a science poster taught me how to listen carefully and solve problems patiently. When I enter secondary school, I hope to manage my study time well and explore reading and STEM clubs."
+              }
+            ]
+          }
+        ],
+        "world": [
+          {
+            "id": "dn-2026-12-15-0800-world-1",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 1,
+            "title": "世界人工智能大會啟新盛會港揭幕 特首致辭 「More」獨特優勢賦能 護航AI企業走出去",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-11",
+            "sourceName": "香港文匯報",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNdnN0NFpHREJ1VjhXUzVzWEtLS09uY3pkaFN6Ny1rZzZXaFhlZFQ4X0ZUTDBFLUdkeklpM0tKSXI1TmVBcnM1b1lvY2hoMWEyOXRpZzFscm9JcTFOOGxkaTdBQmd2cFgycGxfbmZhNUh0cDRxVTJV?oc=5",
+            "summary": "綜合香港文匯報報道，世界近期焦點「世界人工智能大會啟新盛會港揭幕 特首致辭 『More』獨特優勢賦能 護航AI企業走出去」反映人工智能技術與企業合作正持續演進，從文字助理、多模態互動到產業升級皆出現快速新突破。面對不斷變化的智能時代，社會既期待科技帶來更普及的工具效能與創新機會，同時強調學生與公眾必須鍛煉獨立思考、慎辨資訊真偽及守護私隱的數碼素養。這項動向亦引發家長與教育界深入探討「人工智能前沿動向與素養」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "圍繞「世界人工智能大會啟新盛會港揭幕 特首致辭 『More』獨特優勢賦能…」，考官期待聽到你對人工智能急速演變的雙面觀察：看見學習與效能紅利的同時，牢牢握緊「人腦主導判斷、重視誠信查證」。",
+            "sampleQuestions": [
+              "面對像「世界人工智能大會啟新盛會港揭幕 特首致辭 『More』獨特優勢賦能…」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+              "Considering the World AI Conference launching in Hong Kong to explore frontier artificial intelligence, what benefits and potential risks should young students understand about AI?"
+            ],
+            "pros": "「世界人工智能大會啟新盛會港揭幕 特首致辭 『More』獨特優勢賦能…」見證新一代 AI 與智能服務不斷提升精準度及跨系統協調效率，為未來科研、雙語教育與日常工作節省大量機械時間，讓人專注更具創意價值任務。",
+            "cons": "技術快步迭進（「世界人工智能大會啟新盛會港揭幕 特首致辭 『More』獨特優勢賦能…」）同時帶來資料版權歸屬、演算法偏見與部分市民因欠缺訓練而被數碼落差拋離的挑戰，極須公眾素養教育與法律框架跟上。",
+            "myView": "面對「世界人工智能大會啟新盛會港揭幕 特首致辭 『More』獨特優勢賦能…」所示的快速科技轉型，我抱持好奇開放卻清醒務實的心態——敢於學習認識新功能，卻堅決把思考判斷與誠信把關握在自己手心。",
+            "actionReflection": "配合「世界人工智能大會啟新盛會港揭幕 特首致辭 『More』獨特優勢賦能…」的時代節奏，我使用科技工具溫習時堅持先靠腦袋構思大綱、必向課本和權威媒體覆核數據，並定期檢查帳號私隱安全設定。",
+            "keywords": [
+              "人工智能",
+              "數碼素養",
+              "創新科技"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "面對像「世界人工智能大會啟新盛會港揭幕 特首致辭 『More』獨特優勢賦能…」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+                "strategy": "作答步驟：1. 明確區分整理分析交給 AI，但提出問題、審美判斷、同理關懷屬於人；2. 舉例說明自己如何同時鍛煉溝通與思考；3. 表達擁抱科技卻保持腳踏實地的態度。",
+                "sampleAnswer": "我認為人類與 AI 的最佳拍檔模式，是讓 AI 處理繁瑣資料搜集和初步比較，而「提出真正有價值的問題、做出道德判斷與真誠溝通安慰別人」則始終由我們人類做主角。作為小六升中生，我既會好奇了解新科技怎樣運作，更會用力鍛煉中英文表達、團隊合作及多看優質好書，令自己的思想深度永遠跑在工具前面。"
+              },
+              {
+                "lang": "en",
+                "question": "Considering the World AI Conference launching in Hong Kong to explore frontier artificial intelligence, what benefits and potential risks should young students understand about AI?",
+                "strategy": "Approach: 1. Share helpful sides (faster summaries, language support, creativity tools); 2. Explain key risks (laziness, fake info, privacy); 3. State your rule for safe use.",
+                "sampleAnswer": "News on the World AI Conference launching in Hong Kong to explore frontier artificial intelligence highlights both exciting opportunities and important cautions. On the bright side, smart AI tools translate languages quickly and assist students when reviewing difficult concepts. However, relying too much on AI can weaken our own critical thinking, and mistakes or privacy leaks remain serious concerns. I always believe AI should support human effort rather than replace our curiosity and judgement."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-15-0800-world-2",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 2,
+            "title": "中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-06",
+            "sourceName": "UDN",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yRzRSdFRCaHRjZ0lPcjlkSW1zeXdtbjB4X2FSWlVrV053WGdZWUxFSERuUjJmVGZRY1hDSjQ1WGNLSEtsQTJ2dkhhM2ZEbFFQ0gFWQVVfeXFMT3BnSTFrbFB1UzhTNHdzRzBVc1FvR05QS2tDdGlTOWlTTjNpeHdyUmhmM280anhhZXNmU3VONVBId09fOUhtOFpwamtuVGs5V2wwRnNxQlE?oc=5",
+            "summary": "綜合UDN報道，世界新聞「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」引發家長與教育界對跨地域升學出路、學校人口變遷與國際化校園環境的討論（涉及7成等具體趨勢）。無論是支持港生赴大灣區及內地高等院校發展多元專長，抑或關注各地外籍學校與教育樞紐正面對的生源轉變，教育規劃的核心始終在於裝備學生跨文化溝通力與長遠適應能力。這項動向亦引發家長與教育界深入探討「跨境升學與國際學校視野」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "藉「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」展示宏觀成長抱負：無論留在香港還是外出交流，主動認識不同文化、掌握兩文三語與開放學習心態才是致勝關鍵。",
+            "sampleQuestions": [
+              "如果一位外國轉校生剛來到你的中學，結合「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」提醒我們的跨文化環境，你會怎樣幫助他適應校園生活？",
+              "Thinking about international schools adapting to declining student enrolment, how can schools stay welcoming and inspiring for students from different backgrounds?"
+            ],
+            "pros": "透過擴大跨地域教育聯繫（「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」），師生能接觸更豐富的科研設施、語言環境與同輩網絡，培養放眼全國與世界的胸襟。",
+            "cons": "若家庭只看重排名而忽略子女真實性格與語文準備，盲目追隨「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」相關路徑反而會帶來適應困難，因此需要詳實資訊與適切輔導。",
+            "myView": "對於「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」，我期望學校既保留自身文化特色，也能成為歡迎不同背景學生的溫暖共融社區，大家互相切磋進步。",
+            "actionReflection": "我會多留意關於「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」的升學展覽及不同地方校園生活介紹，思考自己的興趣專長，並積極參與校內共融活動，關心新來港或轉校同學。",
+            "keywords": [
+              "升學視野",
+              "多元出路",
+              "國際化教育"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "如果一位外國轉校生剛來到你的中學，結合「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」提醒我們的跨文化環境，你會怎樣幫助他適應校園生活？",
+                "strategy": "作答步驟：1. 展示熱情歡迎、主動作翻譯或校園導覽的具體善意；2. 邀請一起吃午飯或參加課外學會減輕孤單感；3. 指出互學對方語言與文化是雙向收穫。",
+                "sampleAnswer": "轉去一個全新語言和文化環境一定會有點緊張，如果班上來了一位外國或內地新同學，我會主動用微笑打招呼，帶他認識課室、圖書館和飯堂，並用英語或普通話替他翻譯老師的重要提醒。午飯時我也會邀請他與我們一起傾談，還想教他幾句地道廣東話問候語；同時我也能向他請教當地的校園文化，成為互相學習的好夥伴。"
+              },
+              {
+                "lang": "en",
+                "question": "Thinking about international schools adapting to declining student enrolment, how can schools stay welcoming and inspiring for students from different backgrounds?",
+                "strategy": "Approach: 1. Suggest buddy programmes and bilingual school notices; 2. Highlight diverse clubs (sports, music, STEM) where everyone connects easily; 3. Share why diversity makes school richer.",
+                "sampleAnswer": "Considering international schools adapting to declining student enrolment, schools can welcome students from varied backgrounds by setting up peer buddy systems and offering inclusive sports, arts, and science clubs. Working together in a basketball team or science project helps newcomers feel part of the school quickly regardless of where they came from. Learning alongside classmates with different experiences makes everyone wiser."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-15-0800-world-3",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 3,
+            "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-04",
+            "sourceName": "BBC",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0eXZNRkFjekNXSkJMUnB3VFlsTW9oZ2RZa1JlQVU1TlZ1cHltUkhXRmVYMjBrM0loWUtuQnlWczF2Mm9LeTg5TFkzOEZXbXF5bXp3TW5BdWJ1cEl1QWRCSjd5WENuZzDSAWxBVV95cUxQRS1uNGlVUVNwSHdncnlvQTZIV01vRTZhRlNiTFR5TTN6aGpvX2s2NFpRVHRQbXFUeXhKbGgxZ0IyWWgtcS1YZ2xiZ3pkV29oSDdNUFhuVEpNbElLME11R0xiRXROcE1Wb2k5VmU?oc=5",
+            "summary": "綜合BBC報道，世界新聞「今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高」聚焦城市應對氣候變化、減少固體廢物及擴大再生清潔能源的實質進展。無論是社區完善智能回收配套，還是國際合作加強極端天氣防災預警與能源轉型，綠色措施的成功都既需政策與科技支援，更離不開每個家庭每天從「源頭惜物減廢」做起。這項動向亦引發家長與教育界深入探討「環保減廢與綠色低碳轉型」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "藉「今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高」展示平衡思維：推行綠色設施初期或會帶來短暫不便與成本，但長遠對下一代健康與減少防災代價至關重要。",
+            "sampleQuestions": [
+              "看過「今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高」這則環保或氣候消息，除了政府提供配套外，你認為小六學生與學校日常可以如何從「源頭」減少浪費和碳排放？",
+              "Why do some green policies in reducing waste, promoting clean energy, and building climate-resilient communities take patience at first, and how can cities help families adapt smoothly?"
+            ],
+            "pros": "透過「今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高」展開廣泛環保教育與防災準備，不僅提高社會應對極端天氣的韌性，亦讓下一代從小建立愛護地球的責任與行動力。",
+            "cons": "若只重宣傳口號而欠缺源頭減量配合（「今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高」），一旦市民熱度減退，設施使用率或分類清潔品質便可能下降。",
+            "myView": "對於「今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高」，我相信「減廢先於回收，源頭做起最關鍵」，當政府配套便利加上市民真心配合，環保便會成為城市最美的日常。",
+            "actionReflection": "看過「今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高」後，我打算在中學參與環保學會或擔任班級環保大使，設計有趣的海報提醒同學雙面用紙、節約電力和珍惜食物。",
+            "keywords": [
+              "綠色減碳",
+              "惜食減廢",
+              "氣候行動"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "看過「今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高」這則環保或氣候消息，除了政府提供配套外，你認為小六學生與學校日常可以如何從「源頭」減少浪費和碳排放？",
+                "strategy": "作答步驟：1. 指出單靠事後回收並不足夠，從源頭少買少用（「減量先於回收」）更關鍵；2. 分享 2 個你在校或家裡實踐的綠色習慣；3. 講出呼籲朋友一起參與的方法。",
+                "sampleAnswer": "讀到「今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高」，我更明白面對環境與氣候挑戰，除了政府建好配套，我們每個人每天從源頭減廢同樣重要。例如在學校和外出時，我堅持自備水樽與摺疊環保袋，買午飯或叫食物時一定量力而為做到「光盤行動」不留廚餘。在家裡，我亦和父母把乾淨膠樽及紙包飲品盒洗淨送到「綠在區區」回收儲分，並提醒大家離開房間時隨手關燈，聚沙成塔保護地球。"
+              },
+              {
+                "lang": "en",
+                "question": "Why do some green policies in reducing waste, promoting clean energy, and building climate-resilient communities take patience at first, and how can cities help families adapt smoothly?",
+                "strategy": "Approach: 1. Admit changing old habits takes time; 2. Suggest convenient facilities and clear friendly education; 3. State why long-term health outweighs minor inconvenience.",
+                "sampleAnswer": "People sometimes find changes in reducing waste, promoting clean energy, and building climate-resilient communities slightly inconvenient at first because breaking old habits takes time. To help families adapt smoothly, cities should make recycling stations clean and convenient and explain the benefits clearly to children at school. Even small efforts feel easy once they become daily routines, and a cleaner city benefits everyone's health in the long run."
+              }
+            ]
+          }
+        ],
+        "ai": [
+          {
+            "id": "dn-2026-12-15-0800-ai-1",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 1,
+            "title": "AI 省時紅利並非人人有份，研究：僅 9% 職場菁英拿走近半工時紅利",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-15",
+            "sourceName": "TechNews 編輯台",
+            "sourceUrl": "https://technews.tw/2026/12/15/ai-workplace-time-saving-truth/",
+            "summary": "美國東北大學（Northeastern University）最新調查指出，人工智慧（AI）在職場上確實能為部，相關動向引起各界廣泛關注。在全球人工智能應用加速滲透各行各業之際，把握新工具帶來的創作及整理效率，同時守住安全私隱、公平普惠與人的主體思維，是年輕一代迎向智能世紀的必修課題。這項動向亦引發家長與教育界深入探討「人工智能前沿動向與素養」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "圍繞「AI 省時紅利並非人人有份，研究：僅 9% 職場菁英拿走近半工時紅利」，考官期待聽到你對人工智能急速演變的雙面觀察：看見學習與效能紅利的同時，牢牢握緊「人腦主導判斷、重視誠信查證」。",
+            "sampleQuestions": [
+              "面對像「AI 省時紅利並非人人有份，研究：僅 9% 職場菁英拿走近半工時紅利」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+              "Considering rapid developments in artificial intelligence and digital literacy, what benefits and potential risks should young students understand about AI?"
+            ],
+            "pros": "「AI 省時紅利並非人人有份，研究：僅 9% 職場菁英拿走近半工時紅利」見證新一代 AI 與智能服務不斷提升精準度及跨系統協調效率，為未來科研、雙語教育與日常工作節省大量機械時間，讓人專注更具創意價值任務。",
+            "cons": "技術快步迭進（「AI 省時紅利並非人人有份，研究：僅 9% 職場菁英拿走近半工時紅利」）同時帶來資料版權歸屬、演算法偏見與部分市民因欠缺訓練而被數碼落差拋離的挑戰，極須公眾素養教育與法律框架跟上。",
+            "myView": "面對「AI 省時紅利並非人人有份，研究：僅 9% 職場菁英拿走近半工時紅利」所示的快速科技轉型，我抱持好奇開放卻清醒務實的心態——敢於學習認識新功能，卻堅決把思考判斷與誠信把關握在自己手心。",
+            "actionReflection": "配合「AI 省時紅利並非人人有份，研究：僅 9% 職場菁英拿走近半工時紅利」的時代節奏，我使用科技工具溫習時堅持先靠腦袋構思大綱、必向課本和權威媒體覆核數據，並定期檢查帳號私隱安全設定。",
+            "keywords": [
+              "人工智能",
+              "數碼素養",
+              "創新科技"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "面對像「AI 省時紅利並非人人有份，研究：僅 9% 職場菁英拿走近半工時紅利」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+                "strategy": "作答步驟：1. 明確區分整理分析交給 AI，但提出問題、審美判斷、同理關懷屬於人；2. 舉例說明自己如何同時鍛煉溝通與思考；3. 表達擁抱科技卻保持腳踏實地的態度。",
+                "sampleAnswer": "我認為人類與 AI 的最佳拍檔模式，是讓 AI 處理繁瑣資料搜集和初步比較，而「提出真正有價值的問題、做出道德判斷與真誠溝通安慰別人」則始終由我們人類做主角。作為小六升中生，我既會好奇了解新科技怎樣運作，更會用力鍛煉中英文表達、團隊合作及多看優質好書，令自己的思想深度永遠跑在工具前面。"
+              },
+              {
+                "lang": "en",
+                "question": "Considering rapid developments in artificial intelligence and digital literacy, what benefits and potential risks should young students understand about AI?",
+                "strategy": "Approach: 1. Share helpful sides (faster summaries, language support, creativity tools); 2. Explain key risks (laziness, fake info, privacy); 3. State your rule for safe use.",
+                "sampleAnswer": "News on rapid developments in artificial intelligence and digital literacy highlights both exciting opportunities and important cautions. On the bright side, smart AI tools translate languages quickly and assist students when reviewing difficult concepts. However, relying too much on AI can weaken our own critical thinking, and mistakes or privacy leaks remain serious concerns. I always believe AI should support human effort rather than replace our curiosity and judgement."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-15-0800-ai-2",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 2,
+            "title": "高雄軟硬體全面升級 打造全方位AI教育學習生態系",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-12",
+            "sourceName": "Newtalk新聞",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlcm16UFNJQ3N3NlpzNk51b1NUWjF1Z0dGYlNLR0FENmtoanJKNmg0UFdBSEdNXzRvYkhrVFRaUU02THdKdjQ2MWlNY2U2SVlXUHZ6eEZRMElzTGM?oc=5",
+            "summary": "綜合Newtalk新聞報道，人工智能近期焦點「高雄軟硬體全面升級 打造全方位AI教育學習生態系」關注教育制度優化與學生全人培養方向，涵蓋課程減負、閱讀習慣推廣、多元升學及職業技能與創科培養等關鍵環節。教育界指出，優質學習不應只局限於背誦課本分數，更應培養同學主動探索、時間規劃及把所學結合社區生活的跨學科能力。這項動向亦引發家長與教育界深入探討「全人教育與校園多元發展」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "藉「高雄軟硬體全面升級 打造全方位AI教育學習生態系」自然聯繫自己的升中目標：期待在中學嘗試什麼跨科活動或學會，遇困難時又會如何主動請教與進步？",
+            "sampleQuestions": [
+              "如果要配合「高雄軟硬體全面升級 打造全方位AI教育學習生態系」的精神減輕同學不必要的學業壓力並提升學習趣味，你有什麼小建議？你自己平日又如何平衡功課與休息？",
+              "How do you personally balance busy homework with hobbies and rest while welcoming improvements like climate resilience, biodiversity conservation, and clean energy transitions?"
+            ],
+            "pros": "「高雄軟硬體全面升級 打造全方位AI教育學習生態系」所倡議的教學優化與課外視野結合，讓學生在真實閱讀、實踐及朋輩交流中鍛煉獨立思考，長遠更勝過死背答案。",
+            "cons": "推動電子與多元教育政策（「高雄軟硬體全面升級 打造全方位AI教育學習生態系」）時須同時照顧基層家庭資源與學生語文閱讀深度的保持，避免過度追求花巧形式而忽略基礎鞏固。",
+            "myView": "對於「高雄軟硬體全面升級 打造全方位AI教育學習生態系」，我認為好學生的秘訣在於「有計劃、重閱讀、肯發問」，懂得平衡努力溫習與健康作息才能行穩致遠。",
+            "actionReflection": "展望升中生活，我期待參加校隊、服務隊或創科小組，與新同學一起實踐「高雄軟硬體全面升級 打造全方位AI教育學習生態系」般既有深度又快樂的多元成長體驗。",
+            "keywords": [
+              "全人教育",
+              "自主學習",
+              "課本外體驗"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "如果要配合「高雄軟硬體全面升級 打造全方位AI教育學習生態系」的精神減輕同學不必要的學業壓力並提升學習趣味，你有什麼小建議？你自己平日又如何平衡功課與休息？",
+                "strategy": "作答步驟：1. 提出具體校園建議（減少機械抄寫、多跨科實作／遊戲閱讀分享）；2. 分享自己有效率管理時間的做法（先難後易＋用計時器遠望休息）；3. 強調健康休息能令學習更專注。",
+                "sampleAnswer": "我建議老師可以減少重複機械抄寫功課，加入更多分組小討論、圖書館好書推介或戶外考察，讓大家更有動力主動發問。至於我自己平日平衡功課與休息的秘訣，是放學回家休息十分鐘吃點水果後，先做最花腦力的數學和作文，並遵守「專注四十分鐘、遠望舒展十分鐘」的節奏，完成清單後便開心地閱讀課外書或運動。"
+              },
+              {
+                "lang": "en",
+                "question": "How do you personally balance busy homework with hobbies and rest while welcoming improvements like climate resilience, biodiversity conservation, and clean energy transitions?",
+                "strategy": "Approach: 1. Explain creating a realistic after-school timetable; 2. Mention taking short eye/stretch breaks and turning off distractions; 3. State how exercise keeps your mind fresh.",
+                "sampleAnswer": "While schools work on improvements like climate resilience, biodiversity conservation, and clean energy transitions, students also learn how to manage their time wisely. After school, I take a short rest and finish harder homework first with my phone put away. Every forty minutes, I look out the window to rest my eyes. Once my tasks are done, enjoying music, reading, or running keeps me cheerful and ready for the next school day."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-15-0800-ai-3",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 3,
+            "title": "2027 年全球手機處理器市場展望：整機減產、旗艦晶片漲價與自研比重提高",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-15",
+            "sourceName": "TrendForce 集邦科技",
+            "sourceUrl": "https://technews.tw/2026/12/15/2027-global-mobile-processor-market-outlook-production-cuts-chip-price-hikes-self-developed-share/",
+            "summary": "2027 年全球智慧型手機生產量續降至 10.03 億支，較 2026 年再減少約 7%，處理器出貨連續 2，相關動向引起各界廣泛關注。這則來自人工智能的外交及國際協作消息說明，憑藉務實溝通與善用專業創新工具分享成功實踐，各方能夠化挑戰為共贏機會，香港亦得以發揮聯繫國家與世界的重要平台作用。這項動向亦引發家長與教育界深入探討「國際合作與多邊對話」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "從「2027 年全球手機處理器市場展望：整機減產、旗艦晶片漲價與自研比重提高」延伸至日常小組做專題：大至跨國合作、小至班級討論，懂得細心聆聽並尊重彼此優點才能共同成功。",
+            "sampleQuestions": [
+              "看過「2027 年全球手機處理器市場展望：整機減產、旗艦晶片漲價與自研比重提高」反映的國際會議與多邊協作，你認為不同國家與城市加強溝通分享經驗為什麼對解決現代問題這麼重要？",
+              "What habits help young students practise the spirit of strengthening international cooperation, mutual understanding, and joint problem-solving in daily school group work?"
+            ],
+            "pros": "香港專業代表參與像「2027 年全球手機處理器市場展望：整機減產、旗艦晶片漲價與自研比重提高」的國際盛會，讓本地與國家發展成就走向世界，同時吸收全球前沿實踐標準提升城市綜合競爭力。",
+            "cons": "外界有時擔心高層會議（「2027 年全球手機處理器市場展望：整機減產、旗艦晶片漲價與自研比重提高」）簽署合作方向後若欠具體時間表與追蹤機制，成果便未必能迅速惠及基層市民的日常生活。",
+            "myView": "對於「2027 年全球手機處理器市場展望：整機減產、旗艦晶片漲價與自研比重提高」，我期盼自己將來能憑著流利中英文及開放國際視野，為推動跨文化理解與社會建設盡一分心力。",
+            "actionReflection": "在學校擔任組長或小組員時，我會緊記「2027 年全球手機處理器市場展望：整機減產、旗艦晶片漲價與自研比重提高」的合作精神——先聆聽、善分工、守承諾，以行動建立大家對我的信任。",
+            "keywords": [
+              "國際協作",
+              "跨界交流",
+              "世界視野"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "看過「2027 年全球手機處理器市場展望：整機減產、旗艦晶片漲價與自研比重提高」反映的國際會議與多邊協作，你認為不同國家與城市加強溝通分享經驗為什麼對解決現代問題這麼重要？",
+                "strategy": "作答步驟：1. 指出氣候、網安、治安、AI 與疾病等當代問題均無國界，單靠一地難獨力應對；2. 說明互相分享創新工具與經驗能少走冤枉路；3. 舉香港扮演聯通橋樑為例。",
+                "sampleAnswer": "從「2027 年全球手機處理器市場展望：整機減產、旗艦晶片漲價與自研比重提高」可見，現今世界面臨的許多難題例如網絡罪案、氣候變化與公共健康都跨越國界，單靠一個地方很難獨自解決。不同國家和城市透過高峰會坐下來對話並分享最新數碼工具及安全經驗，大家可以互相取長補短、減少誤會，一齊找出更好的解決辦法。香港擁有兩文三語優勢與專業服務人才，正好能擔當連接內地與國際交流的重要橋樑。"
+              },
+              {
+                "lang": "en",
+                "question": "What habits help young students practise the spirit of strengthening international cooperation, mutual understanding, and joint problem-solving in daily school group work?",
+                "strategy": "Approach: 1. Listen kindly to classmates with different ideas; 2. Share tasks fairly according to each friend’s strengths; 3. Stay polite and supportive.",
+                "sampleAnswer": "Just like countries working together in strengthening international cooperation, mutual understanding, and joint problem-solving, students can practise teamwork every day during group projects. First, listening politely when classmates have different ideas prevents arguments. Second, dividing tasks fairly—letting good writers draft and artistic friends design slides—helps everyone shine. Good communication always turns a small team into a stronger one."
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-15-0000",
       "date": "2026-12-15",
