@@ -383,9 +383,13 @@ export const practiceTab = {
       const fq = params.focusQuestion;
       const lang = fq.lang === 'en' ? 'en' : 'zh';
       applyQuestionToFlipCard(lang, fq);
-      showToast(lang === 'en'
-        ? '🎯 已載入今日英文教師提問與 1 分鐘計時，開始練習吧！'
-        : '🎯 已載入今日中文教師提問與 1 分鐘計時，開始練習吧！');
+      if (params.timerSeconds === 300) {
+        showToast('🎯 已載入小組討論題目與 5 分鐘模擬計時，準備好就開始！');
+      } else {
+        showToast(lang === 'en'
+          ? '🎯 已載入今日英文教師提問與 1 分鐘計時，開始練習吧！'
+          : '🎯 已載入今日中文教師提問與 1 分鐘計時，開始練習吧！');
+      }
     }
   }
 };

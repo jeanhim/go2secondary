@@ -662,6 +662,26 @@ export function renderFormulaAndTopics() {
   });
 }
 
+function ensureReadingProfile(state) {
+  if (!state.prep.readingProfile || typeof state.prep.readingProfile !== 'object') {
+    state.prep.readingProfile = { favoriteTypes: '', readingHabits: '' };
+  }
+  return state.prep.readingProfile;
+}
+
+export function renderReadingProfile() {
+  const state = getState();
+  const profile = ensureReadingProfile(state);
+  const favEl = document.getElementById('reading-favorite-types');
+  const habitsEl = document.getElementById('reading-habits');
+  if (favEl && favEl !== document.activeElement) {
+    favEl.value = profile.favoriteTypes || '';
+  }
+  if (habitsEl && habitsEl !== document.activeElement) {
+    habitsEl.value = profile.readingHabits || '';
+  }
+}
+
 export function renderBooks() {
   const state = getState();
   const grid = document.getElementById('books-grid');
@@ -676,22 +696,31 @@ export function renderBooks() {
   state.prep.books.forEach(bk => {
     const card = document.createElement('article');
     card.className = 'book-card';
+    const metaParts = [`作者：${bk.author}`];
+    if (bk.publisher && String(bk.publisher).trim()) {
+      metaParts.push(`出版社：${String(bk.publisher).trim()}`);
+    }
     card.innerHTML = `
       <div class="book-head">
         <div>
           <h3 class="book-title">《${escapeHtml(bk.title)}》</h3>
-          <div class="book-author">作者：${escapeHtml(bk.author)}</div>
+          <div class="book-author">${escapeHtml(metaParts.join(' · '))}</div>
         </div>
         <span class="badge badge-forest">${escapeHtml(bk.lang)}</span>
       </div>
       <div>
-        <div class="book-section-lbl">最深刻情節</div>
+        <div class="book-section-lbl">內容概述／最深刻情節</div>
         <p class="book-text">${escapeHtml(bk.memorablePlot)}</p>
       </div>
       <div>
-        <div class="book-section-lbl">推薦給考官的原因</div>
+        <div class="book-section-lbl">讀後感想／推薦給考官的原因</div>
         <p class="book-text">${escapeHtml(bk.recommendReason)}</p>
       </div>
+      ${bk.keyTakeaway && String(bk.keyTakeaway).trim() ? `
+      <div>
+        <div class="book-section-lbl">啟發領悟</div>
+        <p class="book-text">${escapeHtml(bk.keyTakeaway)}</p>
+      </div>` : ''}
       <div class="school-card-footer">
         <button type="button" class="btn btn-outline btn-sm btn-edit-book">✏️ 編輯</button>
         <button type="button" class="btn btn-danger-ghost btn-sm btn-delete-book">刪除</button>
@@ -716,8 +745,12 @@ export function openBookModal(book = null) {
   document.getElementById('bk-title').value = book ? book.title : '';
   document.getElementById('bk-lang').value = book ? book.lang : '中文';
   document.getElementById('bk-author').value = book ? book.author : '';
+  const pubEl = document.getElementById('bk-publisher');
+  if (pubEl) pubEl.value = book ? (book.publisher || '') : '';
   document.getElementById('bk-plot').value = book ? book.memorablePlot : '';
   document.getElementById('bk-reason').value = book ? book.recommendReason : '';
+  const takeEl = document.getElementById('bk-takeaway');
+  if (takeEl) takeEl.value = book ? (book.keyTakeaway || '') : '';
   openModal('book-modal');
 }
 
@@ -862,19 +895,35 @@ export function setupPrep() {
     showToast('📰 已新增時事話題！');
   });
 
+  document.getElementById('reading-favorite-types')?.addEventListener('input', e => {
+    const state = getState();
+    ensureReadingProfile(state).favoriteTypes = e.target.value;
+    saveState();
+  });
+
+  document.getElementById('reading-habits')?.addEventListener('input', e => {
+    const state = getState();
+    ensureReadingProfile(state).readingHabits = e.target.value;
+    saveState();
+  });
+
   document.getElementById('btn-add-book')?.addEventListener('click', () => openBookModal(null));
 
   document.getElementById('book-form')?.addEventListener('submit', e => {
     e.preventDefault();
     const state = getState();
     const editId = document.getElementById('book-edit-id').value;
+    const existing = editId ? state.prep.books.find(b => b.id === editId) : null;
     const book = {
+      ...(existing || {}),
       id: editId || `book-${Date.now()}`,
       title: document.getElementById('bk-title').value.trim(),
       lang: document.getElementById('bk-lang').value,
       author: document.getElementById('bk-author').value.trim(),
+      publisher: document.getElementById('bk-publisher')?.value.trim() || '',
       memorablePlot: document.getElementById('bk-plot').value.trim(),
-      recommendReason: document.getElementById('bk-reason').value.trim()
+      recommendReason: document.getElementById('bk-reason').value.trim(),
+      keyTakeaway: document.getElementById('bk-takeaway')?.value.trim() || ''
     };
     if (!book.title || !book.author) return;
 
@@ -912,6 +961,7 @@ export const prepTab = {
   render() {
     renderDailyNewsSection();
     renderFormulaAndTopics();
+    renderReadingProfile();
     renderBooks();
   }
 };

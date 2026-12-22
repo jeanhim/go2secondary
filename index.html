@@ -271,82 +271,218 @@
 
         <!-- ================= TAB 2: SKILLS & Q-BANK ================= -->
         <section id="tab-skills" class="tab-panel hidden" role="tabpanel" aria-label="面試技巧與題庫">
-          <div class="card">
-            <div class="card-header">
-              <div>
-                <h2 class="section-title">✨ 儀態與禮儀圖文影音指南</h2>
-                <p class="section-desc">第一印象由進門前開始！每步附清晰圖解與 10 秒以內動態示範短片，點擊即可重溫動作細節</p>
+          <div class="skills-subtab-shell card">
+            <div class="skills-subtab-head">
+              <span class="skills-subtab-label">學習單元：</span>
+              <div class="pill-group skills-subtab-bar" id="skills-subtab-bar" role="tablist" aria-label="面試技巧與題庫子分頁">
+                <button type="button" class="pill-btn active" role="tab" aria-selected="true" data-skills-subtab="overview">📋 ① 面試全景與心法</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-skills-subtab="etiquette">✨ ② 儀態禮儀影音</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-skills-subtab="group">🤝 ③ 小組討論攻略</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-skills-subtab="qbank">📚 ④ 分類面試題庫</button>
               </div>
-              <button type="button" class="btn btn-primary btn-sm" id="btn-play-all-etiquette">
-                🎬 連續觀看 5 步示範（44秒）
-              </button>
             </div>
-            <div id="etiquette-grid" class="etiquette-grid" aria-label="升中面試五大儀態與禮儀示範"></div>
           </div>
 
-          <!-- Filterable Question Bank -->
-          <div class="card">
-            <div class="card-header">
-              <div>
-                <h2 class="section-title">📚 分類面試題庫</h2>
-                <p class="section-desc">先自己構思答案，再按「顯示建議答案與答題思路」參考範例，並點擊「🔊 朗讀」以適中語速跟讀練習！</p>
+          <!-- Subpanel 1: Overview & Interview Principles -->
+          <div id="skills-panel-overview" class="skills-subpanel" role="tabpanel" aria-label="面試全景與心法">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">📋 升中面試考核模式與語言總覽</h2>
+                  <p class="section-desc">每所中學的面試模式及語言各有不同，掌握 5 大常見考核範疇，準備更有方向！</p>
+                </div>
+                <div class="form-actions">
+                  <button type="button" class="btn btn-soft btn-sm" data-skills-goto="group">🤝 前往小組討論攻略</button>
+                  <button type="button" class="btn btn-primary btn-sm" data-skills-goto="qbank">📚 直接刷題庫</button>
+                </div>
               </div>
-              <span class="badge badge-mint" id="qbank-stats">顯示 59 / 59 題</span>
+              <div id="interview-modes-table" class="table-scroll-wrap"></div>
             </div>
 
-            <div class="filter-toolbar">
-              <div class="filter-row">
-                <span class="filter-label">語言：</span>
-                <div class="pill-group" id="filter-lang-group" role="group" aria-label="語言篩選">
-                  <button type="button" class="pill-btn active" data-lang="all">全部語言</button>
-                  <button type="button" class="pill-btn" data-lang="zh">中文／廣東話</button>
-                  <button type="button" class="pill-btn" data-lang="en">English</button>
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">🎯 面試三大目的・面試前準備・儀容態度與六大答題心法</h2>
+                  <p class="section-desc">記熟這套實用錦囊，由出門衣著、進門態度到臨場答題都穩陣自信！</p>
                 </div>
               </div>
-
-              <div class="filter-row">
-                <span class="filter-label">分類：</span>
-                <div class="pill-group" id="filter-cat-group" role="group" aria-label="題目分類篩選">
-                  <button type="button" class="pill-btn active" data-cat="all">全部分類</button>
-                  <button type="button" class="pill-btn" data-cat="個人成長">個人成長</button>
-                  <button type="button" class="pill-btn" data-cat="家庭生活">家庭生活</button>
-                  <button type="button" class="pill-btn" data-cat="校園點滴">校園點滴</button>
-                  <button type="button" class="pill-btn" data-cat="朋友與社交">朋友與社交</button>
-                  <button type="button" class="pill-btn" data-cat="寵物與動物">寵物與動物</button>
-                  <button type="button" class="pill-btn" data-cat="處境解難">處境解難</button>
-                  <button type="button" class="pill-btn" data-cat="時事創意">時事創意</button>
-                </div>
-              </div>
-
-              <div class="filter-row">
-                <span class="filter-label">朗讀語速：</span>
-                <div class="pill-group" id="qbank-rate-group" role="group" aria-label="示範朗讀語速">
-                  <button type="button" class="pill-btn" data-rate="0.78">🐢 較慢 (0.78x)</button>
-                  <button type="button" class="pill-btn active" data-rate="0.9">🎙️ 適中 (0.9x)</button>
-                  <button type="button" class="pill-btn" data-rate="1.0">⚡ 自然 (1.0x)</button>
-                </div>
-              </div>
-
-              <div class="filter-search-row">
-                <input type="search" id="input-q-search" class="input" placeholder="搜尋題目或答案關鍵字（例如：優點、AI、hobby、pet、friend、school）...">
-                <label class="checkbox-inline">
-                  <input type="checkbox" id="chk-unpracticed-only">
-                  <span>只看未練習題目</span>
-                </label>
-              </div>
+              <div id="interview-principles-grid" class="principles-grid"></div>
             </div>
 
-            <div id="questions-list" class="questions-grid"></div>
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">🧭 一般個人對答 10 大考核範疇參考</h2>
+                  <p class="section-desc">涵蓋小學最新「科學科」與「人文科」、EMI 英語教學、AI 輔助學習、防騙及校情認識等重點</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-skills-goto="qbank">去題庫練習 →</button>
+              </div>
+              <div id="personal-qa-domains" class="domains-grid"></div>
+            </div>
+          </div>
+
+          <!-- Subpanel 2: Etiquette Video Guide -->
+          <div id="skills-panel-etiquette" class="skills-subpanel hidden" role="tabpanel" aria-label="儀態禮儀影音">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">✨ 儀態與禮儀圖文影音指南</h2>
+                  <p class="section-desc">第一印象由進門前開始！每步附清晰圖解與 10 秒以內動態示範短片，點擊即可重溫動作細節</p>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm" id="btn-play-all-etiquette">
+                  🎬 連續觀看 5 步示範（44秒）
+                </button>
+              </div>
+              <div id="etiquette-grid" class="etiquette-grid" aria-label="升中面試五大儀態與禮儀示範"></div>
+            </div>
+          </div>
+
+          <!-- Subpanel 3: Group Discussion Hub -->
+          <div id="skills-panel-group" class="skills-subpanel hidden" role="tabpanel" aria-label="小組討論攻略">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">🤝 小組討論目標、精神面貌與說話秘訣</h2>
+                  <p class="section-desc">小組討論重視團隊協作與傾聽，不是個人辯論比賽，也不是日常閒聊</p>
+                </div>
+              </div>
+              <div id="group-basics-container" class="group-basics-grid"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">🪜 推進討論的五步曲</h2>
+                  <p class="section-desc">跟著 5 個步驟循序推進，特別留意第 4 步「互動」是考官最看重的關鍵得分點！</p>
+                </div>
+              </div>
+              <div id="group-five-steps" class="discussion-steps-grid"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">🔺 黃金鐵三角：小組討論角色分工</h2>
+                  <p class="section-desc">討論過程中可按需要靈活補位，展現成熟領袖與協作風度</p>
+                </div>
+              </div>
+              <div id="group-roles-grid" class="roles-triangle-grid"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">🧩 互動辨題小測驗：探討性 ✓ vs 爭辯性 ○</h2>
+                  <p class="section-desc">審題第一步是分清題型！點擊以下 10 題的題型按鈕，即時檢查答案與解析</p>
+                </div>
+                <div class="form-actions">
+                  <span class="badge badge-mint" id="group-quiz-score">已作答 0 / 10 題</span>
+                  <button type="button" class="btn btn-ghost btn-sm" id="btn-reset-group-quiz">重設測驗</button>
+                </div>
+              </div>
+              <div class="quiz-legend">
+                <div class="quiz-legend-item">
+                  <span class="badge badge-sky">✓ 探討性討論</span>
+                  <span>圍繞主題多角度分析原因、影響或解決方法，不設單一正反立場。</span>
+                </div>
+                <div class="quiz-legend-item">
+                  <span class="badge badge-amber">○ 爭辯性討論</span>
+                  <span>圍繞具爭議的議題，從「贊成」或「反對」角度提出論據。</span>
+                </div>
+              </div>
+              <div id="group-quiz-container" class="group-quiz-list"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">💬 中學面試小組討論實戰參考題（5 題）</h2>
+                  <p class="section-desc">涵蓋廣東話與英語實戰題，可展開五步曲提示或一鍵帶去實戰練習中心進行 5 分鐘計時模擬</p>
+                </div>
+              </div>
+              <div id="group-sample-topics" class="group-topics-grid"></div>
+            </div>
+          </div>
+
+          <!-- Subpanel 4: Filterable Question Bank -->
+          <div id="skills-panel-qbank" class="skills-subpanel hidden" role="tabpanel" aria-label="分類面試題庫">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">📚 分類面試題庫</h2>
+                  <p class="section-desc">先自己構思答案，再按「顯示建議答案與答題思路」參考範例，並點擊「🔊 朗讀」以適中語速跟讀練習！</p>
+                </div>
+                <span class="badge badge-mint" id="qbank-stats">顯示 82 / 82 題</span>
+              </div>
+
+              <div id="qbank-school-note" class="qbank-school-note hidden" role="note"></div>
+
+              <div class="filter-toolbar">
+                <div class="filter-row">
+                  <span class="filter-label">語言：</span>
+                  <div class="pill-group" id="filter-lang-group" role="group" aria-label="語言篩選">
+                    <button type="button" class="pill-btn active" data-lang="all">全部語言</button>
+                    <button type="button" class="pill-btn" data-lang="zh">中文／廣東話</button>
+                    <button type="button" class="pill-btn" data-lang="en">English</button>
+                  </div>
+                </div>
+
+                <div class="filter-row">
+                  <span class="filter-label">分類：</span>
+                  <div class="pill-group" id="filter-cat-group" role="group" aria-label="題目分類篩選">
+                    <button type="button" class="pill-btn active" data-cat="all">全部分類</button>
+                    <button type="button" class="pill-btn" data-cat="個人成長">個人成長</button>
+                    <button type="button" class="pill-btn" data-cat="家庭生活">家庭生活</button>
+                    <button type="button" class="pill-btn" data-cat="校園點滴">校園點滴</button>
+                    <button type="button" class="pill-btn" data-cat="朋友與社交">朋友與社交</button>
+                    <button type="button" class="pill-btn" data-cat="寵物與動物">寵物與動物</button>
+                    <button type="button" class="pill-btn" data-cat="處境解難">處境解難</button>
+                    <button type="button" class="pill-btn" data-cat="時事創意">時事創意</button>
+                    <button type="button" class="pill-btn" data-cat="小組討論">小組討論</button>
+                  </div>
+                </div>
+
+                <div class="filter-row">
+                  <span class="filter-label">朗讀語速：</span>
+                  <div class="pill-group" id="qbank-rate-group" role="group" aria-label="示範朗讀語速">
+                    <button type="button" class="pill-btn" data-rate="0.78">🐢 較慢 (0.78x)</button>
+                    <button type="button" class="pill-btn active" data-rate="0.9">🎙️ 適中 (0.9x)</button>
+                    <button type="button" class="pill-btn" data-rate="1.0">⚡ 自然 (1.0x)</button>
+                  </div>
+                </div>
+
+                <div class="filter-search-row">
+                  <input type="search" id="input-q-search" class="input" placeholder="搜尋題目或答案關鍵字（例如：優點、AI、買四送一、手機、hobby、pet）...">
+                  <label class="checkbox-inline">
+                    <input type="checkbox" id="chk-unpracticed-only">
+                    <span>只看未練習題目</span>
+                  </label>
+                </div>
+              </div>
+
+              <div id="questions-list" class="questions-grid"></div>
+            </div>
           </div>
         </section>
 
         <!-- ================= TAB 3: PROFILE & SELF-INTRO ================= -->
         <section id="tab-profile" class="tab-panel hidden" role="tabpanel" aria-label="我的個人檔案">
+          <div class="card" id="intro-modules-card">
+            <div class="card-header">
+              <div>
+                <h2 class="section-title">🧭 完美一分鐘：自我介紹四大模塊</h2>
+                <p class="section-desc">目標長度：中文約 180–200 字，英文約 100–120 詞。寫稿後逐項點擊核對四大要素，結構更完整！</p>
+              </div>
+              <span class="badge badge-mint" id="intro-modules-progress">已核對 0 / 4 大模塊</span>
+            </div>
+            <div id="intro-modules-guide" class="intro-modules-grid"></div>
+          </div>
+
           <div class="card">
             <div class="card-header">
               <div>
                 <h2 class="section-title">🗣️ 自我介紹講稿庫（自動儲存＋語速估算）</h2>
-                <p class="section-desc">建議以自然談話速度為主：中文約每分鐘 180–220 字；英文約每分鐘 110–130 詞</p>
+                <p class="section-desc">建議以自然談話速度為主：中文約每分鐘 180–200 字（容許 180–220 字）；英文約每分鐘 100–120 詞（容許 100–130 詞）</p>
               </div>
               <span class="autosave-pill" id="intro-autosave-status">✓ 已自動儲存</span>
             </div>
@@ -494,11 +630,29 @@
           <div class="card">
             <div class="card-header">
               <div>
-                <h2 class="section-title">📖 我的好書分享卡</h2>
-                <p class="section-desc">準備 1 本中文書及 1 本英文書的分享重點，很多中學都會問「最近看過什麼書？」</p>
+                <h2 class="section-title">📖 我的閱讀資料與好書分享卡</h2>
+                <p class="section-desc">整理自己的閱讀類型與習慣，並準備好中、英文各 1 本好書分享卡（含出版社與啟發領悟）</p>
               </div>
               <button type="button" class="btn btn-primary btn-sm" id="btn-add-book">+ 新增好書分享卡</button>
             </div>
+
+            <div class="reading-profile-box" id="reading-profile-box">
+              <div class="reading-profile-head">
+                <h3 class="subsection-title" style="margin:0;">📚 我的閱讀習慣與偏好</h3>
+                <span class="autosave-pill">✓ 自動儲存</span>
+              </div>
+              <div class="form-grid-2">
+                <label class="field">
+                  <span class="field-label">你喜愛甚麼類型的書籍？原因是甚麼？</span>
+                  <textarea id="reading-favorite-types" class="textarea" rows="3" placeholder="例如：我最喜歡科普書和偵探故事，因為可以激發好奇心和邏輯推理能力..."></textarea>
+                </label>
+                <label class="field">
+                  <span class="field-label">你的閱讀習慣是怎樣的？</span>
+                  <textarea id="reading-habits" class="textarea" rows="3" placeholder="例如：每晚睡前會閱讀 20 分鐘實體書，週末會跟家人去公共圖書館借書..."></textarea>
+                </label>
+              </div>
+            </div>
+
             <div id="books-grid" class="books-grid"></div>
           </div>
         </section>
@@ -580,6 +734,7 @@
                 <button type="button" class="pill-btn active" data-seconds="30">30秒思考倒數</button>
                 <button type="button" class="pill-btn" data-seconds="60">1分鐘作答</button>
                 <button type="button" class="pill-btn" data-seconds="120">2分鐘作答</button>
+                <button type="button" class="pill-btn" data-seconds="300">5分鐘小組討論</button>
               </div>
 
               <div class="timer-display-box">
@@ -601,7 +756,7 @@
               <div class="card-header">
                 <div>
                   <h2 class="section-title">🎙️ 錄音重聽器</h2>
-                  <p class="section-desc">錄低答題再重聽，自己檢視咬字、語速及有否多講「嗯／呢」</p>
+                  <p class="section-desc">錄低答題再重聽，自己檢視咬字、語速及有否多講口頭禪（「呃」、「咁」、「囉」、「即係」）</p>
                 </div>
                 <span class="rec-badge" id="rec-status-badge">
                   <span class="rec-dot" aria-hidden="true"></span>
@@ -811,6 +966,11 @@
           <input type="text" id="setting-child-name" class="input" maxlength="20" placeholder="例如：梓軒 / Chloe">
         </label>
 
+        <label class="field">
+          <span class="field-label">就讀小學名稱（可選填，會自動套用於自我介紹提示及校園題目）</span>
+          <input type="text" id="setting-primary-school" class="input" maxlength="40" placeholder="例如：聖公會聖馬太小學 / 某某小學">
+        </label>
+
         <div class="setting-switch-row">
           <div>
             <div class="field-label">啟用「開機自動密碼鎖」</div>
@@ -877,8 +1037,8 @@
         </div>
 
         <label class="field">
-          <span class="field-label">辦學特色與課程亮點</span>
-          <textarea id="sch-features" class="textarea" rows="3" placeholder="記錄學校的特色課程、宗教背景、校風或課外活動..."></textarea>
+          <span class="field-label">課程特色與辦學亮點（如教學語言、STEAM 課程）</span>
+          <textarea id="sch-features" class="textarea" rows="3" placeholder="記錄學校的特色課程、教學語言、STEAM 發展..."></textarea>
         </label>
 
         <div class="field">
@@ -898,8 +1058,38 @@
           <input type="text" id="sch-interview-notes" class="input" placeholder="例如：重視英文朗讀及主動舉手發言">
         </label>
 
+        <details class="school-research-fieldset" open>
+          <summary>🔎 目標中學 8 項深度資料蒐集表（選填，搭配課程特色與申請原因）</summary>
+          <div class="school-research-form-grid">
+            <label class="field">
+              <span class="field-label">蒐集途徑</span>
+              <input type="text" id="sch-research-sources" class="input" placeholder="例如：《中學概覽》、學校網頁、開放日、校友分享">
+            </label>
+            <label class="field">
+              <span class="field-label">辦學理念與校訓</span>
+              <input type="text" id="sch-motto-vision" class="input" placeholder="例如：校訓、全人教育方針">
+            </label>
+            <label class="field">
+              <span class="field-label">課外活動與校隊</span>
+              <textarea id="sch-extracurriculars" class="textarea" rows="2" placeholder="記錄想參加的學會、音樂／體育校隊或制服團隊..."></textarea>
+            </label>
+            <label class="field">
+              <span class="field-label">校園設施</span>
+              <textarea id="sch-facilities" class="textarea" rows="2" placeholder="例如：圖書館、STEAM / AI 實驗室、運動場、禮堂..."></textarea>
+            </label>
+            <label class="field">
+              <span class="field-label">師生關係</span>
+              <textarea id="sch-teacher-student" class="textarea" rows="2" placeholder="記錄開放日所見、校友分享的老師關顧程度..."></textarea>
+            </label>
+            <label class="field">
+              <span class="field-label">校風與宗教背景</span>
+              <textarea id="sch-ethos-religion" class="textarea" rows="2" placeholder="例如：校風純樸嚴謹、基督教／天主教／無宗教..."></textarea>
+            </label>
+          </div>
+        </details>
+
         <label class="field">
-          <span class="field-label">為什麼選讀本校（我的個人筆記）</span>
+          <span class="field-label">為什麼選讀本校／申請中學的原因（我的個人筆記）</span>
           <textarea id="sch-why" class="textarea" rows="4" placeholder="寫下小朋友對這間學校最有共鳴的地方，準備被問「點解想入讀本校」時回答..."></textarea>
         </label>
 
@@ -933,17 +1123,27 @@
             </select>
           </label>
         </div>
+        <div class="form-grid-2">
+          <label class="field">
+            <span class="field-label">作者 *</span>
+            <input type="text" id="bk-author" class="input" required placeholder="例如：E.B. White">
+          </label>
+          <label class="field">
+            <span class="field-label">出版社（可選填）</span>
+            <input type="text" id="bk-publisher" class="input" placeholder="例如：HarperCollins / 三聯書店">
+          </label>
+        </div>
         <label class="field">
-          <span class="field-label">作者 *</span>
-          <input type="text" id="bk-author" class="input" required placeholder="例如：E.B. White">
-        </label>
-        <label class="field">
-          <span class="field-label">最深刻情節 *</span>
+          <span class="field-label">內容概述／最深刻情節 *</span>
           <textarea id="bk-plot" class="textarea" rows="3" required placeholder="簡述書中令你最感動或印象深刻的一幕..."></textarea>
         </label>
         <label class="field">
-          <span class="field-label">推薦給考官的原因 *</span>
-          <textarea id="bk-reason" class="textarea" rows="3" required placeholder="這本書帶給你什麼啟發？為什麼值得別人閱讀？"></textarea>
+          <span class="field-label">讀後感想／推薦給考官的原因 *</span>
+          <textarea id="bk-reason" class="textarea" rows="3" required placeholder="這本書帶來什麼感想？為什麼值得別人閱讀？"></textarea>
+        </label>
+        <label class="field">
+          <span class="field-label">啟發領悟（可選填）</span>
+          <textarea id="bk-takeaway" class="textarea" rows="2" placeholder="這本書讓你學懂什麼道理，或想改變自己什麼習慣？"></textarea>
         </label>
         <div class="modal-footer-end">
           <button type="button" class="btn btn-ghost" data-close-modal="book-modal">取消</button>

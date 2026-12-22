@@ -142,3 +142,89 @@
   border-bottom: none;
 }
 
+/* 8-Field Deep School Research Drawer & Modal Fieldset */
+.school-research-drawer,
+.school-research-fieldset {
+  background: var(--bg-mint-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+
+.school-research-drawer summary,
+.school-research-fieldset summary {
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--gengar-gold);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.school-research-drawer summary::-webkit-details-marker,
+.school-research-fieldset summary::-webkit-details-marker {
+  display: none;
+}
+
+.school-research-drawer summary::after,
+.school-research-fieldset summary::after {
+  content: '▾';
+  color: var(--muted);
+  transition: transform 0.2s ease;
+}
+
+.school-research-drawer[open] summary::after,
+.school-research-fieldset[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.school-research-grid,
+.school-research-form-grid {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-strong);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.school-research-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.school-research-lbl {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--forest-mid);
+}
+
+.school-research-val {
+  font-size: 0.83rem;
+  color: var(--forest);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.school-research-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 640px) {
+  .school-research-grid,
+  .school-research-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+

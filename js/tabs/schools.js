@@ -34,6 +34,24 @@ export function renderSchools() {
       const formatsHtml = (sch.interviewFormat || []).map(f => `<span class="badge badge-mint">${escapeHtml(f)}</span>`).join('');
       const card = document.createElement('article');
       card.className = 'school-card';
+      const researchFields = [
+        { label: '申請中學原因', value: sch.whyThisSchool },
+        { label: '蒐集途徑', value: sch.researchSources },
+        { label: '辦學理念與校訓', value: sch.mottoVision },
+        { label: '課程特色', value: sch.features },
+        { label: '課外活動與校隊', value: sch.extracurriculars },
+        { label: '校園設施', value: sch.facilities },
+        { label: '師生關係', value: sch.teacherStudentRelation },
+        { label: '校風與宗教背景', value: sch.ethosReligion }
+      ];
+      const filledCount = researchFields.filter(f => String(f.value || '').trim()).length;
+      const researchItemsHtml = researchFields.map(f => `
+        <div class="school-research-item">
+          <span class="school-research-lbl">${escapeHtml(f.label)}</span>
+          <span class="school-research-val">${escapeHtml(String(f.value || '').trim() || '待補填')}</span>
+        </div>
+      `).join('');
+
       card.innerHTML = `
         <div class="school-card-head">
           <div>
@@ -56,6 +74,13 @@ export function renderSchools() {
           <strong>面試觀察重點</strong>
           <span>${escapeHtml(sch.interviewNotes)}</span>
         </div>` : ''}
+        <details class="school-research-drawer">
+          <summary>🔎 目標中學 8 項深度資料蒐集表（已填 ${filledCount} / 8 項）</summary>
+          <div class="school-research-grid">${researchItemsHtml}</div>
+          <div class="school-research-actions">
+            <button type="button" class="btn btn-soft btn-sm btn-fill-research">✏️ 補填／編輯 8 項資料</button>
+          </div>
+        </details>
         <div class="school-why-box">
           <label>💬 為什麼選讀本校（可直接編輯筆記）</label>
           <textarea class="textarea school-why-textarea">${escapeHtml(sch.whyThisSchool || '')}</textarea>
@@ -74,6 +99,7 @@ export function renderSchools() {
         }
       });
 
+      card.querySelector('.btn-fill-research')?.addEventListener('click', () => openSchoolModal(sch));
       card.querySelector('.btn-edit-school').addEventListener('click', () => openSchoolModal(sch));
       card.querySelector('.btn-delete-school').addEventListener('click', () => {
         if (!confirm(`確定要從清單移除「${sch.name}」嗎？`)) return;
@@ -143,6 +169,12 @@ export function openSchoolModal(school = null) {
   document.getElementById('sch-moi').value = school ? (school.moi || 'EMI') : 'EMI';
   document.getElementById('sch-features').value = school ? (school.features || '') : '';
   document.getElementById('sch-interview-notes').value = school ? (school.interviewNotes || '') : '';
+  document.getElementById('sch-research-sources').value = school ? (school.researchSources || '') : '';
+  document.getElementById('sch-motto-vision').value = school ? (school.mottoVision || '') : '';
+  document.getElementById('sch-extracurriculars').value = school ? (school.extracurriculars || '') : '';
+  document.getElementById('sch-facilities').value = school ? (school.facilities || '') : '';
+  document.getElementById('sch-teacher-student').value = school ? (school.teacherStudentRelation || '') : '';
+  document.getElementById('sch-ethos-religion').value = school ? (school.ethosReligion || '') : '';
   document.getElementById('sch-why').value = school ? (school.whyThisSchool || '') : '';
 
   const formats = school && Array.isArray(school.interviewFormat) ? school.interviewFormat : ['個人面試'];
@@ -188,7 +220,9 @@ export function setupSchools() {
     const editId = document.getElementById('school-edit-id').value;
     const formats = Array.from(document.querySelectorAll('#sch-format-group input[type="checkbox"]:checked')).map(cb => cb.value);
 
+    const existing = editId ? state.schools.find(s => s.id === editId) : null;
     const schoolData = {
+      ...(existing || {}),
       id: editId || `sch-${Date.now()}`,
       name: document.getElementById('sch-name').value.trim(),
       englishName: document.getElementById('sch-en-name').value.trim(),
@@ -198,6 +232,12 @@ export function setupSchools() {
       features: document.getElementById('sch-features').value.trim(),
       interviewFormat: formats.length ? formats : ['個人面試'],
       interviewNotes: document.getElementById('sch-interview-notes').value.trim(),
+      researchSources: document.getElementById('sch-research-sources').value.trim(),
+      mottoVision: document.getElementById('sch-motto-vision').value.trim(),
+      extracurriculars: document.getElementById('sch-extracurriculars').value.trim(),
+      facilities: document.getElementById('sch-facilities').value.trim(),
+      teacherStudentRelation: document.getElementById('sch-teacher-student').value.trim(),
+      ethosReligion: document.getElementById('sch-ethos-religion').value.trim(),
       whyThisSchool: document.getElementById('sch-why').value.trim()
     };
 
