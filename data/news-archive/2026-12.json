@@ -2,8 +2,507 @@
   "version": 2,
   "month": "2026-12",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-23T08:34:05.727Z",
+  "updatedAt": "2026-12-23T16:27:29.759Z",
   "editions": [
+    {
+      "id": "2026-12-17-0000",
+      "date": "2026-12-17",
+      "slot": "00:00",
+      "releaseTimeHKT": "00:00",
+      "releaseAtHKT": "2026-12-17T00:00:00+08:00",
+      "generatedAt": "2026-12-16T16:15:06.961Z",
+      "sourceMode": "live",
+      "regions": {
+        "hk": [
+          {
+            "id": "dn-2026-12-17-0000-hk-1",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 1,
+            "title": "珊瑚保育 海洋存珍",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-11-15",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/11/20261113/20261113_155519_467.html",
+            "summary": "海洋公園每天早上開館前，工作人員均會整理園區「海洋奇觀」內的珊瑚展覽，刷去珊瑚碎塊表面的藻類，移至合適位置，再悉心餵食。細心護理 這些珊瑚原本在海中面對白化、人為活動等威脅，如今獲安置在海洋公園修復，也成為海洋保育的教材。展缸裝有專為珊瑚而設的照明和過濾系統，不少魚類在缸內暢遊；。多年跨地保育合作見證了野生動物繁育的不易；保護大熊貓與自然棲息地不僅守護生態平衡，更有助培養兒童愛護生命與綠色環保意識。",
+            "interviewAngle": "藉「珊瑚保育 海洋存珍」展現宏觀自然視野：大熊貓就像地球生態的友善使者，提醒人類保護森林、河流及不侵擾野生動物棲息地。",
+            "sampleQuestions": [
+              "在「珊瑚保育 海洋存珍」背後，你認為大熊貓的保育與跨境科研交流對保護自然生態和城市關係有什麼意義？",
+              "Inspired by climate resilience, biodiversity conservation, and clean energy transitions, what small habits can city students practise to protect forests, wildlife, and marine habitats?"
+            ],
+            "pros": "關注「珊瑚保育 海洋存珍」能喚起市民尤其是青少年對保護天然竹林、濕地與生物鏈平衡的關注，令生態教育不再只是課本名詞，而是觸動心靈的真實生命故事。",
+            "cons": "部分市民過分聚焦明星動物觀光熱度（「珊瑚保育 海洋存珍」），容易忽略同樣需要守護的本土蝴蝶、海豚、珊瑚等常見生態伙伴。",
+            "myView": "對於「珊瑚保育 海洋存珍」，我認為動物保育的最高目標不只是讓牠們可愛地生活於園區，更是透過持續修復野外自然環境，讓各種生物都能安心棲息。",
+            "actionReflection": "受「珊瑚保育 海洋存珍」啟發，我打算閱讀更多關於野生動物保育與國家公園的圖書，拒吃及拒買受保護物種製品，將尊重自然生命變成日常習慣。",
+            "keywords": [
+              "生態保育",
+              "大熊貓繁育",
+              "生物多樣性"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "在「珊瑚保育 海洋存珍」背後，你認為大熊貓的保育與跨境科研交流對保護自然生態和城市關係有什麼意義？",
+                "strategy": "作答步驟：1. 說明跨地合作結合醫療及繁育經驗，有效挽救瀕危物種與改善棲息環境；2. 點出大熊貓擔任友誼使者拉近不同地方人民距離；3. 連結愛護動物與護林減廢行動。",
+                "sampleAnswer": "讀到「珊瑚保育 海洋存珍」令我非常感動，因為照料大熊貓與維持生物基因多樣性需要科研人員日夜付出心血。透過各國動物園與保育基地分享營養、醫療和棲息地管理經驗，珍稀物種才得以健康繁衍；同時，大熊貓亦成為友誼橋樑，讓海外小朋友透過喜愛熊貓開始關心森林保護。作為小學生，我在郊遊行山時會做到愛護草木、帶走自己垃圾，守護自然家園。"
+              },
+              {
+                "lang": "en",
+                "question": "Inspired by climate resilience, biodiversity conservation, and clean energy transitions, what small habits can city students practise to protect forests, wildlife, and marine habitats?",
+                "strategy": "Approach: 1. Link city life to forests/oceans (saving paper, cutting single-use plastic); 2. Share one outdoor habit (never littering or feeding wild animals); 3. Show care for biodiversity.",
+                "sampleAnswer": "Thinking about climate resilience, biodiversity conservation, and clean energy transitions, even students living in a busy city like Hong Kong can help protect wildlife habitats every day. First, saving paper by writing on both sides helps protect forests where wild animals live. Second, when my family visits country parks or beaches, we never leave rubbish behind or feed wild animals. Small daily habits truly add up."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0000-hk-2",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 2,
+            "title": "團結香港基金倡議辦樂齡運動會等向長者推廣運動",
+            "categoryTag": "身心健康",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881803-20261216.htm",
+            "summary": "團結香港基金表示，根據康文署「全港社區體質調查」，本港有6成成年人、4成長者未達到世衛建議的體能活動量，基金在研究後提出一系列建議，包括延長康文署健身室開放時間、向長者推廣適應性運動，以及效法其他國家舉辦樂齡運動會，促進跨代共融，以體育盛事帶動社區運動文化。面對學業壓力和日常長時間觀看電子屏幕的隱憂，香港各方正推動更多「體育＋健康」社區活動；養成主動鍛煉及規律休息習慣，正是一切長遠學習與快樂成長的基石。",
+            "interviewAngle": "「團結香港基金倡議辦樂齡運動會等向長者推廣運動」聚焦身心健康與體育運動精神，考官最喜歡聽到小六生分享自己真實的運動經歷（例如輸贏體會或怎樣透過運動舒緩緊張）。",
+            "sampleQuestions": [
+              "看過「團結香港基金倡議辦樂齡運動會等向長者推廣運動」提倡的健康與體育理念，在面對緊湊測驗及升中準備壓力時，你平時怎樣保持運動習慣並照顧好情緒健康？",
+              "Inspired by promoting regular physical activity, mental wellbeing, and active health among young people, how do you balance busy schoolwork with regular exercise and rest?"
+            ],
+            "pros": "推動「團結香港基金倡議辦樂齡運動會等向長者推廣運動」不僅能幫助市民及學生增強體能、改善視力和睡眠質素，更能藉團隊運動與社區體育盛事鍛煉抗逆力、體育精神與愉快正向的心境。",
+            "cons": "即使清楚「團結香港基金倡議辦樂齡運動會等向長者推廣運動」的重要，現代青少年仍普遍面對課業補習繁忙與電子娛樂吸引等阻力，不少港童每日運動時間仍未達世衛標準。",
+            "myView": "我非常贊同「團結香港基金倡議辦樂齡運動會等向長者推廣運動」強調把健康握在自己手裡的理念——青春時期打好身心底氣，比多操一兩份補充練習對長遠人生更加寶貴。",
+            "actionReflection": "響應「團結香港基金倡議辦樂齡運動會等向長者推廣運動」，我承諾每日安排至少三十分鐘跳繩、跑步或球類運動，保持充足九小時睡眠，並做到溫習四十分鐘後必定遠望休息護眼。",
+            "keywords": [
+              "主動健康",
+              "體育精神",
+              "減壓作息"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "看過「團結香港基金倡議辦樂齡運動會等向長者推廣運動」提倡的健康與體育理念，在面對緊湊測驗及升中準備壓力時，你平時怎樣保持運動習慣並照顧好情緒健康？",
+                "strategy": "作答步驟：1. 肯定健康作息能提升記憶和專注力，並非浪費溫習時間；2. 具體分享 1 項自己喜歡的運動及減壓好習慣（如深呼吸、與父母散步聊天）；3. 總結身體與情緒一樣重要。",
+                "sampleAnswer": "讀到「團結香港基金倡議辦樂齡運動會等向長者推廣運動」令我很有共鳴，因為我切身感受到健康與讀書效率密不可分。測驗前我如果坐在書桌太久反而會腦袋打結，這時候我會放下課本去跳繩十五分鐘或到樓下跑跑步，流汗過後再回來溫習通常特別清晰！若感到心情緊張，我會做深呼吸並主動向爸爸媽媽分享感受，保持早睡習慣，照顧好身心才最有力量迎接每次挑戰。"
+              },
+              {
+                "lang": "en",
+                "question": "Inspired by promoting regular physical activity, mental wellbeing, and active health among young people, how do you balance busy schoolwork with regular exercise and rest?",
+                "strategy": "Approach: 1. Explain exercise actually improves concentration and reduces exam stress; 2. Share your favourite sport or break routine; 3. Mention sleeping early and limiting screen time.",
+                "sampleAnswer": "Reading about promoting regular physical activity, mental wellbeing, and active health among young people reminds me that taking care of our bodies helps our minds work much better. During busy test weeks, studying nonstop only makes me tired, so I take short breaks to jump rope, run outside, or stretch my arms. Playing sports with friends also lifts my mood immediately. By putting away screens before bedtime and sleeping on time, I wake up refreshed for school."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0000-hk-3",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 3,
+            "title": "陳國基：特區政府繼續推動更多學生和青年到愛國主義教育基地研習",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881781-20261216.htm",
+            "summary": "政務司司長陳國基早上於延安革命紀念館，出席設立第二個港澳青少年愛國主義教育基地儀式，並與參與儀式的香港學生一同參觀館內展品並互動交流。政制及內地事務局局長謝小華及教育局局長蔡若蓮亦有出席。在香港積極推動多元學習與全人教育的環境下，政府與學校透過優化教學材料及拓展實踐舞台，幫助同學發揮學術以外的創意及手作專長，自信迎向未來人生階段。這項動向亦引發家長與教育界深入探討「全人教育與校園多元發展」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "「陳國基：特區政府繼續推動更多學生和青年到愛國主義教育基地研習」圍繞校園政策與多元能力培養，考官常看小六同學能否從「分數以外」談論學習熱情、閱讀收穫與平衡時間管理的做法。",
+            "sampleQuestions": [
+              "如果要配合「陳國基：特區政府繼續推動更多學生和青年到愛國主義教育基地研習」的精神減輕同學不必要的學業壓力並提升學習趣味，你有什麼小建議？你自己平日又如何平衡功課與休息？",
+              "Inspired by broadening educational opportunities beyond textbooks to support student growth, what important skills or habits should students develop outside regular textbooks?"
+            ],
+            "pros": "推動「陳國基：特區政府繼續推動更多學生和青年到愛國主義教育基地研習」有助引導教育界跳出單一操練框架，既讓不同性向的學生在學術、技能或創科領域建立自信，亦減輕無謂負擔讓同學重拾真誠學習樂趣。",
+            "cons": "教育優化在推行初段（「陳國基：特區政府繼續推動更多學生和青年到愛國主義教育基地研習」）往往考驗前線老師設計新教材的額外工作量；若同時出現太多校外比賽及活動而欠妥善輔導，亦容易增添家長和學生時間壓力。",
+            "myView": "我很支持「陳國基：特區政府繼續推動更多學生和青年到愛國主義教育基地研習」朝著多元且重質素的方向發展，深信每個人都有獨特亮點，最理想的教育是幫同學發掘專長同時享受每天成長進步的過程。",
+            "actionReflection": "配合「陳國基：特區政府繼續推動更多學生和青年到愛國主義教育基地研習」的成長方向，我正練習自己訂立每日溫習清單與閱讀計劃，每天至少讀二十頁課外中文或英文書，並勇於在課堂舉手發問與分享意見。",
+            "keywords": [
+              "全人教育",
+              "自主學習",
+              "課本外體驗"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "如果要配合「陳國基：特區政府繼續推動更多學生和青年到愛國主義教育基地研習」的精神減輕同學不必要的學業壓力並提升學習趣味，你有什麼小建議？你自己平日又如何平衡功課與休息？",
+                "strategy": "作答步驟：1. 提出具體校園建議（減少機械抄寫、多跨科實作／遊戲閱讀分享）；2. 分享自己有效率管理時間的做法（先難後易＋用計時器遠望休息）；3. 強調健康休息能令學習更專注。",
+                "sampleAnswer": "我建議老師可以減少重複機械抄寫功課，加入更多分組小討論、圖書館好書推介或戶外考察，讓大家更有動力主動發問。至於我自己平日平衡功課與休息的秘訣，是放學回家休息十分鐘吃點水果後，先做最花腦力的數學和作文，並遵守「專注四十分鐘、遠望舒展十分鐘」的節奏，完成清單後便開心地閱讀課外書或運動。"
+              },
+              {
+                "lang": "en",
+                "question": "Inspired by broadening educational opportunities beyond textbooks to support student growth, what important skills or habits should students develop outside regular textbooks?",
+                "strategy": "Approach: 1. Mention curiosity, independent reading, and teamwork beyond exam marks; 2. Share one personal example from a project, club, or book; 3. Connect to your secondary school goal.",
+                "sampleAnswer": "Reading about broadening educational opportunities beyond textbooks to support student growth reminds me that education is about more than textbook grades. Outside regular exams, students need strong reading habits, teamwork, and confidence to try new things. Last year, working with friends on a science poster taught me how to listen carefully and solve problems patiently. When I enter secondary school, I hope to manage my study time well and explore reading and STEM clubs."
+              }
+            ]
+          }
+        ],
+        "china": [
+          {
+            "id": "dn-2026-12-17-0000-china-1",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 1,
+            "title": "（有片）創科及工業局副局長張曼莉：香港AI與具身智能平台加速落地 聯手大灣區兄弟城市打造產業高地",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-14",
+            "sourceName": "香港文匯報",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JUEtiQTNFem9RQXktYmp3Y1NWNzNvWnR6OUVwbUhPLVdjZENUVlZFdXZ1WHlfdmMzdm9ydnJsbTBSNzB6VUp0MDV2QXVYZWVWNDdYSG5KcFk1dzZsc0pQZGo3eWRFV3ZZd1l4dmU2MVlCVkdUMGdv?oc=5",
+            "summary": "綜合香港文匯報報道，中國近期焦點「（有片）創科及工業局副局長張曼莉：香港AI與具身智能平台加速落地 聯手大灣區兄弟城市打造產業高地」反映人工智能技術與企業合作正持續演進，從文字助理、多模態互動到產業升級皆出現快速新突破。面對不斷變化的智能時代，社會既期待科技帶來更普及的工具效能與創新機會，同時強調學生與公眾必須鍛煉獨立思考、慎辨資訊真偽及守護私隱的數碼素養。這項動向亦引發家長與教育界深入探討「人工智能前沿動向與素養」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "圍繞「（有片）創科及工業局副局長張曼莉」，考官期待聽到你對人工智能急速演變的雙面觀察：看見學習與效能紅利的同時，牢牢握緊「人腦主導判斷、重視誠信查證」。",
+            "sampleQuestions": [
+              "面對像「（有片）創科及工業局副局長張曼莉」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+              "Considering rapid developments in artificial intelligence and digital literacy, what benefits and potential risks should young students understand about AI?"
+            ],
+            "pros": "「（有片）創科及工業局副局長張曼莉」見證新一代 AI 與智能服務不斷提升精準度及跨系統協調效率，為未來科研、雙語教育與日常工作節省大量機械時間，讓人專注更具創意價值任務。",
+            "cons": "技術快步迭進（「（有片）創科及工業局副局長張曼莉」）同時帶來資料版權歸屬、演算法偏見與部分市民因欠缺訓練而被數碼落差拋離的挑戰，極須公眾素養教育與法律框架跟上。",
+            "myView": "面對「（有片）創科及工業局副局長張曼莉」所示的快速科技轉型，我抱持好奇開放卻清醒務實的心態——敢於學習認識新功能，卻堅決把思考判斷與誠信把關握在自己手心。",
+            "actionReflection": "配合「（有片）創科及工業局副局長張曼莉」的時代節奏，我使用科技工具溫習時堅持先靠腦袋構思大綱、必向課本和權威媒體覆核數據，並定期檢查帳號私隱安全設定。",
+            "keywords": [
+              "人工智能",
+              "數碼素養",
+              "創新科技"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "面對像「（有片）創科及工業局副局長張曼莉」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+                "strategy": "作答步驟：1. 明確區分整理分析交給 AI，但提出問題、審美判斷、同理關懷屬於人；2. 舉例說明自己如何同時鍛煉溝通與思考；3. 表達擁抱科技卻保持腳踏實地的態度。",
+                "sampleAnswer": "我認為人類與 AI 的最佳拍檔模式，是讓 AI 處理繁瑣資料搜集和初步比較，而「提出真正有價值的問題、做出道德判斷與真誠溝通安慰別人」則始終由我們人類做主角。作為小六升中生，我既會好奇了解新科技怎樣運作，更會用力鍛煉中英文表達、團隊合作及多看優質好書，令自己的思想深度永遠跑在工具前面。"
+              },
+              {
+                "lang": "en",
+                "question": "Considering rapid developments in artificial intelligence and digital literacy, what benefits and potential risks should young students understand about AI?",
+                "strategy": "Approach: 1. Share helpful sides (faster summaries, language support, creativity tools); 2. Explain key risks (laziness, fake info, privacy); 3. State your rule for safe use.",
+                "sampleAnswer": "News on rapid developments in artificial intelligence and digital literacy highlights both exciting opportunities and important cautions. On the bright side, smart AI tools translate languages quickly and assist students when reviewing difficult concepts. However, relying too much on AI can weaken our own critical thinking, and mistakes or privacy leaks remain serious concerns. I always believe AI should support human effort rather than replace our curiosity and judgement."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0000-china-2",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 2,
+            "title": "有港大課程畢業生稱學歷不獲內地認證 本港教育局高度關注",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台新聞網",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX3RscmpnaFg1bHVMMHozakpZR3A5cVhLaHlLYU9vTFkzQUJTMWpTYW9peHJHbTRRUkFlWmxmUDZzZ2xFcGF6YXJKT2dyVGE0MW11M0hQUXFUZ2FmVUlwMGxTcXNNamYySElmQ3NnVQ?oc=5",
+            "summary": "綜合香港電台新聞網報道，中國近期焦點「有港大課程畢業生稱學歷不獲內地認證 本港教育局高度關注」關注教育制度優化與學生全人培養方向，涵蓋課程減負、閱讀習慣推廣、多元升學及職業技能與創科培養等關鍵環節。教育界指出，優質學習不應只局限於背誦課本分數，更應培養同學主動探索、時間規劃及把所學結合社區生活的跨學科能力。這項動向亦引發家長與教育界深入探討「全人教育與校園多元發展」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "藉「有港大課程畢業生稱學歷不獲內地認證 本港教育局高度關注」自然聯繫自己的升中目標：期待在中學嘗試什麼跨科活動或學會，遇困難時又會如何主動請教與進步？",
+            "sampleQuestions": [
+              "如果要配合「有港大課程畢業生稱學歷不獲內地認證 本港教育局高度關注」的精神減輕同學不必要的學業壓力並提升學習趣味，你有什麼小建議？你自己平日又如何平衡功課與休息？",
+              "How do you personally balance busy homework with hobbies and rest while welcoming improvements like broadening educational opportunities beyond textbooks to support student growth?"
+            ],
+            "pros": "「有港大課程畢業生稱學歷不獲內地認證 本港教育局高度關注」所倡議的教學優化與課外視野結合，讓學生在真實閱讀、實踐及朋輩交流中鍛煉獨立思考，長遠更勝過死背答案。",
+            "cons": "推動電子與多元教育政策（「有港大課程畢業生稱學歷不獲內地認證 本港教育局高度關注」）時須同時照顧基層家庭資源與學生語文閱讀深度的保持，避免過度追求花巧形式而忽略基礎鞏固。",
+            "myView": "對於「有港大課程畢業生稱學歷不獲內地認證 本港教育局高度關注」，我認為好學生的秘訣在於「有計劃、重閱讀、肯發問」，懂得平衡努力溫習與健康作息才能行穩致遠。",
+            "actionReflection": "展望升中生活，我期待參加校隊、服務隊或創科小組，與新同學一起實踐「有港大課程畢業生稱學歷不獲內地認證 本港教育局高度關注」般既有深度又快樂的多元成長體驗。",
+            "keywords": [
+              "全人教育",
+              "自主學習",
+              "課本外體驗"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "如果要配合「有港大課程畢業生稱學歷不獲內地認證 本港教育局高度關注」的精神減輕同學不必要的學業壓力並提升學習趣味，你有什麼小建議？你自己平日又如何平衡功課與休息？",
+                "strategy": "作答步驟：1. 提出具體校園建議（減少機械抄寫、多跨科實作／遊戲閱讀分享）；2. 分享自己有效率管理時間的做法（先難後易＋用計時器遠望休息）；3. 強調健康休息能令學習更專注。",
+                "sampleAnswer": "我建議老師可以減少重複機械抄寫功課，加入更多分組小討論、圖書館好書推介或戶外考察，讓大家更有動力主動發問。至於我自己平日平衡功課與休息的秘訣，是放學回家休息十分鐘吃點水果後，先做最花腦力的數學和作文，並遵守「專注四十分鐘、遠望舒展十分鐘」的節奏，完成清單後便開心地閱讀課外書或運動。"
+              },
+              {
+                "lang": "en",
+                "question": "How do you personally balance busy homework with hobbies and rest while welcoming improvements like broadening educational opportunities beyond textbooks to support student growth?",
+                "strategy": "Approach: 1. Explain creating a realistic after-school timetable; 2. Mention taking short eye/stretch breaks and turning off distractions; 3. State how exercise keeps your mind fresh.",
+                "sampleAnswer": "While schools work on improvements like broadening educational opportunities beyond textbooks to support student growth, students also learn how to manage their time wisely. After school, I take a short rest and finish harder homework first with my phone put away. Every forty minutes, I look out the window to rest my eyes. Once my tasks are done, enjoying music, reading, or running keeps me cheerful and ready for the next school day."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0000-china-3",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 3,
+            "title": "2026大灣區（廣東）新材料生態大會在東莞盛大啟幕",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-04",
+            "sourceName": "紫荊網",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS0ZuODZtT0YxZnlIZ3A4bk0xb0tVVFp4a2p5S1JZU1RDSXY1bzFSd3hSeU9NRGhOQngxNXpZLXkybTlPTlJ4eExuV1c1aDAzRGxXdk1uTTdnNWZKclRFN3UwV0dHQnBZUEp0N0h5XzAxR01SRkUwUWs0OFpnSFIyQWhJdHJJQVFxMG9MVi11dzE?oc=5",
+            "summary": "綜合紫荊網報道，中國新聞「2026大灣區（廣東）新材料生態大會在東莞盛大啟幕」聚焦城市應對氣候變化、減少固體廢物及擴大再生清潔能源的實質進展。無論是社區完善智能回收配套，還是國際合作加強極端天氣防災預警與能源轉型，綠色措施的成功都既需政策與科技支援，更離不開每個家庭每天從「源頭惜物減廢」做起。這項動向亦引發家長與教育界深入探討「環保減廢與綠色低碳轉型」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "「2026大灣區（廣東）新材料生態大會在東莞盛大啟幕」連結宏觀氣候環保政策與市民生活習慣，升中面試必看「源頭減廢」及小六學生每天做得到的具體低碳行動，切忌口號化。",
+            "sampleQuestions": [
+              "推行像「2026大灣區（廣東）新材料生態大會在東莞盛大啟幕」這類環保措施時，有時市民會覺得習慣不便或成本上升，你會怎樣看待這個矛盾並鼓勵身邊人支持？",
+              "After reading about climate resilience, biodiversity conservation, and clean energy transitions, what practical eco-friendly habits can students practise at school and home?"
+            ],
+            "pros": "推進「2026大灣區（廣東）新材料生態大會在東莞盛大啟幕」能顯著減少溫室氣體排放與垃圾堆填壓力，逐步改善空氣及生活環境質素，並推動再生能源與綠色社區設施走入千家萬戶。",
+            "cons": "轉型落實「2026大灣區（廣東）新材料生態大會在東莞盛大啟幕」初期往往面對設施興建投資、市民適應改變或清潔衛生維護壓力，必須確保便利性與對長者、基層家庭的輔助支援充足。",
+            "myView": "我堅定支持「2026大灣區（廣東）新材料生態大會在東莞盛大啟幕」，雖然綠色生活有時要多花一分鐘準備水樽和清理回收物，但為了守護青山綠水與全球氣候安全，這是非常值得的付出。",
+            "actionReflection": "呼應「2026大灣區（廣東）新材料生態大會在東莞盛大啟幕」，我每天自備水樽與餐具、點餐不浪費，每週跟父母將清潔可回收物帶到社區回收站並減少不必要開冷氣。",
+            "keywords": [
+              "綠色減碳",
+              "惜食減廢",
+              "氣候行動"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "推行像「2026大灣區（廣東）新材料生態大會在東莞盛大啟幕」這類環保措施時，有時市民會覺得習慣不便或成本上升，你會怎樣看待這個矛盾並鼓勵身邊人支持？",
+                "strategy": "作答步驟：1. 先同理市民剛開始轉變時確實會有一點適應難度；2. 對比短期小不便與極端天氣、污染帶來的長遠沉重代價；3. 分享循序漸進且有趣的親子環保做法。",
+                "sampleAnswer": "我覺得剛改變生活習慣時覺得少許不便非常正常，就像一開始練習自備餐具偶爾會忘記帶。但是比較起隨手棄置造成海洋塑膠污染，或全球氣候暖化帶來的極端暴雨酷熱，少許準備其實非常值得。我會從最容易的步做起，例如在書包長放一個輕便環保袋，並多讚賞家人做乾淨回收的付出，大家慢慢養成習慣後就會覺得自然又開心。"
+              },
+              {
+                "lang": "en",
+                "question": "After reading about climate resilience, biodiversity conservation, and clean energy transitions, what practical eco-friendly habits can students practise at school and home?",
+                "strategy": "Approach: 1. Explain reducing waste at the source is better than throwing away or recycling alone; 2. Give two specific daily habits (reusable bottle, finishing meals); 3. Encourage family teamwork.",
+                "sampleAnswer": "News about climate resilience, biodiversity conservation, and clean energy transitions shows that protecting our planet starts with simple daily choices. Instead of using disposable cups or wasting food, I bring a reusable water bottle to school every day and try to finish all food on my plate. At home, my parents and I wash and sort plastic bottles for recycling centres, and we switch off lights and air conditioners when leaving a room."
+              }
+            ]
+          }
+        ],
+        "world": [
+          {
+            "id": "dn-2026-12-17-0000-world-1",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 1,
+            "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-15",
+            "sourceName": "联合国新闻 - 全球视野, 常人故事",
+            "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143369",
+            "summary": "在各国代表准备迎接明年5月第二届全球人工智能治理对话之际，一场题为“负责任的人工智能：一场属于所有人的变革”的非正式会议在联合国举行。安思哲（Anthropic)、谷歌和微软三家人工智能领域的重要企业代表出席会议，分别介绍了企业内部安全措施、AI生成内容识别技术，以及对政府监管和国际协作的政策建议。面對 AI 技術日新月異但安全漏洞與發展不均現象漸增，世界各界正積極推動清晰法規護欄、科技倫理評審與跨地共治協作，確保人工智能在安全可控的軌道上服務大眾。",
+            "interviewAngle": "「【专题报道】『安全不能等待』：聚焦人工智能安全 三大科技巨头在联合国发声」直擊人工智能治理與網絡安全核心，考官常問「限制與規則會否阻礙創新？」——最佳回應是像馬路交通燈一樣，「清晰規則反而讓人更放心前行」。",
+            "sampleQuestions": [
+              "「【专题报道】『安全不能等待』：聚焦人工智能安全 三大科技巨头在联合国发声」亦提醒我們人工智能發展存在差距與網安隱憂，作為小六升中學生，我們日常上網應如何自保並公平善用科技？",
+              "Why are clear rules important for setting safety regulations and global governance standards for artificial intelligence, and do regulations help or slow down innovation?"
+            ],
+            "pros": "推動「【专题报道】『安全不能等待』：聚焦人工智能安全 三大科技巨头在联合国发声」有助為飛速演進的大模型設立明確安全底線與責任追蹤機制，有效打擊深偽詐騙並幫助弱勢地區縮小數碼落差，令全社會安全受惠。",
+            "cons": "由於技術更新往往比法例起草更迅速，「【专题报道】『安全不能等待』：聚焦人工智能安全 三大科技巨头在联合国发声」若各地標準互不協調，可能出現監管空白地帶，亦可能令規模較小的創科初創企業承擔沉重合規成本。",
+            "myView": "針對「【专题报道】『安全不能等待』：聚焦人工智能安全 三大科技巨头在联合国发声」，我認為自由創新與安全治理並不矛盾——正如交通規則令汽車更安全一樣，良好守則能確保 AI 始終服務人類的安全、公平與尊嚴。",
+            "actionReflection": "結合「【专题报道】『安全不能等待』：聚焦人工智能安全 三大科技巨头在联合国发声」的提醒，我會記緊上網時「不隨便上傳自己與同學照片、不輕信來歷不明的 AI 音訊影片」，遇到疑問主動向父母或老師查證。",
+            "keywords": [
+              "AI監管",
+              "數碼安全",
+              "全球共治"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "「【专题报道】『安全不能等待』：聚焦人工智能安全 三大科技巨头在联合国发声」亦提醒我們人工智能發展存在差距與網安隱憂，作為小六升中學生，我們日常上網應如何自保並公平善用科技？",
+                "strategy": "作答步驟：1. 講出 2 個防假防騙守則（懷疑奇怪語音/影片必先致電家人核實、不隨便公開相片聲音）；2. 談到使用公共學習資源縮短資訊差距；3. 主動與父母師長溝通。",
+                "sampleAnswer": "在 AI 網安挑戰下，我學識第一守則就是「有疑問先核實、不隨便上載個人樣貌和聲音」。如果網上見到同學或親友看似講奇怪說話的短片，千萬不要急著轉發或相信，一定要透過電話直接求證。另外，我覺得學校圖書館和免費公共課堂能幫助不同家庭背景的同學學習正確用 AI，減少數碼差距。"
+              },
+              {
+                "lang": "en",
+                "question": "Why are clear rules important for setting safety regulations and global governance standards for artificial intelligence, and do regulations help or slow down innovation?",
+                "strategy": "Approach: 1. Compare AI safety rules to traffic lights and seat belts; 2. Explain safety standards build public trust and protect children from fake media; 3. Keep room for creative research.",
+                "sampleAnswer": "I believe setting safety regulations and global governance standards for artificial intelligence helps healthy innovation rather than slowing it down. Think of cars: faster cars need clear traffic lights and seat belts so drivers feel safe on the road. Without safety rules for AI, deepfake scams and privacy leaks would make people distrust new tools. Smart guidelines protect citizens—especially children—while letting responsible engineers create useful inventions."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0000-world-2",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 2,
+            "title": "習近平離開邁阿密返回北京 王毅稱中美元首達成新的合作共識",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881808-20261216.htm",
+            "summary": "國家主席習近平結束出席二十國集團領導人峰會，當地星期三上午離開邁阿密返回北京。新華社報道，在前往機場途中，華僑華人和留學生代表揮舞中美國旗，祝賀習近平圓滿成功出席峰會。習近平星期二晚與美國總統特朗普會談和晚宴，是兩人今年第四次會面。這則來自世界的外交及國際協作消息說明，憑藉務實溝通與善用專業創新工具分享成功實踐，各方能夠化挑戰為共贏機會，香港亦得以發揮聯繫國家與世界的重要平台作用。",
+            "interviewAngle": "「習近平離開邁阿密返回北京 王毅稱中美元首達成新的合作共識」反映全球互聯與專業協作大勢，考官常看學生能否用平和理性的雙贏角度談論國家間交流、合作以及香港的國際聯繫角色。",
+            "sampleQuestions": [
+              "看過「習近平離開邁阿密返回北京 王毅稱中美元首達成新的合作共識」反映的國際會議與多邊協作，你認為不同國家與城市加強溝通分享經驗為什麼對解決現代問題這麼重要？",
+              "Why is strengthening international cooperation, mutual understanding, and joint problem-solving necessary for solving modern challenges like cyber safety, climate change, and innovation?"
+            ],
+            "pros": "透過「習近平離開邁阿密返回北京 王毅稱中美元首達成新的合作共識」建立對話橋樑與資訊共享網絡，能加速跨地創新經驗傳播、增強跨境治安或科研協作信心，促進更和平互信的長遠發展環境。",
+            "cons": "跨國及跨區協作在「習近平離開邁阿密返回北京 王毅稱中美元首達成新的合作共識」落實時，往往受各地法例文化、利益立場及技術標準不一所掣肘，需要漫長耐性磨合與持續跟進對話。",
+            "myView": "看過「習近平離開邁阿密返回北京 王毅稱中美元首達成新的合作共識」，我深信「多對話總比對立好」，只要各方懷著真誠尊重、相互學習的態度溝通，總能找到共同利益與令市民受惠的合作點。",
+            "actionReflection": "受「習近平離開邁阿密返回北京 王毅稱中美元首達成新的合作共識」啟發，我會用心練好中文、普通話及英語，多閱讀不同國家的歷史與地理文化書藉，培養不帶偏見、樂意欣賞多元差異的世界心態。",
+            "keywords": [
+              "國際協作",
+              "跨界交流",
+              "世界視野"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "看過「習近平離開邁阿密返回北京 王毅稱中美元首達成新的合作共識」反映的國際會議與多邊協作，你認為不同國家與城市加強溝通分享經驗為什麼對解決現代問題這麼重要？",
+                "strategy": "作答步驟：1. 指出氣候、網安、治安、AI 與疾病等當代問題均無國界，單靠一地難獨力應對；2. 說明互相分享創新工具與經驗能少走冤枉路；3. 舉香港扮演聯通橋樑為例。",
+                "sampleAnswer": "從「習近平離開邁阿密返回北京 王毅稱中美元首達成新的合作共識」可見，現今世界面臨的許多難題例如網絡罪案、氣候變化與公共健康都跨越國界，單靠一個地方很難獨自解決。不同國家和城市透過高峰會坐下來對話並分享最新數碼工具及安全經驗，大家可以互相取長補短、減少誤會，一齊找出更好的解決辦法。香港擁有兩文三語優勢與專業服務人才，正好能擔當連接內地與國際交流的重要橋樑。"
+              },
+              {
+                "lang": "en",
+                "question": "Why is strengthening international cooperation, mutual understanding, and joint problem-solving necessary for solving modern challenges like cyber safety, climate change, and innovation?",
+                "strategy": "Approach: 1. Point out global issues cross borders; 2. Explain sharing ideas and good technology helps every city improve faster; 3. Mention Hong Kong acting as a friendly bridge.",
+                "sampleAnswer": "Events involving strengthening international cooperation, mutual understanding, and joint problem-solving matter deeply because major challenges today—such as online crime, climate change, and health—do not stop at city borders. When leaders and experts meet respectfully to share research and digital safety tools, communities learn faster and avoid repeating mistakes. Hong Kong's bilingual citizens and open outlook also help connect Mainland China with global partners."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0000-world-3",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 3,
+            "title": "11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-16",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881807-20261216.htm",
+            "summary": "日本政府公布，11月訪日外國遊客數目較去年同期增長3%，達到大約362萬人次，創11月新高。日本國家旅遊局指出，正值秋季賞楓旺季，11月來自中國以外多個地區的訪日遊客數目依然強勁，按國家或地區劃分，韓國錄得96萬7700人次，按年增長超過一成七，台灣旅客以60萬700人次排第二，增長近一成一，內地旅客，相關動向引起各界廣泛關注。這則來自世界的民生訊息反映，任何城市措施或服務改變都與大家日常息息相關；學會站在不同年齡與背景市民角度平衡思考，正是小六升中學生培養成熟公民視野的重要一步。",
+            "interviewAngle": "藉「11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月」展示公民關心度：留意身邊社區並不需要多高深的理論，最重要的是懂得思考「如何令身邊鄰里生活更安心方便」。",
+            "sampleQuestions": [
+              "談到「11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月」所反映的社區與民生事務，你認為評估一項新措施是否成功時，應該重點聽取哪些不同群體市民的聲音？",
+              "Beyond big headlines like recent community developments and civic initiatives improving daily life, how can young students help build a kinder neighbourhood every day?"
+            ],
+            "pros": "「11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月」類民生報道讓青少年貼近真實社會脈動，了解社區服務背後的運作考量，從中學會欣賞前線人員辛勞並建立珍惜資源的態度。",
+            "cons": "許多社區措施（「11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月」）在試行期間難免遇上執行細節瑕疵，必須保持開放態度持續收集民意修正，否則好心亦未必能取得理想成效。",
+            "myView": "對於「11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月」，我相信真正有質素的城市不只是看高樓規模，更看重每個居民日常能否安居樂業、鄰里之間有沒有守望相助的溫度。",
+            "actionReflection": "升上中學後，我期望積極報名社區義工及探訪服務，把「11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月」引發的公民思考化為一雙願意實地幫人的手。",
+            "keywords": [
+              "社會焦點",
+              "公民意識",
+              "社區關懷"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "談到「11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月」所反映的社區與民生事務，你認為評估一項新措施是否成功時，應該重點聽取哪些不同群體市民的聲音？",
+                "strategy": "作答步驟：1. 舉出長者、在職父母與中小學生至少三類不同需要；2. 說明多聆聽前線反饋有助找出最初沒想到的實際難處；3. 舉出一個貼近生活的體貼建議。",
+                "sampleAnswer": "思考「11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月」這類民生議題時，我認為最重要的是走入社區聆聽不同市民的真實體驗，特別要問問長者、雙職家長以及像我們一樣的小學生使用起來是否方便。因為大家年齡與工作作息不同，遇到困難的地方也不一樣——譬如文字字體夠不夠清晰、開放時間配合到下班或放學嗎？只有在實踐中不斷聽取建議再微調，政策才能真正幫到最需要的人。"
+              },
+              {
+                "lang": "en",
+                "question": "Beyond big headlines like recent community developments and civic initiatives improving daily life, how can young students help build a kinder neighbourhood every day?",
+                "strategy": "Approach: 1. Show everyday politeness (greeting neighbours and staff, holding doors, caring for parks); 2. Participate in volunteering or charity walks; 3. Explain small acts inspire others.",
+                "sampleAnswer": "Beside reading news like recent community developments and civic initiatives improving daily life, young students help shape a caring community through daily manners and kindness. Holding the lift for neighbours with heavy bags, thanking security staff, and keeping parks clean take only seconds yet brighten people's day. Joining weekend charity walks or school service activities also lets us learn empathy and give back to the community we share."
+              }
+            ]
+          }
+        ],
+        "ai": [
+          {
+            "id": "dn-2026-12-17-0000-ai-1",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 1,
+            "title": "OpenAI Jalapeño 據報低延遲跑分 每兆瓦吞吐量最高達 Rubin 17 倍",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-16",
+            "sourceName": "森焱",
+            "sourceUrl": "https://unwire.hk/2026/12/16/openai-jalapeno-agentx-benchmark-nvidia-rubin/ai/?utm_source=rss&utm_medium=rss&utm_campaign=openai-jalapeno-agentx-benchmark-nvidia-rubin",
+            "summary": "OpenAI 首款自研 AI 推理晶片 Jalapeño 據報首度公開 AgentX 預覽跑分，運行 Meta，相關動向引起各界廣泛關注。在全球人工智能應用加速滲透各行各業之際，把握新工具帶來的創作及整理效率，同時守住安全私隱、公平普惠與人的主體思維，是年輕一代迎向智能世紀的必修課題。這項動向亦引發家長與教育界深入探討「人工智能前沿動向與素養」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "圍繞「OpenAI Jalapeño 據報低延遲跑分 每兆瓦吞吐量最高達…」，考官期待聽到你對人工智能急速演變的雙面觀察：看見學習與效能紅利的同時，牢牢握緊「人腦主導判斷、重視誠信查證」。",
+            "sampleQuestions": [
+              "面對像「OpenAI Jalapeño 據報低延遲跑分 每兆瓦吞吐量最高達…」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+              "In a world shaped by rapid developments in artificial intelligence and digital literacy, what is the single most important rule students should follow when using smart tools?"
+            ],
+            "pros": "「OpenAI Jalapeño 據報低延遲跑分 每兆瓦吞吐量最高達…」見證新一代 AI 與智能服務不斷提升精準度及跨系統協調效率，為未來科研、雙語教育與日常工作節省大量機械時間，讓人專注更具創意價值任務。",
+            "cons": "技術快步迭進（「OpenAI Jalapeño 據報低延遲跑分 每兆瓦吞吐量最高達…」）同時帶來資料版權歸屬、演算法偏見與部分市民因欠缺訓練而被數碼落差拋離的挑戰，極須公眾素養教育與法律框架跟上。",
+            "myView": "面對「OpenAI Jalapeño 據報低延遲跑分 每兆瓦吞吐量最高達…」所示的快速科技轉型，我抱持好奇開放卻清醒務實的心態——敢於學習認識新功能，卻堅決把思考判斷與誠信把關握在自己手心。",
+            "actionReflection": "配合「OpenAI Jalapeño 據報低延遲跑分 每兆瓦吞吐量最高達…」的時代節奏，我使用科技工具溫習時堅持先靠腦袋構思大綱、必向課本和權威媒體覆核數據，並定期檢查帳號私隱安全設定。",
+            "keywords": [
+              "人工智能",
+              "數碼素養",
+              "創新科技"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "面對像「OpenAI Jalapeño 據報低延遲跑分 每兆瓦吞吐量最高達…」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+                "strategy": "作答步驟：1. 明確區分整理分析交給 AI，但提出問題、審美判斷、同理關懷屬於人；2. 舉例說明自己如何同時鍛煉溝通與思考；3. 表達擁抱科技卻保持腳踏實地的態度。",
+                "sampleAnswer": "我認為人類與 AI 的最佳拍檔模式，是讓 AI 處理繁瑣資料搜集和初步比較，而「提出真正有價值的問題、做出道德判斷與真誠溝通安慰別人」則始終由我們人類做主角。作為小六升中生，我既會好奇了解新科技怎樣運作，更會用力鍛煉中英文表達、團隊合作及多看優質好書，令自己的思想深度永遠跑在工具前面。"
+              },
+              {
+                "lang": "en",
+                "question": "In a world shaped by rapid developments in artificial intelligence and digital literacy, what is the single most important rule students should follow when using smart tools?",
+                "strategy": "Approach: 1. Choose one clear rule (\"think first, verify always, protect privacy\"); 2. Give a concrete study example; 3. Show calm confidence toward future change.",
+                "sampleAnswer": "With rapid developments in artificial intelligence and digital literacy evolving rapidly, my most important rule is \"think first, verify always, and keep personal data private.\" When working on a project, I outline my thoughts on paper before touching any smart assistant, and I always check key facts on trusted sites afterwards. Following simple ethical habits keeps us confident masters of technology rather than passive followers."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0000-ai-2",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 2,
+            "title": "EML、CW-DFB LD 晶片成 AI 時代戰略資產，2031 年市場需求估達 49.5 億顆",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-16",
+            "sourceName": "TechNews",
+            "sourceUrl": "https://technews.tw/2026/12/16/eml-cw-dfb-ld/",
+            "summary": "TrendForce 最新《 2027 紅外線感測與光通訊市場趨勢》指出，AI 算力軍備競賽日益白熱化，國際大，相關動向引起各界廣泛關注。在全球人工智能應用加速滲透各行各業之際，把握新工具帶來的創作及整理效率，同時守住安全私隱、公平普惠與人的主體思維，是年輕一代迎向智能世紀的必修課題。這項動向亦引發家長與教育界深入探討「人工智能前沿動向與素養」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "圍繞「EML、CW-DFB LD 晶片成 AI 時代戰略資產」，考官期待聽到你對人工智能急速演變的雙面觀察：看見學習與效能紅利的同時，牢牢握緊「人腦主導判斷、重視誠信查證」。",
+            "sampleQuestions": [
+              "就「EML、CW-DFB LD 晶片成 AI 時代戰略資產」這則人工智能近期動向，你認為它為社會或中學生生活帶來什麼便利機會，同時又有什麼風險要警覺？",
+              "Considering rapid developments in artificial intelligence and digital literacy, what benefits and potential risks should young students understand about AI in daily life?"
+            ],
+            "pros": "「EML、CW-DFB LD 晶片成 AI 時代戰略資產」見證新一代 AI 與智能服務不斷提升精準度及跨系統協調效率，為未來科研、雙語教育與日常工作節省大量機械時間，讓人專注更具創意價值任務。",
+            "cons": "技術快步迭進（「EML、CW-DFB LD 晶片成 AI 時代戰略資產」）同時帶來資料版權歸屬、演算法偏見與部分市民因欠缺訓練而被數碼落差拋離的挑戰，極須公眾素養教育與法律框架跟上。",
+            "myView": "面對「EML、CW-DFB LD 晶片成 AI 時代戰略資產」所示的快速科技轉型，我抱持好奇開放卻清醒務實的心態——敢於學習認識新功能，卻堅決把思考判斷與誠信把關握在自己手心。",
+            "actionReflection": "配合「EML、CW-DFB LD 晶片成 AI 時代戰略資產」的時代節奏，我使用科技工具溫習時堅持先靠腦袋構思大綱、必向課本和權威媒體覆核數據，並定期檢查帳號私隱安全設定。",
+            "keywords": [
+              "人工智能",
+              "數碼素養",
+              "創新科技"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "就「EML、CW-DFB LD 晶片成 AI 時代戰略資產」這則人工智能近期動向，你認為它為社會或中學生生活帶來什麼便利機會，同時又有什麼風險要警覺？",
+                "strategy": "作答步驟：1. 肯定新 AI 在資料整理、跨語言溝通及提升效率的幫助；2. 指出可能引發的依賴思考、版權私隱與假消息隱憂；3. 總結人作主導、查證事實的原則。",
+                "sampleAnswer": "讀到「EML、CW-DFB LD 晶片成 AI 時代戰略資產」後，我覺得 AI 工具就像幫人類多裝了一雙高效的翅膀，能快速摘要冗長文章、翻譯不同語言並協助科研人員節省重複時間。不過便利背後亦有兩項風險需要注意：一是用家如果偷懶不自己動腦思考便會喪失判斷力；二是個人私隱與版權保護面臨挑戰。因此我用任何 AI 工具前都會確保自己先思考，不輕易上載個人資料並必定向可靠來源核實重要事實。"
+              },
+              {
+                "lang": "en",
+                "question": "Considering rapid developments in artificial intelligence and digital literacy, what benefits and potential risks should young students understand about AI in daily life?",
+                "strategy": "Approach: 1. Share helpful sides (faster summaries, language support, creativity tools); 2. Explain key risks (laziness, fake info, privacy); 3. State your rule for safe use.",
+                "sampleAnswer": "News on rapid developments in artificial intelligence and digital literacy highlights both exciting opportunities and important cautions. On the bright side, smart AI tools translate languages quickly and assist students when reviewing difficult concepts. However, relying too much on AI can weaken our own critical thinking, and mistakes or privacy leaks remain serious concerns. I always believe AI should support human effort rather than replace our curiosity and judgement."
+              }
+            ]
+          },
+          {
+            "id": "dn-2026-12-17-0000-ai-3",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 3,
+            "title": "使用 iPhone 鏡像輸出功能，ChatGPT Skydive 也能操控 iPhone",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-16",
+            "sourceName": "TechNews 編輯台",
+            "sourceUrl": "https://technews.tw/2026/12/16/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/",
+            "summary": "OpenAI 新推出的 ChatGPT 電腦操作代理 Skydive 目前只能在 Mac 使用，但透過蘋果（A，相關動向引起各界廣泛關注。在全球人工智能應用加速滲透各行各業之際，把握新工具帶來的創作及整理效率，同時守住安全私隱、公平普惠與人的主體思維，是年輕一代迎向智能世紀的必修課題。這項動向亦引發家長與教育界深入探討「人工智能前沿動向與素養」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "結合「使用 iPhone 鏡像輸出功能」展示成長自信：不管科技工具更新得多快，只要保有好奇心、紮實語文思考力與善良品德，我們便能成為駕馭科技的主人。",
+            "sampleQuestions": [
+              "就「使用 iPhone 鏡像輸出功能」這則人工智能近期動向，你認為它為社會或中學生生活帶來什麼便利機會，同時又有什麼風險要警覺？",
+              "In a world shaped by rapid developments in artificial intelligence and digital literacy, what is the single most important rule students should follow when using smart tools in daily life?"
+            ],
+            "pros": "關注「使用 iPhone 鏡像輸出功能」類前沿動向有助香港及世界各地青年提前認識數碼經濟趨勢，鼓勵學生結合多學科思維探索未來創新服務機會。",
+            "cons": "過度迷信人工智能答案（「使用 iPhone 鏡像輸出功能」）容易令使用者忽略事實查核及獨立判斷習慣，甚至暴露過多個人偏好與私隱足跡。",
+            "myView": "對於「使用 iPhone 鏡像輸出功能」，我深信科技越強大，人的品格、同理心及面對面交流的溫度就越顯珍貴，人永遠才是科技背後真正的主角。",
+            "actionReflection": "升中後我計劃參與校內創科及資訊素養活動，並透過廣泛閱讀人文好書與練習雙語溝通（「使用 iPhone 鏡像輸出功能」），讓自己既有科技觸覺亦富思考深度。",
+            "keywords": [
+              "人工智能",
+              "數碼素養",
+              "創新科技"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "就「使用 iPhone 鏡像輸出功能」這則人工智能近期動向，你認為它為社會或中學生生活帶來什麼便利機會，同時又有什麼風險要警覺？",
+                "strategy": "作答步驟：1. 肯定新 AI 在資料整理、跨語言溝通及提升效率的幫助；2. 指出可能引發的依賴思考、版權私隱與假消息隱憂；3. 總結人作主導、查證事實的原則。",
+                "sampleAnswer": "讀到「使用 iPhone 鏡像輸出功能」後，我覺得 AI 工具就像幫人類多裝了一雙高效的翅膀，能快速摘要冗長文章、翻譯不同語言並協助科研人員節省重複時間。不過便利背後亦有兩項風險需要注意：一是用家如果偷懶不自己動腦思考便會喪失判斷力；二是個人私隱與版權保護面臨挑戰。因此我用任何 AI 工具前都會確保自己先思考，不輕易上載個人資料並必定向可靠來源核實重要事實。"
+              },
+              {
+                "lang": "en",
+                "question": "In a world shaped by rapid developments in artificial intelligence and digital literacy, what is the single most important rule students should follow when using smart tools in daily life?",
+                "strategy": "Approach: 1. Choose one clear rule (\"think first, verify always, protect privacy\"); 2. Give a concrete study example; 3. Show calm confidence toward future change.",
+                "sampleAnswer": "With rapid developments in artificial intelligence and digital literacy evolving rapidly, my most important rule is \"think first, verify always, and keep personal data private.\" When working on a project, I outline my thoughts on paper before touching any smart assistant, and I always check key facts on trusted sites afterwards. Following simple ethical habits keeps us confident masters of technology rather than passive followers."
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-16-1600",
       "date": "2026-12-16",
