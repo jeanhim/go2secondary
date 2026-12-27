@@ -1,0 +1,112 @@
+name: Quality Gate CI (JS, JSON, CSS & DAG)
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-gate-${{ github.event_name == 'pull_request' && github.head_ref || 'main' }}
+  cancel-in-progress: true
+
+jobs:
+  quality-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check ES Modules, Updater & Service Worker syntax
+        run: |
+          for f in js/app.js js/core/*.js js/tabs/*.js; do
+            node --check --input-type=module < "$f" || { echo "Syntax error: $f"; exit 1; }
+          done
+          node --check scripts/update-daily-news.mjs
+          node --check sw.js
+          echo "All JS checks passed."
+
+      - name: Validate JSON datasets and Web App Manifest
+        run: |
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            const targets = ['manifest.webmanifest'];
+            for (const f of fs.readdirSync('data')) {
+              if (f.endsWith('.json')) targets.push(path.join('data', f));
+            }
+            if (fs.existsSync('data/news-archive')) {
+              for (const f of fs.readdirSync('data/news-archive')) {
+                if (f.endsWith('.json')) targets.push(path.join('data/news-archive', f));
+              }
+            }
+            for (const t of targets) {
+              JSON.parse(fs.readFileSync(t, 'utf8'));
+            }
+            console.log('Validated', targets.length, 'JSON files.');
+          "
+
+      - name: Check CSS brace balance
+        run: |
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            function walk(dir) {
+              let out = [];
+              for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+                const full = path.join(dir, e.name);
+                if (e.isDirectory()) out = out.concat(walk(full));
+                else if (e.name.endsWith('.css')) out.push(full);
+              }
+              return out;
+            }
+            for (const file of walk('css')) {
+              const s = fs.readFileSync(file, 'utf8');
+              const opens = (s.match(/\{/g) || []).length;
+              const closes = (s.match(/\}/g) || []).length;
+              if (opens !== closes) {
+                console.error('CSS brace mismatch:', file, opens, closes);
+                process.exit(1);
+              }
+            }
+            console.log('All CSS braces balanced.');
+          "
+
+      - name: Enforce AGENTS.md DAG import boundaries
+        run: |
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            for (const f of fs.readdirSync('js/core').filter(x => x.endsWith('.js'))) {
+              const s = fs.readFileSync(path.join('js/core', f), 'utf8');
+              if (/from\s+['\"]\.\.\/tabs\//.test(s)) {
+                console.error('DAG violation (core -> tabs):', f);
+                process.exit(1);
+              }
+            }
+            for (const f of fs.readdirSync('js/tabs').filter(x => x.endsWith('.js'))) {
+              const s = fs.readFileSync(path.join('js/tabs', f), 'utf8');
+              for (const m of s.matchAll(/from\s+['\"]([^'\"]+)['\"]/g)) {
+                const imp = m[1];
+                if (imp.startsWith('../app')) {
+                  console.error('DAG violation (tab -> app):', f, imp);
+                  process.exit(1);
+                }
+                if (imp.startsWith('./') && !(f.startsWith('prep') && imp.startsWith('./prep-news-'))) {
+                  console.error('DAG violation (tab -> tab):', f, imp);
+                  process.exit(1);
+                }
+              }
+            }
+            console.log('DAG import boundaries OK.');
+          "

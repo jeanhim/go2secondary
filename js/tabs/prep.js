@@ -5,6 +5,8 @@
 import { getState, getSeedData, saveState } from '../core/store.js';
 import { escapeHtml, safeHttpUrl } from '../core/utils.js';
 import { openModal, closeModal, showToast } from '../core/ui.js';
+import { tr, tText, tEnum, isEnglish } from '../core/i18n.js';
+import { recordDailyActivity } from '../core/passport.js';
 import {
   DAILY_UPDATE_SLOTS,
   makeClientEditionId,
@@ -21,10 +23,10 @@ import {
 } from './prep-news-service.js';
 
 const DAILY_NEWS_REGIONS = [
-  { key: 'hk', icon: '🇭🇰', title: '香港焦點', subtitle: '本地教育、社區與生活熱題', badgeClass: 'badge-mint' },
-  { key: 'china', icon: '🇨🇳', title: '中國脈搏', subtitle: '國家創科、大灣區與文化傳承', badgeClass: 'badge-amber' },
-  { key: 'world', icon: '🌍', title: '世界視野', subtitle: '全球科學、健康、氣候與青少年議題', badgeClass: 'badge-sky' },
-  { key: 'ai', icon: '🤖', title: '人工智能', subtitle: 'AI 學習應用、機械人、倫理與未來技能', badgeClass: 'badge-violet' }
+  { key: 'hk', icon: '🇭🇰', title: '香港焦點', titleEn: 'Hong Kong', subtitle: '本地教育、社區與生活熱題', subtitleEn: 'Local education, community & daily life', badgeClass: 'badge-mint' },
+  { key: 'china', icon: '🇨🇳', title: '中國脈搏', titleEn: 'China', subtitle: '國家創科、大灣區與文化傳承', subtitleEn: 'Tech innovation, Greater Bay Area & culture', badgeClass: 'badge-amber' },
+  { key: 'world', icon: '🌍', title: '世界視野', titleEn: 'World', subtitle: '全球科學、健康、氣候與青少年議題', subtitleEn: 'Global science, health, climate & youth topics', badgeClass: 'badge-sky' },
+  { key: 'ai', icon: '🤖', title: '人工智能', titleEn: 'AI', subtitle: 'AI 學習應用、機械人、倫理與未來技能', subtitleEn: 'AI in learning, robotics, ethics & future skills', badgeClass: 'badge-violet' }
 ];
 
 const SLOT_ICONS = {
@@ -53,7 +55,10 @@ function getEditionItems(edition) {
 function updateDailyNewsCountdownUI(hkInfo = getHKTimeInfo()) {
   const countdownEl = document.getElementById('daily-news-countdown');
   if (!countdownEl) return;
-  countdownEl.textContent = `⏰ 下次更新（${hkInfo.isNextSlotTomorrow ? '明日' : '今日'} ${hkInfo.nextSlot}）倒數：${hkInfo.countdownText}`;
+  countdownEl.textContent = tr(
+    `⏰ 下次更新（${hkInfo.isNextSlotTomorrow ? '明日' : '今日'} ${hkInfo.nextSlot}）倒數：${hkInfo.countdownText}`,
+    `⏰ Next edition (${hkInfo.isNextSlotTomorrow ? 'Tomorrow' : 'Today'} ${hkInfo.nextSlot}): ${hkInfo.countdownText}`
+  );
 }
 
 function toggleNewsReadStatus(newsId) {
@@ -64,10 +69,12 @@ function toggleNewsReadStatus(newsId) {
   const idx = state.prep.readNewsIds.indexOf(newsId);
   if (idx >= 0) {
     state.prep.readNewsIds.splice(idx, 1);
+    saveState();
   } else {
     state.prep.readNewsIds.push(newsId);
+    saveState();
+    recordDailyActivity('news');
   }
-  saveState();
   renderDailyNewsSection();
 }
 
@@ -125,26 +132,28 @@ function renderQuestionGuidesHtml(guides, { openByDefault = false } = {}) {
     <ol class="news-questions-list">
       ${guides.map(g => {
         const isEn = g.lang === 'en';
-        const badgeLabel = isEn ? 'EN' : '中文';
-        const summaryLabel = isEn ? '💡 英文建議作答方法與範例（EN）' : '💡 中文建議作答方法與範例';
-        const strategyLabel = isEn ? '🧭 Strategy' : '🧭 作答方法';
-        const sampleLabel = isEn ? '🗣️ Sample Answer' : '🗣️ 參考作答範例';
+        const badgeLabel = isEn ? 'EN' : tr('中文', 'ZH');
+        const summaryLabel = isEn
+          ? tr('💡 英文建議作答方法與範例（EN）', '💡 English Strategy & Sample Answer (EN)')
+          : tr('💡 中文建議作答方法與範例', '💡 Chinese Strategy & Sample Answer (ZH)');
+        const strategyLabel = isEn ? '🧭 Strategy' : tr('🧭 作答方法', '🧭 Strategy');
+        const sampleLabel = isEn ? '🗣️ Sample Answer' : tr('🗣️ 參考作答範例', '🗣️ Sample Answer');
         return `
           <li class="news-q-item">
             <div class="news-q-header">
-              <span class="news-q-lang-badge ${isEn ? 'is-en' : 'is-zh'}">${badgeLabel}</span>
-              <span class="news-q-text">${escapeHtml(g.question)}</span>
+              <span class="news-q-lang-badge ${isEn ? 'is-en' : 'is-zh'}">${escapeHtml(badgeLabel)}</span>
+              <span class="news-q-text">${escapeHtml(isEn ? g.question : tText(g.question))}</span>
             </div>
             <details class="news-answer-guide"${openByDefault ? ' open' : ''}>
-              <summary>${summaryLabel}</summary>
+              <summary>${escapeHtml(summaryLabel)}</summary>
               <div class="news-guide-body">
                 <div class="news-guide-block">
-                  <span class="news-guide-label">${strategyLabel}</span>
-                  <p class="news-guide-strategy">${escapeHtml(g.strategy)}</p>
+                  <span class="news-guide-label">${escapeHtml(strategyLabel)}</span>
+                  <p class="news-guide-strategy">${escapeHtml(isEn ? g.strategy : tText(g.strategy))}</p>
                 </div>
                 <div class="news-guide-block">
-                  <span class="news-guide-label">${sampleLabel}</span>
-                  <p class="news-guide-sample">${escapeHtml(g.sampleAnswer)}</p>
+                  <span class="news-guide-label">${escapeHtml(sampleLabel)}</span>
+                  <p class="news-guide-sample">${escapeHtml(isEn ? g.sampleAnswer : tText(g.sampleAnswer))}</p>
                 </div>
               </div>
             </details>
@@ -157,7 +166,7 @@ function renderQuestionGuidesHtml(guides, { openByDefault = false } = {}) {
 
 function buildCommentaryTopicFromNews(item, edition = null) {
   const editionLabel = edition && edition.date
-    ? `${edition.date} ${edition.slot || edition.releaseTimeHKT || ''} 期`.trim()
+    ? tr(`${edition.date} ${edition.slot || edition.releaseTimeHKT || ''} 期`, `${edition.date} ${edition.slot || edition.releaseTimeHKT || ''}`).trim()
     : (item.publishedDate || '');
   const guides = getArticleQuestionGuides(item);
   return {
@@ -213,7 +222,7 @@ function openDailyNewsInCommentary(item, edition = null) {
     document.getElementById('ca-topic-detail');
   scrollTarget?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   flashCommentaryDetailCard();
-  showToast(`📰 已將「${item.title}」載入時事點評區！`);
+  showToast(tr(`📰 已將「${item.title}」載入時事點評區！`, `📰 Loaded "${item.title}" into the 3-Step Commentary!`));
 }
 
 function reconcileDailyCommentaryWithLatestData() {
@@ -267,7 +276,7 @@ export function renderDailyNewsSection() {
   const archiveEntries = getReleasedArchiveIndex(hkInfo);
   const loadedArch = getLoadedArchivedEditions();
   if (releasedHot.length === 0 && loadedArch.size === 0) {
-    sectionsEl.innerHTML = '<div class="empty-state">暫時未有時事資料，請稍後按「檢查更新」。</div>';
+    sectionsEl.innerHTML = `<div class="empty-state">${escapeHtml(tr('暫時未有時事資料，請稍後按「檢查更新」。', 'No news data yet — tap "Check Updates" shortly.'))}</div>`;
     return;
   }
 
@@ -277,7 +286,7 @@ export function renderDailyNewsSection() {
     activeDailyEditionId = edition ? edition.id : '';
   }
   if (!edition) {
-    sectionsEl.innerHTML = '<div class="empty-state">暫時未有時事資料，請稍後按「檢查更新」。</div>';
+    sectionsEl.innerHTML = `<div class="empty-state">${escapeHtml(tr('暫時未有時事資料，請稍後按「檢查更新」。', 'No news data yet — tap "Check Updates" shortly.'))}</div>`;
     return;
   }
 
@@ -287,13 +296,16 @@ export function renderDailyNewsSection() {
     editionSelectEl.innerHTML = '';
     if (releasedHot.length > 0) {
       const hotGroup = document.createElement('optgroup');
-      hotGroup.label = '近期更新（直接檢視）';
+      hotGroup.label = tr('近期更新（直接檢視）', 'Recent Editions');
       releasedHot.forEach((ed, idx) => {
         const items = getEditionItems(ed);
         const readCnt = items.filter(it => readSet.has(it.id)).length;
         const opt = document.createElement('option');
         opt.value = ed.id;
-        opt.textContent = `${ed.date} ${ed.slot} 期（已讀 ${readCnt}/${items.length}）${idx === 0 ? '・最新' : ''}`;
+        opt.textContent = tr(
+          `${ed.date} ${ed.slot} 期（已讀 ${readCnt}/${items.length}）${idx === 0 ? '・最新' : ''}`,
+          `${ed.date} ${ed.slot} (Read ${readCnt}/${items.length})${idx === 0 ? ' · Latest' : ''}`
+        );
         opt.selected = ed.id === edition.id;
         hotGroup.appendChild(opt);
       });
@@ -302,11 +314,14 @@ export function renderDailyNewsSection() {
 
     if (archiveEntries.length > 0) {
       const archGroup = document.createElement('optgroup');
-      archGroup.label = '歷史存檔（永久保留）';
+      archGroup.label = tr('歷史存檔（永久保留）', 'Archive (Permanent)');
       archiveEntries.forEach(entry => {
         const opt = document.createElement('option');
         opt.value = entry.id;
-        opt.textContent = `${entry.date} ${entry.slot} 期（存檔 ${entry.articleCount || 12} 篇）`;
+        opt.textContent = tr(
+          `${entry.date} ${entry.slot} 期（存檔 ${entry.articleCount || 12} 篇）`,
+          `${entry.date} ${entry.slot} (${entry.articleCount || 12} archived)`
+        );
         opt.selected = entry.id === edition.id;
         archGroup.appendChild(opt);
       });
@@ -316,28 +331,45 @@ export function renderDailyNewsSection() {
 
   if (statusBadgeEl) {
     if (edition.id === hkInfo.activeEditionId) {
-      statusBadgeEl.textContent = `🟢 最新時段已開啟（${edition.date} ${edition.slot} 期）`;
+      statusBadgeEl.textContent = tr(
+        `🟢 最新時段已開啟（${edition.date} ${edition.slot} 期）`,
+        `🟢 Latest Edition (${edition.date} ${edition.slot})`
+      );
     } else if (edition.date === hkInfo.todayHK) {
-      statusBadgeEl.textContent = `🗂️ 今日保留期數（${edition.date} ${edition.slot} 期）`;
+      statusBadgeEl.textContent = tr(
+        `🗂️ 今日保留期數（${edition.date} ${edition.slot} 期）`,
+        `🗂️ Today's Edition (${edition.date} ${edition.slot})`
+      );
     } else {
-      statusBadgeEl.textContent = `📚 歷史保留存檔（${edition.date} ${edition.slot} 期）`;
+      statusBadgeEl.textContent = tr(
+        `📚 歷史保留存檔（${edition.date} ${edition.slot} 期）`,
+        `📚 Archived Edition (${edition.date} ${edition.slot})`
+      );
     }
   }
 
   const editionItems = getEditionItems(edition);
   const readCount = editionItems.filter(it => readSet.has(it.id)).length;
   if (progressEl) {
-    progressEl.textContent = `📖 本期已讀 ${readCount} / ${editionItems.length} 篇`;
+    progressEl.textContent = tr(
+      `📖 本期已讀 ${readCount} / ${editionItems.length} 篇`,
+      `📖 Read ${readCount} / ${editionItems.length}`
+    );
   }
   if (retainedEl) {
-    retainedEl.textContent = `🗃️ 已永久保留 ${releasedHot.length + archiveEntries.length} 期`;
+    retainedEl.textContent = tr(
+      `🗃️ 已永久保留 ${releasedHot.length + archiveEntries.length} 期`,
+      `🗃️ ${releasedHot.length + archiveEntries.length} editions archived`
+    );
   }
   if (toggleAllBtn) {
-    toggleAllBtn.textContent = dailyNewsAllExpanded ? '🎯 收合全部考點' : '🎯 展開全部考點';
+    toggleAllBtn.textContent = dailyNewsAllExpanded
+      ? tr('🎯 收合全部考點', '🎯 Collapse All Tips')
+      : tr('🎯 展開全部考點', '🎯 Expand All Tips');
   }
 
   if (slotBarEl) {
-    slotBarEl.innerHTML = `<span class="slot-bar-label">📅 ${escapeHtml(edition.date)} 時段：</span>`;
+    slotBarEl.innerHTML = `<span class="slot-bar-label">${escapeHtml(tr(`📅 ${edition.date} 時段：`, `📅 ${edition.date} editions:`))}</span>`;
     DAILY_UPDATE_SLOTS.forEach(slot => {
       const targetId = makeClientEditionId(edition.date, slot);
       const targetReleaseAt = makeClientReleaseAtHKT(edition.date, slot);
@@ -357,15 +389,15 @@ export function renderDailyNewsSection() {
       if (isCurrentSlot) {
         btn.className = 'slot-pill is-active';
         btn.setAttribute('aria-pressed', 'true');
-        btn.textContent = `${icon} ${slot} 期`;
+        btn.textContent = tr(`${icon} ${slot} 期`, `${icon} ${slot}`);
       } else if (isAvailable) {
         btn.className = 'slot-pill is-available';
         btn.setAttribute('aria-pressed', 'false');
-        btn.textContent = `${icon} ${slot} 期`;
+        btn.textContent = tr(`${icon} ${slot} 期`, `${icon} ${slot}`);
         btn.addEventListener('click', async () => {
           const loaded = await ensureEditionLoaded(targetId);
           if (!loaded) {
-            showToast('載入該時段存檔時發生問題，請稍後重試。');
+            showToast(tr('載入該時段存檔時發生問題，請稍後重試。', 'Failed to load that archived edition. Please try again.'));
             return;
           }
           activeDailyEditionId = targetId;
@@ -375,7 +407,10 @@ export function renderDailyNewsSection() {
         btn.className = 'slot-pill is-pending';
         btn.disabled = true;
         btn.setAttribute('aria-pressed', 'false');
-        btn.textContent = `${icon} ${slot} 期（${isFutureToday ? '待開啟' : '未收錄'}）`;
+        btn.textContent = tr(
+          `${icon} ${slot} 期（${isFutureToday ? '待開啟' : '未收錄'}）`,
+          `${icon} ${slot} (${isFutureToday ? 'Upcoming' : 'N/A'})`
+        );
       }
 
       slotBarEl.appendChild(btn);
@@ -383,30 +418,33 @@ export function renderDailyNewsSection() {
   }
 
   sectionsEl.innerHTML = '';
+  const enMode = isEnglish();
   const regionsToRender = DAILY_NEWS_REGIONS.filter(
     reg => dailyNewsRegionFilter === 'all' || reg.key === dailyNewsRegionFilter
   );
 
   regionsToRender.forEach(reg => {
     const articles = Array.isArray(edition.regions?.[reg.key]) ? edition.regions[reg.key] : [];
+    const regionTitle = tr(reg.title, reg.titleEn);
+    const regionSubtitle = tr(reg.subtitle, reg.subtitleEn);
     const regionWrap = document.createElement('section');
     regionWrap.className = `news-region-section region-${reg.key}`;
-    regionWrap.setAttribute('aria-label', `${reg.title}（${articles.length} 篇）`);
+    regionWrap.setAttribute('aria-label', tr(`${reg.title}（${articles.length} 篇）`, `${reg.titleEn} (${articles.length})`));
 
     regionWrap.innerHTML = `
       <div class="news-region-header">
         <div class="news-region-title-group">
-          <span class="badge ${reg.badgeClass}">${reg.icon} ${escapeHtml(reg.title)}</span>
-          <h3 class="news-region-title">${escapeHtml(reg.title)}精選（${articles.length} 篇）</h3>
+          <span class="badge ${reg.badgeClass}">${reg.icon} ${escapeHtml(regionTitle)}</span>
+          <h3 class="news-region-title">${escapeHtml(tr(`${reg.title}精選（${articles.length} 篇）`, `${reg.titleEn} Highlights (${articles.length})`))}</h3>
         </div>
-        <span class="news-region-subtitle">${escapeHtml(reg.subtitle)}</span>
+        <span class="news-region-subtitle">${escapeHtml(regionSubtitle)}</span>
       </div>
       <div class="news-cards-grid"></div>
     `;
 
     const grid = regionWrap.querySelector('.news-cards-grid');
     if (articles.length === 0) {
-      grid.innerHTML = '<div class="empty-state">本區暫無新聞內容。</div>';
+      grid.innerHTML = `<div class="empty-state">${escapeHtml(tr('本區暫無新聞內容。', 'No articles in this section yet.'))}</div>`;
     } else {
       articles.forEach((item, idx) => {
         const isRead = readSet.has(item.id);
@@ -422,46 +460,47 @@ export function renderDailyNewsSection() {
         card.innerHTML = `
           <div class="news-card-top">
             <div class="news-card-badges">
-              <span class="news-rank-badge" aria-label="第 ${item.rank || idx + 1} 篇">${item.rank || idx + 1}</span>
-              <span class="badge ${reg.badgeClass}">${escapeHtml(item.categoryTag || '升中熱門')}</span>
+              <span class="news-rank-badge" aria-label="${escapeHtml(tr(`第 ${item.rank || idx + 1} 篇`, `Article ${item.rank || idx + 1}`))}">${item.rank || idx + 1}</span>
+              <span class="badge ${reg.badgeClass}">${escapeHtml(tText(item.categoryTag || '升中熱門'))}</span>
+              ${enMode ? '<span class="badge badge-sky">HK Chinese</span>' : ''}
             </div>
             <button type="button" class="news-read-btn" aria-pressed="${isRead ? 'true' : 'false'}">
-              ${isRead ? '✓ 已讀' : '標記已讀'}
+              ${escapeHtml(isRead ? tr('✓ 已讀', '✓ Read') : tr('標記已讀', 'Mark Read'))}
             </button>
           </div>
-          <h4 class="news-headline">${escapeHtml(item.title)}</h4>
+          <h4 class="news-headline">${escapeHtml(tText(item.title))}</h4>
           <div class="news-meta">
-            <span class="news-source-meta">📰 資料來源：${safeUrl
-              ? `<a class="news-source-inline" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName || '新聞來源')} ↗</a>`
-              : escapeHtml(item.sourceName || '新聞資訊')}</span>
+            <span class="news-source-meta">${escapeHtml(tr('📰 資料來源：', '📰 Source: '))}${safeUrl
+              ? `<a class="news-source-inline" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tText(item.sourceName || '新聞來源'))} ↗</a>`
+              : escapeHtml(tText(item.sourceName || '新聞資訊'))}</span>
             <span class="news-date-meta">📅 ${escapeHtml(item.publishedDate || edition.date)}</span>
           </div>
-          <p class="news-summary">${escapeHtml(item.summary)}</p>
+          <p class="news-summary">${escapeHtml(tText(item.summary))}</p>
           ${keywords.length ? `
             <div class="news-keywords">
-              ${keywords.map(kw => `<span class="news-keyword-chip">#${escapeHtml(kw)}</span>`).join('')}
+              ${keywords.map(kw => `<span class="news-keyword-chip">#${escapeHtml(tText(kw))}</span>`).join('')}
             </div>
           ` : ''}
           <details class="news-interview-drawer"${dailyNewsAllExpanded ? ' open' : ''}>
-            <summary>🎯 升中面試考點（中英提問・作答方法・正反思考）</summary>
+            <summary>${escapeHtml(tr('🎯 升中面試考點（中英提問・作答方法・正反思考）', '🎯 Interview Tips (Bilingual Qs · Strategy · Both Sides)'))}</summary>
             <div class="news-drawer-body">
-              ${item.interviewAngle ? `<p class="news-drawer-angle">💡 ${escapeHtml(item.interviewAngle)}</p>` : ''}
+              ${item.interviewAngle ? `<p class="news-drawer-angle">💡 ${escapeHtml(tText(item.interviewAngle))}</p>` : ''}
               ${questionGuides.length ? `
                 <div>
-                  <strong>考官可能提問（附中英作答方法）：</strong>
+                  <strong>${escapeHtml(tr('考官可能提問（附中英作答方法）：', 'Likely Interview Questions (with strategy):'))}</strong>
                   ${renderQuestionGuidesHtml(questionGuides, { openByDefault: false })}
                 </div>
               ` : ''}
               <div class="news-drawer-pros-cons">
-                <div class="news-drawer-mini-box"><strong>👍 正面：</strong>${escapeHtml(item.pros)}</div>
-                <div class="news-drawer-mini-box"><strong>🤔 思考：</strong>${escapeHtml(item.cons)}</div>
+                <div class="news-drawer-mini-box"><strong>${escapeHtml(tr('👍 正面：', '👍 Pros: '))}</strong>${escapeHtml(tText(item.pros))}</div>
+                <div class="news-drawer-mini-box"><strong>${escapeHtml(tr('🤔 思考：', '🤔 Challenges: '))}</strong>${escapeHtml(tText(item.cons))}</div>
               </div>
-              ${safeUrl ? `<a class="news-source-link" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">🔗 閱讀原文來源（${escapeHtml(item.sourceName || '原文')}） ↗</a>` : ''}
+              ${safeUrl ? `<a class="news-source-link" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tr(`🔗 閱讀原文來源（${item.sourceName || '原文'}） ↗`, `🔗 Read original source (${item.sourceName || 'Source'}) ↗`))}</a>` : ''}
             </div>
           </details>
           <div class="news-card-footer">
             <button type="button" class="btn ${isCommenting ? 'btn-accent' : 'btn-soft'} btn-sm btn-comment-news">
-              ${isCommenting ? '✍️ 正在下方時事點評練習中' : '💬 用 3 步公式點評此新聞'}
+              ${escapeHtml(isCommenting ? tr('✍️ 正在下方時事點評練習中', '✍️ Active in 3-Step Commentary Below') : tr('💬 用 3 步公式點評此新聞', '💬 Practise with 3-Step Formula'))}
             </button>
           </div>
         `;
@@ -499,12 +538,12 @@ export function renderFormulaAndTopics() {
       <div class="formula-card">
         <div class="form-actions">
           <span class="formula-step-num">${step.step}</span>
-          <h3>${escapeHtml(step.title)}</h3>
+          <h3>${escapeHtml(tText(step.title))}</h3>
         </div>
-        <div class="formula-subtitle">${escapeHtml(step.subtitle)}</div>
-        <p class="helper-text">${escapeHtml(step.guide)}</p>
+        <div class="formula-subtitle">${escapeHtml(tText(step.subtitle))}</div>
+        <p class="helper-text">${escapeHtml(tText(step.guide))}</p>
         <ul class="formula-phrases">
-          ${(step.starterPhrases || []).map(p => `<li>「${escapeHtml(p)}」</li>`).join('')}
+          ${(step.starterPhrases || []).map(p => `<li>${escapeHtml(tr(`「${p}」`, `"${tText(p)}"`))}</li>`).join('')}
         </ul>
       </div>
     `).join('');
@@ -530,10 +569,10 @@ export function renderFormulaAndTopics() {
     btn.type = 'button';
     btn.className = `pill-btn${tp.id === activeTopicId ? ' active' : ''}`;
     if (tp._isDailyNews) {
-      const shortTitle = tp.title.length > 20 ? `${tp.title.slice(0, 20)}…` : tp.title;
-      btn.textContent = `🕒 ${tp._regionLabel || '時事'}：${shortTitle}`;
+      const shortTitle = tText(tp.title.length > 20 ? `${tp.title.slice(0, 20)}…` : tp.title);
+      btn.textContent = `🕒 ${tText(tp._regionLabel || tr('時事', 'News'))}：${shortTitle}`;
     } else {
-      btn.textContent = tp.title;
+      btn.textContent = tText(tp.title);
     }
     btn.addEventListener('click', () => {
       activeTopicId = tp.id;
@@ -558,67 +597,71 @@ export function renderFormulaAndTopics() {
   detailEl.innerHTML = `
     <div class="card-header" style="margin-bottom:0;">
       <div>
-        <span class="badge badge-amber">${escapeHtml(current.tag || '時事焦點')}</span>
-        <h3 class="subsection-title" style="margin-top:6px;margin-bottom:0;">${escapeHtml(current.title)}</h3>
+        <span class="badge badge-amber">${escapeHtml(tText(current.tag || tr('時事焦點', 'Current Affairs')))}</span>
+        <h3 class="subsection-title" style="margin-top:6px;margin-bottom:0;">${escapeHtml(tText(current.title))}</h3>
       </div>
     </div>
     ${(current._isDailyNews || questionGuides.length > 0) ? `
       <div class="ca-daily-banner">
         <div class="ca-daily-banner-top">
-          <span class="badge badge-mint">${current._isDailyNews ? `🕒 升中熱門時事帶入練習（${escapeHtml(current._editionLabel || current._publishedDate || '')}）` : '⭐ 已收藏每日時事話題'}</span>
-          ${!alreadySavedCustom ? `<button type="button" class="btn btn-outline btn-sm" id="btn-save-daily-to-custom">⭐ 收藏為自訂時事話題</button>` : '<span class="helper-text">✓ 已收藏至自訂話題</span>'}
+          <span class="badge badge-mint">${escapeHtml(current._isDailyNews
+            ? tr(`🕒 升中熱門時事帶入練習（${current._editionLabel || current._publishedDate || ''}）`, `🕒 Loaded from Daily News (${current._editionLabel || current._publishedDate || ''})`)
+            : tr('⭐ 已收藏每日時事話題', '⭐ Saved Daily News Topic'))}</span>
+          ${!alreadySavedCustom
+            ? `<button type="button" class="btn btn-outline btn-sm" id="btn-save-daily-to-custom">${escapeHtml(tr('⭐ 收藏為自訂時事話題', '⭐ Save to Custom Topics'))}</button>`
+            : `<span class="helper-text">${escapeHtml(tr('✓ 已收藏至自訂話題', '✓ Saved in Custom Topics'))}</span>`}
         </div>
         ${(current._sourceName || currentSafeUrl) ? `
           <div class="news-meta">
-            <span class="news-source-meta">📰 資料來源：${currentSafeUrl
-              ? `<a class="news-source-inline" href="${escapeHtml(currentSafeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(current._sourceName || '閱讀原文來源')} ↗</a>`
-              : escapeHtml(current._sourceName)}</span>
+            <span class="news-source-meta">${escapeHtml(tr('📰 資料來源：', '📰 Source: '))}${currentSafeUrl
+              ? `<a class="news-source-inline" href="${escapeHtml(currentSafeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tText(current._sourceName || tr('閱讀原文來源', 'Original Source')))} ↗</a>`
+              : escapeHtml(tText(current._sourceName))}</span>
             ${current._publishedDate ? `<span class="news-date-meta">📅 ${escapeHtml(current._publishedDate)}</span>` : ''}
           </div>
         ` : ''}
-        ${current._interviewAngle ? `<p class="helper-text" style="margin:0;">💡 ${escapeHtml(current._interviewAngle)}</p>` : ''}
+        ${current._interviewAngle ? `<p class="helper-text" style="margin:0;">💡 ${escapeHtml(tText(current._interviewAngle))}</p>` : ''}
         ${questionGuides.length ? `
           <div class="ca-daily-questions-box">
-            <h4>🎯 考官可能提問與中英建議作答方法</h4>
+            <h4>${escapeHtml(tr('🎯 考官可能提問與中英建議作答方法', '🎯 Likely Questions & Bilingual Answer Strategies'))}</h4>
             ${renderQuestionGuidesHtml(questionGuides, { openByDefault: true })}
           </div>
         ` : ''}
       </div>
     ` : ''}
     <div class="topic-box">
-      <h4>1️⃣ 新聞摘要</h4>
-      <p style="margin:0;">${escapeHtml(current.summary)}</p>
+      <h4>${escapeHtml(tr('1️⃣ 新聞摘要', '1️⃣ News Summary'))}</h4>
+      <p style="margin:0;">${escapeHtml(tText(current.summary))}</p>
     </div>
     <div class="topic-pros-cons">
       <div class="topic-box">
-        <h4>👍 正面好處</h4>
-        <p style="margin:0;">${escapeHtml(current.pros)}</p>
+        <h4>${escapeHtml(tr('👍 正面好處', '👍 Pros / Benefits'))}</h4>
+        <p style="margin:0;">${escapeHtml(tText(current.pros))}</p>
       </div>
       <div class="topic-box">
-        <h4>🤔 挑戰與顧慮</h4>
-        <p style="margin:0;">${escapeHtml(current.cons)}</p>
+        <h4>${escapeHtml(tr('🤔 挑戰與顧慮', '🤔 Challenges / Concerns'))}</h4>
+        <p style="margin:0;">${escapeHtml(tText(current.cons))}</p>
       </div>
     </div>
     <div class="topic-pros-cons">
       <div class="topic-box">
-        <h4>2️⃣ 參考個人立場</h4>
-        <p style="margin:0;">${escapeHtml(current.myView)}</p>
+        <h4>${escapeHtml(tr('2️⃣ 參考個人立場', '2️⃣ Sample Stance'))}</h4>
+        <p style="margin:0;">${escapeHtml(tText(current.myView))}</p>
       </div>
       <div class="topic-box">
-        <h4>3️⃣ 建議與小學生行動</h4>
-        <p style="margin:0;">${escapeHtml(current.actionReflection)}</p>
+        <h4>${escapeHtml(tr('3️⃣ 建議與小學生行動', '3️⃣ Suggestions & Student Action'))}</h4>
+        <p style="margin:0;">${escapeHtml(tText(current.actionReflection))}</p>
       </div>
     </div>
     <label class="field">
-      <span class="field-label">📝 我的專屬思考與補充筆記（自動儲存）</span>
-      <textarea id="ca-user-note" class="textarea" rows="3" placeholder="寫低你打算用邊一個親身例子回答這條時事題...">${escapeHtml(savedNote)}</textarea>
+      <span class="field-label">${escapeHtml(tr('📝 我的專屬思考與補充筆記（自動儲存）', '📝 My Personal Notes (auto-saved)'))}</span>
+      <textarea id="ca-user-note" class="textarea" rows="3" placeholder="${escapeHtml(tr('寫低你打算用邊一個親身例子回答這條時事題...', 'Jot down a real-life example you plan to share...'))}">${escapeHtml(savedNote)}</textarea>
     </label>
   `;
 
   detailEl.querySelector('#btn-save-daily-to-custom')?.addEventListener('click', () => {
     const customList = state.prep.customTopics || [];
     if (customList.some(t => t.title === current.title || (t.id === rawBaseId && t.title === current.title))) {
-      showToast('此話題已收藏在自訂列表中。');
+      showToast(tr('此話題已收藏在自訂列表中。', 'This topic is already saved in your custom list.'));
       return;
     }
     const idTakenByOtherTitle = customList.some(t => t.id === rawBaseId && t.title !== current.title);
@@ -653,7 +696,7 @@ export function renderFormulaAndTopics() {
     activeTopicId = savedCopy.id;
     saveState();
     renderFormulaAndTopics();
-    showToast('⭐ 已收藏為自訂時事話題！');
+    showToast(tr('⭐ 已收藏為自訂時事話題！', '⭐ Saved to your custom topics!'));
   });
 
   detailEl.querySelector('#ca-user-note').addEventListener('input', e => {
@@ -689,47 +732,48 @@ export function renderBooks() {
   grid.innerHTML = '';
 
   if (state.prep.books.length === 0) {
-    grid.innerHTML = '<div class="empty-state">尚未有好書分享卡，按右上角「+ 新增好書分享卡」建立第一本！</div>';
+    grid.innerHTML = `<div class="empty-state">${escapeHtml(tr('尚未有好書分享卡，按右上角「+ 新增好書分享卡」建立第一本！', 'No book cards yet — tap "+ Add Book Card" above to add your first!'))}</div>`;
     return;
   }
 
   state.prep.books.forEach(bk => {
     const card = document.createElement('article');
     card.className = 'book-card';
-    const metaParts = [`作者：${bk.author}`];
+    const metaParts = [tr(`作者：${bk.author}`, `Author: ${bk.author}`)];
     if (bk.publisher && String(bk.publisher).trim()) {
-      metaParts.push(`出版社：${String(bk.publisher).trim()}`);
+      metaParts.push(tr(`出版社：${String(bk.publisher).trim()}`, `Publisher: ${String(bk.publisher).trim()}`));
     }
+    const titleFmt = isEnglish() ? bk.title : `《${bk.title}》`;
     card.innerHTML = `
       <div class="book-head">
         <div>
-          <h3 class="book-title">《${escapeHtml(bk.title)}》</h3>
-          <div class="book-author">${escapeHtml(metaParts.join(' · '))}</div>
+          <h3 class="book-title">${escapeHtml(tText(titleFmt))}</h3>
+          <div class="book-author">${escapeHtml(tText(metaParts.join(' · ')))}</div>
         </div>
-        <span class="badge badge-forest">${escapeHtml(bk.lang)}</span>
+        <span class="badge badge-forest">${escapeHtml(tEnum('bookLang', bk.lang))}</span>
       </div>
       <div>
-        <div class="book-section-lbl">內容概述／最深刻情節</div>
-        <p class="book-text">${escapeHtml(bk.memorablePlot)}</p>
+        <div class="book-section-lbl">${escapeHtml(tr('內容概述／最深刻情節', 'Summary / Most Memorable Moment'))}</div>
+        <p class="book-text">${escapeHtml(tText(bk.memorablePlot))}</p>
       </div>
       <div>
-        <div class="book-section-lbl">讀後感想／推薦給考官的原因</div>
-        <p class="book-text">${escapeHtml(bk.recommendReason)}</p>
+        <div class="book-section-lbl">${escapeHtml(tr('讀後感想／推薦給考官的原因', 'Reflection / Why Recommend'))}</div>
+        <p class="book-text">${escapeHtml(tText(bk.recommendReason))}</p>
       </div>
       ${bk.keyTakeaway && String(bk.keyTakeaway).trim() ? `
       <div>
-        <div class="book-section-lbl">啟發領悟</div>
-        <p class="book-text">${escapeHtml(bk.keyTakeaway)}</p>
+        <div class="book-section-lbl">${escapeHtml(tr('啟發領悟', 'Key Takeaway'))}</div>
+        <p class="book-text">${escapeHtml(tText(bk.keyTakeaway))}</p>
       </div>` : ''}
       <div class="school-card-footer">
-        <button type="button" class="btn btn-outline btn-sm btn-edit-book">✏️ 編輯</button>
-        <button type="button" class="btn btn-danger-ghost btn-sm btn-delete-book">刪除</button>
+        <button type="button" class="btn btn-outline btn-sm btn-edit-book">${escapeHtml(tr('✏️ 編輯', '✏️ Edit'))}</button>
+        <button type="button" class="btn btn-danger-ghost btn-sm btn-delete-book">${escapeHtml(tr('刪除', 'Delete'))}</button>
       </div>
     `;
 
     card.querySelector('.btn-edit-book').addEventListener('click', () => openBookModal(bk));
     card.querySelector('.btn-delete-book').addEventListener('click', () => {
-      if (!confirm(`確定要刪除好書分享卡《${bk.title}》嗎？`)) return;
+      if (!confirm(tr(`確定要刪除好書分享卡《${bk.title}》嗎？`, `Delete book card "${bk.title}"?`))) return;
       state.prep.books = state.prep.books.filter(b => b.id !== bk.id);
       saveState();
       renderBooks();
@@ -741,7 +785,9 @@ export function renderBooks() {
 
 export function openBookModal(book = null) {
   document.getElementById('book-edit-id').value = book ? book.id : '';
-  document.getElementById('book-modal-title').textContent = book ? `✏️ 編輯好書：${book.title}` : '📖 新增好書分享卡';
+  document.getElementById('book-modal-title').textContent = book
+    ? tr(`✏️ 編輯好書：${book.title}`, `✏️ Edit Book: ${book.title}`)
+    : tr('📖 新增好書分享卡', '📖 Add Book Card');
   document.getElementById('bk-title').value = book ? book.title : '';
   document.getElementById('bk-lang').value = book ? book.lang : '中文';
   document.getElementById('bk-author').value = book ? book.author : '';
@@ -769,7 +815,7 @@ function setupDailyNews() {
     const selectedId = e.target.value;
     const loaded = await ensureEditionLoaded(selectedId);
     if (!loaded) {
-      showToast('載入該存檔期數失敗，請稍後重試。');
+      showToast(tr('載入該存檔期數失敗，請稍後重試。', 'Failed to load archived edition. Please try again.'));
       renderDailyNewsSection();
       return;
     }
@@ -828,7 +874,10 @@ function setupDailyNews() {
         }
       }
       if (!force && ((arrivedNewEdition && nextLatestId === hkInfo.activeEditionId) || (slotChanged && arrivedNewEdition))) {
-        showToast(`🕒 ${hkInfo.activeSlot} 新一期升中時事（12 篇）已開啟！`);
+        showToast(tr(
+          `🕒 ${hkInfo.activeSlot} 新一期升中時事（12 篇）已開啟！`,
+          `🕒 New ${hkInfo.activeSlot} news edition (12 articles) is live!`
+        ));
       }
       return { updated: arrivedNewEdition || contentUpdated, latestId: nextLatestId };
     } finally {
@@ -841,7 +890,10 @@ function setupDailyNews() {
     if (btn) btn.disabled = true;
     try {
       await syncLatestDailyNewsIfDue({ force: true });
-      showToast('🔄 已檢查並同步最新時段（00:00 / 08:00 / 16:00）時事內容！');
+      showToast(tr(
+        '🔄 已檢查並同步最新時段（00:00 / 08:00 / 16:00）時事內容！',
+        '🔄 Checked and synced latest news editions (00:00 / 08:00 / 16:00)!'
+      ));
     } finally {
       if (btn) btn.disabled = false;
     }
@@ -877,12 +929,12 @@ export function setupPrep() {
     const topic = {
       id: `ca-custom-${Date.now()}`,
       title: document.getElementById('tp-title').value.trim(),
-      tag: document.getElementById('tp-tag').value.trim() || '自訂話題',
+      tag: document.getElementById('tp-tag').value.trim() || tr('自訂話題', 'Custom Topic'),
       summary: document.getElementById('tp-summary').value.trim(),
-      pros: document.getElementById('tp-pros').value.trim() || '可與爸媽一起補充討論',
-      cons: document.getElementById('tp-cons').value.trim() || '可思考不同持份者角度',
-      myView: document.getElementById('tp-view').value.trim() || '保持理性平衡看法',
-      actionReflection: document.getElementById('tp-action').value.trim() || '從日常生活小事做起',
+      pros: document.getElementById('tp-pros').value.trim() || tr('可與老師或同學一起補充討論', 'Discuss with teachers or classmates'),
+      cons: document.getElementById('tp-cons').value.trim() || tr('可思考不同持份者角度', 'Consider different stakeholders'),
+      myView: document.getElementById('tp-view').value.trim() || tr('保持理性平衡看法', 'Keep a balanced perspective'),
+      actionReflection: document.getElementById('tp-action').value.trim() || tr('從日常生活小事做起', 'Start with small daily actions'),
       sampleNote: ''
     };
     if (!topic.title) return;
@@ -892,7 +944,7 @@ export function setupPrep() {
     renderFormulaAndTopics();
     renderDailyNewsSection();
     closeModal('topic-modal');
-    showToast('📰 已新增時事話題！');
+    showToast(tr('📰 已新增時事話題！', '📰 Custom news topic added!'));
   });
 
   document.getElementById('reading-favorite-types')?.addEventListener('input', e => {
@@ -937,7 +989,7 @@ export function setupPrep() {
     saveState();
     renderBooks();
     closeModal('book-modal');
-    showToast(editId ? '已更新好書分享卡！' : '📖 已新增好書分享卡！');
+    showToast(editId ? tr('已更新好書分享卡！', 'Book card updated!') : tr('📖 已新增好書分享卡！', '📖 Book card added!'));
   });
 }
 

@@ -7,19 +7,37 @@
     display: none;
   }
 
-  .mobile-tabs {
-    display: flex;
-    position: sticky;
-    top: 73px;
-    z-index: 25;
+  .mobile-bottom-nav {
+    display: grid;
+  }
+
+  .mobile-app-launcher {
+    display: block;
   }
 
   .topbar {
-    padding: 14px 20px;
+    padding: 12px 18px;
+    flex-wrap: wrap;
+  }
+
+  .topbar-actions {
+    flex-wrap: wrap;
   }
 
   .content-area {
-    padding: 20px 20px 32px;
+    padding: 18px 18px 28px;
+  }
+
+  .app-footer {
+    padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .toast-container {
+    bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+    right: 14px;
+    left: 14px;
+    max-width: none;
+    align-items: center;
   }
 
   .etiquette-grid {
@@ -58,13 +76,22 @@
   }
 
   .hero-main {
-    flex-direction: column-reverse;
+    flex-direction: column;
     align-items: flex-start;
+  }
+
+  .hero-mascot {
+    align-self: center;
+  }
+
+  .hero-mascot img {
+    max-height: 128px;
   }
 
   .countdown-dial {
     width: 136px;
     height: 136px;
+    align-self: center;
   }
 
   .countdown-number {
@@ -74,22 +101,96 @@
 
 @media (max-width: 640px) {
   .topbar {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 12px 16px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 54px;
+    padding: 8px 14px;
+    gap: 10px;
   }
 
-  .mobile-tabs {
-    top: 0;
-    position: relative;
+  .mobile-topbar-brand {
+    display: flex;
+  }
+
+  .topbar-title-group {
+    display: none;
+  }
+
+  .topbar-actions {
+    width: auto;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  .topbar .lang-switcher,
+  .topbar #topbar-countdown-pill,
+  .topbar #btn-quick-lock {
+    display: none;
+  }
+
+  .topbar .topbar-passport-btn {
+    min-height: 36px;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+
+  .topbar #btn-open-settings {
+    min-height: 36px;
+    min-width: 38px;
+    padding: 6px 10px;
+  }
+
+  .topbar #btn-open-settings .settings-btn-label {
+    display: none;
+  }
+
+  .lang-btn {
+    min-height: 30px;
+    padding: 0 9px;
+    font-size: 0.8rem;
   }
 
   .content-area {
-    padding: 16px 14px 28px;
+    padding: 14px 12px 24px;
   }
 
   .card {
-    padding: 18px 16px;
+    padding: 16px 14px;
+  }
+
+  .mobile-app-launcher {
+    padding: 12px 10px 14px;
+  }
+
+  .mobile-tile-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+    font-size: 1.32rem;
+  }
+
+  .mobile-tile-label {
+    font-size: 0.74rem;
+  }
+
+  .hero-mascot img {
+    max-height: 112px;
+  }
+
+  .relax-mascot-img {
+    height: 58px;
+  }
+
+  .card-title-with-mascot {
+    gap: 10px;
+    flex-basis: 100%;
+  }
+
+  .section-mascot-img {
+    height: 50px;
+    max-width: 66px;
   }
 
   .etiquette-grid,
@@ -109,7 +210,7 @@
   }
 
   .app-footer {
-    padding: 16px;
+    padding: 16px 14px calc(86px + env(safe-area-inset-bottom, 0px));
   }
 }
 

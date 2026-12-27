@@ -1,0 +1,30 @@
+{
+  "name": "升中面試親子協作平台 | go2secondary",
+  "short_name": "go2secondary",
+  "description": "香港小六升中面試親子協作平台：耿鬼暮光風格、中英題庫 127+、朗讀看圖、模擬計時、目標中學對比、個人備忘小抄、每日打卡護照與升中許願池。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#110B1F",
+  "theme_color": "#110B1F",
+  "lang": "zh-Hant-HK",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

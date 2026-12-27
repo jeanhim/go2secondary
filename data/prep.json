@@ -86,6 +86,50 @@
       "myView": "我認為電子教科書可以輔助教學，但短期內不宜完全取代傳統紙本書籍，「紙電並行」最理想。",
       "actionReflection": "建議主科保留精簡紙本課本或分冊，配合電子補充資源；我閱讀課外書時亦會限制屏幕時間，保護眼睛。",
       "sampleNote": "這題亦是 PDF 內的經典中學小組討論題，建議用「一方面……另一方面……／總括而言……」練習。"
+    },
+    {
+      "id": "ca-kaitak",
+      "title": "啟德體育園與香港大型體育及文化盛事",
+      "tag": "香港與盛事",
+      "summary": "啟德體育園啟用並承辦國際七人欖球賽、大型演唱會及全運會相關賽事，帶動香港「盛事經濟」與全民運動風氣。",
+      "pros": "提升香港國際形象、帶動旅遊餐飲及經濟活力，亦讓市民與學生有更多機會近距離欣賞高水平體育與藝文盛事。",
+      "cons": "大型活動散場時對港鐵及周邊交通構成壓力，票價與場地營運成本亦需妥善規劃，避免忽略本地社區日常體育設施。",
+      "myView": "我十分支持香港善用世界級場館舉辦多元盛事，只要做好人流疏導並預留學生及社區優惠門票，就能做到「盛事與民生雙贏」。",
+      "actionReflection": "建議主辦方與港鐵加強散場接駁與分流資訊，並舉辦中小學體育體驗日；我平日亦會多參與校隊或社區運動，培養健康體魄。",
+      "sampleNote": "英文面試常用詞：Kai Tak Sports Park、mega events（大型盛事）、crowd management（人流管理）、sportsmanship（體育精神）。"
+    },
+    {
+      "id": "ca-ageing",
+      "title": "香港人口老化、樂齡科技與跨代關懷",
+      "tag": "社會與關愛",
+      "summary": "香港是全球最長壽的地區之一，長者人口比例持續上升，社會正積極推動「樂齡科技」（Gerontech）與長者友善社區。",
+      "pros": "樂齡科技（如智能防跌感應、放大字體醫療 App 及陪診機械人）能提升長者居家安全與自理能力，減輕照顧者壓力。",
+      "cons": "部分長者不熟悉智能手機操作或擔心網絡騙案，亦有不少獨居長者最缺乏的其實是人與人之間的真實陪伴。",
+      "myView": "科技可以解決生活上的「不便」，但無法取代家人的「愛與陪伴」，必須做到科技支援與跨代關懷並重。",
+      "actionReflection": "建議學校舉辦「老友記數碼小老師」義工計劃；我在家也會耐心地教公公婆婆使用通訊軟件，並提醒他們提防詐騙短訊。",
+      "sampleNote": "這題極易延伸到天主教／基督教中學最重視的「關愛長輩與服務學習」，舉教長輩用手機的真實例子特別加分！"
+    },
+    {
+      "id": "ca-mental",
+      "title": "青少年精神健康與面對升學壓力的調適",
+      "tag": "身心健康",
+      "summary": "近年社會高度關注中小學生面對功課、測考及升中過渡期的情緒壓力，教育局與學校亦積極推廣「4Rs 精神健康約章」。",
+      "pros": "愈來愈多學校增加正向教育課、減壓空間及駐校社工支援，鼓勵同學勇於表達感受，不再把壓力獨自藏在心裡。",
+      "cons": "部分同學仍害怕向家長或老師傾訴會被責怪，加上比較心態與睡眠不足，容易令小壓力累積成焦慮。",
+      "myView": "學業進步固然重要，但身心健康才是走得長遠的根本；懂得適時休息和尋求協助，其實是成熟和勇敢的表現。",
+      "actionReflection": "建議學校多舉辦午間放鬆活動及朋輩關顧計劃；我自己會透過充足睡眠、跑步或聽音樂減壓，遇到煩惱會主動跟爸媽和老師傾訴。",
+      "sampleNote": "可順帶點出「4Rs（Rest 休息、Relaxation 放鬆、Relationship 人際關係、Resilience 抗逆力）」，考官會覺得你十分留意香港教育時事！"
+    },
+    {
+      "id": "ca-heritage",
+      "title": "香港歷史建築保育與可持續深度旅遊",
+      "tag": "文化與社區",
+      "summary": "香港近年透過「活化歷史建築夥伴計劃」（如大館、PMQ 元創方、美荷樓等），結合城市發展與文物保育，推動深度文化旅遊。",
+      "pros": "保留珍貴的集體回憶與歷史文化價值，同時注入展覽、手作市集與教育活動，吸引市民與旅客認識香港故事。",
+      "cons": "古蹟維修保養費用高昂，若過度商業化可能失去原有歷史韻味，亦需平衡原區居民的日常生活空間。",
+      "myView": "我支持「寓保育於活化」，讓歷史建築不只被鎖在博物館裡，而是變成市民能走進去學習和欣賞的活教室。",
+      "actionReflection": "建議加入更多中英雙語導賞及小學生實地考察活動；假日我也會與家人到香港歷史建築參觀拍照，了解本地文化底蘊。",
+      "sampleNote": "港島多間傳統名校本身就是法定古蹟校舍（如英皇、聖若瑟、聖士提反女中），這題還能巧妙呼應「欣賞目標中學的百年歷史」！"
     }
   ],
   "books": [
@@ -108,6 +152,46 @@
       "memorablePlot": "Auggie, a boy born with a facial difference, enters mainstream school for the first time in fifth grade. Despite facing unkind stares, he stays brave and gradually wins true friendship through kindness and humour.",
       "recommendReason": "I would recommend Wonder because its famous quote 'When given the choice between being right or being kind, choose kind' teaches us empathy and inclusion—especially important as we enter a new secondary school community.",
       "keyTakeaway": "True courage comes from staying kind and welcoming classmates who may feel different or shy."
+    },
+    {
+      "id": "book-3",
+      "title": "城南舊事",
+      "author": "林海音",
+      "publisher": "（可填寫自己所讀版本之出版社）",
+      "lang": "中文",
+      "memorablePlot": "小時候的英子在北京城南遇見許多不同經歷的大人和孩子，她以純真友善的眼睛看待別人的傷心與離別，最後在畢業時聽著驪歌慢慢學會長大。",
+      "recommendReason": "作者的文字細膩溫暖，讓我明白不要急著用外表去判斷一個人，要多用同理心去聆聽他人的故事，也學會珍惜與家人和朋友相處的時光。",
+      "keyTakeaway": "懷著善良與同理心觀察世界，每次道別也是邁向成熟成長的禮物。"
+    },
+    {
+      "id": "book-4",
+      "title": "十萬個為甚麼（新世紀少年版）",
+      "author": "少年兒童出版社編輯部",
+      "publisher": "少年兒童出版社",
+      "lang": "中文",
+      "memorablePlot": "書裡用淺白有趣的問題解答日常科學奧秘，例如「為甚麼天空是藍色的？」「飛機那麼重為甚麼能飛起來？」，每次翻閱都有新發現。",
+      "recommendReason": "這本書讓我愛上發問和觀察生活，很多科學題目和香港小學科學科及 STEM 專題息息相關，面試被問到興趣時也很有話題！",
+      "keyTakeaway": "保持好奇心、敢於問「為甚麼」，就是探索科學與世界的第一步。"
+    },
+    {
+      "id": "book-5",
+      "title": "Charlotte's Web",
+      "author": "E.B. White",
+      "publisher": "HarperCollins",
+      "lang": "English",
+      "memorablePlot": "When Wilbur the pig discovers he may be turned into food, his clever friend Charlotte, a tiny spider, weaves words like \"Some Pig\" and \"Humble\" into her web to save his life.",
+      "recommendReason": "I would recommend this classic because it shows that even someone very small can make a huge difference through loyalty, intelligence, and selfless friendship.",
+      "keyTakeaway": "True friendship means standing by your friends and using your strengths to help others."
+    },
+    {
+      "id": "book-6",
+      "title": "The Boy Who Harnessed the Wind (Young Readers Edition)",
+      "author": "William Kamkwamba & Bryan Mealer",
+      "publisher": "Dial Books",
+      "lang": "English",
+      "memorablePlot": "Facing a severe drought in his village in Malawi, young William could not afford school fees. He kept reading library science books and built a working windmill from scrap bicycle parts to bring water and light home.",
+      "recommendReason": "This true story is deeply inspiring because it proves that curiosity, perseverance, and STEM problem-solving can change lives even with very limited resources.",
+      "keyTakeaway": "Never underestimate curiosity and grit—keep learning and turning ideas into helpful action."
     }
   ]
 }

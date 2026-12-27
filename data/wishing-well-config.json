@@ -1,0 +1,15 @@
+{
+  "parentEmail": "jacqhim@gmail.com",
+  "adminEmail": "jacqhim@gmail.com",
+  "googleForm": {
+    "formFallbackUrl": "",
+    "formResponseUrl": "",
+    "formPrefillUrl": "",
+    "fields": {
+      "infoTopic": "",
+      "content": "",
+      "author": "",
+      "createdAt": ""
+    }
+  }
+}
