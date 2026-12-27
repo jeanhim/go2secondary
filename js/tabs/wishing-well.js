@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Tab 8 — Wishing Pool (升中許願池: Prayers to God & Admin Wish to Mom & Dads)
+   Tab 8 — Wishing Pool (升中許願池: Prayers to God & Wishes to Mom & Dad)
    ========================================================================== */
 
 import { getState, saveState } from '../core/store.js';
@@ -10,7 +10,7 @@ import { tr, tText, tEnum, isEnglish } from '../core/i18n.js';
 
 const DEFAULT_CONFIG = {
   adminEmail: 'jacqhim@gmail.com',
-  formFallbackUrl: '',
+  formFallbackUrl: 'https://forms.gle/YzNc2C95NA7Lq6LV7',
   formResponseUrl: '',
   formPrefillUrl: '',
   fields: {
@@ -1214,7 +1214,10 @@ function renderGoogleFormStation() {
     if (savedUrl) {
       statusEl.textContent = tr('✅ 已綁定專屬 Google Form 表單連結，願望卡片上的「提交許願單」會優先開啟此表單。', '✅ Custom Google Form link saved. Wish cards will open this form first.');
     } else if (configUrl) {
-      statusEl.textContent = tr('✅ 已載入設定檔中的 Google Form 表單連結。', '✅ Loaded Google Form URL from config.');
+      statusEl.textContent = tr(
+        `✅ 已載入預設 Google Form 許願表單：${configUrl}（如需改用其他表單，可於上方輸入新連結儲存覆蓋）。`,
+        `✅ Active default Google Form: ${configUrl} (paste another URL above to override locally).`
+      );
     } else {
       statusEl.textContent = tr('未設定 Google Form 連結。你可以貼上任何 https://forms.gle/... 或 docs.google.com/forms/... 連結並儲存於本機（亦可透過匯出備份保留）。', 'No Google Form URL saved yet. Paste any https://forms.gle/... or docs.google.com/forms/... link to save locally.');
     }
