@@ -1702,7 +1702,7 @@
               <div class="form-grid-2">
                 <label class="field">
                   <span class="field-label">Google Form 表單連結（可選填）</span>
-                  <input type="url" id="wish-google-form-url" class="input" placeholder="例如：https://forms.gle/... 或 https://docs.google.com/forms/..." maxlength="500">
+                  <input type="url" id="wish-google-form-url" class="input" placeholder="預設：https://forms.gle/YzNc2C95NA7Lq6LV7（可自訂覆蓋）" maxlength="500">
                 </label>
                 <label class="field">
                   <span class="field-label">表單說明／備註（可選填）</span>
@@ -1710,11 +1710,11 @@
                 </label>
               </div>
               <p class="wish-gf-status" id="wish-google-form-status" aria-live="polite">
-                未設定 Google Form 連結。你可以貼上任何 Google Form 連結並儲存於本機（亦可透過匯出備份保留）。
+                ✅ 已載入預設 Google Form 許願表單：https://forms.gle/YzNc2C95NA7Lq6LV7（如需改用其他表單，可於上方輸入新連結儲存覆蓋）。
               </p>
               <div class="wish-gf-actions">
                 <button type="submit" class="btn btn-primary btn-sm" id="btn-save-google-form">💾 儲存 Google Form 連結</button>
-                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm is-disabled" id="btn-open-google-form" aria-disabled="true">🔗 開啟 Google Form</a>
+                <a href="https://forms.gle/YzNc2C95NA7Lq6LV7" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm" id="btn-open-google-form" aria-disabled="false">🔗 開啟 Google Form</a>
                 <a href="mailto:jacqhim@gmail.com" class="btn btn-soft btn-sm" id="wish-parent-email-link">✉️ 電郵至 jacqhim@gmail.com</a>
                 <button type="button" class="btn btn-outline btn-sm" id="btn-clear-google-form" disabled>清除連結</button>
               </div>
