@@ -4,6 +4,7 @@
 
 import { getState, saveState, updateGreetingHeader } from './store.js';
 import { openModal, closeModal, showToast, renderAllViews } from './ui.js';
+import { tr } from './i18n.js';
 
 let pinInputBuffer = '';
 
@@ -38,11 +39,11 @@ function handlePinDigit(digit) {
       closeModal('pin-overlay');
       pinInputBuffer = '';
       updatePinDots();
-      showToast('🔓 已成功解鎖，繼續加油！');
+      showToast(tr('🔓 已成功解鎖，繼續加油！', '🔓 Unlocked! Keep up the great work!'));
     } else {
       const card = document.querySelector('#pin-overlay .pin-card');
       const errEl = document.getElementById('pin-error-msg');
-      if (errEl) errEl.textContent = '密碼不正確，請再試一次';
+      if (errEl) errEl.textContent = tr('密碼不正確，請再試一次', 'Incorrect PIN. Please try again.');
       if (card) {
         card.classList.remove('shake');
         void card.offsetWidth;
@@ -96,7 +97,9 @@ export function setupPinAndSettings() {
     if (schoolInput) schoolInput.value = state.settings.primarySchool || '';
     document.getElementById('setting-pin-enabled').checked = state.settings.pinEnabled;
     document.getElementById('setting-new-pin').value = '';
-    document.getElementById('setting-current-pin-hint').textContent = state.settings.pin === '2026' ? '2026（預設）' : '已自訂 4 位密碼';
+    document.getElementById('setting-current-pin-hint').textContent = state.settings.pin === '2026'
+      ? tr('2026（預設）', '2026 (default)')
+      : tr('已自訂 4 位密碼', 'Custom 4-digit PIN set');
     openModal('settings-modal');
   });
 
@@ -114,7 +117,7 @@ export function setupPinAndSettings() {
     const newPin = document.getElementById('setting-new-pin').value.trim();
 
     if (newPin && !/^\d{4}$/.test(newPin)) {
-      showToast('請輸入剛好 4 位數字作為新密碼。');
+      showToast(tr('請輸入剛好 4 位數字作為新密碼。', 'Please enter exactly 4 digits for the new PIN.'));
       return;
     }
 
@@ -128,6 +131,6 @@ export function setupPinAndSettings() {
     updateGreetingHeader();
     renderAllViews();
     closeModal('settings-modal');
-    showToast('⚙️ 設定已儲存！');
+    showToast(tr('⚙️ 設定已儲存！', '⚙️ Settings saved!'));
   });
 }

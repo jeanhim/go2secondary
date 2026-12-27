@@ -1,6 +1,6 @@
 # go2secondary 專門 Agent 分工與模組架構治理規範
 
-本文件定義《升中面試親子協作平台（`go2secondary`）》7 大功能區域的獨立模組結構、檔案所有權、跨區通訊介面、狀態資料合約，以及專門 Agent 協作與驗收流程。
+本文件定義《升中面試親子協作平台（`go2secondary`）》8 大功能區域的獨立模組結構、檔案所有權、跨區通訊介面、狀態資料合約，以及專門 Agent 協作與驗收流程。
 
 ---
 
@@ -11,7 +11,7 @@
   - `index.html`：全站 7 個分頁 `<section id="tab-*">`、導覽列與共 5 個對話框／鎖定畫面 HTML 殼層。
   - `js/app.js`：精簡啟動編排器（載入核心資料、註冊並初始化 7 個 Tab 模組、統整畫面渲染與 PIN 鎖定）。
   - `js/core/*`：全站共用核心層（工具、事件匯流排、備援常數、儲存狀態、路由與彈窗、PIN／設定、備份匯出入）。
-  - `js/tabs/*`：7 大功能區域各自獨立的業務邏輯與畫面渲染模組。
+  - `js/tabs/*`：8 大功能區域各自獨立的業務邏輯與畫面渲染模組。
   - `css/style.css`：按原始層疊順序（Cascade Order）載入 `css/core/*` 與 `css/tabs/*` 的樣式入口清單。
   - `data/*`：各區域唯讀預設資料集及自動化時事存檔（`daily-news.json` 與 `news-archive/YYYY-MM.json`）。
   - `agents/*`：各專門 Agent 的作業手冊（Playbook）與可直接貼用的任務指派範本。
@@ -33,6 +33,7 @@
 | `area-05-prep-news` | Tab 5：預備區（每日三更時事・AI・好書） | `js/tabs/prep.js`、`js/tabs/prep-news-service.js`、`js/tabs/prep-news-fallback.js`、`css/tabs/prep.css`、`data/prep.json`、`data/daily-news.json`、`data/news-archive/*`、`scripts/update-daily-news.mjs`、`.github/workflows/daily-news.yml`、`agents/05-prep-news.md` | `js/core/*`、`index.html` (`#tab-prep`, `#book-modal`, `#topic-modal`) |
 | `area-06-practice` | Tab 6：實戰練習中心 | `js/tabs/practice.js`、`css/tabs/practice.css`、`agents/06-practice.md` | `js/core/*`、`data/questions.json`、`index.html` (`#tab-practice`) |
 | `area-07-relax` | Tab 7：親子鼓勵與放鬆區 | `js/tabs/relax.js`、`css/tabs/relax.css`、`data/encouragements.json`、`agents/07-relax.md` | `js/core/*`、`index.html` (`#tab-relax`) |
+| `area-08-wishing-well` | Tab 8：升中許願池（向爸爸媽媽許願＋獨立 Google Form 區） | `js/tabs/wishing-well.js`、`css/tabs/wishing-well.css`、`data/wishing-well-config.json`、`agents/09-wishing-well.md` | `js/core/*`、`index.html` (`#tab-wishing-well`) |
 | `qa-verifier` | 整合回歸與視覺 QA | `agents/08-qa.md` 及執行環境暫存區（Artifact `scratch/`）之驗證腳本；**禁止修改產品程式碼** | 全部檔案 |
 
 ---

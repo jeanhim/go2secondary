@@ -1,14 +1,30 @@
 /* ==========================================================================
-   Tab 7: Encouragement Gacha, 4-7-8 Breathing & Achievement Wall
+   Tab 7: Encouragement Gacha, Comic Cards, Collection Vault,
+          4-7-8 Breathing & Achievement Wall
    ========================================================================== */
+
+.relax-card-header {
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.relax-mascot-img {
+  height: 78px;
+  width: auto;
+  max-width: 96px;
+  flex-shrink: 0;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 10px rgba(109, 74, 255, 0.16));
+}
 
 .gacha-stage {
   position: relative;
-  min-height: 196px;
-  background: linear-gradient(135deg, #251948 0%, #371B4B 100%);
-  border: 1px solid rgba(255, 77, 115, 0.36);
+  min-height: 220px;
+  background: linear-gradient(150deg, rgba(46, 33, 88, 0.72), rgba(22, 15, 44, 0.94));
+  border: 1px solid rgba(124, 92, 255, 0.28);
   border-radius: var(--radius-md);
-  padding: 20px;
+  padding: 18px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -49,7 +65,7 @@
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 18px;
+  padding: 16px;
   box-shadow: var(--shadow-sm);
 }
 
@@ -58,8 +74,28 @@
 }
 
 @keyframes popReveal {
-  0% { transform: scale(0.92); opacity: 0.5; }
+  0% { transform: scale(0.94); opacity: 0.55; }
   100% { transform: scale(1); opacity: 1; }
+}
+
+.gacha-comic-frame {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  max-height: 220px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface-warm);
+  border: 1px solid rgba(217, 119, 6, 0.22);
+  margin-bottom: 12px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+
+.gacha-comic-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
 .gacha-card-meta {
@@ -78,7 +114,7 @@
 
 .gacha-message {
   margin: 0;
-  font-size: 1.04rem;
+  font-size: 1.02rem;
   font-weight: 500;
   color: var(--forest);
   line-height: 1.65;
@@ -86,8 +122,27 @@
 
 .gacha-actions {
   display: flex;
+  align-items: center;
   gap: 10px;
   flex-wrap: wrap;
+}
+
+#btn-favorite-gacha.is-favorited,
+.btn-fav-active {
+  background: #3A2C4A;
+  color: #FFD87A;
+  border: 1px solid #FFD166;
+}
+
+#btn-favorite-gacha.is-favorited:hover,
+.btn-fav-active:hover {
+  background: #594158;
+  color: #FFE08A;
+}
+
+#btn-favorite-gacha:disabled {
+  opacity: 0.58;
+  cursor: not-allowed;
 }
 
 .custom-quotes-details {
@@ -122,7 +177,115 @@
   color: var(--forest);
 }
 
-/* Breathing Stage (Shadow Ball Orb) */
+/* Saved Encouragement Card Collection Vault */
+.collection-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.saved-quotes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.saved-quote-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.saved-quote-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.saved-quote-media {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  background: var(--surface-warm);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.saved-quote-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.saved-quote-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 10px;
+  padding: 14px 16px 16px;
+}
+
+.saved-quote-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.saved-quote-author {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.saved-quote-message {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--forest);
+  line-height: 1.6;
+}
+
+.saved-quote-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.saved-quote-empty {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  padding: 28px 18px;
+  background: linear-gradient(135deg, #241B46 0%, #2E2340 100%);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.saved-quote-empty p {
+  margin: 0;
+  max-width: 520px;
+}
+
+/* Breathing Stage (Sky Blue Orb) */
 .breath-stage {
   position: relative;
   height: 220px;
@@ -136,8 +299,8 @@
   width: 176px;
   height: 176px;
   border-radius: 50%;
-  background: rgba(124, 92, 255, 0.14);
-  border: 2px dashed rgba(183, 156, 255, 0.42);
+  background: rgba(124, 92, 255, 0.10);
+  border: 2px dashed rgba(124, 92, 255, 0.36);
 }
 
 .breath-circle {
@@ -146,14 +309,14 @@
   width: 132px;
   height: 132px;
   border-radius: 50%;
-  background: radial-gradient(circle at 32% 28%, #C4AAFF 0%, #6D4AFF 50%, #2D1866 100%);
+  background: radial-gradient(circle at 32% 28%, #9E82FF 0%, #7B5AFF 52%, #241B46 100%);
   color: #FFFFFF;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  box-shadow: 0 12px 34px rgba(109, 74, 255, 0.48), inset 0 0 16px rgba(255, 255, 255, 0.18);
+  box-shadow: 0 12px 28px rgba(109, 74, 255, 0.30), inset 0 0 16px rgba(255, 255, 255, 0.22);
   transform: scale(1);
   transition-property: transform, background, box-shadow;
   transition-timing-function: ease-in-out;
@@ -163,20 +326,21 @@
 .breath-circle.phase-inhale {
   transform: scale(1.36);
   transition-duration: 4s;
-  box-shadow: 0 16px 46px rgba(124, 92, 255, 0.62), 0 0 24px rgba(255, 77, 115, 0.25);
+  box-shadow: 0 16px 38px rgba(124, 92, 255, 0.42), 0 0 22px rgba(99, 155, 255, 0.28);
 }
 
 .breath-circle.phase-hold {
   transform: scale(1.36);
   transition-duration: 0.4s;
-  background: radial-gradient(circle at 32% 28%, #FFA3BE 0%, #9E3DFF 52%, #3D1966 100%);
-  box-shadow: 0 16px 46px rgba(232, 44, 88, 0.45);
+  background: radial-gradient(circle at 32% 28%, #F472B6 0%, #E11D48 56%, #FF8DA6 100%);
+  box-shadow: 0 16px 38px rgba(217, 38, 56, 0.34);
 }
 
 .breath-circle.phase-exhale {
   transform: scale(0.84);
   transition-duration: 8s;
-  background: radial-gradient(circle at 32% 28%, #85F2D6 0%, #5843B8 55%, #23154D 100%);
+  background: radial-gradient(circle at 32% 28%, #34D399 0%, #1A3342 55%, #1A3342 100%);
+  box-shadow: 0 10px 26px rgba(60, 227, 181, 0.32);
 }
 
 .breath-phase {
@@ -285,3 +449,37 @@
   font-size: 0.94rem;
 }
 
+@media (max-width: 1023px) {
+  .saved-quotes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .saved-quotes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gacha-comic-frame {
+    max-height: 200px;
+  }
+
+  .gacha-actions .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+}
+
+/* === Gengar Gacha Frame Polish === */
+.gacha-comic-frame {
+  background: #160F2A;
+  border: 1px solid rgba(186, 162, 255, 0.26);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.gacha-comic-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}

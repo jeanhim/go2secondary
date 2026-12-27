@@ -1,0 +1,163 @@
+/* ==========================================================================
+   Core Print Stylesheet — Personal Interview Cheat Sheet (A4 Print / PDF)
+   ========================================================================== */
+
+.print-cheat-sheet {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #182230 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 10pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .app-shell,
+  .mobile-bottom-nav,
+  .mobile-sheet-overlay,
+  .modal-overlay,
+  .toast-container,
+  #pin-lock-overlay {
+    display: none !important;
+  }
+
+  #print-cheat-sheet {
+    display: block !important;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .cs-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    background: #FFFFFF !important;
+  }
+
+  .cs-header {
+    border-bottom: 2px solid #1E3A5F;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+  }
+
+  .cs-title {
+    font-size: 15pt;
+    margin: 0 0 3px;
+    color: #1E3A5F;
+  }
+
+  .cs-meta {
+    font-size: 8.5pt;
+    color: #475569;
+    margin: 0;
+  }
+
+  .cs-brand {
+    font-size: 8pt;
+    font-weight: 700;
+    color: #1E3A5F;
+    border: 1px solid #CBD5E1;
+    border-radius: 999px;
+    padding: 2px 8px;
+  }
+
+  .cs-section {
+    margin-bottom: 10px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cs-sec-title {
+    font-size: 10.5pt;
+    margin: 0 0 6px;
+    padding: 3px 8px;
+    border-left: 3px solid #16A37F;
+    background: #F1F5F9;
+    color: #1E3A5F;
+  }
+
+  .cs-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .cs-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .cs-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .cs-draft-box,
+  .cs-mini-card {
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    padding: 7px 9px;
+    background: #FFFFFF;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cs-draft-box strong,
+  .cs-mini-card strong {
+    display: block;
+    font-size: 9pt;
+    color: #1E3A5F;
+    margin-bottom: 3px;
+  }
+
+  .cs-draft-box p,
+  .cs-mini-card p {
+    margin: 0;
+    font-size: 8.4pt;
+    line-height: 1.48;
+    color: #1F2937;
+    white-space: pre-wrap;
+  }
+
+  .cs-sub {
+    margin-top: 3px !important;
+    font-size: 7.9pt !important;
+    color: #475569 !important;
+  }
+
+  .cs-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 8.3pt;
+    line-height: 1.4;
+  }
+
+  .cs-empty {
+    margin: 0;
+    font-size: 8.3pt;
+    color: #64748B;
+  }
+
+  .cs-page-break-safe {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

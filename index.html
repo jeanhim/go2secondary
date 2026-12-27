@@ -2,13 +2,30 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>升中面試親子協作平台 | go2secondary</title>
-  <meta name="description" content="專為香港小六學生與家長設計的升中面試親子協作平台，集結中英文題庫、目標中學對比、自我介紹計時計算、模擬面試計時錄音與親子打氣放鬆區。">
+  <meta name="description" content="專為香港小六學生與家長設計的升中面試親子協作平台，集結中英文題庫、目標中學對比、自我介紹計時計算、模擬面試計時錄音與親子鼓勵放鬆區。">
+  <meta name="theme-color" content="#110B1F">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="go2secondary">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_HK">
+  <meta property="og:title" content="升中面試親子協作平台 | go2secondary">
+  <meta property="og:description" content="陪伴小六每一步，耿鬼暮光風格：集結中英題庫 127+、朗讀看圖、8 分鐘模擬計時、5 間目標中學對比、一鍵列印小抄、每日打卡護照與升中許願池。">
+  <meta property="og:image" content="/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="升中面試親子協作平台 | go2secondary">
+  <meta name="twitter:description" content="香港小六升中面試親子協作平台，支援手機主畫面安裝與場外離線查閱。">
+  <meta name="twitter:image" content="/assets/og-cover.png">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%2321163D'/%3E%3Cpath d='M12 22 L9 9 L19 15 L22 10 L24 14 L26 10 L29 15 L39 9 L36 22 C39 25.5 40.5 29.5 39.5 34 C38 40 31.5 42.5 24 42.5 C16.5 42.5 10 40 8.5 34 C7.5 29.5 9 25.5 12 22 Z' fill='%236344A8'/%3E%3Cpath d='M13.5 21.5 L21.5 25 C20 27.8 15.8 27.6 13.5 24.5 Z' fill='%23FF2E5B'/%3E%3Cpath d='M34.5 21.5 L26.5 25 C28 27.8 32.2 27.6 34.5 24.5 Z' fill='%23FF2E5B'/%3E%3Cpath d='M13.5 30 Q24 34 34.5 30 C34 36 29.5 38.5 24 38.5 C18.5 38.5 14 36 13.5 30 Z' fill='%23FFFDF9'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script type="module" src="js/app.js"></script>
 </head>
@@ -67,17 +84,34 @@
           <span class="nav-icon" aria-hidden="true">🌟</span>
           <span class="nav-label">親子鼓勵與放鬆區</span>
         </button>
+        <button type="button" class="nav-btn" role="tab" aria-selected="false" data-tab="wishing-well">
+          <span class="nav-icon" aria-hidden="true">⛲</span>
+          <span class="nav-label">許願池</span>
+        </button>
       </nav>
 
       <div class="sidebar-summary-card">
-        <div class="summary-title">今日學習足跡</div>
+        <div class="sidebar-passport-top">
+          <img class="sidebar-mascot-img" id="sidebar-mascot-img" src="./assets/mascots/gengar-cheer-pair.webp" alt="耿鬼好拍檔">
+          <div class="sidebar-passport-info">
+            <div class="sidebar-passport-name" id="sidebar-passport-name">小六冒險家</div>
+            <div class="sidebar-passport-rank" id="sidebar-passport-rank">🌱 Lv.1 探索小芽</div>
+          </div>
+        </div>
+        <div class="sidebar-xp-wrap">
+          <div class="sidebar-xp-track">
+            <div class="sidebar-xp-fill" id="sidebar-xp-fill" style="width: 0%;"></div>
+          </div>
+          <span class="sidebar-xp-label" id="sidebar-xp-label">0 / 60 XP</span>
+        </div>
+        <div class="summary-title sr-only">今日學習足跡</div>
         <div class="summary-stats">
           <div class="summary-stat">
             <span class="stat-num" id="sidebar-practiced-count">0</span>
             <span class="stat-lbl">已練題目</span>
           </div>
           <div class="summary-stat">
-            <span class="stat-num" id="sidebar-schools-count">5</span>
+            <span class="stat-num" id="sidebar-schools-count">6</span>
             <span class="stat-lbl">目標中學</span>
           </div>
           <div class="summary-stat">
@@ -85,17 +119,44 @@
             <span class="stat-lbl">進步成就</span>
           </div>
         </div>
+        <button type="button" class="btn btn-soft btn-sm sidebar-passport-btn" id="btn-open-passport-sidebar">🏅 查看我的升中護照</button>
       </div>
     </aside>
 
     <!-- Main Content Column -->
     <div class="main-wrapper">
       <header class="topbar">
+        <div class="mobile-topbar-brand">
+          <span class="mobile-topbar-logo" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="30" height="30" fill="none">
+              <rect width="48" height="48" rx="12" fill="#21163D"/>
+              <rect x="1" y="1" width="46" height="46" rx="11" stroke="#8C6EFF" stroke-opacity="0.5" stroke-width="1.5"/>
+              <path d="M12 22 L9 9 L19 15 L22 10 L24 14 L26 10 L29 15 L39 9 L36 22 C39 25.5 40.5 29.5 39.5 34 C38 40 31.5 42.5 24 42.5 C16.5 42.5 10 40 8.5 34 C7.5 29.5 9 25.5 12 22 Z" fill="#6545B0" stroke="#987BE3" stroke-width="1"/>
+              <path d="M13.5 21.5 L21.5 25 C20 27.8 15.8 27.6 13.5 24.5 Z" fill="#FF2E5B"/>
+              <ellipse cx="18" cy="24.5" rx="1.2" ry="1.8" fill="#180D2B"/>
+              <circle cx="17.2" cy="23.8" r="0.6" fill="#FFFFFF"/>
+              <path d="M34.5 21.5 L26.5 25 C28 27.8 32.2 27.6 34.5 24.5 Z" fill="#FF2E5B"/>
+              <ellipse cx="30" cy="24.5" rx="1.2" ry="1.8" fill="#180D2B"/>
+              <circle cx="30.8" cy="23.8" r="0.6" fill="#FFFFFF"/>
+              <path d="M13.5 30 Q24 34 34.5 30 C34 36 29.5 38.5 24 38.5 C18.5 38.5 14 36 13.5 30 Z" fill="#FFFDF9"/>
+              <path d="M17.8 31.3 V36.5 M21.8 31.8 V38.2 M26.2 31.8 V38.2 M30.2 31.3 V36.5" stroke="#3B2866" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="mobile-topbar-title" id="mobile-topbar-title">總覽與日程</span>
+        </div>
         <div class="topbar-title-group">
           <h1 class="app-title">升中面試親子協作平台</h1>
           <p class="app-subtitle" id="greeting-subtitle">陪伴小六每一步成長，用微笑與自信迎接中學新旅程</p>
         </div>
         <div class="topbar-actions">
+          <div class="lang-switcher" id="lang-switcher" role="group" aria-label="語言切換">
+            <button type="button" class="lang-btn active" data-locale="zh-Hant" aria-pressed="true">繁</button>
+            <button type="button" class="lang-btn" data-locale="zh-Hans" aria-pressed="false">簡</button>
+            <button type="button" class="lang-btn" data-locale="en" aria-pressed="false">ENG</button>
+          </div>
+          <button type="button" class="topbar-passport-btn" id="btn-open-passport-topbar" title="打開升中護照" aria-label="打開升中護照">
+            <span id="topbar-passport-label">🌱 Lv.1</span>
+          </button>
           <button type="button" class="countdown-pill" id="topbar-countdown-pill" title="點擊查看日程與倒數">
             <span>📅</span>
             <span id="topbar-countdown-text">距離面試 30 天</span>
@@ -106,21 +167,10 @@
           </button>
           <button type="button" class="btn btn-soft btn-sm" id="btn-open-settings" aria-label="開啟設定">
             <span aria-hidden="true">⚙️</span>
-            <span>設定</span>
+            <span class="settings-btn-label">設定</span>
           </button>
         </div>
       </header>
-
-      <!-- Mobile / iPad Horizontal Tab Bar -->
-      <nav class="mobile-tabs" role="tablist" aria-label="行動裝置功能分頁">
-        <button type="button" class="nav-btn active" role="tab" aria-selected="true" data-tab="dashboard">🏠 總覽日程</button>
-        <button type="button" class="nav-btn" role="tab" aria-selected="false" data-tab="skills">🎯 技巧題庫</button>
-        <button type="button" class="nav-btn" role="tab" aria-selected="false" data-tab="profile">👤 個人檔案</button>
-        <button type="button" class="nav-btn" role="tab" aria-selected="false" data-tab="schools">🏫 目標中學</button>
-        <button type="button" class="nav-btn" role="tab" aria-selected="false" data-tab="prep">📰 時事好書</button>
-        <button type="button" class="nav-btn" role="tab" aria-selected="false" data-tab="practice">🎙️ 實戰練習</button>
-        <button type="button" class="nav-btn" role="tab" aria-selected="false" data-tab="relax">🌟 鼓勵放鬆</button>
-      </nav>
 
       <!-- Offline file:// fallback notice -->
       <div id="offline-fallback-banner" class="info-banner hidden" role="status">
@@ -128,9 +178,60 @@
         <button type="button" class="btn-icon-close" id="btn-dismiss-offline" aria-label="關閉提示">✕</button>
       </div>
 
+      <!-- PWA Install Prompt Banner -->
+      <div id="pwa-install-banner" class="pwa-install-banner hidden" role="region" aria-label="安裝應用程式提示">
+        <span id="pwa-install-text" class="pwa-install-text">📲 加到手機主畫面，像 App 一樣點開即用，面試場外離線也能查閱小抄！</span>
+        <div class="pwa-install-actions">
+          <button type="button" class="btn btn-primary btn-sm hidden" id="btn-pwa-install">📲 安裝到主畫面</button>
+          <button type="button" class="btn-icon-close" id="btn-dismiss-pwa" aria-label="關閉提示">✕</button>
+        </div>
+      </div>
+
       <main class="content-area">
         <!-- ================= TAB 1: DASHBOARD & TIMELINE ================= -->
         <section id="tab-dashboard" class="tab-panel active" role="tabpanel" aria-label="總覽與日程">
+          <!-- Mobile / Tablet App Home 4x2 Feature Launcher -->
+          <div id="mobile-app-launcher" class="mobile-app-launcher card" aria-label="全部主要功能">
+            <div class="mobile-launcher-header">
+              <span class="mobile-launcher-title">全部主要功能</span>
+              <span class="mobile-launcher-hint">點擊圖示快速進入</span>
+            </div>
+            <div class="mobile-launcher-grid">
+              <button type="button" class="mobile-app-tile active" data-tab="dashboard">
+                <span class="mobile-tile-icon tile-blue" aria-hidden="true">🏠</span>
+                <span class="mobile-tile-label">總覽日程</span>
+              </button>
+              <button type="button" class="mobile-app-tile" data-tab="skills">
+                <span class="mobile-tile-icon tile-indigo" aria-hidden="true">🎯</span>
+                <span class="mobile-tile-label">技巧題庫</span>
+              </button>
+              <button type="button" class="mobile-app-tile" data-tab="profile">
+                <span class="mobile-tile-icon tile-teal" aria-hidden="true">👤</span>
+                <span class="mobile-tile-label">個人檔案</span>
+              </button>
+              <button type="button" class="mobile-app-tile" data-tab="schools">
+                <span class="mobile-tile-icon tile-amber" aria-hidden="true">🏫</span>
+                <span class="mobile-tile-label">目標中學</span>
+              </button>
+              <button type="button" class="mobile-app-tile" data-tab="prep">
+                <span class="mobile-tile-icon tile-sky" aria-hidden="true">📰</span>
+                <span class="mobile-tile-label">時事好書</span>
+              </button>
+              <button type="button" class="mobile-app-tile" data-tab="practice">
+                <span class="mobile-tile-icon tile-rose" aria-hidden="true">🎙️</span>
+                <span class="mobile-tile-label">實戰練習</span>
+              </button>
+              <button type="button" class="mobile-app-tile" data-tab="relax">
+                <span class="mobile-tile-icon tile-emerald" aria-hidden="true">🌟</span>
+                <span class="mobile-tile-label">鼓勵放鬆</span>
+              </button>
+              <button type="button" class="mobile-app-tile" data-tab="wishing-well">
+                <span class="mobile-tile-icon tile-violet" aria-hidden="true">⛲</span>
+                <span class="mobile-tile-label">許願池</span>
+              </button>
+            </div>
+          </div>
+          <div class="card belonging-hub-card" id="belonging-hub-card"></div>
           <div class="dashboard-hero card">
             <div class="hero-main">
               <div class="hero-copy">
@@ -140,9 +241,12 @@
                 <p class="hero-note" id="countdown-status-note">每日穩步練習 15 分鐘，心裡就會越來越踏實！</p>
                 <div class="hero-cta-row">
                   <button type="button" class="btn btn-primary" data-jump="practice">🎙️ 開始模擬練習</button>
-                  <button type="button" class="btn btn-accent" data-jump="relax">🌟 抽張爸媽打氣卡</button>
+                  <button type="button" class="btn btn-accent" data-jump="relax">🌟 抽張家長打氣卡</button>
                   <button type="button" class="btn btn-outline" id="btn-toggle-countdown-edit">✏️ 修改目標日期</button>
                 </div>
+              </div>
+              <div class="hero-mascot" aria-hidden="true">
+                <img src="./assets/mascots/gengar-cheer-pair.webp" alt="可愛耿鬼與夥伴們">
               </div>
               <div class="countdown-dial" aria-live="polite">
                 <div class="countdown-number-wrap">
@@ -157,7 +261,7 @@
               <div class="form-grid-2">
                 <label class="field">
                   <span class="field-label">面試 / 目標名稱</span>
-                  <input type="text" id="input-target-event" class="input" maxlength="40" placeholder="例如：匯基（東九龍）面試" required>
+                  <input type="text" id="input-target-event" class="input" maxlength="40" placeholder="例如：英皇書院面試" required>
                 </label>
                 <label class="field">
                   <span class="field-label">目標日期</span>
@@ -167,6 +271,38 @@
               <div class="form-actions">
                 <button type="submit" class="btn btn-primary btn-sm">儲存日期</button>
                 <button type="button" class="btn btn-outline btn-sm" id="btn-cancel-countdown">取消</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Pinned Teacher Reminder Note -->
+          <div class="card teacher-note-card" id="teacher-note-card">
+            <div class="teacher-note-display" id="teacher-note-display">
+              <div class="teacher-note-body">
+                <div class="teacher-note-meta">
+                  <span class="badge badge-amber">👨‍🏫 老師給你的重點提醒</span>
+                  <span class="teacher-note-author" id="teacher-note-author">班主任／輔導老師</span>
+                  <span class="teacher-note-updated" id="teacher-note-updated"></span>
+                </div>
+                <p class="teacher-note-message" id="teacher-note-message"></p>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" id="btn-edit-teacher-note">✏️ 編輯叮嚀</button>
+            </div>
+
+            <form id="teacher-note-form" class="inline-edit-panel hidden">
+              <div class="form-grid-2">
+                <label class="field">
+                  <span class="field-label">老師／家長署名</span>
+                  <input type="text" id="input-teacher-author" class="input" maxlength="30" placeholder="例如：班主任 陳老師">
+                </label>
+                <label class="field">
+                  <span class="field-label">重點提醒內容</span>
+                  <input type="text" id="input-teacher-message" class="input" maxlength="240" placeholder="寫下 1–2 句專屬提醒或鼓勵..." required>
+                </label>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-sm">儲存提醒</button>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-cancel-teacher-note">取消</button>
               </div>
             </form>
           </div>
@@ -196,7 +332,7 @@
             <div id="daily-qa-grid" class="daily-qa-grid" aria-live="polite"></div>
 
             <div class="daily-teacher-footer">
-              <p class="helper-text" id="daily-qa-footer-note">建議親子每日花 5 分鐘：先聽題自己試答，再用中英文各講一次建議回答，完成即可記錄成就！</p>
+              <p class="helper-text" id="daily-qa-footer-note">建議每日花 5 分鐘：先聽題自己試答，再用中英文各講一次建議回答，完成即可記錄成就！</p>
               <div class="form-actions">
                 <button type="button" class="btn btn-accent btn-sm hidden" id="btn-daily-qa-log-win">🌟 記錄今日練習到成就牆</button>
                 <button type="button" class="btn btn-soft btn-sm" data-jump="skills">📚 瀏覽完整面試題庫</button>
@@ -204,67 +340,139 @@
             </div>
           </div>
 
+          <!-- 6-Dimension Readiness Dashboard -->
+          <div class="card readiness-card" id="readiness-dashboard-card">
+            <div class="card-header">
+              <div class="card-title-with-mascot">
+                <img class="section-mascot-img" src="./assets/mascots/gengar-peace.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <div>
+                  <h2 class="section-title">📊 升中備戰準備度總覽（6 大維度）</h2>
+                  <p class="section-desc">自動整合你在各分頁的練習進度，一眼看清整體底氣與今日最推薦先做的一件事！</p>
+                </div>
+              </div>
+              <span class="badge badge-sky" id="readiness-overall-badge">整體進度 0%</span>
+            </div>
+
+            <div class="progress-wrap readiness-master-wrap">
+              <div class="progress-track readiness-master-track">
+                <div class="progress-fill" id="readiness-master-bar" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <div id="readiness-dimensions-grid" class="readiness-grid"></div>
+            <div id="readiness-next-action" class="readiness-next-box" aria-live="polite"></div>
+          </div>
+
           <div class="grid-2-uneven">
             <!-- Key Milestones -->
-            <div class="card">
+            <div class="card collapsible-card is-collapsed" id="milestones-card">
               <div class="card-header">
-                <div>
-                  <h2 class="section-title">🗓️ 升中關鍵時間軸</h2>
-                  <p class="section-desc">可隨時編輯日期及標記已完成階段（涵蓋直資及資助中學）</p>
+                <div class="card-title-with-mascot">
+                  <img class="section-mascot-img" src="./assets/mascots/gengar-fistpump.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                  <div>
+                    <h2 class="section-title">🗓️ 升中關鍵時間軸</h2>
+                    <p class="section-desc">可隨時編輯日期及標記已完成階段（涵蓋直資及資助中學）</p>
+                  </div>
                 </div>
-                <button type="button" class="btn btn-soft btn-sm" id="btn-add-milestone">+ 新增里程碑</button>
+                <div class="card-fold-head-actions">
+                  <span class="badge badge-sky" id="milestones-progress-badge">已完成 0 / 6 階段</span>
+                  <button type="button" class="btn btn-soft btn-sm card-fold-btn" data-fold-card="milestones-card" data-fold-target="milestones-body" aria-expanded="false" aria-controls="milestones-body">展開查看 ▾</button>
+                </div>
               </div>
 
-              <form id="milestone-add-form" class="inline-edit-panel hidden">
-                <div class="form-grid-2">
-                  <label class="field">
-                    <span class="field-label">階段名稱</span>
-                    <input type="text" id="ms-title" class="input" placeholder="例如：培基書院面試" required>
-                  </label>
-                  <label class="field">
-                    <span class="field-label">預計／確實日期</span>
-                    <input type="text" id="ms-date" class="input" placeholder="例如：2027年1月下旬" required>
-                  </label>
+              <div id="milestones-body" class="card-fold-body hidden">
+                <div class="card-fold-toolbar">
+                  <button type="button" class="btn btn-soft btn-sm" id="btn-add-milestone">+ 新增里程碑</button>
                 </div>
-                <label class="field">
-                  <span class="field-label">備忘提示</span>
-                  <input type="text" id="ms-desc" class="input" placeholder="例如：帶齊成績表副本及身份證">
-                </label>
-                <div class="form-actions">
-                  <button type="submit" class="btn btn-primary btn-sm">加入時間軸</button>
-                  <button type="button" class="btn btn-outline btn-sm" id="btn-cancel-new-milestone">取消</button>
-                </div>
-              </form>
 
-              <div id="milestones-list" class="timeline-list"></div>
+                <form id="milestone-add-form" class="inline-edit-panel hidden">
+                  <div class="form-grid-2">
+                    <label class="field">
+                      <span class="field-label">階段名稱</span>
+                      <input type="text" id="ms-title" class="input" placeholder="例如：高主教書院面試" required>
+                    </label>
+                    <label class="field">
+                      <span class="field-label">預計／確實日期</span>
+                      <input type="text" id="ms-date" class="input" placeholder="例如：2027年1月下旬" required>
+                    </label>
+                  </div>
+                  <label class="field">
+                    <span class="field-label">備忘提示</span>
+                    <input type="text" id="ms-desc" class="input" placeholder="例如：帶齊成績表副本及身份證">
+                  </label>
+                  <div class="form-actions">
+                    <button type="submit" class="btn btn-primary btn-sm">加入時間軸</button>
+                    <button type="button" class="btn btn-outline btn-sm" id="btn-cancel-new-milestone">取消</button>
+                  </div>
+                </form>
+
+                <div id="milestones-list" class="timeline-list"></div>
+              </div>
             </div>
 
             <!-- Interview Day Checklist -->
-            <div class="card">
+            <div class="card collapsible-card is-collapsed" id="checklist-card">
               <div class="card-header">
                 <div>
                   <h2 class="section-title">🎒 面試當日出發前清單</h2>
-                  <p class="section-desc">出門前親子逐項核對，安心不漏帶任何物件</p>
+                  <p class="section-desc">出門前逐項核對，安心不漏帶任何物件</p>
                 </div>
-                <button type="button" class="btn btn-ghost btn-sm" id="btn-reset-checklist">重設勾選</button>
+                <div class="card-fold-head-actions">
+                  <span class="badge badge-mint" id="checklist-header-badge">已完成 0 / 8 項</span>
+                  <button type="button" class="btn btn-soft btn-sm card-fold-btn" data-fold-card="checklist-card" data-fold-target="checklist-body" aria-expanded="false" aria-controls="checklist-body">展開查看 ▾</button>
+                </div>
               </div>
 
+              <div id="checklist-body" class="card-fold-body hidden">
+                <div class="card-fold-toolbar">
+                  <button type="button" class="btn btn-ghost btn-sm" id="btn-reset-checklist">重設勾選</button>
+                </div>
+
+                <div class="progress-wrap">
+                  <div class="progress-label-row">
+                    <span id="checklist-progress-text">已完成 0 / 7 項</span>
+                    <span id="checklist-progress-pct">0%</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill" id="checklist-progress-bar" style="width: 0%;"></div>
+                  </div>
+                </div>
+
+                <ul id="checklist-items" class="checklist-list"></ul>
+
+                <form id="checklist-add-form" class="input-action-row">
+                  <input type="text" id="input-new-checklist" class="input" placeholder="新增自訂攜帶物品（如：樂器／作品集）" maxlength="50">
+                  <button type="submit" class="btn btn-soft">新增</button>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7-Day Pre-Interview Sprint Checklist -->
+          <div class="card collapsible-card is-collapsed" id="sprint-checklist-card">
+            <div class="card-header">
+              <div class="card-title-with-mascot">
+                <img class="section-mascot-img" src="./assets/mascots/gengar-sprint.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <div>
+                  <h2 class="section-title">🔥 面試前 7 天衝刺清單（T-7 至 T-0）</h2>
+                  <p class="section-desc">越接近面試日越要放鬆有節奏，每日完成 1 件微任務就已經很足夠！</p>
+                </div>
+              </div>
+              <div class="card-fold-head-actions">
+                <span class="badge badge-amber" id="sprint-progress-badge">已完成 0 / 8 項</span>
+                <button type="button" class="btn btn-soft btn-sm card-fold-btn" data-fold-card="sprint-checklist-card" data-fold-target="sprint-body" aria-expanded="false" aria-controls="sprint-body">展開查看 ▾</button>
+              </div>
+            </div>
+            <div id="sprint-body" class="card-fold-body hidden">
+              <div class="card-fold-toolbar">
+                <button type="button" class="btn btn-ghost btn-sm" id="btn-reset-sprint">重設衝刺</button>
+              </div>
               <div class="progress-wrap">
-                <div class="progress-label-row">
-                  <span id="checklist-progress-text">已完成 0 / 7 項</span>
-                  <span id="checklist-progress-pct">0%</span>
-                </div>
                 <div class="progress-track">
-                  <div class="progress-fill" id="checklist-progress-bar" style="width: 0%;"></div>
+                  <div class="progress-fill" id="sprint-progress-bar" style="width: 0%;"></div>
                 </div>
               </div>
-
-              <ul id="checklist-items" class="checklist-list"></ul>
-
-              <form id="checklist-add-form" class="input-action-row">
-                <input type="text" id="input-new-checklist" class="input" placeholder="新增自訂攜帶物品（如：樂器／作品集）" maxlength="50">
-                <button type="submit" class="btn btn-soft">新增</button>
-              </form>
+              <div id="sprint-checklist-items" class="sprint-list"></div>
             </div>
           </div>
         </section>
@@ -279,6 +487,7 @@
                 <button type="button" class="pill-btn" role="tab" aria-selected="false" data-skills-subtab="etiquette">✨ ② 儀態禮儀影音</button>
                 <button type="button" class="pill-btn" role="tab" aria-selected="false" data-skills-subtab="group">🤝 ③ 小組討論攻略</button>
                 <button type="button" class="pill-btn" role="tab" aria-selected="false" data-skills-subtab="qbank">📚 ④ 分類面試題庫</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-skills-subtab="reading-picture">📖 ⑤ 朗讀與看圖</button>
               </div>
             </div>
           </div>
@@ -287,12 +496,16 @@
           <div id="skills-panel-overview" class="skills-subpanel" role="tabpanel" aria-label="面試全景與心法">
             <div class="card">
               <div class="card-header">
-                <div>
-                  <h2 class="section-title">📋 升中面試考核模式與語言總覽</h2>
-                  <p class="section-desc">每所中學的面試模式及語言各有不同，掌握 5 大常見考核範疇，準備更有方向！</p>
+                <div class="card-title-with-mascot">
+                  <img class="section-mascot-img" src="./assets/mascots/gengar-interview.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                  <div>
+                    <h2 class="section-title">📋 升中面試考核模式與語言總覽</h2>
+                    <p class="section-desc">每所中學的面試模式及語言各有不同，掌握 5 大常見考核範疇，準備更有方向！</p>
+                  </div>
                 </div>
                 <div class="form-actions">
-                  <button type="button" class="btn btn-soft btn-sm" data-skills-goto="group">🤝 前往小組討論攻略</button>
+                  <button type="button" class="btn btn-soft btn-sm" data-skills-goto="group">🤝 小組討論攻略</button>
+                  <button type="button" class="btn btn-soft btn-sm" data-skills-goto="reading-picture">📖 朗讀與看圖說話</button>
                   <button type="button" class="btn btn-primary btn-sm" data-skills-goto="qbank">📚 直接刷題庫</button>
                 </div>
               </div>
@@ -319,15 +532,53 @@
               </div>
               <div id="personal-qa-domains" class="domains-grid"></div>
             </div>
+
+            <div class="card" id="rescue-phrases-card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">🆘 臨場救場萬用句庫（中英對照＋語音示範）</h2>
+                  <p class="section-desc">遇上聽不清楚、一時忘詞或超深題目千萬別愣住！記熟以下 5 大情境的禮貌救場句，隨時穩住陣腳</p>
+                </div>
+                <span class="badge badge-sky">防 Dead Air 必備</span>
+              </div>
+              <div id="rescue-phrases-grid" class="rescue-grid"></div>
+            </div>
+
+            <div class="card" id="ask-interviewer-card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">🙋 面試尾聲：向考官提問的加分好問題（附避雷提醒）</h2>
+                  <p class="section-desc">當考官問「你有沒有問題想問我們？」時，一個真誠又做足功課的提問能留下極佳收尾印象！</p>
+                </div>
+                <span class="badge badge-amber">尾聲加分關鍵</span>
+              </div>
+              <div id="ask-interviewer-grid" class="ask-grid"></div>
+              <div id="ask-interviewer-avoid" class="ask-avoid-box"></div>
+            </div>
+
+            <div class="card" id="parent-interview-card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">👨‍👩‍👧 家長面談常見問題與親子陪練錦囊</h2>
+                  <p class="section-desc">部分直資及教會中學設有家長面談；掌握常見提問與陪練守則，一家同心輕鬆應對！</p>
+                </div>
+                <span class="badge badge-mint">家長必讀</span>
+              </div>
+              <div id="parent-interview-grid" class="parent-qa-grid"></div>
+              <div id="parent-coaching-tips" class="parent-coaching-grid"></div>
+            </div>
           </div>
 
           <!-- Subpanel 2: Etiquette Video Guide -->
           <div id="skills-panel-etiquette" class="skills-subpanel hidden" role="tabpanel" aria-label="儀態禮儀影音">
             <div class="card">
               <div class="card-header">
-                <div>
-                  <h2 class="section-title">✨ 儀態與禮儀圖文影音指南</h2>
-                  <p class="section-desc">第一印象由進門前開始！每步附清晰圖解與 10 秒以內動態示範短片，點擊即可重溫動作細節</p>
+                <div class="card-title-with-mascot">
+                  <img class="section-mascot-img" src="./assets/mascots/gengar-jump.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                  <div>
+                    <h2 class="section-title">✨ 儀態與禮儀圖文影音指南</h2>
+                    <p class="section-desc">第一印象由進門前開始！每步附清晰圖解與 10 秒以內動態示範短片，點擊即可重溫動作細節</p>
+                  </div>
                 </div>
                 <button type="button" class="btn btn-primary btn-sm" id="btn-play-all-etiquette">
                   🎬 連續觀看 5 步示範（44秒）
@@ -341,9 +592,12 @@
           <div id="skills-panel-group" class="skills-subpanel hidden" role="tabpanel" aria-label="小組討論攻略">
             <div class="card">
               <div class="card-header">
-                <div>
-                  <h2 class="section-title">🤝 小組討論目標、精神面貌與說話秘訣</h2>
-                  <p class="section-desc">小組討論重視團隊協作與傾聽，不是個人辯論比賽，也不是日常閒聊</p>
+                <div class="card-title-with-mascot">
+                  <img class="section-mascot-img" src="./assets/mascots/gengar-basketball.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                  <div>
+                    <h2 class="section-title">🤝 小組討論目標、精神面貌與說話秘訣</h2>
+                    <p class="section-desc">小組討論重視團隊協作與傾聽，不是個人辯論比賽，也不是日常閒聊</p>
+                  </div>
                 </div>
               </div>
               <div id="group-basics-container" class="group-basics-grid"></div>
@@ -371,9 +625,12 @@
 
             <div class="card">
               <div class="card-header">
-                <div>
-                  <h2 class="section-title">🧩 互動辨題小測驗：探討性 ✓ vs 爭辯性 ○</h2>
-                  <p class="section-desc">審題第一步是分清題型！點擊以下 10 題的題型按鈕，即時檢查答案與解析</p>
+                <div class="card-title-with-mascot">
+                  <img class="section-mascot-img" src="./assets/mascots/gengar-fistpump.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                  <div>
+                    <h2 class="section-title">🧩 互動辨題小測驗：探討性 ✓ vs 爭辯性 ○</h2>
+                    <p class="section-desc">審題第一步是分清題型！點擊以下 10 題的題型按鈕，即時檢查答案與解析</p>
+                  </div>
                 </div>
                 <div class="form-actions">
                   <span class="badge badge-mint" id="group-quiz-score">已作答 0 / 10 題</span>
@@ -408,11 +665,17 @@
           <div id="skills-panel-qbank" class="skills-subpanel hidden" role="tabpanel" aria-label="分類面試題庫">
             <div class="card">
               <div class="card-header">
-                <div>
-                  <h2 class="section-title">📚 分類面試題庫</h2>
-                  <p class="section-desc">先自己構思答案，再按「顯示建議答案與答題思路」參考範例，並點擊「🔊 朗讀」以適中語速跟讀練習！</p>
+                <div class="card-title-with-mascot">
+                  <img class="section-mascot-img" src="./assets/mascots/gengar-peace.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                  <div>
+                    <h2 class="section-title">📚 分類面試題庫</h2>
+                    <p class="section-desc">先自己構思答案，再按「顯示建議答案與答題思路」參考範例，並點擊「🔊 朗讀」以適中語速跟讀練習！</p>
+                  </div>
                 </div>
-                <span class="badge badge-mint" id="qbank-stats">顯示 82 / 82 題</span>
+                <div class="form-actions">
+                  <button type="button" class="btn btn-soft btn-sm" id="btn-qbank-jump-rescue">🆘 臨場救場句庫</button>
+                  <span class="badge badge-mint" id="qbank-stats">顯示 127 / 127 題</span>
+                </div>
               </div>
 
               <div id="qbank-school-note" class="qbank-school-note hidden" role="note"></div>
@@ -439,6 +702,8 @@
                     <button type="button" class="pill-btn" data-cat="處境解難">處境解難</button>
                     <button type="button" class="pill-btn" data-cat="時事創意">時事創意</button>
                     <button type="button" class="pill-btn" data-cat="小組討論">小組討論</button>
+                    <button type="button" class="pill-btn" data-cat="數理常識">數理常識</button>
+                    <button type="button" class="pill-btn" data-cat="品德價值觀">品德價值觀</button>
                   </div>
                 </div>
 
@@ -452,7 +717,7 @@
                 </div>
 
                 <div class="filter-search-row">
-                  <input type="search" id="input-q-search" class="input" placeholder="搜尋題目或答案關鍵字（例如：優點、AI、買四送一、手機、hobby、pet）...">
+                  <input type="search" id="input-q-search" class="input" placeholder="搜尋題目或答案關鍵字（例如：優點、AI、買三送一、誠信、hobby、pet）...">
                   <label class="checkbox-inline">
                     <input type="checkbox" id="chk-unpracticed-only">
                     <span>只看未練習題目</span>
@@ -461,6 +726,71 @@
               </div>
 
               <div id="questions-list" class="questions-grid"></div>
+            </div>
+          </div>
+
+          <!-- Subpanel 5: Reading Aloud & Picture Description -->
+          <div id="skills-panel-reading-picture" class="skills-subpanel hidden" role="tabpanel" aria-label="朗讀與看圖說話">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">📖 中英文朗讀短文與理解追問（Reading Aloud）</h2>
+                  <p class="section-desc">港島英中及官津面試常見考核！可切換停頓標記（/ 短停、// 句停）、跟隨語音領讀，再展開理解追問與一鍵計時練習</p>
+                </div>
+                <span class="badge badge-mint" id="reading-stats">共 14 篇 · 已練習 0 篇</span>
+              </div>
+
+              <div class="filter-toolbar reading-toolbar">
+                <div class="filter-row">
+                  <span class="filter-label">語言：</span>
+                  <div class="pill-group" id="reading-lang-filter" role="group" aria-label="朗讀短文語言篩選">
+                    <button type="button" class="pill-btn active" data-reading-lang="all">全部短文 (14)</button>
+                    <button type="button" class="pill-btn" data-reading-lang="en">English (8)</button>
+                    <button type="button" class="pill-btn" data-reading-lang="zh">中文／廣東話 (6)</button>
+                  </div>
+                </div>
+
+                <div class="filter-row">
+                  <span class="filter-label">領讀語速：</span>
+                  <div class="pill-group" id="reading-rate-group" role="group" aria-label="朗讀短文語速">
+                    <button type="button" class="pill-btn" data-rate="0.78">🐢 較慢 (0.78x)</button>
+                    <button type="button" class="pill-btn active" data-rate="0.9">🎙️ 適中 (0.9x)</button>
+                    <button type="button" class="pill-btn" data-rate="1.0">⚡ 自然 (1.0x)</button>
+                  </div>
+                </div>
+
+                <div class="reading-toggle-row">
+                  <label class="checkbox-inline">
+                    <input type="checkbox" id="chk-reading-pause-marks" checked>
+                    <span>顯示停頓標記（<span class="pause-mark-sample">/</span> 短停　<span class="pause-mark-sample is-long">//</span> 句停）</span>
+                  </label>
+                </div>
+              </div>
+
+              <div id="reading-passages-grid" class="reading-grid"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="section-title">🖼️ 看圖說故事實戰練習（Picture Description）</h2>
+                  <p class="section-desc">記住四步觀察結構：<strong>「背景 Setting → 人物動作 Action → 感受情緒 Feeling → 延伸反思 Reflection」</strong>，說滿 1 分鐘自然又豐富！</p>
+                </div>
+                <span class="badge badge-sky" id="picture-stats">共 10 幅 · 已練習 0 幅</span>
+              </div>
+
+              <div class="filter-toolbar reading-toolbar">
+                <div class="filter-row">
+                  <span class="filter-label">語言：</span>
+                  <div class="pill-group" id="picture-lang-filter" role="group" aria-label="看圖說話語言篩選">
+                    <button type="button" class="pill-btn active" data-picture-lang="all">全部圖畫 (10)</button>
+                    <button type="button" class="pill-btn" data-picture-lang="en">English (5)</button>
+                    <button type="button" class="pill-btn" data-picture-lang="zh">中文／廣東話 (5)</button>
+                  </div>
+                </div>
+              </div>
+
+              <div id="picture-prompts-grid" class="picture-grid"></div>
             </div>
           </div>
         </section>
@@ -480,9 +810,12 @@
 
           <div class="card">
             <div class="card-header">
-              <div>
-                <h2 class="section-title">🗣️ 自我介紹講稿庫（自動儲存＋語速估算）</h2>
-                <p class="section-desc">建議以自然談話速度為主：中文約每分鐘 180–200 字（容許 180–220 字）；英文約每分鐘 100–120 詞（容許 100–130 詞）</p>
+              <div class="card-title-with-mascot">
+                <img class="section-mascot-img" src="./assets/mascots/gengar-pencil.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <div>
+                  <h2 class="section-title">🗣️ 自我介紹講稿庫（自動儲存＋語速估算）</h2>
+                  <p class="section-desc">建議以自然談話速度為主：中文約每分鐘 180–200 字（容許 180–220 字）；英文約每分鐘 100–120 詞（容許 100–130 詞）</p>
+                </div>
               </div>
               <span class="autosave-pill" id="intro-autosave-status">✓ 已自動儲存</span>
             </div>
@@ -517,19 +850,61 @@
 
             <div class="card-actions-between">
               <button type="button" class="btn btn-outline btn-sm" id="btn-reset-intro-template">↺ 還原此版本參考範本</button>
-              <button type="button" class="btn btn-primary" id="btn-practice-intro-timer">🎙️ 帶去實戰中心計時朗讀</button>
+              <div class="form-actions">
+                <button type="button" class="btn btn-soft btn-sm" id="btn-jump-cheat-sheet">🖨️ 預覽／列印面試小抄</button>
+                <button type="button" class="btn btn-primary" id="btn-practice-intro-timer">🎙️ 帶去實戰中心計時朗讀</button>
+              </div>
             </div>
           </div>
 
           <!-- Top 3 Highlights -->
           <div class="card">
             <div class="card-header">
-              <div>
-                <h2 class="section-title">🌟 個人亮點與延伸提問預判（Top 3）</h2>
-                <p class="section-desc">考官最喜歡從你提到的活動或獎項追問細節！預先和爸媽模擬答一次更穩陣</p>
+              <div class="card-title-with-mascot">
+                <img class="section-mascot-img" src="./assets/mascots/gengar-palette.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <div>
+                  <h2 class="section-title">🌟 個人亮點與延伸提問預判（Top 3）</h2>
+                  <p class="section-desc">考官最喜歡從你提到的活動或獎項追問細節！預先和老師或同學模擬答一次更穩陣</p>
+                </div>
               </div>
             </div>
             <div id="highlights-list" class="highlights-grid"></div>
+          </div>
+
+          <!-- Portfolio 4-8 Page Planner -->
+          <div class="card" id="portfolio-planner-card">
+            <div class="card-header">
+              <div>
+                <h2 class="section-title">📁 升中個人檔案（Portfolio）精簡整理清單</h2>
+                <p class="section-desc">建議精簡在 4–8 頁重點呈現（先核對目標中學指引，部分官津中學不收取厚重個人檔案）</p>
+              </div>
+              <span class="badge badge-mint" id="portfolio-progress-badge">已準備 0 / 5 項</span>
+            </div>
+            <div id="portfolio-items-list" class="portfolio-list"></div>
+          </div>
+
+          <!-- Print / PDF Interview Cheat Sheet -->
+          <div class="card" id="cheat-sheet-card">
+            <div class="card-header">
+              <div>
+                <h2 class="section-title">🖨️ 一鍵列印／匯出 PDF「個人面試備忘小抄」</h2>
+                <p class="section-desc">自動把中英文自介、Top 3 亮點、選校理由、好書摘要、Portfolio 與出發清單濃縮成清晰 A4 備忘紙，方便候場溫習或交給老師批改！</p>
+              </div>
+            </div>
+
+            <div class="cheat-sheet-toolbar">
+              <div class="pill-group" id="cheat-sheet-intro-mode" role="group" aria-label="選擇小抄自介版本">
+                <button type="button" class="pill-btn active" data-intro-mode="1min">1 分鐘版講稿</button>
+                <button type="button" class="pill-btn" data-intro-mode="2min">2 分鐘版講稿</button>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn btn-soft btn-sm" id="btn-preview-cheat-sheet">👁️ 預覽小抄內容</button>
+                <button type="button" class="btn btn-primary btn-sm" id="btn-print-cheat-sheet">🖨️ 立即列印 / 存為 PDF</button>
+              </div>
+            </div>
+            <p class="helper-text cheat-sheet-tip">小提示：按列印後，於目的地選擇「另存為 PDF」即可離線儲存到手機或平板！</p>
+
+            <div id="cheat-sheet-preview" class="cheat-sheet-preview hidden" aria-live="polite"></div>
           </div>
         </section>
 
@@ -537,9 +912,12 @@
         <section id="tab-schools" class="tab-panel hidden" role="tabpanel" aria-label="目標中學資訊區">
           <div class="card">
             <div class="card-header">
-              <div>
-                <h2 class="section-title">🏫 目標中學資訊與選校理由筆記</h2>
-                <p class="section-desc">預載 5 間目標中學，可自由新增其他心儀學校及隨時修改「為什麼選讀本校」筆記</p>
+              <div class="card-title-with-mascot">
+                <img class="section-mascot-img" src="./assets/mascots/gengar-sprint.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <div>
+                  <h2 class="section-title">🏫 目標中學資訊與選校理由筆記</h2>
+                  <p class="section-desc">預載 5 間目標中學，可按地區、教學語言或關鍵字篩選，亦可自由新增學校及隨時修改「為什麼選讀本校」筆記</p>
+                </div>
               </div>
               <div class="toolbar-actions">
                 <button type="button" class="btn btn-primary" id="btn-add-school">+ 新增目標中學</button>
@@ -559,6 +937,38 @@
                 <button type="button" class="pill-btn active" data-view="cards">🗂️ 卡片視圖</button>
                 <button type="button" class="pill-btn" data-view="table">📊 對比表格</button>
               </div>
+            </div>
+
+            <div class="school-controls-secondary">
+              <div class="pill-group" id="school-district-filter" role="group" aria-label="區域篩選">
+                <button type="button" class="pill-btn active" data-district="all">全部地區</button>
+                <button type="button" class="pill-btn" data-district="觀塘區">觀塘區</button>
+                <button type="button" class="pill-btn" data-district="沙田區">沙田區</button>
+                <button type="button" class="pill-btn" data-district="深水埗區">深水埗區</button>
+                <button type="button" class="pill-btn" data-district="九龍城區">九龍城區</button>
+              </div>
+
+              <div class="school-search-wrap">
+                <input type="search" id="school-search-input" class="input school-search-input" placeholder="搜尋校名、直資／官立／資助、宗教…" aria-label="搜尋目標中學">
+                <span id="schools-result-count" class="schools-result-count" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="school-controls-tertiary">
+              <div class="pill-group" id="school-priority-filter" role="group" aria-label="志願篩選">
+                <button type="button" class="pill-btn active" data-priority="all">全部學校</button>
+                <button type="button" class="pill-btn" data-priority="starred">⭐ 僅看已標星志願</button>
+              </div>
+            </div>
+
+            <div id="school-compare-tray" class="school-compare-tray hidden" role="region" aria-label="已選對比學校"></div>
+
+            <div id="school-compare-panel" class="school-compare-panel hidden" role="region" aria-label="目標中學並排對比">
+              <div class="compare-panel-head">
+                <h3 class="subsection-title compare-panel-title">⚖️ 目標中學並排對比（最多 3 間）</h3>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-close-compare">關閉對比</button>
+              </div>
+              <div id="school-compare-content" class="table-scroll-wrap"></div>
             </div>
 
             <div id="schools-cards-container" class="schools-grid"></div>
@@ -609,9 +1019,12 @@
 
           <div class="card" id="ca-commentary-card">
             <div class="card-header">
-              <div>
-                <h2 class="section-title">📰 時事點評 3 步萬用公式</h2>
-                <p class="section-desc">遇到時事或開放題不用怕，跟著以下三個步驟講，條理分明又顯思考深度</p>
+              <div class="card-title-with-mascot">
+                <img class="section-mascot-img" src="./assets/mascots/gengar-magic.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <div>
+                  <h2 class="section-title">📰 時事點評 3 步萬用公式</h2>
+                  <p class="section-desc">遇到時事或開放題不用怕，跟著以下三個步驟講，條理分明又顯思考深度</p>
+                </div>
               </div>
               <button type="button" class="btn btn-soft btn-sm" id="btn-add-topic">+ 新增時事題目</button>
             </div>
@@ -629,9 +1042,12 @@
 
           <div class="card">
             <div class="card-header">
-              <div>
-                <h2 class="section-title">📖 我的閱讀資料與好書分享卡</h2>
-                <p class="section-desc">整理自己的閱讀類型與習慣，並準備好中、英文各 1 本好書分享卡（含出版社與啟發領悟）</p>
+              <div class="card-title-with-mascot">
+                <img class="section-mascot-img" src="./assets/mascots/gengar-book.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <div>
+                  <h2 class="section-title">📖 我的閱讀資料與好書分享卡</h2>
+                  <p class="section-desc">整理自己的閱讀類型與習慣，並準備好中、英文各 1 本好書分享卡（含出版社與啟發領悟）</p>
+                </div>
               </div>
               <button type="button" class="btn btn-primary btn-sm" id="btn-add-book">+ 新增好書分享卡</button>
             </div>
@@ -659,12 +1075,36 @@
 
         <!-- ================= TAB 6: PRACTICE & MOCK SIMULATOR ================= -->
         <section id="tab-practice" class="tab-panel hidden" role="tabpanel" aria-label="實戰練習中心">
+          <!-- 8-Minute Full Mock Interview Mode -->
+          <div class="card full-mock-card" id="full-mock-card">
+            <div class="card-header">
+              <div>
+                <h2 class="section-title">🎬 8 分鐘全真連貫模擬面試模式</h2>
+                <p class="section-desc">一鍵串聯「自介 → 英文問答 → 中文處境 → 時事總結」，貼近真實中學面試節奏！</p>
+              </div>
+              <span class="badge badge-sky" id="mock-mode-badge">4 階段連貫模擬</span>
+            </div>
+
+            <div id="full-mock-stepper" class="mock-stepper" role="list" aria-label="全真模擬階段"></div>
+            <div id="full-mock-stage-box" class="mock-stage-box" aria-live="polite"></div>
+
+            <div class="mock-controls">
+              <button type="button" class="btn btn-primary" id="btn-mock-start">▶ 開始 8 分鐘模擬</button>
+              <button type="button" class="btn btn-accent hidden" id="btn-mock-next">→ 下一階段</button>
+              <button type="button" class="btn btn-outline hidden" id="btn-mock-swap">🔀 換一題</button>
+              <button type="button" class="btn btn-ghost hidden" id="btn-mock-stop">⏹ 結束模擬</button>
+            </div>
+          </div>
+
           <!-- Random Prompt Generator -->
           <div class="card">
             <div class="card-header">
-              <div>
-                <h2 class="section-title">🎲 隨機抽題機（中英文雙語實戰）</h2>
-                <p class="section-desc">按一下同時抽出 1 題中文與 1 題英文問題，點擊卡片即可翻面偷看參考思路</p>
+              <div class="card-title-with-mascot">
+                <img class="section-mascot-img" src="./assets/mascots/gengar-magic.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <div>
+                  <h2 class="section-title">🎲 隨機抽題機（中英文雙語實戰）</h2>
+                  <p class="section-desc">按一下同時抽出 1 題中文與 1 題英文問題，點擊卡片即可翻面偷看參考思路</p>
+                </div>
               </div>
               <button type="button" class="btn btn-accent" id="btn-draw-random">🎲 隨機抽題（中英文各一題）</button>
             </div>
@@ -720,9 +1160,12 @@
             <!-- Mock Timer -->
             <div class="card">
               <div class="card-header">
-                <div>
-                  <h2 class="section-title">⏱️ 模擬面試計時器</h2>
-                  <p class="section-desc">鍛鍊時間感：思考精簡、回答不超時</p>
+                <div class="card-title-with-mascot">
+                  <img class="section-mascot-img" src="./assets/mascots/gengar-sprint.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                  <div>
+                    <h2 class="section-title">⏱️ 模擬面試計時器</h2>
+                    <p class="section-desc">鍛鍊時間感：思考精簡、回答不超時</p>
+                  </div>
                 </div>
                 <label class="checkbox-inline">
                   <input type="checkbox" id="chk-timer-sound" checked>
@@ -754,9 +1197,12 @@
             <!-- Voice Recorder -->
             <div class="card">
               <div class="card-header">
-                <div>
-                  <h2 class="section-title">🎙️ 錄音重聽器</h2>
-                  <p class="section-desc">錄低答題再重聽，自己檢視咬字、語速及有否多講口頭禪（「呃」、「咁」、「囉」、「即係」）</p>
+                <div class="card-title-with-mascot">
+                  <img class="section-mascot-img" src="./assets/mascots/gengar-mic.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                  <div>
+                    <h2 class="section-title">🎙️ 錄音重聽器</h2>
+                    <p class="section-desc">錄低答題再重聽，自己檢視咬字、語速及有否多講口頭禪（「呃」、「咁」、「囉」、「即係」）</p>
+                  </div>
                 </div>
                 <span class="rec-badge" id="rec-status-badge">
                   <span class="rec-dot" aria-hidden="true"></span>
@@ -778,6 +1224,54 @@
               </div>
             </div>
           </div>
+
+          <!-- 5-Dimension Evaluation Rubric -->
+          <div class="card rubric-card" id="practice-rubric-card">
+            <div class="card-header">
+              <div>
+                <h2 class="section-title">📋 模擬面試 5 維度評分表（自評／老師／家長回饋）</h2>
+                <p class="section-desc">每次練習後快速打分，系統即時找出強項與下次最值得改進的一點，並可一鍵貼上成就牆！</p>
+              </div>
+              <span class="badge badge-mint" id="rubric-avg-badge">尚無評分紀錄</span>
+            </div>
+
+            <form id="rubric-form" class="rubric-form">
+              <div class="form-grid-2">
+                <label class="field">
+                  <span class="field-label">評分者</span>
+                  <select id="rubric-evaluator" class="input">
+                    <option value="self">自評</option>
+                    <option value="teacher">老師評分</option>
+                    <option value="parent">家長評分</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span class="field-label">練習主題／備註（選填）</span>
+                  <input type="text" id="rubric-context" class="input" maxlength="80" placeholder="例如：8 分鐘全真模擬面試 / 英文朗讀練習">
+                </label>
+              </div>
+
+              <div id="rubric-dimensions" class="rubric-dim-grid"></div>
+
+              <div class="rubric-submit-row">
+                <label class="field rubric-note-field">
+                  <span class="field-label">一句點評／下次改進目標（選填）</span>
+                  <input type="text" id="rubric-note" class="input" maxlength="200" placeholder="例如：眼神自然，下次可減少「呃」並加快收尾">
+                </label>
+                <div class="rubric-score-submit">
+                  <div class="rubric-live-total" id="rubric-live-total">20 / 25</div>
+                  <button type="submit" class="btn btn-primary">💾 儲存評分並產生建議</button>
+                </div>
+              </div>
+            </form>
+
+            <div id="rubric-latest-feedback" class="rubric-feedback-box hidden" role="status" aria-live="polite"></div>
+
+            <div class="rubric-history-wrap">
+              <h3 class="subsection-title">歷史評分紀錄</h3>
+              <div id="rubric-history-list" class="rubric-history-list"></div>
+            </div>
+          </div>
         </section>
 
         <!-- ================= TAB 7: ENCOURAGEMENT & RELAXATION ================= -->
@@ -785,19 +1279,29 @@
           <div class="grid-2-equal">
             <!-- Encouragement Gacha -->
             <div class="card">
-              <div class="card-header">
+              <div class="card-header relax-card-header">
                 <div>
-                  <h2 class="section-title">🎁 能量扭蛋機 / 親子打氣卡</h2>
-                  <p class="section-desc">每次練習前後抽一張爸爸媽媽的心意卡，為自信充充電！</p>
+                  <h2 class="section-title">🎁 親子能量扭蛋機 / 家長打氣卡</h2>
+                  <p class="section-desc">每次練習前後抽一張爸爸媽媽的愛心打氣卡，為自信充充電！</p>
                 </div>
+                <img class="relax-mascot-img" src="./assets/mascots/gengar-pompom.webp" alt="" aria-hidden="true">
               </div>
 
               <div class="gacha-stage">
                 <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
                 <div class="gacha-card" id="gacha-card-display" aria-live="polite">
+                  <div class="gacha-comic-frame">
+                    <img
+                      id="gacha-illustration"
+                      class="gacha-comic-img"
+                      src="./assets/encouragements/gacha-cover.webp"
+                      alt="紫暮光耿鬼能量扭蛋機等待抽出家長打氣卡"
+                      decoding="async"
+                    >
+                  </div>
                   <div class="gacha-card-meta">
-                    <span class="badge badge-amber" id="gacha-tag">媽媽的祝福</span>
-                    <span class="gacha-author" id="gacha-author">來自：媽媽</span>
+                    <span class="badge badge-amber" id="gacha-tag">家人的祝福</span>
+                    <span class="gacha-author" id="gacha-author">來自：爸爸媽媽</span>
                   </div>
                   <p class="gacha-message" id="gacha-message">按下面的按鈕，抽出爸爸媽媽為你準備的專屬打氣話語吧！</p>
                 </div>
@@ -805,23 +1309,43 @@
 
               <div class="gacha-actions">
                 <button type="button" class="btn btn-accent btn-lg" id="btn-draw-gacha">✨ 抽一張打氣卡</button>
-                <button type="button" class="btn btn-outline" id="btn-toggle-add-quote">+ 父母寫新打氣卡</button>
+                <button type="button" class="btn btn-soft" id="btn-favorite-gacha" aria-pressed="false" disabled>☆ 收藏這張卡</button>
+                <button type="button" class="btn btn-outline" id="btn-toggle-add-quote">+ 家長寫新打氣卡</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="btn-jump-collection">📚 查看收藏（<span id="gacha-fav-inline-count">0</span>）</button>
               </div>
 
               <form id="add-quote-form" class="inline-edit-panel hidden">
                 <div class="form-grid-2">
                   <label class="field">
                     <span class="field-label">署名（誰寫的）</span>
-                    <input type="text" id="quote-author" class="input" placeholder="例如：媽媽 / 爸爸 / 哥哥" maxlength="20" required>
+                    <input type="text" id="quote-author" class="input" placeholder="例如：媽媽 / 爸爸 / 爸爸媽媽 / 全家人" maxlength="20" required>
                   </label>
                   <label class="field">
                     <span class="field-label">小標籤</span>
-                    <input type="text" id="quote-tag" class="input" placeholder="例如：睡前鼓勵 / 臨場打氣" maxlength="20">
+                    <input type="text" id="quote-tag" class="input" placeholder="例如：面試前鼓勵 / 臨場打氣" maxlength="20">
                   </label>
                 </div>
                 <label class="field">
+                  <span class="field-label">配搭漫畫插畫</span>
+                  <select id="quote-illustration" class="input">
+                                        <option value="assets/encouragements/gacha-cover.webp">🎁 耿鬼能量扭蛋（預設）</option>
+                    <option value="assets/encouragements/enc-01.webp">✨ 真實最動人</option>
+                    <option value="assets/encouragements/enc-02.webp">💪 勇氣加分階梯</option>
+                    <option value="assets/encouragements/enc-03.webp">😊 微笑迎戰拱門</option>
+                    <option value="assets/encouragements/enc-04.webp">💡 從容應對燈泡</option>
+                    <option value="assets/encouragements/enc-05.webp">👀 真誠眼神交流</option>
+                    <option value="assets/encouragements/enc-06.webp">❤️ 保持初心擁抱熱愛</option>
+                    <option value="assets/encouragements/enc-07.webp">🌙 照顧身心充充電</option>
+                    <option value="assets/encouragements/enc-08.webp">🌈 英語小智慧彩虹</option>
+                    <option value="assets/encouragements/enc-09.webp">🌟 長遠視野星光路</option>
+                    <option value="assets/encouragements/enc-10.webp">🎧 肯定每一次進步</option>
+                    <option value="assets/encouragements/enc-11.webp">🤝 團隊風度好拍檔</option>
+                    <option value="assets/encouragements/enc-12.webp">🎂 愛的約定來慶祝</option>
+                  </select>
+                </label>
+                <label class="field">
                   <span class="field-label">鼓勵話語</span>
-                  <textarea id="quote-message" class="textarea" rows="3" placeholder="寫低想對小朋友講的溫暖說話..." required></textarea>
+                  <textarea id="quote-message" class="textarea" rows="3" placeholder="寫低想對寶貝講的溫暖鼓勵說話..." required></textarea>
                 </label>
                 <div class="form-actions">
                   <button type="submit" class="btn btn-primary btn-sm">放入扭蛋機</button>
@@ -838,9 +1362,12 @@
             <!-- 4-7-8 Breathing Circle -->
             <div class="card">
               <div class="card-header">
-                <div>
-                  <h2 class="section-title">🌬️ 4-7-8 深呼吸放鬆引導</h2>
-                  <p class="section-desc">入面試室前緊張心跳快？跟著圓圈吸氣 4 秒、閉氣 7 秒、呼氣 8 秒</p>
+                <div class="card-title-with-mascot">
+                  <img class="section-mascot-img" src="./assets/mascots/gengar-relax.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                  <div>
+                    <h2 class="section-title">🌬️ 4-7-8 深呼吸放鬆引導</h2>
+                    <p class="section-desc">入面試室前緊張心跳快？跟著圓圈吸氣 4 秒、閉氣 7 秒、呼氣 8 秒</p>
+                  </div>
                 </div>
                 <span class="badge badge-mint" id="breath-cycle-count">已完成 0 個循環</span>
               </div>
@@ -861,12 +1388,38 @@
             </div>
           </div>
 
+          <!-- Saved Encouragement Cards Collection Vault -->
+          <div class="card" id="saved-quotes-section">
+            <div class="card-header">
+              <div class="card-title-with-mascot">
+                <img class="section-mascot-img" src="./assets/mascots/gengar-jump.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <div>
+                  <h2 class="section-title">⭐ 我的打氣卡收藏簿</h2>
+                  <p class="section-desc">收藏曾經抽到又最打動你的老師打氣卡，面試前隨時拿出來重溫漫畫與打氣話語！</p>
+                </div>
+              </div>
+              <span class="badge badge-amber" id="collection-progress-badge">已收藏 0 張 · 曾經遇見 0 / 24 張</span>
+            </div>
+
+            <div class="collection-toolbar">
+              <div class="pill-group" id="collection-filter-group" role="tablist" aria-label="打氣卡收藏分類">
+                <button type="button" class="pill-btn active" data-collection-view="favorites" role="tab" aria-selected="true">⭐ 我的收藏（<span id="collection-fav-count">0</span>）</button>
+                <button type="button" class="pill-btn" data-collection-view="seen" role="tab" aria-selected="false">🕒 曾經顯示（<span id="collection-seen-count">0</span>）</button>
+              </div>
+            </div>
+
+            <div id="saved-quotes-grid" class="saved-quotes-grid"></div>
+          </div>
+
           <!-- Progress Achievement Wall -->
           <div class="card">
             <div class="card-header">
-              <div>
-                <h2 class="section-title">🏆 我的進步成就牆</h2>
-                <p class="section-desc">每次練習後記錄一個小小進步，累積起來就是滿滿的底氣！</p>
+              <div class="card-title-with-mascot">
+                <img class="section-mascot-img" src="./assets/mascots/gengar-trophy.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <div>
+                  <h2 class="section-title">🏆 我的進步成就牆</h2>
+                  <p class="section-desc">每次練習後記錄一個小小進步，累積起來就是滿滿的底氣！</p>
+                </div>
               </div>
               <span class="badge badge-amber" id="achievements-count-badge">已累積 0 個進步</span>
             </div>
@@ -897,7 +1450,7 @@
                 </label>
               </div>
               <div class="input-action-row">
-                <input type="text" id="ach-note" class="input" placeholder="寫低今日做得好嘅地方（例如：全程望住爸爸媽媽微笑答完英文題！）" maxlength="160" required>
+                <input type="text" id="ach-note" class="input" placeholder="寫低今日做得好嘅地方（例如：全程望住老師微笑答完英文題！）" maxlength="160" required>
                 <button type="submit" class="btn btn-primary">+ 貼上成就牆</button>
               </div>
             </form>
@@ -905,10 +1458,281 @@
             <div id="achievements-wall" class="achievements-wall"></div>
           </div>
         </section>
+
+        <!-- ================= TAB 8: WISHING POOL ================= -->
+        <section id="tab-wishing-well" class="tab-panel hidden" role="tabpanel" aria-label="許願池">
+          <!-- Hero & Pool Ritual Stage -->
+          <div class="card wish-hero">
+            <div id="wish-ripple-stage" class="wish-ripple-stage" aria-hidden="true"></div>
+            <div class="wish-hero-main">
+              <div class="wish-hero-copy">
+                <span class="eyebrow-tag wish-eyebrow">升中祈禱・資訊許願（本機儲存）</span>
+                <h2 class="wish-hero-heading">⛲ 升中許願池</h2>
+                <p class="wish-hero-desc">把心中的期盼輕輕投進許願池：既可以<strong>向天父祈禱升上心儀中學</strong>，亦可以<strong>向爸爸媽媽許願一起準備升中資訊</strong>。</p>
+                <p class="wish-local-note">💾 目前採用本機瀏覽器儲存，可透過頁底「匯出備份」保留願望；「向爸爸媽媽許願」可「✉️ 電郵給爸爸媽媽（jacqhim@gmail.com）」、「📋 複製給爸爸媽媽」，亦可於下方獨立「Google Form 許願表單區」綁定專屬表單連結。</p>
+              </div>
+              <div class="wish-hero-mascot" aria-hidden="true">
+                <img src="./assets/mascots/gengar-pray.webp" alt="">
+              </div>
+            </div>
+
+            <div class="wish-stats-row" aria-label="許願池統計">
+              <div class="wish-stat-chip">
+                <span class="wish-stat-num" id="wish-stat-total">0</span>
+                <span class="wish-stat-lbl">全部願望</span>
+              </div>
+              <div class="wish-stat-chip is-prayer">
+                <span class="wish-stat-num" id="wish-stat-prayer">0</span>
+                <span class="wish-stat-lbl">🙏 天父祈禱</span>
+              </div>
+              <div class="wish-stat-chip is-admin">
+                <span class="wish-stat-num" id="wish-stat-admin">0</span>
+                <span class="wish-stat-lbl">📮 資訊許願</span>
+              </div>
+              <div class="wish-stat-chip is-amen">
+                <span class="wish-stat-num" id="wish-stat-amen">0</span>
+                <span class="wish-stat-lbl">代禱／同求</span>
+              </div>
+              <div class="wish-stat-chip is-fulfilled">
+                <span class="wish-stat-num" id="wish-stat-fulfilled">0</span>
+                <span class="wish-stat-lbl">🎉 已實現</span>
+              </div>
+            </div>
+
+            <div class="wish-verse-box" aria-live="polite">
+              <div class="wish-verse-content">
+                <span class="wish-verse-icon" aria-hidden="true">🕊️</span>
+                <div>
+                  <p class="wish-verse-text" id="wish-verse-text">你們祈求，就給你們；尋找，就尋見；叩門，就給你們開門。</p>
+                  <p class="wish-verse-ref" id="wish-verse-ref">—— 馬太福音 7:7</p>
+                </div>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm wish-verse-btn" id="btn-wish-next-verse">✨ 換一句勉勵金句</button>
+            </div>
+          </div>
+
+          <!-- Wish Composer Card -->
+          <div class="card wish-composer-card">
+            <div class="card-header">
+              <div>
+                <h2 class="section-title">🪙 投下一個新願望</h2>
+                <p class="section-desc">先選擇願望類別，再寫下你的心意，完成後會在水池泛起星光漣漪！</p>
+              </div>
+            </div>
+
+            <div class="wish-cat-selector" role="radiogroup" aria-label="選擇願望類別">
+              <button type="button" class="wish-cat-card is-prayer active" id="wish-cat-prayer" data-wish-cat="prayer_school" role="radio" aria-checked="true">
+                <span class="wish-cat-icon" aria-hidden="true">🙏</span>
+                <span class="wish-cat-body">
+                  <span class="wish-cat-title">向天父祈禱</span>
+                  <span class="wish-cat-sub">期盼可以升上心儀中學、平安有信心</span>
+                </span>
+              </button>
+              <button type="button" class="wish-cat-card is-admin" id="wish-cat-admin" data-wish-cat="admin_info" role="radio" aria-checked="false">
+                <span class="wish-cat-icon" aria-hidden="true">📮</span>
+                <span class="wish-cat-body">
+                  <span class="wish-cat-title">向爸爸媽媽許願</span>
+                  <span class="wish-cat-sub">期盼加入升中資訊，或面試完回報某中學真題更新題庫</span>
+                </span>
+              </button>
+            </div>
+
+            <form id="wish-form" class="wish-form">
+              <!-- Category 1: Prayer for target school -->
+              <div id="wish-prayer-fields" class="wish-cat-fields">
+                <div class="form-grid-2">
+                  <label class="field">
+                    <span class="field-label">心儀中學（選填，已同步「目標中學資訊區」）</span>
+                    <select id="wish-school-select" class="input">
+                      <option value="__none__">交託天父安排（不指定特定中學）</option>
+                      <option value="__custom__">✍️ 自行輸入其他中學…</option>
+                    </select>
+                  </label>
+                  <label class="field hidden" id="wish-school-custom-wrap">
+                    <span class="field-label">輸入中學名稱</span>
+                    <input type="text" id="wish-school-custom" class="input" maxlength="60" placeholder="例如：聖保羅男女中學 / 其他心儀中學">
+                  </label>
+                </div>
+                <div class="wish-template-row">
+                  <span class="wish-template-label">禱文靈感（點擊帶入）：</span>
+                  <div id="wish-prayer-templates" class="wish-template-chips"></div>
+                </div>
+              </div>
+
+              <!-- Category 2: Admin website info wish / Post-interview question report -->
+              <div id="wish-admin-fields" class="wish-cat-fields hidden">
+                <div class="pill-group wish-admin-submode-bar" id="wish-admin-submode-bar" role="tablist" aria-label="向爸爸媽媽通知類型">
+                  <button type="button" class="pill-btn active" role="tab" aria-selected="true" data-admin-submode="general">📮 一般升中資訊許願</button>
+                  <button type="button" class="pill-btn" role="tab" aria-selected="false" data-admin-submode="interview_report">📝 面試完回報某中學真題</button>
+                </div>
+
+                <div id="wish-admin-general-panel" class="wish-admin-subpanel">
+                  <label class="field">
+                    <span class="field-label">希望加入哪類升中資訊？</span>
+                    <select id="wish-topic-select" class="input">
+                      <option value="新增目標中學資料">🏫 新增目標中學資料</option>
+                      <option value="補充面試題庫／答題示範">🎯 補充面試題庫／答題示範</option>
+                      <option value="想看的時事／AI／好書話題">📰 想看的時事／AI／好書話題</option>
+                      <option value="升中日程／派位流程須知">🗓️ 升中日程／派位流程須知</option>
+                      <option value="網站新功能許願">✨ 網站新功能許願</option>
+                      <option value="其他升中資訊">💡 其他升中資訊</option>
+                    </select>
+                  </label>
+                  <div class="wish-template-row">
+                    <span class="wish-template-label">許願範本（點擊帶入）：</span>
+                    <div id="wish-admin-templates" class="wish-template-chips"></div>
+                  </div>
+                </div>
+
+                <div id="wish-admin-report-panel" class="wish-admin-subpanel wish-report-panel hidden">
+                  <div class="form-grid-2">
+                    <label class="field">
+                      <span class="field-label">完成面試的中學 *（已同步目標中學清單）</span>
+                      <select id="wish-report-school-select" class="input">
+                        <option value="">請選擇剛完成面試的中學…</option>
+                        <option value="__custom__">✍️ 自行輸入其他中學…</option>
+                      </select>
+                    </label>
+                    <label class="field">
+                      <span class="field-label">面試日期</span>
+                      <input type="date" id="wish-report-date" class="input">
+                    </label>
+                  </div>
+
+                  <label class="field hidden" id="wish-report-school-custom-wrap">
+                    <span class="field-label">輸入中學名稱 *</span>
+                    <input type="text" id="wish-report-school-custom" class="input" maxlength="60" placeholder="例如：某目標中學名稱">
+                  </label>
+
+                  <div class="field">
+                    <span class="field-label">面試形式（可複選）</span>
+                    <div class="checkbox-pill-grid wish-report-checks" id="wish-report-format-group">
+                      <label class="checkbox-inline"><input type="checkbox" value="個人面試" checked> <span>個人面試</span></label>
+                      <label class="checkbox-inline"><input type="checkbox" value="小組討論"> <span>小組討論</span></label>
+                      <label class="checkbox-inline"><input type="checkbox" value="英文／中文朗讀"> <span>英文／中文朗讀</span></label>
+                      <label class="checkbox-inline"><input type="checkbox" value="筆試"> <span>筆試</span></label>
+                      <label class="checkbox-inline"><input type="checkbox" value="家長面談"> <span>家長面談</span></label>
+                    </div>
+                  </div>
+
+                  <div class="field">
+                    <span class="field-label">面試語言（可複選）</span>
+                    <div class="checkbox-pill-grid wish-report-checks" id="wish-report-lang-group">
+                      <label class="checkbox-inline"><input type="checkbox" value="廣東話" checked> <span>廣東話</span></label>
+                      <label class="checkbox-inline"><input type="checkbox" value="英語" checked> <span>英語</span></label>
+                      <label class="checkbox-inline"><input type="checkbox" value="普通話"> <span>普通話</span></label>
+                    </div>
+                  </div>
+
+                  <div class="wish-template-row">
+                    <span class="wish-template-label">真題格式範本（點擊帶入）：</span>
+                    <div id="wish-report-templates" class="wish-template-chips"></div>
+                  </div>
+
+                  <label class="field">
+                    <span class="field-label">給師弟妹的貼士或臨場感受（選填）</span>
+                    <textarea id="wish-report-tips" class="textarea" rows="2" maxlength="240" placeholder="例如：考官好親切，會追問課外活動細節；記得早 15 分鐘到達！"></textarea>
+                  </label>
+                </div>
+              </div>
+
+              <div class="wish-shared-fields">
+                <label class="field wish-author-field">
+                  <span class="field-label">署名（選填）</span>
+                  <input type="text" id="wish-author" class="input" maxlength="24" placeholder="可留空或填寫暱稱，例如：小六同學 / Chloe">
+                </label>
+                <label class="field">
+                  <span class="field-label" id="wish-content-label">禱告內容 *</span>
+                  <textarea id="wish-content" class="textarea wish-textarea" rows="3" maxlength="600" placeholder="寫下你想向天父祈求的心意，例如希望面試平安順利、升上最適合的中學..." required></textarea>
+                  <span class="wish-char-meta">
+                    <span class="helper-text" id="wish-submit-hint">溫馨提示：每一份真誠的禱告都值得被記下與珍惜。</span>
+                    <span class="wish-char-count" id="wish-char-count">0 / 600</span>
+                  </span>
+                </label>
+              </div>
+
+              <div class="wish-form-actions">
+                <button type="submit" class="btn btn-primary btn-lg" id="btn-submit-wish">✨ 誠心投入許願池</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Wishing Pool Wall -->
+          <div class="card wish-wall-card">
+            <div class="card-header">
+              <div>
+                <h2 class="section-title">✨ 願望水池牆</h2>
+                <p class="section-desc">點按「阿們 / 一起祈禱」或「同求＋1」互相打氣，亦可在實現後標記感恩紀錄！</p>
+              </div>
+              <span class="badge badge-sky" id="wish-wall-count">顯示 0 / 0 個願望</span>
+            </div>
+
+            <div class="wish-wall-controls">
+              <div class="pill-group" id="wish-filter-group" role="tablist" aria-label="願望分類篩選">
+                <button type="button" class="pill-btn active" role="tab" aria-selected="true" data-wish-filter="all">⛲ 全部願望</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-wish-filter="prayer_school">🙏 向天父祈禱</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-wish-filter="admin_info">📮 向爸爸媽媽許願</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-wish-filter="interview_report">📝 面試真題回報</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-wish-filter="fulfilled">🎉 已實現／已加入</button>
+              </div>
+
+              <div class="wish-search-sort">
+                <input type="search" id="wish-search-input" class="input wish-search-input" placeholder="搜尋中學、主題或願望內容…" aria-label="搜尋願望">
+                <select id="wish-sort-select" class="input wish-sort-select" aria-label="排序方式">
+                  <option value="newest">最新許願</option>
+                  <option value="popular">最多代禱與同求</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="wishes-grid" class="wishes-grid" aria-live="polite"></div>
+          </div>
+        
+          <!-- Dedicated Google Form Wish Station (separate from local wish composer) -->
+          <div class="card wish-gdrive-card" id="wish-google-form-section">
+            <div class="card-header">
+              <div>
+                <h2 class="section-title">📋 Google Form 許願表單區</h2>
+                <p class="section-desc">另設專屬位置管理與開啟你的 Google Form 許願表單，並可直接寄電郵至 jacqhim@gmail.com。</p>
+              </div>
+              <span class="badge badge-mint">獨立表單區</span>
+            </div>
+
+            <form id="wish-google-form-config" class="wish-gf-form">
+              <div class="form-grid-2">
+                <label class="field">
+                  <span class="field-label">Google Form 表單連結（可選填）</span>
+                  <input type="url" id="wish-google-form-url" class="input" placeholder="例如：https://forms.gle/... 或 https://docs.google.com/forms/..." maxlength="500">
+                </label>
+                <label class="field">
+                  <span class="field-label">表單說明／備註（可選填）</span>
+                  <input type="text" id="wish-google-form-note" class="input" placeholder="例如：給爸爸媽媽的週末許願清單／新增學校資料表單" maxlength="300">
+                </label>
+              </div>
+              <p class="wish-gf-status" id="wish-google-form-status" aria-live="polite">
+                未設定 Google Form 連結。你可以貼上任何 Google Form 連結並儲存於本機（亦可透過匯出備份保留）。
+              </p>
+              <div class="wish-gf-actions">
+                <button type="submit" class="btn btn-primary btn-sm" id="btn-save-google-form">💾 儲存 Google Form 連結</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm is-disabled" id="btn-open-google-form" aria-disabled="true">🔗 開啟 Google Form</a>
+                <a href="mailto:jacqhim@gmail.com" class="btn btn-soft btn-sm" id="wish-parent-email-link">✉️ 電郵至 jacqhim@gmail.com</a>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-clear-google-form" disabled>清除連結</button>
+              </div>
+            </form>
+          </div>
+
+        </section>
       </main>
 
       <!-- Persistent Backup Footer -->
       <footer class="app-footer">
+        <div id="backup-reminder-pill" class="backup-reminder-pill hidden" role="status" aria-live="polite">
+          <span id="backup-reminder-text" class="backup-reminder-text">💾 已有超過 14 天未匯出個人備份，建議下載一份 JSON 檔案安心保存！</span>
+          <div class="backup-reminder-actions">
+            <button type="button" class="btn btn-primary btn-xs" id="btn-backup-reminder-export">立即匯出備份</button>
+            <button type="button" class="btn btn-ghost btn-xs" id="btn-backup-reminder-dismiss" aria-label="關閉備份提醒">今天稍後提醒</button>
+          </div>
+        </div>
         <div class="footer-info">
           <strong>go2secondary 親子協作平台</strong> · 所有修改即時儲存於本機瀏覽器，建議定期匯出備份以跨裝置同步（PC / iPad / MacBook）。
         </div>
@@ -922,11 +1746,102 @@
     </div>
   </div>
 
+  <!-- ================= MOBILE / TABLET APP BOTTOM NAVIGATION ================= -->
+  <nav class="mobile-bottom-nav" role="tablist" aria-label="手機底部導覽列">
+    <button type="button" class="nav-btn mobile-bottom-btn active" role="tab" aria-selected="true" data-tab="dashboard">
+      <span class="mobile-bottom-icon" aria-hidden="true">🏠</span>
+      <span class="mobile-bottom-label">總覽</span>
+    </button>
+    <button type="button" class="nav-btn mobile-bottom-btn" role="tab" aria-selected="false" data-tab="skills">
+      <span class="mobile-bottom-icon" aria-hidden="true">🎯</span>
+      <span class="mobile-bottom-label">題庫</span>
+    </button>
+    <button type="button" class="nav-btn mobile-bottom-btn" role="tab" aria-selected="false" data-tab="practice">
+      <span class="mobile-bottom-icon" aria-hidden="true">🎙️</span>
+      <span class="mobile-bottom-label">練習</span>
+    </button>
+    <button type="button" class="nav-btn mobile-bottom-btn" role="tab" aria-selected="false" data-tab="prep">
+      <span class="mobile-bottom-icon" aria-hidden="true">📰</span>
+      <span class="mobile-bottom-label">時事</span>
+    </button>
+    <button type="button" class="mobile-bottom-btn mobile-more-btn" id="btn-mobile-more" aria-haspopup="dialog" aria-expanded="false" aria-controls="mobile-more-sheet">
+      <span class="mobile-bottom-icon" aria-hidden="true">☰</span>
+      <span class="mobile-bottom-label">更多</span>
+      <span class="mobile-more-dot" aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <!-- ================= MOBILE "MORE" BOTTOM SHEET DRAWER ================= -->
+  <div id="mobile-more-sheet" class="mobile-sheet-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="mobile-more-title">
+    <div class="mobile-sheet-panel">
+      <div class="mobile-sheet-handle" aria-hidden="true"></div>
+      <div class="mobile-sheet-header">
+        <h2 id="mobile-more-title" class="mobile-sheet-title">更多功能與快捷工具</h2>
+        <button type="button" class="btn-icon-close" id="btn-close-mobile-more" aria-label="關閉">✕</button>
+      </div>
+      <div class="mobile-sheet-body">
+        <div class="mobile-sheet-section-label">其他主要項目</div>
+        <div class="mobile-sheet-grid">
+          <button type="button" class="mobile-app-tile" data-tab="profile">
+            <span class="mobile-tile-icon tile-teal" aria-hidden="true">👤</span>
+            <span class="mobile-tile-label">個人檔案</span>
+          </button>
+          <button type="button" class="mobile-app-tile" data-tab="schools">
+            <span class="mobile-tile-icon tile-amber" aria-hidden="true">🏫</span>
+            <span class="mobile-tile-label">目標中學</span>
+          </button>
+          <button type="button" class="mobile-app-tile" data-tab="relax">
+            <span class="mobile-tile-icon tile-emerald" aria-hidden="true">🌟</span>
+            <span class="mobile-tile-label">鼓勵放鬆</span>
+          </button>
+          <button type="button" class="mobile-app-tile" data-tab="wishing-well">
+            <span class="mobile-tile-icon tile-violet" aria-hidden="true">⛲</span>
+            <span class="mobile-tile-label">許願池</span>
+          </button>
+        </div>
+
+        <div class="mobile-sheet-section-label">快捷工具</div>
+        <div class="mobile-sheet-tools">
+          <div class="mobile-sheet-tool-row">
+            <span class="mobile-sheet-tool-label">🌐 介面語言</span>
+            <div class="lang-switcher" role="group" aria-label="語言切換">
+              <button type="button" class="lang-btn active" data-locale="zh-Hant" aria-pressed="true">繁</button>
+              <button type="button" class="lang-btn" data-locale="zh-Hans" aria-pressed="false">簡</button>
+              <button type="button" class="lang-btn" data-locale="en" aria-pressed="false">ENG</button>
+            </div>
+          </div>
+          <div class="mobile-sheet-action-grid">
+            <button type="button" class="mobile-sheet-action-btn is-countdown" id="btn-mobile-drawer-countdown">
+              <span aria-hidden="true">📅</span>
+              <span id="mobile-drawer-countdown-text">距離面試 30 天</span>
+            </button>
+            <button type="button" class="mobile-sheet-action-btn" id="btn-mobile-drawer-lock">
+              <span aria-hidden="true">🔒</span>
+              <span>鎖定頁面</span>
+            </button>
+            <button type="button" class="mobile-sheet-action-btn" id="btn-mobile-drawer-settings">
+              <span aria-hidden="true">⚙️</span>
+              <span>系統設定</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= PRINT-ONLY CHEAT SHEET ================= -->
+  <section id="print-cheat-sheet" class="print-cheat-sheet" aria-hidden="true"></section>
+
   <!-- ================= PIN GATE OVERLAY ================= -->
   <div id="pin-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="pin-title">
     <div class="pin-card">
-      <div class="pin-icon" aria-hidden="true">🔐</div>
-      <h2 id="pin-title" class="modal-title">輸入親子密碼鎖</h2>
+      <div class="lang-switcher lang-switcher-pin" role="group" aria-label="語言切換">
+        <button type="button" class="lang-btn active" data-locale="zh-Hant" aria-pressed="true">繁</button>
+        <button type="button" class="lang-btn" data-locale="zh-Hans" aria-pressed="false">簡</button>
+        <button type="button" class="lang-btn" data-locale="en" aria-pressed="false">ENG</button>
+      </div>
+      <img class="pin-mascot-img" src="./assets/mascots/gengar-pompom.webp" alt="" aria-hidden="true" decoding="async">
+      <h2 id="pin-title" class="modal-title">輸入平台密碼鎖</h2>
       <p class="modal-desc">保護個人自我介紹筆記與心儀學校紀錄</p>
       <div class="pin-dots" id="pin-dots" aria-label="密碼輸入進度">
         <span class="pin-dot"></span>
@@ -968,7 +1883,7 @@
 
         <label class="field">
           <span class="field-label">就讀小學名稱（可選填，會自動套用於自我介紹提示及校園題目）</span>
-          <input type="text" id="setting-primary-school" class="input" maxlength="40" placeholder="例如：聖公會聖馬太小學 / 某某小學">
+          <input type="text" id="setting-primary-school" class="input" maxlength="40" placeholder="例如： / 某某小學">
         </label>
 
         <div class="setting-switch-row">
@@ -998,6 +1913,84 @@
     </div>
   </div>
 
+  <!-- ================= STUDENT PASSPORT MODAL ================= -->
+  <div id="passport-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="passport-modal-title">
+    <div class="modal-card modal-card-lg">
+      <div class="modal-header">
+        <h2 id="passport-modal-title" class="modal-title">🏅 我的升中護照</h2>
+        <button type="button" class="btn-icon-close" data-close-modal="passport-modal" aria-label="關閉">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="passport-hero">
+          <img id="passport-hero-mascot" class="passport-hero-mascot" src="./assets/mascots/gengar-cheer-pair.webp" alt="耿鬼好拍檔">
+          <div class="passport-hero-copy">
+            <div class="passport-hero-name-row">
+              <span id="passport-hero-name" class="passport-hero-name">小六冒險家</span>
+              <span id="passport-hero-rank" class="badge badge-sky">🌱 Lv.1 探索小芽</span>
+            </div>
+            <p id="passport-hero-motto" class="passport-hero-motto">「每天進步一點點，用微笑迎接新挑戰！」</p>
+            <div class="passport-hero-xp-track">
+              <div id="passport-hero-xp-fill" class="passport-hero-xp-fill" style="width: 0%;"></div>
+            </div>
+            <div id="passport-hero-xp-text" class="passport-hero-xp-text">0 / 60 XP</div>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="btn-toggle-passport-edit">✏️ 編輯護照與主色</button>
+        </div>
+
+        <form id="passport-edit-form" class="inline-edit-panel passport-edit-panel hidden">
+          <div class="form-grid-2">
+            <label class="field">
+              <span class="field-label">你的專屬暱稱</span>
+              <input type="text" id="passport-edit-name" class="input" maxlength="20" placeholder="例如：樂樂 / Chloe">
+            </label>
+            <label class="field">
+              <span class="field-label">個人座右銘（一句鼓勵自己的話）</span>
+              <input type="text" id="passport-edit-motto" class="input" maxlength="60" placeholder="例如：每天進步一點點，微笑迎接新挑戰！">
+            </label>
+          </div>
+          <div class="field">
+            <span class="field-label">選擇陪伴你的公仔夥伴</span>
+            <div id="passport-edit-mascots" class="mascot-picker-grid"></div>
+          </div>
+          <div class="field">
+            <span class="field-label">選擇專屬重點色</span>
+            <div id="passport-edit-themes" class="theme-swatch-row"></div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-sm">儲存護照設定</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-cancel-passport-edit">取消</button>
+          </div>
+        </form>
+
+        <div class="passport-stats-row">
+          <div class="passport-stat-box">
+            <span id="passport-stat-total" class="passport-stat-val">0 天</span>
+            <span class="passport-stat-lbl">總累積天數</span>
+          </div>
+          <div class="passport-stat-box">
+            <span id="passport-stat-streak" class="passport-stat-val">0 天</span>
+            <span class="passport-stat-lbl">目前連勝</span>
+          </div>
+          <div class="passport-stat-box">
+            <span id="passport-stat-shields" class="passport-stat-val">2 / 2 張</span>
+            <span class="passport-stat-lbl">本月保護券</span>
+          </div>
+        </div>
+
+        <div class="passport-section-head">
+          <h3 class="passport-section-title">📅 最近 14 天努力足跡</h3>
+        </div>
+        <div id="passport-calendar-grid" class="passport-calendar-grid"></div>
+
+        <div class="passport-section-head">
+          <h3 class="passport-section-title">🏅 我的 10 枚升中里程碑徽章</h3>
+          <span id="passport-badges-count" class="badge badge-mint">0 / 10</span>
+        </div>
+        <div id="passport-badges-grid" class="passport-badges-grid"></div>
+      </div>
+    </div>
+  </div>
+
   <!-- ================= SCHOOL MODAL ================= -->
   <div id="school-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="school-modal-title">
     <div class="modal-card modal-card-lg">
@@ -1010,11 +2003,11 @@
         <div class="form-grid-2">
           <label class="field">
             <span class="field-label">學校中文名稱 *</span>
-            <input type="text" id="sch-name" class="input" required placeholder="例如：匯基書院（東九龍）">
+            <input type="text" id="sch-name" class="input" required placeholder="例如：英皇書院">
           </label>
           <label class="field">
             <span class="field-label">英文名稱</span>
-            <input type="text" id="sch-en-name" class="input" placeholder="例如：United Christian College (Kowloon East)">
+            <input type="text" id="sch-en-name" class="input" placeholder="例如：King's College">
           </label>
         </div>
         <div class="form-grid-3">
@@ -1024,7 +2017,7 @@
           </label>
           <label class="field">
             <span class="field-label">資助類別 / 性別</span>
-            <input type="text" id="sch-type" class="input" placeholder="例如：直資・男女（基督教）">
+            <input type="text" id="sch-type" class="input" placeholder="例如：官立・男校（無宗教）">
           </label>
           <label class="field">
             <span class="field-label">主要教學語言</span>
@@ -1056,6 +2049,38 @@
         <label class="field">
           <span class="field-label">面試注意事項</span>
           <input type="text" id="sch-interview-notes" class="input" placeholder="例如：重視英文朗讀及主動舉手發言">
+        </label>
+
+        <div class="form-grid-2">
+          <label class="field">
+            <span class="field-label">志願優先次序</span>
+            <select id="sch-priority" class="input">
+              <option value="">未標記</option>
+              <option value="dp1">🥇 自行第 1 志願</option>
+              <option value="dp2">🥈 自行第 2 志願</option>
+              <option value="wishlist">⭐ 心儀備選</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label">官方網站網址（選填）</span>
+            <input type="url" id="sch-website" class="input" placeholder="https://www.example.edu.hk/">
+          </label>
+        </div>
+
+        <div class="form-grid-2">
+          <label class="field">
+            <span class="field-label">交通與港鐵站（選填）</span>
+            <input type="text" id="sch-transport" class="input" placeholder="例如：港鐵西營盤站 C 出口步行約 6 分鐘">
+          </label>
+          <label class="field">
+            <span class="field-label">學費參考（選填）</span>
+            <input type="text" id="sch-tuition" class="input" placeholder="例如：資助中學・免學費 / 直資參考學費約 HK$44,200/年">
+          </label>
+        </div>
+
+        <label class="field">
+          <span class="field-label">自行收生評分比重參考（選填）</span>
+          <input type="text" id="sch-admission-weights" class="input" placeholder="例如：學業 40% · 面試 30% · 操行 15% · 課外活動 15%">
         </label>
 
         <details class="school-research-fieldset" open>

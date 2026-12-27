@@ -1,0 +1,899 @@
+{
+  "readingPassages": [
+    {
+      "id": "rd-en-01",
+      "lang": "en",
+      "level": "EMI 熱門",
+      "theme": "校園閱讀與 AI 輔助",
+      "title": "A Smart Library Helper",
+      "recommendedSec": 90,
+      "passage": "This year, our school library introduced a friendly AI helper on a tablet near the entrance. Whenever students cannot find a story, they can type the topic they enjoy, such as space adventures or brave animals. Within seconds, the helper suggests three suitable books and shows which shelf to visit. At first, I worried that technology might replace our librarian, Miss Wong. However, I soon noticed something wonderful. With less time spent searching for book numbers, Miss Wong now hosts lively lunchtime reading clubs and recommends hidden gems from memory. Technology gives us speed, while teachers give us warmth and inspiration.",
+      "markedPassage": "This year, / our school library introduced a friendly AI helper / on a tablet near the entrance. // Whenever students cannot find a story, / they can type the topic they enjoy, / such as space adventures / or brave animals. // Within seconds, / the helper suggests three suitable books / and shows which shelf to visit. // At first, I worried / that technology might replace our librarian, / Miss Wong. // However, / I soon noticed something wonderful. // With less time spent searching for book numbers, / Miss Wong now hosts lively lunchtime reading clubs / and recommends hidden gems from memory. // Technology gives us speed, / while teachers give us warmth and inspiration. //",
+      "pronunciationTips": [
+        {
+          "word": "introduced",
+          "phonetic": "/ˌɪntrəˈdjuːst/",
+          "tip": "重音在 -djuːst，尾音 -ed 讀輕 /t/。"
+        },
+        {
+          "word": "librarian",
+          "phonetic": "/laɪˈbreəriən/",
+          "tip": "留意第二音節是 /breə/，不要漏讀中間的 r。"
+        },
+        {
+          "word": "lively",
+          "phonetic": "/ˈlaɪvli/",
+          "tip": "意思是「生氣勃勃」，開頭是長元音 /aɪ/，不是 /ɪ/。"
+        },
+        {
+          "word": "inspiration",
+          "phonetic": "/ˌɪnspəˈreɪʃn/",
+          "tip": "結尾 -tion 讀清晰 /ʃn/，語調收得穩定有力。"
+        }
+      ],
+      "readingTip": "遇到逗號短停、句號長停；最後一句「speed」與「warmth and inspiration」略作對比強調，語氣會更富感染力。",
+      "comprehensionQA": [
+        {
+          "q": "What can students do with the AI helper in the library?",
+          "a": "Students can type a topic they like on the tablet, and the AI helper recommends three suitable books and shows where to find them on the shelves."
+        },
+        {
+          "q": "Why did the writer feel happy about Miss Wong's new role?",
+          "a": "Because Miss Wong spends less time searching for book numbers now, she has more time to host lunchtime reading clubs and share personal recommendations with students."
+        },
+        {
+          "q": "Do you think AI can replace teachers in the future? Why or why not?",
+          "a": "I don't think AI can fully replace teachers. AI is great for finding information quickly, but teachers understand our feelings, encourage us when we fail, and inspire us to become better people."
+        }
+      ]
+    },
+    {
+      "id": "rd-en-02",
+      "lang": "en",
+      "level": "EMI 熱門",
+      "theme": "毅力與團隊合作",
+      "title": "The Rainy Day Sports Challenge",
+      "recommendedSec": 90,
+      "passage": "Last Friday, our class prepared eagerly for the annual relay race. Sadly, dark clouds gathered just before lunchtime, and heavy rain began pouring onto the playground. Instead of cancelling the event, our PE teacher quickly moved the teams into the covered hall for a creative indoor obstacle course. My teammates looked disappointed at first, because we had practised sprinting for weeks. I took a deep breath and reminded everyone to cheer loudly and pass the baton carefully. Even though we finished third instead of first, every student left the hall smiling proudly. Winning felt nice, yet staying positive together felt even better.",
+      "markedPassage": "Last Friday, / our class prepared eagerly / for the annual relay race. // Sadly, dark clouds gathered just before lunchtime, / and heavy rain began pouring onto the playground. // Instead of cancelling the event, / our PE teacher quickly moved the teams / into the covered hall / for a creative indoor obstacle course. // My teammates looked disappointed at first, / because we had practised sprinting for weeks. // I took a deep breath / and reminded everyone to cheer loudly / and pass the baton carefully. // Even though we finished third instead of first, / every student left the hall / smiling proudly. // Winning felt nice, / yet staying positive together / felt even better. //",
+      "pronunciationTips": [
+        {
+          "word": "annual",
+          "phonetic": "/ˈænjuəl/",
+          "tip": "留意中間有輕音 /juə/，意思是「一年一度的」。"
+        },
+        {
+          "word": "obstacle",
+          "phonetic": "/ˈɒbstəkl/",
+          "tip": "重音在開頭 /ɒb/，尾音 -cle 讀 /kl/。"
+        },
+        {
+          "word": "disappointed",
+          "phonetic": "/ˌdɪsəˈpɔɪntɪd/",
+          "tip": "尾音 -ed 必須清晰讀出 /ɪd/。"
+        },
+        {
+          "word": "baton",
+          "phonetic": "/ˈbætɒn/",
+          "tip": "接力棒，第一個音節開大口讀 /bæ/。"
+        }
+      ],
+      "readingTip": "讀到「Sadly...」時語氣略轉低沉，到「I took a deep breath...」則漸趨明亮振奮，帶出故事的情緒轉折。",
+      "comprehensionQA": [
+        {
+          "q": "How did the PE teacher solve the problem of the heavy rain?",
+          "a": "Instead of cancelling the race, the teacher moved the teams into the covered hall and organised an indoor obstacle course."
+        },
+        {
+          "q": "What did the writer learn from finishing third?",
+          "a": "The writer learned that staying positive and supporting teammates matters even more than winning first place."
+        }
+      ]
+    },
+    {
+      "id": "rd-en-03",
+      "lang": "en",
+      "level": "官津高頻",
+      "theme": "香港環保與社區行動",
+      "title": "Small Steps for a Greener Harbour",
+      "recommendedSec": 120,
+      "passage": "Every Saturday morning, Mei walks with her parents along the waterfront promenade in Hong Kong. While admiring the sparkling harbour and gentle sea breeze, she began noticing plastic bottles and snack wrappers trapped near the railing. Last month, Mei invited five classmates to join a weekend clean-up organised by a local green group. Armed with reusable gloves and cloth bags, they collected three sacks of litter in just one hour. The volunteers also reminded visitors to bring their own water bottles and recycle cleanly. Mei realised that protecting our harbour does not require superheroes. When everyone takes one small step, our city becomes brighter and cleaner.",
+      "markedPassage": "Every Saturday morning, / Mei walks with her parents / along the waterfront promenade / in Hong Kong. // While admiring the sparkling harbour / and gentle sea breeze, / she began noticing plastic bottles / and snack wrappers / trapped near the railing. // Last month, / Mei invited five classmates / to join a weekend clean-up / organised by a local green group. // Armed with reusable gloves / and cloth bags, / they collected three sacks of litter / in just one hour. // The volunteers also reminded visitors / to bring their own water bottles / and recycle cleanly. // Mei realised that protecting our harbour / does not require superheroes. // When everyone takes one small step, / our city becomes brighter / and cleaner. //",
+      "pronunciationTips": [
+        {
+          "word": "promenade",
+          "phonetic": "/ˌprɒməˈnɑːd/",
+          "tip": "海濱長廊，重音放在最後的 /nɑːd/。"
+        },
+        {
+          "word": "wrappers",
+          "phonetic": "/ˈræpəz/",
+          "tip": "開頭字母 w 不發音，直接由 /r/ 讀起。"
+        },
+        {
+          "word": "reusable",
+          "phonetic": "/ˌriːˈjuːzəbl/",
+          "tip": "中段 -use- 讀濁音 /juːz/，意思是「可重用的」。"
+        },
+        {
+          "word": "volunteers",
+          "phonetic": "/ˌvɒlənˈtɪəz/",
+          "tip": "重音在尾音節 /tɪəz/，別忘記複數 /z/。"
+        }
+      ],
+      "readingTip": "注意複數名詞的尾音（bottles、wrappers、gloves、sacks），穩健讀出 s/z 尾音會令英語顯得格外地道清晰。",
+      "comprehensionQA": [
+        {
+          "q": "What problem did Mei notice during her Saturday walks?",
+          "a": "She noticed plastic bottles and snack wrappers trapped near the railing along the waterfront promenade."
+        },
+        {
+          "q": "Besides cleaning up litter, what else did the volunteers do?",
+          "a": "They reminded visitors to bring reusable water bottles and recycle their waste properly."
+        },
+        {
+          "q": "What small step can you take at school to protect the environment?",
+          "a": "I can bring my own water bottle and lunchbox, switch off classroom lights when no one is inside, and separate paper from plastic in the recycling bins."
+        }
+      ]
+    },
+    {
+      "id": "rd-en-04",
+      "lang": "en",
+      "level": "官津高頻",
+      "theme": "家庭親情與香港傳統文化",
+      "title": "Grandpa's Dim Sum Lesson",
+      "recommendedSec": 90,
+      "passage": "On Sunday mornings, my family loves meeting Grandpa at a traditional teahouse for dim sum. While the trolley rolls past with steaming baskets of shrimp dumplings, Grandpa always teaches me small acts of politeness. Whenever someone pours tea for me, I tap the table twice gently with two fingers to say thank you silently. I also learned to pour tea for elders first before filling my own cup. At first, these customs felt a bit old-fashioned to me. Now, I treasure them dearly because they remind me to respect others and slow down to enjoy precious family moments.",
+      "markedPassage": "On Sunday mornings, / my family loves meeting Grandpa / at a traditional teahouse / for dim sum. // While the trolley rolls past / with steaming baskets of shrimp dumplings, / Grandpa always teaches me / small acts of politeness. // Whenever someone pours tea for me, / I tap the table twice gently / with two fingers / to say thank you silently. // I also learned to pour tea for elders first / before filling my own cup. // At first, / these customs felt a bit old-fashioned to me. // Now, I treasure them dearly / because they remind me / to respect others / and slow down / to enjoy precious family moments. //",
+      "pronunciationTips": [
+        {
+          "word": "traditional",
+          "phonetic": "/trəˈdɪʃənl/",
+          "tip": "重音在 /dɪ/，尾音自然連讀 /ʃənl/。"
+        },
+        {
+          "word": "politeness",
+          "phonetic": "/pəˈlaɪtnəs/",
+          "tip": "中間 polite 的 /aɪ/ 讀得飽滿，尾音加輕 /nəs/。"
+        },
+        {
+          "word": "customs",
+          "phonetic": "/ˈkʌstəmz/",
+          "tip": "習俗，留意複數 s 讀 /z/。"
+        },
+        {
+          "word": "precious",
+          "phonetic": "/ˈpreʃəs/",
+          "tip": "珍貴的，不是 /priː/，而是短音 /preʃəs/。"
+        }
+      ],
+      "readingTip": "用溫暖平穩的說故事語調朗讀；「slow down to enjoy precious family moments」放慢一拍，更能表達情感。",
+      "comprehensionQA": [
+        {
+          "q": "How does the writer show thanks when someone pours tea?",
+          "a": "The writer gently taps the table twice with two fingers to say thank you silently."
+        },
+        {
+          "q": "Why did the writer change his or her mind about these traditions?",
+          "a": "The writer realised that these customs remind us to respect elders and appreciate quality time with family."
+        }
+      ]
+    },
+    {
+      "id": "rd-en-05",
+      "lang": "en",
+      "level": "EMI 熱門",
+      "theme": "港鐵禮讓與公民同理心",
+      "title": "Kindness in the MTR",
+      "recommendedSec": 90,
+      "passage": "During the busy morning rush hour, the MTR carriage was packed with commuters heading to work and school. I was fortunate to find a corner seat where I could revise my vocabulary notes before an English quiz. At the next station, an elderly man carrying a heavy shopping bag stepped inside and searched for a handrail. Without hesitation, I stood up, smiled, and offered him my seat. He thanked me warmly and asked which school I attended. Even though I had to stand for the rest of the journey, my heart felt light. A small kindness takes only a second, yet it brightens a whole morning.",
+      "markedPassage": "During the busy morning rush hour, / the MTR carriage was packed with commuters / heading to work and school. // I was fortunate to find a corner seat / where I could revise my vocabulary notes / before an English quiz. // At the next station, / an elderly man carrying a heavy shopping bag / stepped inside / and searched for a handrail. // Without hesitation, / I stood up, smiled, / and offered him my seat. // He thanked me warmly / and asked which school I attended. // Even though I had to stand / for the rest of the journey, / my heart felt light. // A small kindness takes only a second, / yet it brightens a whole morning. //",
+      "pronunciationTips": [
+        {
+          "word": "carriage",
+          "phonetic": "/ˈkærɪdʒ/",
+          "tip": "車廂，尾音 -age 讀短音 /ɪdʒ/，不是 /eɪdʒ/。"
+        },
+        {
+          "word": "commuters",
+          "phonetic": "/kəˈmjuːtəz/",
+          "tip": "通勤乘客，重音在長音 /mjuː/。"
+        },
+        {
+          "word": "fortunate",
+          "phonetic": "/ˈfɔːtʃənət/",
+          "tip": "留意中間 -tu- 讀 /tʃə/，尾音輕短。"
+        },
+        {
+          "word": "hesitation",
+          "phonetic": "/ˌhezɪˈteɪʃn/",
+          "tip": "毫不猶豫（without hesitation），s 讀濁音 /z/。"
+        }
+      ],
+      "readingTip": "注意「I stood up, smiled, and offered him my seat」的三個動作連貫輕快，最後一句收尾微笑且聲音清晰。",
+      "comprehensionQA": [
+        {
+          "q": "What was the writer doing before the elderly man boarded the train?",
+          "a": "The writer was sitting in a corner seat revising vocabulary notes for an English quiz."
+        },
+        {
+          "q": "How did the writer feel after giving up the seat?",
+          "a": "Even though the writer had to stand for the rest of the ride, his or her heart felt light and happy."
+        },
+        {
+          "q": "What other ways can students show care for others on public transport?",
+          "a": "We can let passengers exit first, keep our backpacks low or in front of us, lower our voices, and avoid blocking the doors."
+        }
+      ]
+    },
+    {
+      "id": "rd-zh-01",
+      "lang": "zh",
+      "level": "官津高頻",
+      "theme": "環保重用與珍惜資源",
+      "title": "舊單車的新旅程",
+      "recommendedSec": 90,
+      "passage": "上個月，哥哥長高了不少，他原本騎了三年的舊單車已經變得有點小。最初我以為這輛單車會被直接丟棄，沒想到爸爸提議我們一起把它清潔乾淨、重新打氣，然後送給社區中心的環保交換角。星期六早上，我看見一位剛升上小三的妹妹開心地推走這輛單車，眼睛閃閃發亮。那一刻我才明白，舊物件並不代表沒有價值；只要我們願意花點心思修理與分享，就能減少浪費，還能讓快樂一直傳遞下去。",
+      "markedPassage": "上個月，/ 哥哥長高了不少，/ 他原本騎了三年的舊單車 / 已經變得有點小。// 最初我以為 / 這輛單車會被直接丟棄，/ 沒想到爸爸提議我們 / 一起把它清潔乾淨、重新打氣，/ 然後送給社區中心的環保交換角。// 星期六早上，/ 我看見一位剛升上小三的妹妹 / 開心地推走這輛單車，/ 眼睛閃閃發亮。// 那一刻我才明白，/ 舊物件並不代表沒有價值；/ 只要我們願意花點心思修理與分享，/ 就能減少浪費，/ 還能讓快樂一直傳遞下去。//",
+      "pronunciationTips": [
+        {
+          "word": "丟棄",
+          "phonetic": "diu1 hei3",
+          "tip": "留意「棄」讀 hei3（音似「氣」），保持清晰咬字。"
+        },
+        {
+          "word": "價值",
+          "phonetic": "gaa3 zik6",
+          "tip": "「值」為入聲字，收音要短促乾淨。"
+        },
+        {
+          "word": "傳遞",
+          "phonetic": "cyun4 dai6",
+          "tip": "「傳」勿讀錯音，語氣柔和連貫，切忌太急。"
+        }
+      ],
+      "readingTip": "用廣東話或書面語朗讀時，切忌一口氣直衝；在「環保交換角」、「閃閃發亮」等重點詞語稍微放慢，更能聽出情感。",
+      "comprehensionQA": [
+        {
+          "q": "為什麼作者說舊單車展開了「新旅程」？",
+          "a": "因為爸爸和作者沒有丟棄舊單車，而是清潔修理後送到社區中心的環保交換角，讓另一位小三妹妹繼續快樂使用。"
+        },
+        {
+          "q": "這篇文章提醒我們面對舊玩具或舊書時可以怎樣做？",
+          "a": "只要物件仍然完好，我們可以先清潔整理，再轉贈親友、捐給社區機構或參與學校的漂書與環保交換日，實踐惜物減廢。"
+        }
+      ]
+    },
+    {
+      "id": "rd-zh-02",
+      "lang": "zh",
+      "level": "官津高頻",
+      "theme": "自律與尊重他人",
+      "title": "圖書館裡的無聲約定",
+      "recommendedSec": 90,
+      "passage": "每逢週末下午，我最喜歡到屋邨附近的公共圖書館溫習和閱讀。一踏進館內，外面的車聲和喧鬧彷彿立刻被隔開，只剩下輕輕翻動書頁的沙沙聲。有人說圖書館太安靜，連咳嗽也要忍住；但我反而覺得這份安靜非常珍貴。它像是所有讀者之間的一個「無聲約定」——每個人都願意放輕腳步、調暗手機螢幕、把椅子輕輕推好，好讓大家都能專心享受閱讀的世界。原來，真正的禮貌不需要高聲喊叫，而是在別人看不見的細節裡，依然懂得體貼他人。",
+      "markedPassage": "每逢週末下午，/ 我最喜歡到屋邨附近的公共圖書館 / 溫習和閱讀。// 一踏進館內，/ 外面的車聲和喧鬧 / 彷彿立刻被隔開，/ 只剩下輕輕翻動書頁的沙沙聲。// 有人說圖書館太安靜，/ 連咳嗽也要忍住；/ 但我反而覺得這份安靜非常珍貴。// 它像是所有讀者之間的一個「無聲約定」—— / 每個人都願意放輕腳步、/ 調暗手機螢幕、/ 把椅子輕輕推好，/ 好讓大家都能專心享受閱讀的世界。// 原來，真正的禮貌不需要高聲喊叫，/ 而是在別人看不見的細節裡，/ 依然懂得體貼他人。//",
+      "pronunciationTips": [
+        {
+          "word": "喧鬧",
+          "phonetic": "hyun1 naau6",
+          "tip": "留意「喧」讀 hyun1，不要誤讀成 sin1。"
+        },
+        {
+          "word": "彷彿",
+          "phonetic": "fong2 fat1",
+          "tip": "兩個字咬字要輕柔清晰，「佛」在此讀 fat1。"
+        },
+        {
+          "word": "細節",
+          "phonetic": "sai3 zit3",
+          "tip": "留意「節」的入聲尾音要清晰收住。"
+        }
+      ],
+      "readingTip": "破折號「——」之後停頓約一秒再繼續讀出三個行動例子，最後一句放慢聲音並保持微笑收尾。",
+      "comprehensionQA": [
+        {
+          "q": "文章中的「無聲約定」是指甚麼？",
+          "a": "指所有讀者即使沒有人提醒，也會自律地放輕腳步、調暗手機螢幕和推好椅子，互相尊重，共同維持安靜的閱讀環境。"
+        },
+        {
+          "q": "除了圖書館，你覺得還有哪些地方需要我們做到「自律和體貼他人」？",
+          "a": "例如在港鐵車廂裡調低音量和先讓乘客下車、在醫院保持安靜、以及在學校走廊靠右輕聲行走。"
+        }
+      ]
+    },
+    {
+      "id": "rd-zh-03",
+      "lang": "zh",
+      "level": "科學人文",
+      "theme": "小學科學科探索與反思",
+      "title": "一場特別的科學小實驗",
+      "recommendedSec": 120,
+      "passage": "本學期的科學課，老師讓我們分組設計一個「最穩固的紙橋」模型，規定只可以用三張影印紙和一條膠紙，測試它能承受多少枚硬幣。我們小組一開始只顧著把紙橋做得很長，結果放上第五枚硬幣時，橋身便突然塌了下來。大家都感到有點氣餒，但我提議先觀察塌陷的位置，再把紙張摺成三角形的波浪結構。經過兩次改良後，我們的紙橋竟然穩穩承托了二十六枚硬幣！這場實驗讓我學懂，失敗並不是終點，只要願意動腦筋觀察和合作修正，就能找到更好的解決方法。",
+      "markedPassage": "本學期的科學課，/ 老師讓我們分組設計一個 / 「最穩固的紙橋」模型，/ 規定只可以用三張影印紙和一條膠紙，/ 測試它能承受多少枚硬幣。// 我們小組一開始 / 只顧著把紙橋做得很長，/ 結果放上第五枚硬幣時，/ 橋身便突然塌了下來。// 大家都感到有點氣餒，/ 但我提議先觀察塌陷的位置，/ 再把紙張摺成三角形的波浪結構。// 經過兩次改良後，/ 我們的紙橋竟然穩穩承托了二十六枚硬幣！// 這場實驗讓我學懂，/ 失敗並不是終點，/ 只要願意動腦筋觀察和合作修正，/ 就能找到更好的解決方法。//",
+      "pronunciationTips": [
+        {
+          "word": "穩固",
+          "phonetic": "wan2 gu3",
+          "tip": "留意「固」是去聲字，發音清晰肯定。"
+        },
+        {
+          "word": "氣餒",
+          "phonetic": "hei3 neoi5",
+          "tip": "「餒」讀 neoi5（音近「女」），是常被讀錯的字。"
+        },
+        {
+          "word": "塌陷",
+          "phonetic": "taap3 haam6",
+          "tip": "注意「塌」與「陷」都是低沉清晰的咬字。"
+        }
+      ],
+      "readingTip": "讀到「第五枚」與「二十六枚」時略加強音對比，驚嘆號處語氣稍為上揚，展現發現科學原理的興奮感！",
+      "comprehensionQA": [
+        {
+          "q": "為什麼小組第一次做的紙橋很快塌下來？後來怎樣改良？",
+          "a": "因為最初只顧著把紙橋做長而忽略承托力；後來他們觀察塌陷位置，把紙摺成三角形的波浪結構並經過兩次改良，成功承托二十六枚硬幣。"
+        },
+        {
+          "q": "這個科學活動跟小學日常生活或學習有甚麼共通點？",
+          "a": "無論做實驗、解數學題還是溫習，第一次未必完美；最重要的是冷靜找出問題所在、與同學討論並不斷改良。"
+        }
+      ]
+    },
+    {
+      "id": "rd-en-06",
+      "lang": "en",
+      "level": "EMI 熱門",
+      "theme": "城市科學與環保",
+      "title": "Why Hong Kong Needs Urban Trees",
+      "recommendedSec": 120,
+      "passage": "When we think of Hong Kong, tall glass skyscrapers and busy streets often come to mind. Yet tucked between concrete buildings are hundreds of old banyan trees and leafy parks that quietly protect our city. Scientists explain that urban trees act like natural air conditioners. Their wide green canopies block harsh sunlight, lowering street temperatures by several degrees on humid summer afternoons. Tree leaves also absorb carbon dioxide and trap fine dust particles, helping us breathe fresher air. Besides cooling the city, these trees shelter local birds and squirrels. Planting and caring for urban trees is a simple scientific solution that makes crowded neighbourhoods healthier and happier.",
+      "markedPassage": "When we think of Hong Kong, / tall glass skyscrapers and busy streets / often come to mind. // Yet tucked between concrete buildings / are hundreds of old banyan trees / and leafy parks / that quietly protect our city. // Scientists explain / that urban trees act / like natural air conditioners. // Their wide green canopies block harsh sunlight, / lowering street temperatures by several degrees / on humid summer afternoons. // Tree leaves also absorb carbon dioxide / and trap fine dust particles, / helping us breathe fresher air. // Besides cooling the city, / these trees shelter local birds and squirrels. // Planting and caring for urban trees / is a simple scientific solution / that makes crowded neighbourhoods / healthier and happier. //",
+      "pronunciationTips": [
+        {
+          "word": "skyscrapers",
+          "phonetic": "/ˈskaɪskreɪpəz/",
+          "tip": "摩天大樓，留意中間 scrape 讀長音 /eɪ/，尾音讀濁音 /z/。"
+        },
+        {
+          "word": "canopies",
+          "phonetic": "/ˈkænəpiz/",
+          "tip": "樹冠層，重音在開頭 /kæ/，尾音讀 /piz/。"
+        },
+        {
+          "word": "temperatures",
+          "phonetic": "/ˈtemprətʃəz/",
+          "tip": "常見三音節讀法 /ˈtemprə-tʃəz/，比逐字拼讀更流暢自然。"
+        },
+        {
+          "word": "neighbourhoods",
+          "phonetic": "/ˈneɪbəhʊdz/",
+          "tip": "社區，中間 gh 不發音，讀 /neɪ/。"
+        }
+      ],
+      "readingTip": "這是一篇說明文，讀到科學數據或功能（「natural air conditioners」、「absorb carbon dioxide」）時略微放慢並加重關鍵名詞，像小小科學導賞員一樣清晰！",
+      "comprehensionQA": [
+        {
+          "q": "Why do scientists compare urban trees to natural air conditioners?",
+          "a": "Because their wide leafy canopies block harsh sunlight and lower street temperatures by several degrees during hot, humid summers."
+        },
+        {
+          "q": "Apart from cooling streets, mention two other benefits of urban trees.",
+          "a": "They absorb carbon dioxide and trap dust to improve air quality, and they provide shelter for local birds and squirrels."
+        },
+        {
+          "q": "How can students help look after green spaces in their neighbourhood?",
+          "a": "We can avoid picking leaves or climbing young trees, dispose of litter properly, and join school gardening or tree-planting activities."
+        }
+      ]
+    },
+    {
+      "id": "rd-en-07",
+      "lang": "en",
+      "level": "直資高頻",
+      "theme": "成長與抗逆力",
+      "title": "My First Violin Mistake on Stage",
+      "recommendedSec": 90,
+      "passage": "During our school music assembly last autumn, I was chosen to join the string ensemble on stage. After weeks of rehearsal, I felt confident until the very second line, when my bow slipped and played a squeaky note. For a heartbeat, my cheeks burned with embarrassment and I wanted to stop completely. Luckily, my classmate beside me caught my eye, smiled gently, and kept playing the steady rhythm. I took a calm breath, listened to the melody, and rejoined on the next bar. After the performance, our music teacher praised me for staying composed. That morning taught me that real courage is not about never making mistakes, but about continuing calmly after one.",
+      "markedPassage": "During our school music assembly last autumn, / I was chosen to join / the string ensemble on stage. // After weeks of rehearsal, / I felt confident / until the very second line, / when my bow slipped / and played a squeaky note. // For a heartbeat, / my cheeks burned with embarrassment / and I wanted to stop completely. // Luckily, / my classmate beside me caught my eye, / smiled gently, / and kept playing the steady rhythm. // I took a calm breath, / listened to the melody, / and rejoined on the next bar. // After the performance, / our music teacher praised me / for staying composed. // That morning taught me / that real courage is not about / never making mistakes, / but about continuing calmly after one. //",
+      "pronunciationTips": [
+        {
+          "word": "ensemble",
+          "phonetic": "/ɒnˈsɒmbl/",
+          "tip": "合奏團（源於法文），開頭讀 /ɒn/，重音在第二音節 /sɒm/。"
+        },
+        {
+          "word": "rehearsal",
+          "phonetic": "/rɪˈhɜːsl/",
+          "tip": "排練，中間 h 不發音，重音在長音 /hɜː/。"
+        },
+        {
+          "word": "embarrassment",
+          "phonetic": "/ɪmˈbærəsmənt/",
+          "tip": "尷尬，重音在第二音節 /bæ/，尾音清晰收 t。"
+        },
+        {
+          "word": "composed",
+          "phonetic": "/kəmˈpəʊzd/",
+          "tip": "鎮定冷靜的，重音在 /pəʊzd/，不是「作曲」的意思。"
+        }
+      ],
+      "readingTip": "讀到失誤時語速稍微急促帶點緊張感；到「smiled gently」和「I took a calm breath」便放慢柔化，展現重拾冷靜的情緒轉折。",
+      "comprehensionQA": [
+        {
+          "q": "What mistake happened during the music assembly?",
+          "a": "In the second line of the piece, the writer’s violin bow slipped and played a squeaky note."
+        },
+        {
+          "q": "How did the classmate help the writer recover?",
+          "a": "The classmate made eye contact, smiled gently, and kept playing steadily, giving the writer confidence to rejoin on the next bar."
+        },
+        {
+          "q": "Share one time you made a mistake in front of others and recovered from it.",
+          "a": "During a class presentation, I forgot one sentence, so I paused, smiled, checked my cue card briefly, and continued smoothly in my own words."
+        }
+      ]
+    },
+    {
+      "id": "rd-en-08",
+      "lang": "en",
+      "level": "官津高頻",
+      "theme": "品格與社區誠信",
+      "title": "A Note Inside the Returned Wallet",
+      "recommendedSec": 90,
+      "passage": "Last Tuesday after school, while walking past the ticket gate at Wan Chai MTR station, I spotted a worn brown wallet resting near the Octopus add-value machine. I picked it up and noticed it contained an identity card, several banknotes, and a small family photograph. My stomach fluttered because nobody around seemed to be looking for it. Without checking any further, I walked straight to the Customer Service Centre and handed the wallet to the staff member on duty. The next afternoon, our school received a warm thank-you note from an elderly gentleman who said that old photo was irreplaceable. Honesty may seem quiet, yet it builds trust across our whole community.",
+      "markedPassage": "Last Tuesday after school, / while walking past the ticket gate / at Wan Chai MTR station, / I spotted a worn brown wallet / resting near the Octopus add-value machine. // I picked it up / and noticed it contained an identity card, / several banknotes, / and a small family photograph. // My stomach fluttered / because nobody around / seemed to be looking for it. // Without checking any further, / I walked straight to the Customer Service Centre / and handed the wallet / to the staff member on duty. // The next afternoon, / our school received a warm thank-you note / from an elderly gentleman / who said that old photo was irreplaceable. // Honesty may seem quiet, / yet it builds trust / across our whole community. //",
+      "pronunciationTips": [
+        {
+          "word": "identity",
+          "phonetic": "/aɪˈdentəti/",
+          "tip": "身份，重音在 /den/，讀得清晰明快。"
+        },
+        {
+          "word": "banknotes",
+          "phonetic": "/ˈbæŋknəʊts/",
+          "tip": "紙幣，複合詞重音在前半 bank，尾音 ts 要連貫。"
+        },
+        {
+          "word": "gentleman",
+          "phonetic": "/ˈdʒentlmən/",
+          "tip": "紳士／長輩，尾音弱化讀 /mən/，不是 /mæn/。"
+        },
+        {
+          "word": "irreplaceable",
+          "phonetic": "/ˌɪrɪˈpleɪsəbl/",
+          "tip": "無可替代的，重音在 /pleɪ/，意思很加分，練習順讀兩次！"
+        }
+      ],
+      "readingTip": "「a worn brown wallet」、「a small family photograph」等名詞短語要讀得有畫面感；最後一句「builds trust across our whole community」收尾堅定溫暖。",
+      "comprehensionQA": [
+        {
+          "q": "Where did the writer find the lost wallet, and what did he or she do next?",
+          "a": "The writer found it near the Octopus add-value machine at Wan Chai MTR station and immediately handed it to the Customer Service Centre staff."
+        },
+        {
+          "q": "Why was the elderly man especially grateful to get the wallet back?",
+          "a": "Because inside it was an old family photograph that was irreplaceable to him."
+        },
+        {
+          "q": "If a friend found money on the ground and suggested keeping it, what would you say?",
+          "a": "I would gently remind my friend that the owner must be worried, and suggest handing it to a teacher or customer service staff together so it can be returned."
+        }
+      ]
+    },
+    {
+      "id": "rd-zh-04",
+      "lang": "zh",
+      "level": "官津高頻",
+      "theme": "日常科普與創科",
+      "title": "會發電的港鐵列車？認識再生制動",
+      "recommendedSec": 120,
+      "passage": "每天乘搭港鐵上學時，你有沒有想過列車減速靠站竟然也可以「發電」？原來不少現代鐵路列車都裝有「再生制動」系統。當列車準備駛進月台、需要剎車減速的時候，原本推動車輪的摩打會反向運作，化身為小型發電機，把列車的動能轉化為電能。這些回收得來的電力，會透過電纜傳送給附近正在加速起動的另一列列車使用，既能減少剎車時產生的廢熱，又能節省大量能源。科學並不只存在於遙遠的實驗室裡，只要我們多觀察身邊的香港交通設施，就會發現處處都藏著保護地球的聰明設計！",
+      "markedPassage": "每天乘搭港鐵上學時，/ 你有沒有想過 / 列車減速靠站竟然也可以「發電」？// 原來不少現代鐵路列車 / 都裝有「再生制動」系統。// 當列車準備駛進月台、/ 需要剎車減速的時候，/ 原本推動車輪的摩打會反向運作，/ 化身為小型發電機，/ 把列車的動能轉化為電能。// 這些回收得來的電力，/ 會透過電纜 / 傳送給附近正在加速起動的另一列列車使用，/ 既能減少剎車時產生的廢熱，/ 又能節省大量能源。// 科學並不只存在於遙遠的實驗室裡，/ 只要我們多觀察身邊的香港交通設施，/ 就會發現處處都藏著 / 保護地球的聰明設計！//",
+      "pronunciationTips": [
+        {
+          "word": "剎車",
+          "phonetic": "saat3 ce1",
+          "tip": "留意粵語「剎」讀 saat3，不要誤讀成 caat3。"
+        },
+        {
+          "word": "再生制動",
+          "phonetic": "zoi3 sang1 zai3 dung6",
+          "tip": "「制」讀 zai3，四個字節奏均勻清晰，展現科普自信。"
+        },
+        {
+          "word": "電纜",
+          "phonetic": "din6 laam6",
+          "tip": "「纜」讀 laam6（音近「藍」的陽去聲），收唇音 -m 清楚。"
+        },
+        {
+          "word": "能源",
+          "phonetic": "nang4 jyun4",
+          "tip": "咬字飽滿，句尾語氣略微上揚帶出啟發感。"
+        }
+      ],
+      "readingTip": "開頭問句用充滿好奇心的語氣發問；解釋原理（「動能轉化為電能」）時放慢一點、吐字清晰，讓考官聽出你的邏輯層次。",
+      "comprehensionQA": [
+        {
+          "q": "「再生制動」系統怎樣把列車減速的能量重新利用？",
+          "a": "列車剎車減速時，摩打會反向運作變成發電機，把動能轉化為電能，再透過電纜供附近正在加速的另一列列車使用。"
+        },
+        {
+          "q": "這個系統為香港城市帶來哪兩個主要好處？",
+          "a": "第一是可以減少剎車時產生的廢熱，第二是可以回收並節省大量電力能源，更環保可持續。"
+        },
+        {
+          "q": "你平日生活中有見過其他把科學原理用於環保的例子嗎？",
+          "a": "例如感應式自動開關的燈光與水龍頭、學校天台的太陽能板，以及利用舊衣回收再造的環保衣物。"
+        }
+      ]
+    },
+    {
+      "id": "rd-zh-05",
+      "lang": "zh",
+      "level": "港島常見",
+      "theme": "記敘成長與毅力",
+      "title": "最後一圈的掌聲",
+      "recommendedSec": 90,
+      "passage": "學校陸運會那天，烈日高掛，我代表班別參加四百米賽跑。起跑後首二百米，我一直緊跟前列選手，但轉過最後一個彎道時，雙腿突然變得像灌了鉛一樣沉重，呼吸也越來越急促。眼看著兩位同學從身邊超前，我心裡閃過「乾脆慢下來放棄算了」的念頭。就在這時，看台上傳來班主任和同學整齊響亮的打氣聲：「加油，衝過終點！」這陣掌聲像一道暖流湧進心裡，我重新調整擺臂和呼吸，咬緊牙關衝過白線。雖然最後只得第五名，但那份堅持到底的掌聲，成了我小六最難忘的獎盃。",
+      "markedPassage": "學校陸運會那天，/ 烈日高掛，/ 我代表班別參加四百米賽跑。// 起跑後首二百米，/ 我一直緊跟前列選手，/ 但轉過最後一個彎道時，/ 雙腿突然變得像灌了鉛一樣沉重，/ 呼吸也越來越急促。// 眼看著兩位同學從身邊超前，/ 我心裡閃過 / 「乾脆慢下來放棄算了」的念頭。// 就在這時，/ 看台上傳來班主任和同學 / 整齊響亮的打氣聲：/ 「加油，衝過終點！」// 這陣掌聲像一道暖流湧進心裡，/ 我重新調整擺臂和呼吸，/ 咬緊牙關衝過白線。// 雖然最後只得第五名，/ 但那份堅持到底的掌聲，/ 成了我小六最難忘的獎盃。//",
+      "pronunciationTips": [
+        {
+          "word": "灌了鉛",
+          "phonetic": "gun3 liu5 jyun4",
+          "tip": "留意「鉛」粵語讀 jyun4（圓），不要誤讀成 jin4。"
+        },
+        {
+          "word": "急促",
+          "phonetic": "gap1 cuk1",
+          "tip": "兩個入聲字讀得短促緊湊，配合賽跑喘氣的畫面。"
+        },
+        {
+          "word": "調整",
+          "phonetic": "tiu4 zing2",
+          "tip": "「調」在「調整」中讀 tiu4，音準自然穩定。"
+        },
+        {
+          "word": "獎盃",
+          "phonetic": "zoeng2 bui1",
+          "tip": "「盃」讀 bui1，結尾溫暖有力地收音。"
+        }
+      ],
+      "readingTip": "前段跑道緊張感稍快，引號打氣句「加油，衝過終點！」要明亮有精神，最後一句放慢並帶著微笑收尾。",
+      "comprehensionQA": [
+        {
+          "q": "作者在最後一個彎道遇到甚麼困難？最初有甚麼念頭？",
+          "a": "他的雙腿變得沉重、呼吸急促，又被兩位同學超前，心裡一度閃過慢下來放棄的念頭。"
+        },
+        {
+          "q": "為甚麼作者說第五名也像是獲得「最難忘的獎盃」？",
+          "a": "因為他在師生的打氣下沒有放棄，調整狀態堅持衝過終點，這份毅力與同班的支持比名次更珍貴。"
+        },
+        {
+          "q": "如果在溫習升中面試時感到疲累想放棄，你會怎樣鼓勵自己？",
+          "a": "我會先休息飲杯水或深呼吸，再回想自己過去克服困難的小成就，把練習拆成每天十分鐘的小目標繼續前進。"
+        }
+      ]
+    },
+    {
+      "id": "rd-zh-06",
+      "lang": "zh",
+      "level": "直資／官津常見",
+      "theme": "香港人情味與品格",
+      "title": "街市裡的「多謝晒」",
+      "recommendedSec": 90,
+      "passage": "每個星期日早上，我最喜歡陪媽媽到屋邨附近的舊街市買餸。這裡沒有商場的冷氣，卻充滿熱鬧又親切的香港人情味。菜檔老闆娘總會笑咪咪地送上一條香蔥，魚檔叔叔又會細心提醒媽媽哪條魚最適合煲湯。有一次，一位婆婆的環保袋忽然破了，橙子和蘋果滾滿一地。附近的檔主和我立刻蹲下來幫婆婆拾回水果，老闆娘還主動遞上一個結實的新布袋，婆婆連聲說著「多謝晒，真係唔該晒！」原來一座城市最美麗的風景，並不只是高樓大廈，而是鄰里之間隨時願意伸出援手的那份溫暖。",
+      "markedPassage": "每個星期日早上，/ 我最喜歡陪媽媽 / 到屋邨附近的舊街市買餸。// 這裡沒有商場的冷氣，/ 卻充滿熱鬧又親切的香港人情味。// 菜檔老闆娘總會笑咪咪地 / 送上一條香蔥，/ 魚檔叔叔又會細心提醒媽媽 / 哪條魚最適合煲湯。// 有一次，/ 一位婆婆的環保袋忽然破了，/ 橙子和蘋果滾滿一地。// 附近的檔主和我 / 立刻蹲下來幫婆婆拾回水果，/ 老闆娘還主動遞上一個結實的新布袋，/ 婆婆連聲說著 / 「多謝晒，真係唔該晒！」// 原來一座城市最美麗的風景，/ 並不只是高樓大廈，/ 而是鄰里之間 / 隨時願意伸出援手的那份溫暖。//",
+      "pronunciationTips": [
+        {
+          "word": "買餸",
+          "phonetic": "maai5 sung3",
+          "tip": "「餸」為地道香港生活字，讀音明亮自然。"
+        },
+        {
+          "word": "結實",
+          "phonetic": "git3 sat6",
+          "tip": "「實」讀入聲 sat6，表達布袋穩陣耐用。"
+        },
+        {
+          "word": "蹲下",
+          "phonetic": "deon1 haa6",
+          "tip": "留意「蹲」粵語讀 deon1，切忌誤讀成 zyun1。"
+        },
+        {
+          "word": "鄰里",
+          "phonetic": "leon4 lei5",
+          "tip": "咬字溫柔清晰，帶出社區守望相助的暖意。"
+        }
+      ],
+      "readingTip": "這篇文章洋溢香港社區溫度，讀到「多謝晒，真係唔該晒！」時記得語氣親切真摯，並稍微微笑！",
+      "comprehensionQA": [
+        {
+          "q": "作者為甚麼喜歡陪媽媽去舊街市買餸？",
+          "a": "因為那裡雖然沒有冷氣，但充滿親切的人情味，檔主會熱情送香蔥及分享煲湯心得。"
+        },
+        {
+          "q": "當婆婆的環保袋破了時，身邊的人怎樣展現守望相助精神？",
+          "a": "檔主和作者立即蹲下來幫忙拾起滾落的水果，老闆娘還主動送出一個結實的新布袋給婆婆。"
+        },
+        {
+          "q": "你認為「唔該」和「多謝」在廣東話日常中有甚麼分別？",
+          "a": "「唔該」通常用於感謝別人提供的服務或小幫忙（例如開門、遞物）；「多謝」則用於收到禮物、讚賞或較大的恩惠，懂得活用更有禮貌。"
+        }
+      ]
+    }
+  ],
+  "picturePrompts": [
+    {
+      "id": "pic-en-01",
+      "lang": "en",
+      "theme": "港鐵禮讓",
+      "title": "A Polite Moment on the MTR",
+      "sceneKey": "mtr-seat",
+      "sceneAlt": "Illustration of a Primary Six student standing up inside an MTR train carriage to offer a seat to an elderly man carrying a shopping bag.",
+      "prompt": "Look at the picture carefully. Describe what is happening in English, and explain what you would do if you were in this situation. (About 1 minute)",
+      "fourSteps": {
+        "setting": "It is a busy weekday afternoon inside an MTR train carriage with several passengers standing.",
+        "action": "A smiling schoolgirl notices an elderly grandfather carrying a heavy shopping bag, so she immediately stands up and offers him her seat.",
+        "feeling": "The elderly man looks grateful and touched, while the girl feels happy and proud to help.",
+        "reflection": "This reminds us that small acts of politeness make public transport safer and warmer for everyone in Hong Kong."
+      },
+      "usefulVocab": [
+        "MTR carriage",
+        "offer one's seat",
+        "elderly passenger",
+        "shopping bag",
+        "grateful",
+        "polite and caring"
+      ],
+      "modelAnswer": "This picture takes place inside a busy MTR carriage during the day. In the centre, a Primary Six student wearing her neat school uniform has just stood up from her seat. She is smiling warmly and inviting an elderly grandfather who is holding a walking stick and a shopping bag to sit down. The grandfather looks very thankful and touched by her kindness, and another passenger beside them is watching with a gentle smile. I think the girl did the right thing because elderly passengers can easily lose their balance when the train stops suddenly. If I were there, I would also offer my seat happily and help make sure he sits down safely. A small action like this can make our city much warmer.",
+      "followupQ": "Have you ever offered help to a stranger in public? How did it make you feel?",
+      "followupTip": "用 1 個真實生活小經歷（如讓座、扶門、拾回八達通）回答，最後講出自己的正面感受。",
+      "image": "assets/picture-prompts/pic-en-01.webp"
+    },
+    {
+      "id": "pic-en-02",
+      "lang": "en",
+      "theme": "同學互助",
+      "title": "Sharing an Umbrella on a Rainy Day",
+      "sceneKey": "rainy-umbrella",
+      "sceneAlt": "Illustration of two primary school students walking home together under one umbrella outside the school gate during a rain shower.",
+      "prompt": "Describe what the two students are doing in this picture. Why is their action meaningful? (About 1 minute)",
+      "fourSteps": {
+        "setting": "After school on a rainy afternoon, dark clouds hang above the school gate and puddles cover the pavement.",
+        "action": "One boy realises his classmate forgot his umbrella, so he happily opens his big umbrella and walks close beside him to share it.",
+        "feeling": "Both friends look cheerful and relaxed despite the rain, and the boy without an umbrella feels cared for and relieved.",
+        "reflection": "True friendship is shown through thoughtful everyday actions rather than expensive gifts."
+      },
+      "usefulVocab": [
+        "pouring rain",
+        "share an umbrella",
+        "school gate",
+        "puddle",
+        "relieved",
+        "thoughtful classmate"
+      ],
+      "modelAnswer": "In this picture, school has just ended on a rainy afternoon outside the school gate. Dark clouds fill the sky, raindrops are falling, and there are small puddles on the ground. A classmate standing near the gate looks a little worried because he forgot to bring his umbrella. Seeing this, his friend immediately smiles and tilts his large blue umbrella over both of them so they can walk home together. Although his own shoulder might get a little wet, he looks very glad to help. This picture reminds me that kindness and friendship are shown in small, thoughtful moments. When we look out for each other, even a gloomy rainy day becomes bright and warm.",
+      "followupQ": "What qualities do you think make a good friend at secondary school?",
+      "followupTip": "點出 2 個關鍵特質（如 trustworthy、supportive、good listener），並各配一句短例子。",
+      "image": "assets/picture-prompts/pic-en-02.webp"
+    },
+    {
+      "id": "pic-en-03",
+      "lang": "en",
+      "theme": "閱讀與團隊",
+      "title": "Working Together in the School Library",
+      "sceneKey": "library-team",
+      "sceneAlt": "Illustration of three students collaborating around a school library table with books, a tablet, and a poster board.",
+      "prompt": "Describe what is happening in the school library. What makes this group work successful? (About 1 minute)",
+      "fourSteps": {
+        "setting": "Inside a bright, well-organised school library lined with colourful bookshelves.",
+        "action": "Three classmates sit around a table working on a group project: one reads a book, one checks notes on a tablet, and one writes ideas on a poster.",
+        "feeling": "They look focused, cooperative, and excited to share their ideas with each other.",
+        "reflection": "Good teamwork means dividing roles fairly, listening carefully, and combining traditional books with digital tools."
+      },
+      "usefulVocab": [
+        "collaborate",
+        "group project",
+        "divide roles",
+        "take notes",
+        "listen attentively",
+        "research"
+      ],
+      "modelAnswer": "The picture shows three Primary Six students working together on a project inside a bright school library. Behind them are neat rows of bookshelves filled with storybooks and reference books. Around the table, each student has a clear role: the girl on the left is reading a reference book carefully, the boy in the middle is jotting down key points on a poster, and the girl on the right is checking extra facts on a tablet. Everyone looks focused and happy because they are listening to each other and sharing the workload fairly. I think combining books with technology and dividing tasks wisely are the secrets to successful teamwork.",
+      "followupQ": "What role do you usually play when you work in a group? Why?",
+      "followupTip": "誠實分享自己常擔當的角色（如資料整理、鼓勵組員、或匯報），並解釋你如何跟其他角色配合。",
+      "image": "assets/picture-prompts/pic-en-03.webp"
+    },
+    {
+      "id": "pic-zh-01",
+      "lang": "zh",
+      "theme": "愛護環境",
+      "title": "公園裡的清潔小隊",
+      "sceneKey": "park-cleanup",
+      "sceneAlt": "插圖顯示幾名小學生戴著手套，在陽光普照的香港公園一起拾起膠樽並放入分類回收箱。",
+      "prompt": "請細心觀察圖畫，用約一分鐘描述圖中的情景，並說出你的感受與反思。",
+      "fourSteps": {
+        "setting": "一個風和日麗的週末早上，在綠樹成蔭的社區公園草地旁。",
+        "action": "三位戴著手套的小學生分工合作，把草地上的膠樽和紙張拾起來，放進對應的回收桶裡。",
+        "feeling": "雖然有點流汗，但他們的臉上都掛著燦爛滿足的笑容。",
+        "reflection": "保護環境不只是清潔工友的責任，只要大家做好源頭減廢和分類回收，公園就能一直保持美麗。"
+      },
+      "usefulVocab": [
+        "綠樹成蔭",
+        "分工合作",
+        "源頭減廢",
+        "分類回收",
+        "身體力行",
+        "愛護社區"
+      ],
+      "modelAnswer": "這幅圖畫描繪了一個陽光明媚的週末早上，三位充滿熱心的小學生在社區公園裡進行清潔活動。公園裡有翠綠的大樹和寬闊的草地，但地上卻散落了一些被人隨手丟棄的膠樽和廢紙。同學們戴上環保手套，有的負責拾起膠樽，有的拿著回收袋，再細心把它們放進藍、黃、啡三色分類回收箱。雖然做義工有點辛苦，但他們看起來非常開心和有滿足感。這幅畫提醒我，美好的社區環境需要大家共同守護，除了不亂拋垃圾外，我們平日也應該自備水樽，身體力行支持環保。",
+      "followupQ": "如果看見朋友在公園隨手丟下紙巾，你會怎樣提醒他？",
+      "followupTip": "強調「有禮提醒＋不責罵＋提出方法」（例如微笑說不如一起找垃圾桶丟好）。",
+      "image": "assets/picture-prompts/pic-zh-01.webp"
+    },
+    {
+      "id": "pic-zh-02",
+      "lang": "zh",
+      "theme": "校園同理心",
+      "title": "小息時的一場小意外",
+      "sceneKey": "canteen-spill",
+      "sceneAlt": "插圖顯示一位同學在小息時不小心打翻水杯，旁邊兩位同學馬上遞上紙巾並協助抹乾桌面。",
+      "prompt": "請描述圖中發生了甚麼意外，以及兩位同學的反應帶給你甚麼啟發。",
+      "fourSteps": {
+        "setting": "午膳或小息時間，幾位同學坐在學校飯堂的餐桌旁聊天休息。",
+        "action": "一位男生不小心打翻了水杯，水灑在桌面和地上；旁邊兩位同學沒有取笑他，反而馬上遞上紙巾並幫忙抹乾。",
+        "feeling": "男同學本來有點尷尬緊張，但收到朋友幫忙後頓時感到安心和感激。",
+        "reflection": "當別人犯小錯或感到狼狽時，伸出援手比指責或嘲笑更能展現同理心與同學情誼。"
+      },
+      "usefulVocab": [
+        "不小心",
+        "手忙腳亂",
+        "尷尬",
+        "伸出援手",
+        "同理心",
+        "化解尷尬"
+      ],
+      "modelAnswer": "圖畫的場景是在學校的小食部或飯堂裡。小息時，一位男同學可能因為起身太急，不小心把桌上的水杯打翻了，清水流到桌子和地板上，令他頓時顯得有點尷尬和緊張。幸運的是，坐在旁邊的兩位同學不但沒有取笑或責怪他，還立刻拿來紙巾和毛巾，主動幫他把桌面抹乾，又提醒他先檢查有沒有弄濕衣服。看見朋友的幫忙，男同學也安心地露出感謝的笑容。這幅圖教導我，每個人都有不小心出錯的時候；如果我們願意用同理心去體諒和幫助別人，就能化解尷尬，讓校園變得更有愛。",
+      "followupQ": "如果你自己也曾在學校遇到尷尬的小意外，你最希望同學怎樣對你？",
+      "followupTip": "先連結自己真實感受，再反推自己以後也要這樣善待其他同學。",
+      "image": "assets/picture-prompts/pic-zh-02.webp"
+    },
+    {
+      "id": "pic-zh-03",
+      "lang": "zh",
+      "theme": "家庭感恩",
+      "title": "放下手機的晚飯時光",
+      "sceneKey": "family-dinner",
+      "sceneAlt": "插圖顯示一家四口圍坐在溫暖的餐桌旁開心吃晚飯聊天，手機都安靜放在遠處的籃子裡。",
+      "prompt": "請仔細觀察這幅家庭晚餐圖，描述圖中的特別細節，並說說你的體會。",
+      "fourSteps": {
+        "setting": "晚上溫暖的家裡，一家四口圍坐在擺滿家常菜的餐桌旁。",
+        "action": "大家一邊夾菜吃飯一邊開心地眼神交流和分享一天發生的事；最特別的是，門邊的籃子放著大家的手機，沒有人做「低頭族」。",
+        "feeling": "飯廳氣氛溫馨融洽，父母和子女臉上都流露出輕鬆幸福的笑容。",
+        "reflection": "科技雖然方便，但面對面的真心傾聽和陪伴才是維繫家人感情最珍貴的禮物。"
+      },
+      "usefulVocab": [
+        "溫馨融洽",
+        "家常便飯",
+        "低頭族",
+        "面對面交流",
+        "專注傾聽",
+        "珍惜相處"
+      ],
+      "modelAnswer": "這幅圖畫描繪了一個非常溫馨的家庭晚餐情景。晚上，爸爸、媽媽和兩位小朋友圍坐在圓桌旁，桌上有熱騰騰的家常菜，大家正開心地說說笑笑，分享今天在學校和工作上遇到的趣事。最令我留意到的小細節，是在餐桌旁邊有一個小籃子，裡面整齊地放著幾部調至靜音的智能手機，大家吃飯時都沒有當「低頭族」。正因為大家專注於彼此，餐桌上的氣氛顯得特別融洽幸福。這提醒了我，每天晚飯時間非常寶貴，放下電子產品、用心傾聽家人的聲音，就是最簡單又溫暖的感恩表現。",
+      "followupQ": "你平日會怎樣跟家人分配使用電子產品和傾偈的時間？",
+      "followupTip": "提出具體家庭小約定（如飯桌無手機、睡前半小時陪父母傾偈或散步）。",
+      "image": "assets/picture-prompts/pic-zh-03.webp"
+    },
+    {
+      "id": "pic-en-04",
+      "lang": "en",
+      "theme": "鄰里互助",
+      "title": "Helping an Elderly Neighbour Carry Groceries",
+      "sceneKey": "wet-market-elder",
+      "sceneAlt": "Illustration outside a Hong Kong wet market fruit stall where an elderly woman’s plastic bag tears, rolling apples and oranges on the ground as two students crouch to help and offer a green cloth tote bag.",
+      "prompt": "Look at this Hong Kong wet market scene. Describe what happened and explain what we can learn from the two students. (About 1 minute)",
+      "fourSteps": {
+        "setting": "Outside a lively fruit stall at a neighbourhood wet market in Hong Kong during the daytime.",
+        "action": "An elderly grandma’s plastic shopping bag tears, so apples and oranges roll across the pavement. Two kind students rush over to pick them up and offer a strong reusable cloth tote bag.",
+        "feeling": "The grandma looks relieved and grateful, while the students are smiling warmly and happy to lend a hand.",
+        "reflection": "Helping neighbours in small everyday emergencies builds a caring community, and reusable cloth bags are also stronger and greener than plastic ones."
+      },
+      "usefulVocab": [
+        "wet market",
+        "torn plastic bag",
+        "scattered fruit",
+        "crouch down",
+        "reusable cloth tote",
+        "caring community"
+      ],
+      "modelAnswer": "This picture takes place outside a colourful fruit stall at a Hong Kong wet market. An elderly grandmother has just had a small accident—her thin plastic bag tore open, and bright red apples and oranges rolled onto the pavement. Immediately, two helpful students stop to assist her. One boy crouches down carefully to gather the fruit and hands her a strong green reusable cloth tote bag, while his classmate collects another orange with a friendly smile. The grandmother looks deeply relieved and thankful for their quick help. This scene reminds me of two important lessons: first, caring for elderly neighbours makes our community much warmer; second, bringing sturdy cloth bags is both safer and kinder to the environment.",
+      "followupQ": "Have you ever helped an elderly neighbour or relative with shopping or heavy bags?",
+      "followupTip": "簡單交代時間、地點、你怎樣幫忙，最後講一句對方反應與自己的開心感受。",
+      "image": "assets/picture-prompts/pic-en-04.webp"
+    },
+    {
+      "id": "pic-en-05",
+      "lang": "en",
+      "theme": "STEM 探究",
+      "title": "Building a Smart Plant Watering Project",
+      "sceneKey": "school-garden-stem",
+      "sceneAlt": "Illustration of two students at a sunny school rooftop garden bench testing potted seedlings connected to a blue micro:bit moisture sensor while holding a watering can and a clipboard.",
+      "prompt": "Describe what the students are doing in the school garden. How does technology help us care for nature? (About 1 minute)",
+      "fourSteps": {
+        "setting": "On a sunny morning at the school’s green rooftop garden, surrounded by blue sky and potted plants.",
+        "action": "Two students connect a smart moisture sensor board to potted seedlings; one holds a watering can ready to water, while the other records data on a clipboard.",
+        "feeling": "Both students look curious, focused, and proud of combining science with teamwork.",
+        "reflection": "Using simple STEM tools stops us from wasting water and teaches us to solve real environmental problems creatively."
+      },
+      "usefulVocab": [
+        "rooftop garden",
+        "moisture sensor",
+        "record data",
+        "watering can",
+        "save water",
+        "STEM project"
+      ],
+      "modelAnswer": "The picture shows two enthusiastic students working on a STEM project in a sunny school rooftop garden. On the wooden planter bench sit two healthy green seedlings linked to a blue moisture sensor board. A small water-drop icon indicates that the sensor checks whether the soil is dry or damp. On the left, one student holds a watering can ready to give the plants just the right amount of water, while the classmate on the right carefully writes down the readings on a clipboard. They both look focused and excited about their experiment. I really like this idea because technology does not push us away from nature—it actually helps us save water and look after plants more wisely.",
+      "followupQ": "If you could invent one simple gadget to make your school greener, what would it be?",
+      "followupTip": "提出一個貼地又具體的點子（如自動關燈感應器、膠樽回收計數機），解釋它如何幫到學校。",
+      "image": "assets/picture-prompts/pic-en-05.webp"
+    },
+    {
+      "id": "pic-zh-04",
+      "lang": "zh",
+      "theme": "社區服務",
+      "title": "週六早上的賣旗小義工",
+      "sceneKey": "flag-day-volunteer",
+      "sceneAlt": "插圖顯示一個陽光明媚的星期六早上，一位小六學生在港鐵站出口旁拿著賣旗袋和貼紙，微笑迎接正在投幣捐款的途人。",
+      "prompt": "請觀察這幅香港街頭賣旗的圖畫，描述圖中人物在做甚麼，並分享做義工的意義。",
+      "fourSteps": {
+        "setting": "星期六陽光普照的早上，在繁忙的港鐵站出口旁。",
+        "action": "一位面帶笑容的小學生背著賣旗袋、手拿彩色貼紙，禮貌地向途人募捐，並為剛剛捐款的市民貼上旗仔。",
+        "feeling": "小義工自信熱情、充滿滿足感；捐款的市民也微笑回應，街頭洋溢暖意。",
+        "reflection": "賣旗雖然每次只籌得硬幣，但匯聚眾人善心就能幫助有需要人士，同時訓練溝通勇氣和服務精神。"
+      },
+      "usefulVocab": [
+        "陽光普照",
+        "主動有禮",
+        "賣旗袋",
+        "聚沙成塔",
+        "服務社群",
+        "滿足感"
+      ],
+      "modelAnswer": "這幅圖畫描繪了一個陽光明媚的星期六早上，地點就在港鐵站出口外。一位身穿整齊服裝的小學生正擔任賣旗小義工，胸前掛著寫有 FLAG 的賣旗袋，手上拿著一排色彩繽紛的貼紙。一位友善的市民剛剛把硬幣投進袋中，小義工便開心地把一張金色貼紙貼在對方衣服上並道謝，兩人都露出溫暖的笑容。我覺得這幅畫很有意義，因為它提醒我們「聚沙成塔」的道理——即使只是一點點時間或幾個硬幣，只要大家願意主動關心社會、付出愛心，就能匯聚成幫助弱勢社群的大力量。",
+      "followupQ": "如果你邀請一位害羞的同學一起去賣旗，你會怎樣鼓勵他跨出第一步？",
+      "followupTip": "可提議「由我先示範一句『早晨，請買旗做善事』→ 一起拍檔說 → 完成後肯定對方的勇氣」。",
+      "image": "assets/picture-prompts/pic-zh-04.webp"
+    },
+    {
+      "id": "pic-zh-05",
+      "lang": "zh",
+      "theme": "自信與互相打氣",
+      "title": "後台互相打氣的校際音樂賽",
+      "sceneKey": "music-practice-stage",
+      "sceneAlt": "插圖顯示禮堂紅色布幕後台，一名身穿藍白校服、拿著牧童笛準備上台的女同學站在聚光燈與譜架旁微笑深呼吸，背後兩名同學豎起大拇指並報以溫暖笑容打氣。",
+      "prompt": "請觀察這幅比賽後台的圖畫，描述同學之間發生了甚麼事，並談談你的感受。",
+      "fourSteps": {
+        "setting": "校際音樂比賽前夕的禮堂後台，紅色布幕旁邊透出溫暖的舞台聚光燈與譜架。",
+        "action": "一位拿著牧童笛準備上台的女同學正站在聚光燈旁閉眼微笑深呼吸調整心情，背後兩位同學豎起大拇指並露出鼓勵的笑容為她打氣。",
+        "feeling": "準備演出的同學由緊張轉為安心自信，旁邊的隊友也表現出真誠的信任和支持。",
+        "reflection": "在緊張的時刻，朋友的一句鼓勵、一個微笑和互相陪伴，往往是最能讓人穩定發揮的力量。"
+      },
+      "usefulVocab": [
+        "聚光燈",
+        "屏息調整",
+        "互相鼓勵",
+        "化緊張為力量",
+        "團隊精神",
+        "自信登場"
+      ],
+      "modelAnswer": "這幅圖畫帶我們來到校際音樂比賽的禮堂後台。兩旁拉著深紅色的舞台布幕，右邊亮起溫暖的聚光燈，飄散著輕快的音符與放好樂譜的譜架。舞台旁，一位穿著整齊校服的女同學正握著牧童笛，閉上眼睛微笑深呼吸準備出場；而在她身後的兩位隊友則熱情地豎起大拇指和微笑為她打氣。整個畫面既充滿比賽的緊張感，又洋溢同學間真摯的支持。這提醒了我，無論是音樂比賽還是升中面試，除了靠平日努力練習外，懂得放鬆呼吸以及珍惜身邊師長朋友的打氣，就能更有自信地走上舞台。",
+      "followupQ": "當你在重要比賽或升中面試前很緊張時，有哪一個小方法最能令你平靜下來？",
+      "followupTip": "分享自己實試有效的方法（如 4-7-8 深呼吸、鬆肩微笑、或對自己講一句打氣說話）。",
+      "image": "assets/picture-prompts/pic-zh-05.webp"
+    }
+  ]
+}

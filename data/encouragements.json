@@ -4,73 +4,97 @@
       "id": "enc-01",
       "author": "媽媽",
       "message": "面試不是要找最完美的小朋友，而是讓老師認識真實、真誠又閃閃發光的你！慢慢講，媽咪永遠支持你。",
-      "tag": "真實最動人"
+      "tag": "真實最動人",
+      "illustration": "assets/encouragements/enc-01.webp",
+      "illustrationAlt": "可愛耿鬼閃耀著金星與愛心，提醒你做最真實又閃閃發光的自己"
     },
     {
       "id": "enc-02",
       "author": "爸爸",
       "message": "每一次練習開口表達，都是給自己增加一分勇氣。無論結果如何，你這段時間的努力已經令爸爸非常驕傲！",
-      "tag": "勇氣加分"
+      "tag": "勇氣加分",
+      "illustration": "assets/encouragements/enc-02.webp",
+      "illustrationAlt": "耿鬼沿著紫色與薄荷綠階梯一步步向上登高，收集勇氣星星"
     },
     {
       "id": "enc-03",
       "author": "爸爸媽媽",
       "message": "記住：進入面試室前先做一次深呼吸，把考官當成想了解你故事的新朋友，微笑就是你最棒的開場白。",
-      "tag": "微笑迎戰"
+      "tag": "微笑迎戰",
+      "illustration": "assets/encouragements/enc-03.webp",
+      "illustrationAlt": "耿鬼在溫暖發光的拱門前燦爛微笑揮手，迎接面試挑戰"
     },
     {
       "id": "enc-04",
       "author": "媽媽",
       "message": "如果遇到一時想不到的問題，千萬不要慌，大方說一聲「請老師讓我思考幾秒」反而顯得你冷靜有禮！",
-      "tag": "從容應對"
+      "tag": "從容應對",
+      "illustration": "assets/encouragements/enc-04.webp",
+      "illustrationAlt": "從容的耿鬼微笑思考，身旁亮起靈感小燈泡"
     },
     {
       "id": "enc-05",
       "author": "爸爸",
       "message": "聲音不用很大，只要清晰、穩定、眼睛帶著笑容望著老師，就已經贏了一半。我們相信你！",
-      "tag": "眼神交流"
+      "tag": "眼神交流",
+      "illustration": "assets/encouragements/enc-05.webp",
+      "illustrationAlt": "兩隻耿鬼真誠微笑對望，彼此之間閃耀著溫暖的星星橋樑"
     },
     {
       "id": "enc-06",
       "author": "全家人",
       "message": "你只是 11、12 歲，沒有人要求你什麼都懂！真誠分享你喜歡的事物和真實想法，就是最好的答案。",
-      "tag": "保持初心"
+      "tag": "保持初心",
+      "illustration": "assets/encouragements/enc-06.webp",
+      "illustrationAlt": "開心的耿鬼抱著喜愛的故事書、畫筆與愛心，保持純真初心"
     },
     {
       "id": "enc-07",
       "author": "媽媽",
       "message": "今晚練習完記得早點休息，喝杯暖水，好睡眠會令第二天的思考更清晰敏捷。",
-      "tag": "照顧身心"
+      "tag": "照顧身心",
+      "illustration": "assets/encouragements/enc-07.webp",
+      "illustrationAlt": "耿鬼在彎月下安心閉眼休息，旁邊放著一杯冒熱氣的暖飲"
     },
     {
       "id": "enc-08",
       "author": "爸爸",
       "message": "英文回答忘記某個難字不用怕，用簡單易明的字詞換個說法講出來，一樣可以清楚表達你的意思！",
-      "tag": "英語小智慧"
+      "tag": "英語小智慧",
+      "illustration": "assets/encouragements/enc-08.webp",
+      "illustrationAlt": "耿鬼眨眼自信地說著 Hello! 與 ABC，彩虹背後閃爍正能量"
     },
     {
       "id": "enc-09",
       "author": "爸爸媽媽",
       "message": "升中只是人生旅途其中一個小車站，不管去到哪間中學，真正陪伴你走遠的是你的善良、好奇心和努力。",
-      "tag": "長遠視野"
+      "tag": "長遠視野",
+      "illustration": "assets/encouragements/enc-09.webp",
+      "illustrationAlt": "耿鬼站在星光山坡上，遠眺閃耀著金光的未來之路"
     },
     {
       "id": "enc-10",
       "author": "媽媽",
       "message": "每次錄音重聽聽到自己比昨天流暢一點點，就值得給自己一個大大的擁抱！加油，我的寶貝！",
-      "tag": "肯定進步"
+      "tag": "肯定進步",
+      "illustration": "assets/encouragements/enc-10.webp",
+      "illustrationAlt": "戴著耳機的耿鬼開心地肯定自己的每一次練習進步"
     },
     {
       "id": "enc-11",
       "author": "爸爸",
       "message": "小組討論時，懂得點頭聆聽別人的意見、適時禮貌補充，比搶著說話更有風度喔！",
-      "tag": "團隊風度"
+      "tag": "團隊風度",
+      "illustration": "assets/encouragements/enc-11.webp",
+      "illustrationAlt": "三隻小夥伴圍成開心的團隊，一起聆聽、互相支持"
     },
     {
       "id": "enc-12",
       "author": "全家人",
       "message": "面試完結步出校門那一刻，我們先不檢討對錯，一起去吃你最喜歡的美食慶祝你勇敢完成挑戰！",
-      "tag": "愛的約定"
+      "tag": "愛的約定",
+      "illustration": "assets/encouragements/enc-12.webp",
+      "illustrationAlt": "耿鬼與慶祝蛋糕、彩帶與愛心一起歡呼，兌現愛的約定"
     }
   ],
   "relaxTips": [

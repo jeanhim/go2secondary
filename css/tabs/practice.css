@@ -16,7 +16,7 @@
 }
 
 .flip-card:focus-visible .flip-face {
-  box-shadow: 0 0 0 3px rgba(155, 123, 255, 0.45);
+  box-shadow: 0 0 0 3px rgba(124, 92, 255, 0.35);
 }
 
 .flip-card-inner {
@@ -46,13 +46,13 @@
 }
 
 .flip-front {
-  background: linear-gradient(155deg, #291E50 0%, #191233 100%);
-  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(215, 198, 255, 0.12);
+  background: linear-gradient(155deg, #2A2050 0%, var(--surface) 100%);
+  box-shadow: var(--shadow-sm);
 }
 
 .flip-back {
-  background: linear-gradient(155deg, #331B47 0%, #1C1336 100%);
-  border-color: rgba(255, 77, 115, 0.46);
+  background: linear-gradient(155deg, #241B46 0%, var(--surface) 100%);
+  border-color: rgba(217, 38, 56, 0.32);
   transform: rotateY(180deg);
   justify-content: flex-start;
   gap: 10px;
@@ -85,8 +85,8 @@
 }
 
 .timer-display-box {
-  background: var(--bg-mint-soft);
-  border: 1px solid var(--border);
+  background: linear-gradient(180deg, #2A2050 0%, var(--surface) 100%);
+  border: 1px solid rgba(124, 92, 255, 0.24);
   border-radius: var(--radius-md);
   padding: 22px 18px;
   text-align: center;
@@ -98,14 +98,12 @@
   font-size: 3.1rem;
   font-weight: 800;
   line-height: 1.05;
-  color: #FFFFFF;
-  text-shadow: 0 2px 16px rgba(124, 92, 255, 0.42);
+  color: var(--stm-navy);
   font-variant-numeric: tabular-nums;
 }
 
 .timer-digits.timer-warning {
-  color: #FF5277;
-  text-shadow: 0 2px 18px rgba(255, 61, 104, 0.55);
+  color: var(--stm-red);
 }
 
 .timer-status {
@@ -143,17 +141,17 @@
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: #7B6FA3;
+  background: #94A3B8;
 }
 
 .rec-badge.recording {
-  background: rgba(255, 61, 104, 0.18);
-  border-color: rgba(255, 77, 115, 0.55);
-  color: #FF8BA5;
+  background: #3A1C3C;
+  border-color: rgba(217, 38, 56, 0.42);
+  color: #FF8DA6;
 }
 
 .rec-badge.recording .rec-dot {
-  background: var(--danger);
+  background: var(--stm-red);
   animation: recPulse 1s infinite ease-in-out;
 }
 
@@ -219,4 +217,321 @@
   display: flex;
   justify-content: flex-end;
 }
+
+/* ---------- 8-Minute Full Mock Interview Mode ---------- */
+
+.full-mock-card {
+  background: linear-gradient(155deg, #261D4A 0%, var(--surface) 65%, #2F2246 100%);
+  border-color: rgba(124, 92, 255, 0.28);
+}
+
+.mock-stepper {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.mock-step {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: var(--muted);
+  transition: border-color var(--transition), background var(--transition), transform var(--transition);
+}
+
+.mock-step-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.mock-step-time {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.mock-step.is-active {
+  border-color: var(--stm-navy);
+  background: #2A2050;
+  color: var(--stm-navy);
+  box-shadow: 0 3px 10px rgba(109, 74, 255, 0.12);
+}
+
+.mock-step.is-done {
+  border-color: rgba(60, 227, 181, 0.45);
+  background: #172F3C;
+  color: #5CE3BB;
+}
+
+.mock-stage-box {
+  background: var(--surface);
+  border: 1px dashed rgba(109, 74, 255, 0.22);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.mock-idle-text {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.mock-active-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.mock-active-inner p,
+.mock-complete-inner p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--forest);
+}
+
+.mock-complete-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.mock-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ---------- 5-Dimension Evaluation Rubric ---------- */
+
+.rubric-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rubric-dim-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.rubric-dim-row:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.rubric-dim-row {
+  background: var(--bg-cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 11px 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rubric-dim-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rubric-dim-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--forest);
+}
+
+.rubric-dim-val {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.star-rating-group {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.star-btn {
+  border: none;
+  background: transparent;
+  font-size: 1.45rem;
+  line-height: 1;
+  padding: 2px 3px;
+  cursor: pointer;
+  color: #4E3E7D;
+  transition: transform 0.12s ease, color 0.12s ease;
+}
+
+.star-btn:hover {
+  transform: scale(1.15);
+}
+
+.star-btn.is-active {
+  color: #FFD166;
+}
+
+.rubric-submit-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.rubric-note-field {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.rubric-score-submit {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rubric-live-total {
+  font-family: 'Nunito', var(--font-sans);
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--stm-navy);
+  white-space: nowrap;
+}
+
+.rubric-feedback-box {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: #172F3C;
+  border: 1px solid rgba(60, 227, 181, 0.42);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #6EF2CA;
+}
+
+.rubric-feedback-box p {
+  margin: 0;
+}
+
+.rubric-feedback-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rubric-history-wrap {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.rubric-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rubric-history-item {
+  background: var(--bg-cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rubric-history-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rubric-history-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rubric-history-date {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.rubric-history-ctx {
+  font-size: 0.88rem;
+  color: var(--forest);
+}
+
+.rubric-history-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rubric-mini-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rubric-mini-chip {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--forest);
+}
+
+.rubric-history-note {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--forest-mid);
+  line-height: 1.5;
+}
+
+@media (max-width: 820px) {
+  .mock-stepper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rubric-dim-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .rubric-score-submit {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .mock-controls .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+}
+
 
