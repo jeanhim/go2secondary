@@ -2,8 +2,507 @@
   "version": 2,
   "month": "2026-12",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-29T08:36:30.061Z",
+  "updatedAt": "2026-12-29T16:27:36.335Z",
   "editions": [
+    {
+      "id": "2026-12-23-0000",
+      "date": "2026-12-23",
+      "slot": "00:00",
+      "releaseTimeHKT": "00:00",
+      "releaseAtHKT": "2026-12-23T00:00:00+08:00",
+      "generatedAt": "2026-12-22T16:27:45.638Z",
+      "sourceMode": "live",
+      "regions": {
+        "hk": [
+          {
+            "id": "dn-2026-12-23-0000-hk-1",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 1,
+            "title": "多名局長稱積極落實香港首個五年規劃 主動對接國家十五五規劃",
+            "categoryTag": "環保與氣候",
+            "publishedDate": "2026-12-22",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882486-20261222.htm",
+            "summary": "國家主席習近平在行政長官李家超述職時，充份肯定他和特區政府的工作，多名政策局局長表示感到鼓舞。發展局局長甯漢豪表示，國家「十五五」規劃綱要明確支持加快香港北部都會區建設，香港定必抓緊機遇主動對接國家戰略要求，把中央支持轉化為推動香港高質量發展及改善民生的實際成果。民政及青年事務局局長麥美娟表示，明年是香港回歸祖國三十周年，政府將開展「關愛社區慶回歸」計劃，組織團隊深入社區，重點關心長者、弱勢社群及其他有需要人士，問候和送上三十周年禮物包。保安局局長鄧炳強表示，會時刻警惕外部勢力干預及「軟對抗」，持續完善維護國家安全的法律制度和執行機制，大力推動國安教育和宣傳，特別做好青年工作；同時積極優化口岸通關及入境配套，便利招商引才。",
+            "interviewAngle": "藉「多名局長稱積極落實香港首個五年規劃 主動對接國家十五五規劃」展示平衡思維：推行綠色設施初期或會帶來短暫不便與成本，但長遠對下一代健康與減少防災代價至關重要。",
+            "sampleQuestions": [
+              "看過「多名局長稱積極落實香港首個五年規劃 主動對接國家十五五規劃」這則環保或氣候消息，除了政府提供配套外，你認為小六學生與學校日常可以如何從「源頭」減少浪費和碳排放？",
+              "Why do some green policies in climate resilience, biodiversity conservation, and clean energy transitions take patience at first, and how can cities help families adapt smoothly?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "看過「多名局長稱積極落實香港首個五年規劃 主動對接國家十五五規劃」這則環保或氣候消息，除了政府提供配套外，你認為小六學生與學校日常可以如何從「源頭」減少浪費和碳排放？",
+                "strategy": "作答步驟：1. 指出單靠事後回收並不足夠，從源頭少買少用（「減量先於回收」）更關鍵；2. 分享 2 個你在校或家裡實踐的綠色習慣；3. 講出呼籲朋友一起參與的方法。",
+                "sampleAnswer": "讀到「多名局長稱積極落實香港首個五年規劃 主動對接國家十五五規劃」，我更明白面對環境與氣候挑戰，除了政府建好配套，我們每個人每天從源頭減廢同樣重要。例如在學校和外出時，我堅持自備水樽與摺疊環保袋，買午飯或叫食物時一定量力而為做到「光盤行動」不留廚餘。在家裡，我亦和父母把乾淨膠樽及紙包飲品盒洗淨送到「綠在區區」回收儲分，並提醒大家離開房間時隨手關燈，聚沙成塔保護地球。"
+              },
+              {
+                "lang": "en",
+                "question": "Why do some green policies in climate resilience, biodiversity conservation, and clean energy transitions take patience at first, and how can cities help families adapt smoothly?",
+                "strategy": "Approach: 1. Admit changing old habits takes time; 2. Suggest convenient facilities and clear friendly education; 3. State why long-term health outweighs minor inconvenience.",
+                "sampleAnswer": "People sometimes find changes in climate resilience, biodiversity conservation, and clean energy transitions slightly inconvenient at first because breaking old habits takes time. To help families adapt smoothly, cities should make recycling stations clean and convenient and explain the benefits clearly to children at school. Even small efforts feel easy once they become daily routines, and a cleaner city benefits everyone's health in the long run."
+              }
+            ],
+            "pros": "透過「多名局長稱積極落實香港首個五年規劃 主動對接國家十五五規劃」展開廣泛環保教育與防災準備，不僅提高社會應對極端天氣的韌性，亦讓下一代從小建立愛護地球的責任與行動力。",
+            "cons": "若只重宣傳口號而欠缺源頭減量配合（「多名局長稱積極落實香港首個五年規劃 主動對接國家十五五規劃」），一旦市民熱度減退，設施使用率或分類清潔品質便可能下降。",
+            "myView": "對於「多名局長稱積極落實香港首個五年規劃 主動對接國家十五五規劃」，我相信「減廢先於回收，源頭做起最關鍵」，當政府配套便利加上市民真心配合，環保便會成為城市最美的日常。",
+            "actionReflection": "看過「多名局長稱積極落實香港首個五年規劃 主動對接國家十五五規劃」後，我打算在中學參與環保學會或擔任班級環保大使，設計有趣的海報提醒同學雙面用紙、節約電力和珍惜食物。",
+            "keywords": [
+              "綠色減碳",
+              "惜食減廢",
+              "氣候行動"
+            ]
+          },
+          {
+            "id": "dn-2026-12-23-0000-hk-2",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 2,
+            "title": "特首：政府招商引資成績亮麗",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-15",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261215/20261215_101452_602.html",
+            "summary": "行政長官李家超公布，今年母公司在內地及海外的駐港公司數目，繼去年後再次達到破紀錄新高，達11,810間，較去年增加740間，按年上升近7%，連續三年創新高，更超出香港特區第一個五年規劃定下年增4%至5%的指標。李家超在香港工商業獎頒獎典禮上致辭時表示，這些駐港公司中，來自傳統經濟體和新興經濟體的公司數目均有上升。例如，來自中東的公司大升19%、新加坡公司增逾14%、澳洲公司增近10%、瑞士公司增9%、美國公司增6%，內地企業也上升14%。按業務範圍分析，資訊科技服務業和金融及銀行業的升幅最高，分別上升約23%和13%，為政府在五年規劃下鞏固提升香港國際金融中心地位和加快建設國際創新科技中心的工作，注入強大動力。此外，香港初創企業數目也達到破紀錄的超過5,654間，較去年上升433間，按年增加超過8%。",
+            "interviewAngle": "「特首：政府招商引資成績亮麗」把宏觀經濟或旅遊數據扣連城市生活，考官最喜歡聽到同學同時談出「機遇（職位、多元文化）」及「承載力（交通擠迫、環保與好客態度）」。",
+            "sampleQuestions": [
+              "從「特首：政府招商引資成績亮麗」（錄得11,810間）可見投資與旅運往來漸趨活躍，這為香港及青少年帶來什麼正面機遇？城市同時又要留意哪些承載壓力？",
+              "What opportunities and city planning challenges come with international companies expanding regional offices and investment in Hong Kong?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "從「特首：政府招商引資成績亮麗」（錄得11,810間）可見投資與旅運往來漸趨活躍，這為香港及青少年帶來什麼正面機遇？城市同時又要留意哪些承載壓力？",
+                "strategy": "作答步驟：1. 指出吸引企業與旅客能帶來多元化就業、課外實習與城市活力；2. 客觀提醒人流增加可能影響公共運輸擠迫與居住物價環保；3. 講出好客有禮的小學生行動。",
+                "sampleAnswer": "看到「特首：政府招商引資成績亮麗」顯示大家對經濟與交往充滿信心，對香港絕對是好消息，因為更多公司來港設點與旅客到訪能創造多元化新職業，令我將來選擇更廣；大家免簽去旅遊交流亦令眼界更開闊。不過人多時，地鐵與熱門景點難免擠迫並增加垃圾處理壓力，所以需要做好智慧分流、發展環保交通，同時靠每位市民展現耐性有禮。"
+              },
+              {
+                "lang": "en",
+                "question": "What opportunities and city planning challenges come with international companies expanding regional offices and investment in Hong Kong?",
+                "strategy": "Approach: 1. Describe positive jobs and cultural connections; 2. Mention balancing crowded streets, housing costs, and cleanliness; 3. Suggest greener public transport.",
+                "sampleAnswer": "News about international companies expanding regional offices and investment in Hong Kong brings exciting opportunities because active business and travel create diverse jobs and help people from different places understand each other better. However, rapid growth can also bring crowded trains, higher prices, and extra rubbish. Therefore, a successful city needs clean green public transport, polite manners, and careful planning so local residents still enjoy a comfortable life."
+              }
+            ],
+            "pros": "「特首：政府招商引資成績亮麗」反映的正面數字有助帶動商業投資、青年多元就業與跨區民間往來，亦促使公共交通與旅遊基建持續升級，為城市維持強大競爭活力。",
+            "cons": "人流與投資急速增長（如「特首：政府招商引資成績亮麗」）亦可能為核心區交通、居住負擔與郊野城市清潔帶來額外考驗，需兼顧中小商戶支援與本地居民日常生活空間。",
+            "myView": "我樂見「特首：政府招商引資成績亮麗」帶來繁榮朝氣，因為這代表我們年輕人日後擁有更寬廣的發展舞台；但我始終覺得城市最珍貴的是人情味、禮貌秩序與宜居環境。",
+            "actionReflection": "配合「特首：政府招商引資成績亮麗」所示的開放城市形象，我搭交通工具一定排隊守禮、不喧嘩及愛護車廂清潔，遇上有需要幫助的路人亦會主動伸出援手。",
+            "keywords": [
+              "經濟動能",
+              "城市交通",
+              "旅運復甦"
+            ]
+          },
+          {
+            "id": "dn-2026-12-23-0000-hk-3",
+            "region": "hk",
+            "regionLabel": "香港",
+            "rank": 3,
+            "title": "李家超晤東帝汶總理",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-17",
+            "sourceName": "香港政府新聞網",
+            "sourceUrl": "https://www.news.gov.hk/chi/2026/12/20261217/20261217_163311_129.html",
+            "summary": "行政長官李家超今日在禮賓府與東帝汶總理夏納納會面。他歡迎東帝汶的企業利用香港的獨特優勢，開拓內地龐大市場，並鼓勵更多東帝汶學生來港升學，推動兩地人文交流。李家超表示，歡迎和重視夏納納率團訪港，並祝賀東帝汶去年正式成為東南亞國家聯盟成員國。他期待兩地進一步加強合作，促進雙邊貿易投資，共同推動區域經濟繁榮，互惠共贏。他表示，特區政府正積極落實香港第一個五年規劃，推進「四中心、一高地」建設，發揮香港在「一國兩制」下背靠祖國、聯通世界的獨特優勢，深化國際交往合作，其中持續開拓東盟和「一帶一路」國家等新興市場，發掘新增長點。李家超說，香港作為國際金融中心，蟬聯世界最自由經濟體榜首，在《全球金融中心指數》位居第三；今年駐港公司和初創企業數目再創新高，反映香港是企業落戶和發展國際業務的理想平台。",
+            "interviewAngle": "「李家超晤東帝汶總理」反映全球互聯與專業協作大勢，考官常看學生能否用平和理性的雙贏角度談論國家間交流、合作以及香港的國際聯繫角色。",
+            "sampleQuestions": [
+              "「李家超晤東帝汶總理」展現了各方「求同存異」的合作精神，這對於你升上中學參加小組作業或校際活動時與隊友溝通有什麼啟發？",
+              "Why is international companies expanding regional offices and investment in Hong Kong necessary for solving modern challenges like cyber safety, climate change, and innovation?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "「李家超晤東帝汶總理」展現了各方「求同存異」的合作精神，這對於你升上中學參加小組作業或校際活動時與隊友溝通有什麼啟發？",
+                "strategy": "作答步驟：1. 連結大型合作與校園小組共同點（意見難免不同）；2. 分享如何先專心聆聽、整合大家優點分配任務；3. 強調互相信任及負責任完成自己部分。",
+                "sampleAnswer": "即使在國際峰會上大家背景各異，仍然可以靠理性溝通合作，這跟我做小學專題小組很相似。每次組員對題目意見不一，我會先耐性聽完每位同學的想法，再跟大家選出最合理的方案，把找資料、畫圖和演講的工作按各人專長合理分工。只要彼此信任、各自負責任完成本份，小組作品往往比一個人做精彩得多。"
+              },
+              {
+                "lang": "en",
+                "question": "Why is international companies expanding regional offices and investment in Hong Kong necessary for solving modern challenges like cyber safety, climate change, and innovation?",
+                "strategy": "Approach: 1. Point out global issues cross borders; 2. Explain sharing ideas and good technology helps every city improve faster; 3. Mention Hong Kong acting as a friendly bridge.",
+                "sampleAnswer": "Events involving international companies expanding regional offices and investment in Hong Kong matter deeply because major challenges today—such as online crime, climate change, and health—do not stop at city borders. When leaders and experts meet respectfully to share research and digital safety tools, communities learn faster and avoid repeating mistakes. Hong Kong's bilingual citizens and open outlook also help connect Mainland China with global partners."
+              }
+            ],
+            "pros": "透過「李家超晤東帝汶總理」建立對話橋樑與資訊共享網絡，能加速跨地創新經驗傳播、增強跨境治安或科研協作信心，促進更和平互信的長遠發展環境。",
+            "cons": "跨國及跨區協作在「李家超晤東帝汶總理」落實時，往往受各地法例文化、利益立場及技術標準不一所掣肘，需要漫長耐性磨合與持續跟進對話。",
+            "myView": "看過「李家超晤東帝汶總理」，我深信「多對話總比對立好」，只要各方懷著真誠尊重、相互學習的態度溝通，總能找到共同利益與令市民受惠的合作點。",
+            "actionReflection": "受「李家超晤東帝汶總理」啟發，我會用心練好中文、普通話及英語，多閱讀不同國家的歷史與地理文化書藉，培養不帶偏見、樂意欣賞多元差異的世界心態。",
+            "keywords": [
+              "國際協作",
+              "跨界交流",
+              "世界視野"
+            ]
+          }
+        ],
+        "china": [
+          {
+            "id": "dn-2026-12-23-0000-china-1",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 1,
+            "title": "創新科技及工業局常任秘書長出席2026大灣區AI應用生態×數字基礎設施大會致辭（只有中文）（附圖）",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-15",
+            "sourceName": "香港政府資訊中心",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRbXlFNXRSOWFIazdHbEw1QkN1MlZnSWQ2SmFVa0FRalFtZV9GLTVBNDFYWGtvU0VKaHJZMXpfcFA5TldEUTJrOFFXdFFaX0ZMaktockZBandvaHdBWFJxLWw2Q1hjcDhBYmNZZDVjYkpfZw?oc=5",
+            "summary": "綜合香港政府資訊中心報道，中國近期焦點「創新科技及工業局常任秘書長出席2026大灣區AI應用生態×數字基礎設施大會致辭」反映人工智能技術與企業合作正持續演進，從文字助理、多模態互動到產業升級皆出現快速新突破。面對不斷變化的智能時代，社會既期待科技帶來更普及的工具效能與創新機會，同時強調學生與公眾必須鍛煉獨立思考、慎辨資訊真偽及守護私隱的數碼素養。這項動向亦引發家長與教育界深入探討「人工智能前沿動向與素養」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "圍繞「創新科技及工業局常任秘書長出席2026大灣區AI應用生態×數字基礎設…」，考官期待聽到你對人工智能急速演變的雙面觀察：看見學習與效能紅利的同時，牢牢握緊「人腦主導判斷、重視誠信查證」。",
+            "sampleQuestions": [
+              "面對像「創新科技及工業局常任秘書長出席2026大灣區AI應用生態×數字基礎設…」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+              "Considering climate resilience, biodiversity conservation, and clean energy transitions, what benefits and potential risks should young students understand about AI?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "面對像「創新科技及工業局常任秘書長出席2026大灣區AI應用生態×數字基礎設…」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+                "strategy": "作答步驟：1. 明確區分整理分析交給 AI，但提出問題、審美判斷、同理關懷屬於人；2. 舉例說明自己如何同時鍛煉溝通與思考；3. 表達擁抱科技卻保持腳踏實地的態度。",
+                "sampleAnswer": "我認為人類與 AI 的最佳拍檔模式，是讓 AI 處理繁瑣資料搜集和初步比較，而「提出真正有價值的問題、做出道德判斷與真誠溝通安慰別人」則始終由我們人類做主角。作為小六升中生，我既會好奇了解新科技怎樣運作，更會用力鍛煉中英文表達、團隊合作及多看優質好書，令自己的思想深度永遠跑在工具前面。"
+              },
+              {
+                "lang": "en",
+                "question": "Considering climate resilience, biodiversity conservation, and clean energy transitions, what benefits and potential risks should young students understand about AI?",
+                "strategy": "Approach: 1. Share helpful sides (faster summaries, language support, creativity tools); 2. Explain key risks (laziness, fake info, privacy); 3. State your rule for safe use.",
+                "sampleAnswer": "News on climate resilience, biodiversity conservation, and clean energy transitions highlights both exciting opportunities and important cautions. On the bright side, smart AI tools translate languages quickly and assist students when reviewing difficult concepts. However, relying too much on AI can weaken our own critical thinking, and mistakes or privacy leaks remain serious concerns. I always believe AI should support human effort rather than replace our curiosity and judgement."
+              }
+            ],
+            "pros": "「創新科技及工業局常任秘書長出席2026大灣區AI應用生態×數字基礎設…」見證新一代 AI 與智能服務不斷提升精準度及跨系統協調效率，為未來科研、雙語教育與日常工作節省大量機械時間，讓人專注更具創意價值任務。",
+            "cons": "技術快步迭進（「創新科技及工業局常任秘書長出席2026大灣區AI應用生態×數字基礎設…」）同時帶來資料版權歸屬、演算法偏見與部分市民因欠缺訓練而被數碼落差拋離的挑戰，極須公眾素養教育與法律框架跟上。",
+            "myView": "面對「創新科技及工業局常任秘書長出席2026大灣區AI應用生態×數字基礎設…」所示的快速科技轉型，我抱持好奇開放卻清醒務實的心態——敢於學習認識新功能，卻堅決把思考判斷與誠信把關握在自己手心。",
+            "actionReflection": "配合「創新科技及工業局常任秘書長出席2026大灣區AI應用生態×數字基礎設…」的時代節奏，我使用科技工具溫習時堅持先靠腦袋構思大綱、必向課本和權威媒體覆核數據，並定期檢查帳號私隱安全設定。",
+            "keywords": [
+              "人工智能",
+              "數碼素養",
+              "創新科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-23-0000-china-2",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 2,
+            "title": "中國崇太長江隧道貫通 高鐵過江不減速",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-10",
+            "sourceName": "www.hkcna.hk",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NQldqaXI2SXlyU25wTXNvM2dJcUpac3B0U2NrVkEwS1JPdXJpaHdUMXQ0UUlMaHhxWjJZZWx1UUtXUDNCa0o1MGs1U21uaGo5LWtjRHdWcmJGc0hPOTA2dnc3R3Jxb0N4WjlRNVZLQQ?oc=5",
+            "summary": "綜合www.hkcna.hk報道，中國新聞「中國崇太長江隧道貫通 高鐵過江不減速」反映當地營商吸引力、跨境航空鐵路客運與旅遊交往正持續展現強勁動能。企業增設辦事處及便利簽證航權措施不僅創造多元工作職位與跨地消費交流，亦推動城市升級環保鐵路、旅客配套與好客有禮文化。這項動向亦引發家長與教育界深入探討「經濟活力、旅運與城市發展」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "藉「中國崇太長江隧道貫通 高鐵過江不減速」展現身為東道主的公民責任：作為香港小學生，怎樣用日常小禮貌令海內外朋友感到香港既高效又溫暖？",
+            "sampleQuestions": [
+              "配合「中國崇太長江隧道貫通 高鐵過江不減速」呈現的城市活力與跨地交往，我們日常乘坐公共交通或遇到遠道而來的訪客時，可以如何當好一位有禮貌的「香港小大使」？",
+              "With greener public transport and energy-saving urban infrastructure, how can young students act as polite ambassadors for their home city?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "配合「中國崇太長江隧道貫通 高鐵過江不減速」呈現的城市活力與跨地交往，我們日常乘坐公共交通或遇到遠道而來的訪客時，可以如何當好一位有禮貌的「香港小大使」？",
+                "strategy": "作答步驟：1. 舉例分享搭港鐵/巴士讓座及保持車廂安靜整潔的日常禮儀；2. 講出如遇問路可用中英雙語清晰微笑指路；3. 表達真心喜愛介紹香港獨特之美。",
+                "sampleAnswer": "其實做「香港小大使」不需要做什麼大事，從每天生活細節就能做到。搭港鐵和巴士時，我會先讓有需要的長者、小朋友下車並保持車廂整潔安靜；如果在街上見到遊客拿著地圖找地鐵站或景點，即使有點害羞我亦會鼓起勇氣微笑用英語或普通話指路。一份真誠友善的幫忙，往往比任何宣傳片更能留住訪客的美好回憶。"
+              },
+              {
+                "lang": "en",
+                "question": "With greener public transport and energy-saving urban infrastructure, how can young students act as polite ambassadors for their home city?",
+                "strategy": "Approach: 1. Practise good manners on trains and in public places; 2. Offer simple friendly directions when guests look lost; 3. Share one local landmark or snack you love introducing.",
+                "sampleAnswer": "With greener public transport and energy-saving urban infrastructure connecting more people, young students can be friendly city ambassadors every single day. On the MTR and buses, giving up seats to elderly passengers and keeping noise low shows kindness and respect. If visitors look lost, offering clear directions with a warm smile makes a huge difference. I also love recommending Hong Kong's country trails and dim sum to guests."
+              }
+            ],
+            "pros": "更頻密的交流（「中國崇太長江隧道貫通 高鐵過江不減速」）打破地域與想像距離，讓兩地及各國家庭透過實地走訪了解彼此真實生活文化，促進更穩健友好的經濟環境。",
+            "cons": "若城市只顧追逐短期客量或商業指標（「中國崇太長江隧道貫通 高鐵過江不減速」），卻忽略服務質素、公平機會與可持續低碳環保，吸引力便難以長久維持。",
+            "myView": "對於「中國崇太長江隧道貫通 高鐵過江不減速」，我認為經濟與旅運增長就像長跑，既要有吸引外界前來的魅力，更要細心照顧好本地社區長者及基層家庭的生活便利。",
+            "actionReflection": "我亦會多了解與「中國崇太長江隧道貫通 高鐵過江不減速」相關的香港基建發展和地理常識，好好準備英文與普通話會話，期待將來自信向各地朋友介紹香港。",
+            "keywords": [
+              "經濟動能",
+              "城市交通",
+              "旅運復甦"
+            ]
+          },
+          {
+            "id": "dn-2026-12-23-0000-china-3",
+            "region": "china",
+            "regionLabel": "中國",
+            "rank": 3,
+            "title": "當創意下沉街角普惠公眾 深圳創新生態正向深層邁進",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-21",
+            "sourceName": "香港商报",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YeWs2c1p6VndhZEpmV0liY1RXZkFwb1lqTjUtRUJlZDZENThPY3JKdlZfRjhYWnhZTG4tLUQ0ZThNakkxZ0ZqOGx3b0hBMndFdS1CRmJIQnBTR1NmdGEySjFsem1RVVktMmtrMGJGbzEwSU9PVnc?oc=5",
+            "summary": "綜合香港商报報道，中國新聞「當創意下沉街角普惠公眾 深圳創新生態正向深層邁進」引發市民及社會各界關注相關公共措施、社區支援與日常民生需求變化。觀察一項政策或社區話題時，除了檢視它能否即時解決眼前痛點，更須聆聽長者、家庭與青年等不同持份者意見，思考如何在效率與溫度之間不斷完善細節，共同建設更互信宜居的鄰里環境。這項動向亦引發家長與教育界深入探討「社會民生與公民視野」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "面對「當創意下沉街角普惠公眾 深圳創新生態正向深層邁進」這類社會民生話題，考官會觀察同學能否多角度顧及長者、學生及基層家庭的不同處境，並提出有溫度、接地氣的小建議。",
+            "sampleQuestions": [
+              "受「當創意下沉街角普惠公眾 深圳創新生態正向深層邁進」引發的社會討論啟發，你作為在社區生活的小學生，平時可以從哪幾件力所能及的小事開始培養公民意識？",
+              "Why is listening to different residents—such as elderly people and families—essential when reviewing climate resilience, biodiversity conservation, and clean energy transitions?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "受「當創意下沉街角普惠公眾 深圳創新生態正向深層邁進」引發的社會討論啟發，你作為在社區生活的小學生，平時可以從哪幾件力所能及的小事開始培養公民意識？",
+                "strategy": "作答步驟：1. 分享關愛鄰里與公共設施的日常態度（如保持整潔、有禮讓路）；2. 談及關注身邊新聞並跟爸媽分享意見；3. 提到積極參與校園義工或賣旗等社區服務。",
+                "sampleAnswer": "培養公民意識其實就藏在我們每日生活中。首先，我在公園、電梯和大廈走廊會愛護公物、隨手保持整潔，遇到屋苑清潔工友和保安叔叔一定面帶微笑說聲早安或辛苦了；其次，每晚吃飯時我也會和爸爸媽媽討論一兩則時事新聞，練習從別人角度看問題；假日若學校或社區招募義工賣旗、探訪長者，我亦很樂意踴躍幫忙。"
+              },
+              {
+                "lang": "en",
+                "question": "Why is listening to different residents—such as elderly people and families—essential when reviewing climate resilience, biodiversity conservation, and clean energy transitions?",
+                "strategy": "Approach: 1. Notice different age groups face different daily challenges; 2. Explain listening carefully reveals practical details officials might miss; 3. Emphasise empathy and flexibility.",
+                "sampleAnswer": "When evaluating climate resilience, biodiversity conservation, and clean energy transitions, listening closely to citizens from all walks of life is essential. Elderly residents, working parents, and students all experience the city differently, so a plan that looks tidy on paper may still cause unexpected problems in real life. When planners invite honest feedback from neighbourhoods and make practical adjustments, public projects become much more helpful and welcoming for everyone."
+              }
+            ],
+            "pros": "正視並跟進「當創意下沉街角普惠公眾 深圳創新生態正向深層邁進」有助社會把目光聚焦於市民真實生活痛點，凝聚不同持份者展開建設性討論，推動公共資源分配變得更體貼有效率。",
+            "cons": "落實「當創意下沉街角普惠公眾 深圳創新生態正向深層邁進」涉及多方訴求協調與公共開支考量，若推行前溝通不足或缺乏過渡支援，長者與基層市民一時之間未必容易適應轉變。",
+            "myView": "就「當創意下沉街角普惠公眾 深圳創新生態正向深層邁進」而言，我支持從市民福祉與長遠共融出發的務實方案，只要決策團隊多聆聽少預設立場，把弱勢與家庭需要放在心上，便能贏得信任。",
+            "actionReflection": "關注「當創意下沉街角普惠公眾 深圳創新生態正向深層邁進」之餘，我會在生活中多留心身邊長者與小朋友需要、主動禮讓及愛護屋苑公共設施，並多與家人就時事分享各自看法。",
+            "keywords": [
+              "社會焦點",
+              "公民意識",
+              "社區關懷"
+            ]
+          }
+        ],
+        "world": [
+          {
+            "id": "dn-2026-12-23-0000-world-1",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 1,
+            "title": "普京：俄羅斯願進一步加強與獨聯體其他國家合作",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-22",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882477-20261222.htm",
+            "summary": "俄羅斯總統普京在聖彼得堡舉行的獨聯體國家領導人非正式會晤中說，進一步發展與獨聯體其他國家合作是俄外交的優先方向。普京說，獨聯體國家之間今年的貿易額將超過1200億美元，獨聯體國家在往來結算中使用本國貨幣的比例已超過90%，保護獨聯體國家經濟免受外部壓力和全球市場的影響。他呼籲獨聯體國家消除貿易壁壘，簡化海關手續，以推動貿易增長。普京建議獨聯體國家在產業鏈發展、高科技、數字化、人工智能應用以及航天等領域加強合作，共同維護技術主權。他希望獨聯體國家繼續協調努力，共同應對在國際穩定與安全領域面臨的挑戰，打擊極端主義、激進主義和有組織犯罪。獨聯體成立於1991年12月，現有9個正式成員國，包括俄羅斯、白俄羅斯、吉爾吉斯和哈薩克等。編輯：方潤南",
+            "interviewAngle": "「普京：俄羅斯願進一步加強與獨聯體其他國家合作」反映全球互聯與專業協作大勢，考官常看學生能否用平和理性的雙贏角度談論國家間交流、合作以及香港的國際聯繫角色。",
+            "sampleQuestions": [
+              "「普京：俄羅斯願進一步加強與獨聯體其他國家合作」展現了各方「求同存異」的合作精神，這對於你升上中學參加小組作業或校際活動時與隊友溝通有什麼啟發？",
+              "Why is strengthening international cooperation, mutual understanding, and joint problem-solving necessary for solving modern challenges like cyber safety, climate change, and innovation?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "「普京：俄羅斯願進一步加強與獨聯體其他國家合作」展現了各方「求同存異」的合作精神，這對於你升上中學參加小組作業或校際活動時與隊友溝通有什麼啟發？",
+                "strategy": "作答步驟：1. 連結大型合作與校園小組共同點（意見難免不同）；2. 分享如何先專心聆聽、整合大家優點分配任務；3. 強調互相信任及負責任完成自己部分。",
+                "sampleAnswer": "即使在國際峰會上大家背景各異，仍然可以靠理性溝通合作，這跟我做小學專題小組很相似。每次組員對題目意見不一，我會先耐性聽完每位同學的想法，再跟大家選出最合理的方案，把找資料、畫圖和演講的工作按各人專長合理分工。只要彼此信任、各自負責任完成本份，小組作品往往比一個人做精彩得多。"
+              },
+              {
+                "lang": "en",
+                "question": "Why is strengthening international cooperation, mutual understanding, and joint problem-solving necessary for solving modern challenges like cyber safety, climate change, and innovation?",
+                "strategy": "Approach: 1. Point out global issues cross borders; 2. Explain sharing ideas and good technology helps every city improve faster; 3. Mention Hong Kong acting as a friendly bridge.",
+                "sampleAnswer": "Events involving strengthening international cooperation, mutual understanding, and joint problem-solving matter deeply because major challenges today—such as online crime, climate change, and health—do not stop at city borders. When leaders and experts meet respectfully to share research and digital safety tools, communities learn faster and avoid repeating mistakes. Hong Kong's bilingual citizens and open outlook also help connect Mainland China with global partners."
+              }
+            ],
+            "pros": "透過「普京：俄羅斯願進一步加強與獨聯體其他國家合作」建立對話橋樑與資訊共享網絡，能加速跨地創新經驗傳播、增強跨境治安或科研協作信心，促進更和平互信的長遠發展環境。",
+            "cons": "跨國及跨區協作在「普京：俄羅斯願進一步加強與獨聯體其他國家合作」落實時，往往受各地法例文化、利益立場及技術標準不一所掣肘，需要漫長耐性磨合與持續跟進對話。",
+            "myView": "看過「普京：俄羅斯願進一步加強與獨聯體其他國家合作」，我深信「多對話總比對立好」，只要各方懷著真誠尊重、相互學習的態度溝通，總能找到共同利益與令市民受惠的合作點。",
+            "actionReflection": "受「普京：俄羅斯願進一步加強與獨聯體其他國家合作」啟發，我會用心練好中文、普通話及英語，多閱讀不同國家的歷史與地理文化書藉，培養不帶偏見、樂意欣賞多元差異的世界心態。",
+            "keywords": [
+              "國際協作",
+              "跨界交流",
+              "世界視野"
+            ]
+          },
+          {
+            "id": "dn-2026-12-23-0000-world-2",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 2,
+            "title": "冬季風暴打亂聖誕交通 美國數百航班延誤或取消",
+            "categoryTag": "社區與文化",
+            "publishedDate": "2026-12-22",
+            "sourceName": "香港電台",
+            "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882497-20261222.htm",
+            "summary": "冬季風暴吹襲美國，華盛頓州、加州和俄勒岡州等地已有數萬戶家庭與企業停電。西北部地區飽受風暴衝擊，其中西雅圖星期日錄得約13厘米的降雪，幾乎相當於當地全年正常降雪量。美國與加拿大當局提醒旅客，要為在聖誕假期期間行程可能受到干擾做好應對準備。航班追蹤網站數據顯示，全美已有超過100個航班取消，另有600多個航班延誤。氣象部門指，惡劣天氣預計將持續至聖誕節當日。運輸部長達菲說，今年將是過去二十年來最繁忙的冬季假期旅遊季節。他在社交平台X發文表示，冬季風暴干擾太平洋西北地區的航空交通；此外，從星期三至五，從大西洋中部地區一路延伸至新英格蘭地區，將會出現「強烈風暴」。屆時將伴隨強陣風、大雨與降雪、雷雨及能見度不佳等狀況；達菲警告，各地空域的航班恐將面臨延誤或取消。他建議旅客在出發前，先向航空公司確認航班狀況。編輯：方潤南",
+            "interviewAngle": "「冬季風暴打亂聖誕交通 美國數百航班延誤或取消」把宏觀經濟或旅遊數據扣連城市生活，考官最喜歡聽到同學同時談出「機遇（職位、多元文化）」及「承載力（交通擠迫、環保與好客態度）」。",
+            "sampleQuestions": [
+              "從「冬季風暴打亂聖誕交通 美國數百航班延誤或取消」（錄得100個）可見投資與旅運往來漸趨活躍，這為香港及青少年帶來什麼正面機遇？城市同時又要留意哪些承載壓力？",
+              "What opportunities and city planning challenges come with rebounding travel, business investment growth, and green urban transport?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "從「冬季風暴打亂聖誕交通 美國數百航班延誤或取消」（錄得100個）可見投資與旅運往來漸趨活躍，這為香港及青少年帶來什麼正面機遇？城市同時又要留意哪些承載壓力？",
+                "strategy": "作答步驟：1. 指出吸引企業與旅客能帶來多元化就業、課外實習與城市活力；2. 客觀提醒人流增加可能影響公共運輸擠迫與居住物價環保；3. 講出好客有禮的小學生行動。",
+                "sampleAnswer": "看到「冬季風暴打亂聖誕交通 美國數百航班延誤或取消」顯示大家對經濟與交往充滿信心，對香港絕對是好消息，因為更多公司來港設點與旅客到訪能創造多元化新職業，令我將來選擇更廣；大家免簽去旅遊交流亦令眼界更開闊。不過人多時，地鐵與熱門景點難免擠迫並增加垃圾處理壓力，所以需要做好智慧分流、發展環保交通，同時靠每位市民展現耐性有禮。"
+              },
+              {
+                "lang": "en",
+                "question": "What opportunities and city planning challenges come with rebounding travel, business investment growth, and green urban transport?",
+                "strategy": "Approach: 1. Describe positive jobs and cultural connections; 2. Mention balancing crowded streets, housing costs, and cleanliness; 3. Suggest greener public transport.",
+                "sampleAnswer": "News about rebounding travel, business investment growth, and green urban transport brings exciting opportunities because active business and travel create diverse jobs and help people from different places understand each other better. However, rapid growth can also bring crowded trains, higher prices, and extra rubbish. Therefore, a successful city needs clean green public transport, polite manners, and careful planning so local residents still enjoy a comfortable life."
+              }
+            ],
+            "pros": "「冬季風暴打亂聖誕交通 美國數百航班延誤或取消」反映的正面數字有助帶動商業投資、青年多元就業與跨區民間往來，亦促使公共交通與旅遊基建持續升級，為城市維持強大競爭活力。",
+            "cons": "人流與投資急速增長（如「冬季風暴打亂聖誕交通 美國數百航班延誤或取消」）亦可能為核心區交通、居住負擔與郊野城市清潔帶來額外考驗，需兼顧中小商戶支援與本地居民日常生活空間。",
+            "myView": "我樂見「冬季風暴打亂聖誕交通 美國數百航班延誤或取消」帶來繁榮朝氣，因為這代表我們年輕人日後擁有更寬廣的發展舞台；但我始終覺得城市最珍貴的是人情味、禮貌秩序與宜居環境。",
+            "actionReflection": "配合「冬季風暴打亂聖誕交通 美國數百航班延誤或取消」所示的開放城市形象，我搭交通工具一定排隊守禮、不喧嘩及愛護車廂清潔，遇上有需要幫助的路人亦會主動伸出援手。",
+            "keywords": [
+              "經濟動能",
+              "城市交通",
+              "旅運復甦"
+            ]
+          },
+          {
+            "id": "dn-2026-12-23-0000-world-3",
+            "region": "world",
+            "regionLabel": "世界",
+            "rank": 3,
+            "title": "中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成",
+            "categoryTag": "教育與成長",
+            "publishedDate": "2026-12-06",
+            "sourceName": "UDN",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yRzRSdFRCaHRjZ0lPcjlkSW1zeXdtbjB4X2FSWlVrV053WGdZWUxFSERuUjJmVGZRY1hDSjQ1WGNLSEtsQTJ2dkhhM2ZEbFFQ0gFWQVVfeXFMT3BnSTFrbFB1UzhTNHdzRzBVc1FvR05QS2tDdGlTOWlTTjNpeHdyUmhmM280anhhZXNmU3VONVBId09fOUhtOFpwamtuVGs5V2wwRnNxQlE?oc=5",
+            "summary": "綜合UDN報道，世界新聞「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」引發家長與教育界對跨地域升學出路、學校人口變遷與國際化校園環境的討論（涉及7成等具體趨勢）。無論是支持港生赴大灣區及內地高等院校發展多元專長，抑或關注各地外籍學校與教育樞紐正面對的生源轉變，教育規劃的核心始終在於裝備學生跨文化溝通力與長遠適應能力。這項動向亦引發家長與教育界深入探討「跨境升學與國際學校視野」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」反映全球人口流動下多元升學選擇與跨文化學習環境，面試常問同學：「你想在中學培養什麼跨文化能力？未來會否考慮大灣區或海外交流？」",
+            "sampleQuestions": [
+              "如果一位外國轉校生剛來到你的中學，結合「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」提醒我們的跨文化環境，你會怎樣幫助他適應校園生活？",
+              "What skills help students succeed in international schools adapting to declining student enrolment?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "如果一位外國轉校生剛來到你的中學，結合「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」提醒我們的跨文化環境，你會怎樣幫助他適應校園生活？",
+                "strategy": "作答步驟：1. 展示熱情歡迎、主動作翻譯或校園導覽的具體善意；2. 邀請一起吃午飯或參加課外學會減輕孤單感；3. 指出互學對方語言與文化是雙向收穫。",
+                "sampleAnswer": "轉去一個全新語言和文化環境一定會有點緊張，如果班上來了一位外國或內地新同學，我會主動用微笑打招呼，帶他認識課室、圖書館和飯堂，並用英語或普通話替他翻譯老師的重要提醒。午飯時我也會邀請他與我們一起傾談，還想教他幾句地道廣東話問候語；同時我也能向他請教當地的校園文化，成為互相學習的好夥伴。"
+              },
+              {
+                "lang": "en",
+                "question": "What skills help students succeed in international schools adapting to declining student enrolment?",
+                "strategy": "Approach: 1. Highlight strong Chinese and English language skills; 2. Emphasise open-mindedness, independence, and respect for different cultures; 3. Mention joining school exchange clubs.",
+                "sampleAnswer": "When thinking about international schools adapting to declining student enrolment, strong bilingual communication skills and an open mind matter most. Learning good Chinese and English helps students build friendships and understand different cultures across regions. I also believe independence—such as managing your own study schedule and solving small problems calmly—is essential. In secondary school, I hope to join cultural exchange visits to broaden my horizons."
+              }
+            ],
+            "pros": "「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」反映現代教育趨向多元開放，無論為學生開拓內地或海外升學支援，抑或鼓勵各校打造獨特課程魅力，都能讓青年依個人興趣選擇更合適的成長跑道。",
+            "cons": "部分外籍與傳統學校面對出生率及外派家庭變動（「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」）可能面臨收生壓力與資源調整；另一方面，外出升學的青年亦要適應思鄉情緒、課程銜接及生活獨立挑戰。",
+            "myView": "看過「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」，我認為多元教育選擇是一件好事，但無論身處香港還是赴外地學習，保持真誠好奇的心、好好扎穩語文與自理基礎才最受用終身。",
+            "actionReflection": "受「中日關係惡化副作用…北京日本人學校學生人數 較高峰減逾7成」啟發，我每天都會用十分鐘朗讀中英文短文打好雙語基礎，亦正學習自己執拾書包、規劃時間表，提升自理能力為中學新階段與日後交流作準備。",
+            "keywords": [
+              "升學視野",
+              "多元出路",
+              "國際化教育"
+            ]
+          }
+        ],
+        "ai": [
+          {
+            "id": "dn-2026-12-23-0000-ai-1",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 1,
+            "title": "黃仁勳復職後首次受訪 稱守出口管制只是第一步 將全程監控供應鏈",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-22",
+            "sourceName": "森焱",
+            "sourceUrl": "https://unwire.hk/2026/12/22/nvidia-jensen-huang-export-controls-chip-tracking/ai/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-jensen-huang-export-controls-chip-tracking",
+            "summary": "NVIDIA行政總裁黃仁勳復職近一個月後，首度接受科技Podcast節目《No Priors》專訪。共同主持人郭睿（Sarah Guo）12月21日在社交平台X發布預告片段，完整節目預計12月22日美國時間播出，內容涵蓋開放模型、NVIDIA作為關鍵基礎設施、國家安全，以及黃仁勳的個人反思。黃仁勳被問到人工智能與國家安全的交集，以及自己如今扮演的角色時表示，NVIDIA已由一家快速成長的科技公司，轉型為全球仰賴的關鍵基礎設施公司，整個產業、數十萬家企業、美國以至美國以外許多國家都依賴NVIDIA。他說：「我們是全球智慧與全球運算的關鍵基礎設施，必須以更高的責任感看待這件事。」守法只是開始 產品全程監控 黃仁勳表示，要打造一家具備韌性、能承擔現時責任並成為美國國家安全一環的企業，遵守法律只是起點。",
+            "interviewAngle": "討論「黃仁勳復職後首次受訪 稱守出口管制只是第一步 將全程監控供應鏈」時無須捲入複雜商業術語，可強調科研不能靠取巧或短期捷徑，需要誠實面對品質挑戰並靠團隊長時間鑽研突破。",
+            "sampleQuestions": [
+              "看過「黃仁勳復職後首次受訪 稱守出口管制只是第一步 將全程監控供應鏈」後，為什麼一塊小小的電腦晶片會對現今的人工智能發展如此重要？這對青少年學習數理創科有什麼啟發？",
+              "When facing challenges in international AI chip supply restrictions and local semiconductor innovation, why is patient research better than taking risky shortcuts?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "看過「黃仁勳復職後首次受訪 稱守出口管制只是第一步 將全程監控供應鏈」後，為什麼一塊小小的電腦晶片會對現今的人工智能發展如此重要？這對青少年學習數理創科有什麼啟發？",
+                "strategy": "作答步驟：1. 用淺白比喻解釋晶片是 AI 的「大腦引擎」，影響訓練速度與用電效率；2. 點出核心技術研發艱辛、沒有捷徑，必須穩定可靠才獲用家信任；3. 連結自己打好數理基礎的態度。",
+                "sampleAnswer": "讀到「黃仁勳復職後首次受訪 稱守出口管制只是第一步 將全程監控供應鏈」令我明白，原來強大的人工智能不只需要聰明軟體，還要靠高精密度的晶片作為心臟和引擎，才能高速處理海量資料。新聞反映先進晶片研發非常困難，不能靠急就章，必須靠工程師踏實改進品質和穩定度，才有信心被人採用。這啟發我學習科學與數學時不能偷懶跳步，要靠自己把基本原理打得穩穩妥妥。"
+              },
+              {
+                "lang": "en",
+                "question": "When facing challenges in international AI chip supply restrictions and local semiconductor innovation, why is patient research better than taking risky shortcuts?",
+                "strategy": "Approach: 1. Explain shortcuts hurt long-term trust and safety; 2. Emphasise investing in engineers, smarter algorithms, and fair collaboration; 3. Relate to honest problem-solving in school.",
+                "sampleAnswer": "In international AI chip supply restrictions and local semiconductor innovation, taking shortcuts may seem fast, yet it often causes reliability or legal risks later. True progress comes from honest research—training talented engineers, testing hardware patiently, and improving software design step by step. In schoolwork too, working steadily through a difficult problem teaches far more than rushing for an easy answer."
+              }
+            ],
+            "pros": "外圍競爭與考驗（「黃仁勳復職後首次受訪 稱守出口管制只是第一步 將全程監控供應鏈」）有時亦能推動工程團隊探索更省算力的新演算法與替代技術路線，避免過度依賴單一供應來源。",
+            "cons": "急於求成而未解決兼容及品質問題（「黃仁勳復職後首次受訪 稱守出口管制只是第一步 將全程監控供應鏈」），容易令技術開發者失去信心，證明精密產業不能靠口號，必須以嚴謹測試說服市場。",
+            "myView": "對於「黃仁勳復職後首次受訪 稱守出口管制只是第一步 將全程監控供應鏈」，我更深刻明白「台上一分鐘，台下十年功」的道理，所有看得到的 AI 奇蹟背後，其實靠無數科學家踏實打磨每個細節。",
+            "actionReflection": "看過「黃仁勳復職後首次受訪 稱守出口管制只是第一步 將全程監控供應鏈」後，我亦明白自己手中的電子器材集結了全球精密工藝，因此會好好愛惜保護，絕不隨便浪費或攀比新機。",
+            "keywords": [
+              "AI晶片",
+              "算力競爭",
+              "科技自主"
+            ]
+          },
+          {
+            "id": "dn-2026-12-23-0000-ai-2",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 2,
+            "title": "友邦香港夥螞蟻健康推AI健康管家支援內地醫生預約線上醫療諮詢- 財經",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-22",
+            "sourceName": "香港文匯報",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56b285R1p0NURwQTBBR1hWYjVuS040STVMMFVxUHVBOE9CNFhCZkl6Y2ZzQWNTWEwtX1RNXzdUcGdOX25GbmFGc2UyOV9uNWJ0c0RFRjl3RlVxVEhFM0FpNVMtaTN6OEttam44cFRzWFEzcmt4RHVN?oc=5",
+            "summary": "綜合香港文匯報報道，人工智能近期焦點「友邦香港夥螞蟻健康推AI健康管家支援內地醫生預約線上醫療諮詢」反映人工智能技術與企業合作正持續演進，從文字助理、多模態互動到產業升級皆出現快速新突破。面對不斷變化的智能時代，社會既期待科技帶來更普及的工具效能與創新機會，同時強調學生與公眾必須鍛煉獨立思考、慎辨資訊真偽及守護私隱的數碼素養。這項動向亦引發家長與教育界深入探討「人工智能前沿動向與素養」對香港青少年日常學習、價值觀建立及未來競爭力的長遠影響，促使社會從制度配合、校園支援與學生自我裝備等多方面尋求平衡方案。",
+            "interviewAngle": "結合「友邦香港夥螞蟻健康推AI健康管家支援內地醫生預約線上醫療諮詢」展示成長自信：不管科技工具更新得多快，只要保有好奇心、紮實語文思考力與善良品德，我們便能成為駕馭科技的主人。",
+            "sampleQuestions": [
+              "面對像「友邦香港夥螞蟻健康推AI健康管家支援內地醫生預約線上醫療諮詢」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+              "In a world shaped by rapid developments in artificial intelligence and digital literacy, what is the single most important rule students should follow when using smart tools?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "面對像「友邦香港夥螞蟻健康推AI健康管家支援內地醫生預約線上醫療諮詢」般不斷湧現的新 AI 技術，你認為未來年輕人應如何跟科技分工，才能既跟上時代又不失去自我優勢？",
+                "strategy": "作答步驟：1. 明確區分整理分析交給 AI，但提出問題、審美判斷、同理關懷屬於人；2. 舉例說明自己如何同時鍛煉溝通與思考；3. 表達擁抱科技卻保持腳踏實地的態度。",
+                "sampleAnswer": "我認為人類與 AI 的最佳拍檔模式，是讓 AI 處理繁瑣資料搜集和初步比較，而「提出真正有價值的問題、做出道德判斷與真誠溝通安慰別人」則始終由我們人類做主角。作為小六升中生，我既會好奇了解新科技怎樣運作，更會用力鍛煉中英文表達、團隊合作及多看優質好書，令自己的思想深度永遠跑在工具前面。"
+              },
+              {
+                "lang": "en",
+                "question": "In a world shaped by rapid developments in artificial intelligence and digital literacy, what is the single most important rule students should follow when using smart tools?",
+                "strategy": "Approach: 1. Choose one clear rule (\"think first, verify always, protect privacy\"); 2. Give a concrete study example; 3. Show calm confidence toward future change.",
+                "sampleAnswer": "With rapid developments in artificial intelligence and digital literacy evolving rapidly, my most important rule is \"think first, verify always, and keep personal data private.\" When working on a project, I outline my thoughts on paper before touching any smart assistant, and I always check key facts on trusted sites afterwards. Following simple ethical habits keeps us confident masters of technology rather than passive followers."
+              }
+            ],
+            "pros": "關注「友邦香港夥螞蟻健康推AI健康管家支援內地醫生預約線上醫療諮詢」類前沿動向有助香港及世界各地青年提前認識數碼經濟趨勢，鼓勵學生結合多學科思維探索未來創新服務機會。",
+            "cons": "過度迷信人工智能答案（「友邦香港夥螞蟻健康推AI健康管家支援內地醫生預約線上醫療諮詢」）容易令使用者忽略事實查核及獨立判斷習慣，甚至暴露過多個人偏好與私隱足跡。",
+            "myView": "對於「友邦香港夥螞蟻健康推AI健康管家支援內地醫生預約線上醫療諮詢」，我深信科技越強大，人的品格、同理心及面對面交流的溫度就越顯珍貴，人永遠才是科技背後真正的主角。",
+            "actionReflection": "升中後我計劃參與校內創科及資訊素養活動，並透過廣泛閱讀人文好書與練習雙語溝通（「友邦香港夥螞蟻健康推AI健康管家支援內地醫生預約線上醫療諮詢」），讓自己既有科技觸覺亦富思考深度。",
+            "keywords": [
+              "人工智能",
+              "數碼素養",
+              "創新科技"
+            ]
+          },
+          {
+            "id": "dn-2026-12-23-0000-ai-3",
+            "region": "ai",
+            "regionLabel": "人工智能",
+            "rank": 3,
+            "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
+            "categoryTag": "科技與AI",
+            "publishedDate": "2026-12-22",
+            "sourceName": "TechNews 編輯台",
+            "sourceUrl": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
+            "summary": "路透 22 日引述知情人士報導，英特爾（Intel）已在中國市場取得重大人工智慧（AI）晶片採購承諾。字節跳動、阿里巴巴與騰訊等科技大廠據傳已同意，合計採購超過 200 萬顆英特爾新款 Crescent Island AI 晶片。消息人士指出，若依英特爾向客戶報出的價格換算，這批承諾的潛在價值約落在 160 億至 220 億美元之間。不過，相關交易目前仍停留在承諾階段，尚未轉為正式訂單。報導提到，這批潛在訂單被視為英特爾在 AI 晶片市場的重要突破。相較之下，競爭對手輝達（Nvidia）在中國市場面臨日益嚴峻的挑戰，為英特爾創造了切入空間；知情人士也表示，部分中國大型雲端服務供應商雖已表達採購意向，後續能否落實為實際訂單，仍有待觀察。從這裡可透過《Google 新聞》追蹤 TechNews",
+            "interviewAngle": "結合「英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾」展示成長自信：不管科技工具更新得多快，只要保有好奇心、紮實語文思考力與善良品德，我們便能成為駕馭科技的主人。",
+            "sampleQuestions": [
+              "就「英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾」這則人工智能近期動向，你認為它為社會或中學生生活帶來什麼便利機會，同時又有什麼風險要警覺？",
+              "Considering rapid developments in artificial intelligence and digital literacy, what benefits and potential risks should young students understand about AI?"
+            ],
+            "questionGuides": [
+              {
+                "lang": "zh",
+                "question": "就「英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾」這則人工智能近期動向，你認為它為社會或中學生生活帶來什麼便利機會，同時又有什麼風險要警覺？",
+                "strategy": "作答步驟：1. 肯定新 AI 在資料整理、跨語言溝通及提升效率的幫助；2. 指出可能引發的依賴思考、版權私隱與假消息隱憂；3. 總結人作主導、查證事實的原則。",
+                "sampleAnswer": "讀到「英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾」後，我覺得 AI 工具就像幫人類多裝了一雙高效的翅膀，能快速摘要冗長文章、翻譯不同語言並協助科研人員節省重複時間。不過便利背後亦有兩項風險需要注意：一是用家如果偷懶不自己動腦思考便會喪失判斷力；二是個人私隱與版權保護面臨挑戰。因此我用任何 AI 工具前都會確保自己先思考，不輕易上載個人資料並必定向可靠來源核實重要事實。"
+              },
+              {
+                "lang": "en",
+                "question": "Considering rapid developments in artificial intelligence and digital literacy, what benefits and potential risks should young students understand about AI?",
+                "strategy": "Approach: 1. Share helpful sides (faster summaries, language support, creativity tools); 2. Explain key risks (laziness, fake info, privacy); 3. State your rule for safe use.",
+                "sampleAnswer": "News on rapid developments in artificial intelligence and digital literacy highlights both exciting opportunities and important cautions. On the bright side, smart AI tools translate languages quickly and assist students when reviewing difficult concepts. However, relying too much on AI can weaken our own critical thinking, and mistakes or privacy leaks remain serious concerns. I always believe AI should support human effort rather than replace our curiosity and judgement."
+              }
+            ],
+            "pros": "關注「英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾」類前沿動向有助香港及世界各地青年提前認識數碼經濟趨勢，鼓勵學生結合多學科思維探索未來創新服務機會。",
+            "cons": "過度迷信人工智能答案（「英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾」）容易令使用者忽略事實查核及獨立判斷習慣，甚至暴露過多個人偏好與私隱足跡。",
+            "myView": "對於「英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾」，我深信科技越強大，人的品格、同理心及面對面交流的溫度就越顯珍貴，人永遠才是科技背後真正的主角。",
+            "actionReflection": "升中後我計劃參與校內創科及資訊素養活動，並透過廣泛閱讀人文好書與練習雙語溝通（「英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾」），讓自己既有科技觸覺亦富思考深度。",
+            "keywords": [
+              "人工智能",
+              "數碼素養",
+              "創新科技"
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-22-1600",
       "date": "2026-12-22",
